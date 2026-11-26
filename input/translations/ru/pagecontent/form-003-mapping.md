@@ -190,13 +190,15 @@
 
 ### Заключительный диагноз
 
-Каждый диагноз - это один Condition. Его роль указывается в `Condition.category` кодом из [Diagnosis Role](CodeSystem-diagnosis-role-integration.html), а сам Condition кладётся в [подраздел Composition](StructureDefinition-form-003-inpatient-medical-record-composition.html#k-Composition.section:finalDiagnosis) для этой роли: Основное заболевание → `main`, Осложнение основного заболевания → `complication`, Выявленные сопутствующие заболевания → `concomitant`, Конкурирующее → `competing`, Фоновое → `background`. Тип диагноза DMED сопоставляется с ролью по [этому ConceptMap](ConceptMap-dmed-form-027-diagnosis-type-cm.html).
+Каждый диагноз - это один Condition, на который ссылается [подраздел Composition](StructureDefinition-form-003-inpatient-medical-record-composition.html#k-Composition.section:finalDiagnosis) для его роли, с той же ролью в `Condition.category`.
 
 | UZ | RU | Путь FHIR | Код | Пример |
 |----|----|------------|------|---------|
-| Asosiy | Основное заболевание | Condition.code; Condition.category; Condition.verificationStatus | `code` ICD-10<br>`category` [Diagnosis Role](CodeSystem-diagnosis-role-integration.html) `main` "Main diagnosis"<br>`verificationStatus` `confirmed` "Confirmed" | `J15.9` "Bacterial pneumonia, unspecified" |
-| Asosiy kasallikning asorati | Осложнение основного заболевания | Condition.code; Condition.category | `code` ICD-10<br>`category` [Diagnosis Role](CodeSystem-diagnosis-role-integration.html) `complication` "Complication" | `J90` "Pleural effusion, not elsewhere classified" |
-| Aniqlangan yo'ldosh kasalliklar | Выявленные сопутствующие заболевания | Condition.code; Condition.category | `code` ICD-10<br>`category` [Diagnosis Role](CodeSystem-diagnosis-role-integration.html) `concomitant` "Concomitant disease" | `I10` "Essential (primary) hypertension" |
+| Asosiy | Основное заболевание | Composition.section[finalDiagnosis].section[main].entry → Condition.code; Condition.category; Condition.verificationStatus | `code` ICD-10<br>`category` [Diagnosis Role](CodeSystem-diagnosis-role-integration.html) `main` "Main diagnosis"<br>`verificationStatus` `confirmed` "Confirmed" | `J15.9` "Bacterial pneumonia, unspecified" |
+| Asosiy kasallikning asorati | Осложнение основного заболевания | Composition.section[finalDiagnosis].section[complication].entry → Condition.code; Condition.category | `code` ICD-10<br>`category` [Diagnosis Role](CodeSystem-diagnosis-role-integration.html) `complication` "Complication" | `J90` "Pleural effusion, not elsewhere classified" |
+| Aniqlangan yo'ldosh kasalliklar | Выявленные сопутствующие заболевания | Composition.section[finalDiagnosis].section[concomitant].entry → Condition.code; Condition.category | `code` ICD-10<br>`category` [Diagnosis Role](CodeSystem-diagnosis-role-integration.html) `concomitant` "Concomitant diagnosis" | `I10` "Essential (primary) hypertension" |
+| Raqobat tashxis | Конкурирующий диагноз | Composition.section[finalDiagnosis].section[competing].entry → Condition.code; Condition.category | `code` ICD-10<br>`category` [Diagnosis Role](CodeSystem-diagnosis-role-integration.html) `competing` "Competing diagnosis" | - |
+| Fon tashxis | Фоновый диагноз | Composition.section[finalDiagnosis].section[background].entry → Condition.code; Condition.category | `code` ICD-10<br>`category` [Diagnosis Role](CodeSystem-diagnosis-role-integration.html) `background` "Background diagnosis" | - |
 
 ---
 
@@ -306,13 +308,15 @@
 
 ### Посмертное медицинское заключение
 
-Присутствует только при летальном исходе. Каждая причина смерти - это один Condition, его роль указывается в `Condition.category` кодом из [Diagnosis Role](CodeSystem-diagnosis-role-integration.html), а сам Condition кладётся в [подраздел Composition](StructureDefinition-form-003-inpatient-medical-record-composition.html#k-Composition.section:postmortemConclusion) для этой роли: Непосредственная причина смерти → `immediate-cause-of-death`, вызвавшее её заболевание → `underlying-cause-of-death`, Основное заболевание → `main-disease-death`, Другие значимые заболевания → `other-significant-death`.
+Присутствует только при летальном исходе. Каждая причина смерти - это один Condition, на который ссылается [подраздел Composition](StructureDefinition-form-003-inpatient-medical-record-composition.html#k-Composition.section:postmortemConclusion) для его роли, с той же ролью в `Condition.category`.
 
 | UZ | RU | Путь FHIR | Код | Пример |
 |----|----|------------|------|---------|
 | Kasallik haqidagi yakuniy tibbiy xulosa | Окончательное медицинское заключение о заболевании | Composition.section[postmortemConclusion].text | LOINC `47046-8` "Summary of Death Note" | narrative |
-| O'limga olib kelgan bevosita sabab | Непосредственная причина смерти | Condition.code; Condition.category | `code` ICD-10<br>`category` [Diagnosis Role](CodeSystem-diagnosis-role-integration.html) `immediate-cause-of-death` | - |
-| Asosiy kasallik | Основное заболевание | Condition.code; Condition.category | `code` ICD-10<br>`category` [Diagnosis Role](CodeSystem-diagnosis-role-integration.html) `main-disease-death` | - |
+| O'limga olib kelgan bevosita sabab | Непосредственная причина смерти | Composition.section[postmortemConclusion].section[immediateCauseOfDeath].entry → Condition.code; Condition.category | `code` ICD-10<br>`category` [Diagnosis Role](CodeSystem-diagnosis-role-integration.html) `immediate-cause-of-death` "Immediate cause of death" | - |
+| O'lim sababini bevosita chaqiruvchi kasallik | Заболевание, вызвавшее непосредственную причину смерти | Composition.section[postmortemConclusion].section[underlyingCauseOfDeath].entry → Condition.code; Condition.category | `code` ICD-10<br>`category` [Diagnosis Role](CodeSystem-diagnosis-role-integration.html) `underlying-cause-of-death` "Underlying cause of death" | - |
+| Asosiy kasallik | Основное заболевание | Composition.section[postmortemConclusion].section[mainDiseaseDeath].entry → Condition.code; Condition.category | `code` ICD-10<br>`category` [Diagnosis Role](CodeSystem-diagnosis-role-integration.html) `main-disease-death` "Main disease (cause of death)" | - |
+| Boshqa muhim kasalliklar | Другие значимые заболевания | Composition.section[postmortemConclusion].section[otherSignificantDeath].entry → Condition.code; Condition.category | `code` ICD-10<br>`category` [Diagnosis Role](CodeSystem-diagnosis-role-integration.html) `other-significant-death` "Other significant diseases" | - |
 
 ---
 
