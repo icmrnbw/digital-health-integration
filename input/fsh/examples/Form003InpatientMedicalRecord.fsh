@@ -705,7 +705,7 @@ Instance: obs-003-pediculosis
 InstanceOf: UZCoreObservation
 Usage: #inline
 * status = #final
-* code = DMEDForm003AnalysesCS#pediculosis                    // row 60: screening item, not a disorder
+* code = $sct#20848007 "Infestation caused by Pediculus"   // row 60
 * subject = Reference(urn:uuid:00300002-0000-0000-0000-000000000000)
 * encounter = Reference(urn:uuid:00300003-0000-0000-0000-000000000000)
 * effectiveDateTime = "2026-02-08T10:20:00+05:00"

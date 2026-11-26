@@ -226,6 +226,56 @@ Description: "Maps DMED `analyses[].title` to the admission screening Observatio
 * group[=].element[=].target[+].code = #"80387-4"
 * group[=].element[=].target[=].display = "HIV 1+2 Ab [Presence] in Serum, Plasma or Blood by Rapid immunoassay"
 * group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[+].code = #"cbc"
+* group[=].element[=].display = "Общий анализ крови"
+* group[=].element[=].target[+].code = #"58410-2"
+* group[=].element[=].target[=].display = "CBC panel - Blood by Automated count"
+* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[+].code = #"hemoglobin"
+* group[=].element[=].display = "Гемоглобин"
+* group[=].element[=].target[+].code = #"718-7"
+* group[=].element[=].target[=].display = "Hemoglobin [Mass/volume] in Blood"
+* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[+].code = #"hbsAg-1"
+* group[=].element[=].display = "Гепатит Б"
+* group[=].element[=].target[+].code = #"5195-3"
+* group[=].element[=].target[=].display = "Hepatitis B virus surface Ag [Presence] in Serum"
+* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[+].code = #"hcv"
+* group[=].element[=].display = "Гепатит С"
+* group[=].element[=].target[+].code = #"16128-1"
+* group[=].element[=].target[=].display = "Hepatitis C virus Ab [Presence] in Serum"
+* group[=].element[=].target[=].relationship = #source-is-broader-than-target
+* group[=].element[+].code = #"toxoplasmosis"
+* group[=].element[=].display = "Токсоплазмоз"
+* group[=].element[=].target[+].code = #"22577-1"
+* group[=].element[=].target[=].display = "Toxoplasma gondii Ab [Presence] in Serum"
+* group[=].element[=].target[=].relationship = #source-is-broader-than-target
+* group[=].element[+].code = #"general-urine-analysis"
+* group[=].element[=].display = "Общий анализ мочи"
+* group[=].element[=].target[+].code = #"24356-8"
+* group[=].element[=].target[=].display = "Urinalysis complete panel - Urine"
+* group[=].element[=].target[=].relationship = #equivalent
+// LOINC has no methodless N. gonorrhoeae presence code; 31906-1 is an antigen test.
+* group[=].element[+].code = #"gonococcus"
+* group[=].element[=].display = "Гонококк"
+* group[=].element[=].noMap = true
+// No LOINC coprology panel; 10704-5 covers only ova and parasites.
+* group[=].element[+].code = #"stool-analysis"
+* group[=].element[=].display = "Анализ кала"
+* group[=].element[=].noMap = true
+// The title names neither specimen nor analyte.
+* group[=].element[+].code = #"smear-analysis"
+* group[=].element[=].display = "Анализ мазка"
+* group[=].element[=].noMap = true
+// The title names no antibody.
+* group[=].element[+].code = #"antibody-titer"
+* group[=].element[=].display = "Титр антител"
+* group[=].element[=].noMap = true
+// The title names no analyte.
+* group[=].element[+].code = #"pcr-test"
+* group[=].element[=].display = "ПЦР тест"
+* group[=].element[=].noMap = true
 * group[=].element[+].code = #"stool-culture"
 * group[=].element[=].display = "Бакпосев кала"
 * group[=].element[=].target[+].code = #"625-4"
@@ -240,9 +290,9 @@ Description: "Maps DMED `analyses[].title` to the admission screening Observatio
 * group[=].target = "http://snomed.info/sct"
 * group[=].element[+].code = #"pediculosis"
 * group[=].element[=].display = "Педикулез"
-// The source names a screening item, not a diagnosis of infestation.
-// Keep the source code in Observation.code; do not substitute the disorder code 20848007.
-* group[=].element[=].noMap = true
+* group[=].element[=].target[+].code = #20848007
+* group[=].element[=].target[=].display = "Infestation caused by Pediculus"
+* group[=].element[=].target[=].relationship = #equivalent
 * group[+].source = "https://terminology.dhp.uz/fhir/integrations/CodeSystem/dmed-form-003-analyses-cs"
 * group[=].target = "https://terminology.dhp.uz/fhir/integrations/CodeSystem/form-003-observation-code-cs"
 * group[=].element[+].code = #"abstract_disease"

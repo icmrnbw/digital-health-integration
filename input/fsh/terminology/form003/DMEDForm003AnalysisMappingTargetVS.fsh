@@ -9,4 +9,11 @@ Description: "Target codes used by the Form 003 analysis ConceptMap; source item
 * include $loinc#56888-1
 * include $loinc#80387-4
 * include $loinc#625-4
+* include $loinc#58410-2
+* include $loinc#718-7
+* include $loinc#5195-3
+* include $loinc#16128-1
+* include $loinc#22577-1
+* include $loinc#24356-8
+* include $sct#20848007
 * include Form003ObservationCodeCS#other-diseases
