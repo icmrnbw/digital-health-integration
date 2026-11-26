@@ -1,6 +1,6 @@
 CodeSystem: HospitalizationReferralOrderParameterCS
 Id: hospitalization-referral-order-parameter-cs
-Title: "Hospitalization Referral Order Parameter"
+Title: "Hospitalization referral order parameter"
 Description: "Parameters of a hospitalization referral, sent in ServiceRequest.orderDetail.parameter.code of the Form 027 hospitalization request. The UZ Core ServiceRequest order detail parameters cover only the route of administration."
 * insert OriginalCodeSystemDraft(hospitalization-referral-order-parameter-cs)
 

@@ -8,6 +8,7 @@ Description: "Source tokens for transporting_method (how the patient is carried)
 * ^status = #draft
 * ^experimental = false
 * ^caseSensitive = true
+* ^language = #ru
 * #"can_move_independently" "может самостоятельно передвигаться"
 * #"in_wheelchair" "в коляске"
 * #"on_stretcher" "на носилках"
@@ -20,16 +21,17 @@ Description: "Source tokens for result_treatment (treatment result) on the DMED 
 * ^status = #draft
 * ^experimental = false
 * ^caseSensitive = true
+* ^language = #ru
 * #"deceased" "Скончался"
-  * #"deceased_after_28_weeks" "Скончалась после 28й недели беременности"
-  * #"deceased_after_childbirth" "Скончалась после родов"
-  * #"deceased_before_28_weeks" "Скончалась до 28й недели беременности"
-  * #"deceased_before_childbirth" "Скончалась до родов"
-  * #"deceased_in_er" "Скончался(ась) в приемном покое"
+* #"deceased_after_28_weeks" "Скончалась после 28й недели беременности"
+* #"deceased_after_childbirth" "Скончалась после родов"
+* #"deceased_before_28_weeks" "Скончалась до 28й недели беременности"
+* #"deceased_before_childbirth" "Скончалась до родов"
+* #"deceased_in_er" "Скончался(ась) в приемном покое"
 * #"discharged" "Выписан"
-  * #"healthy" "Выписан из больницы: здоров"
-  * #"no_change" "Выписан из больницы: без изменений"
-  * #"slight_improvement" "Выписан из больницы: незначительное улучшение"
+* #"healthy" "Выписан из больницы: здоров"
+* #"no_change" "Выписан из больницы: без изменений"
+* #"slight_improvement" "Выписан из больницы: незначительное улучшение"
 * #"discharged_at_his_own_request" "Выписан по собственному желанию"
 * #"transferred_to_another_facility" "Переведен в другое медицинское учреждение"
 
@@ -39,22 +41,22 @@ Description: "Source tokens for result_treatment (treatment result) on the DMED 
 * ^property[0].code = #parent
 * ^property[=].uri = "http://hl7.org/fhir/concept-properties#parent"
 * ^property[=].type = #code
-* #"deceased" #"deceased_after_28_weeks" ^property[0].code = #parent
-* #"deceased" #"deceased_after_28_weeks" ^property[=].valueCode = #deceased
-* #"deceased" #"deceased_after_childbirth" ^property[0].code = #parent
-* #"deceased" #"deceased_after_childbirth" ^property[=].valueCode = #deceased
-* #"deceased" #"deceased_before_28_weeks" ^property[0].code = #parent
-* #"deceased" #"deceased_before_28_weeks" ^property[=].valueCode = #deceased
-* #"deceased" #"deceased_before_childbirth" ^property[0].code = #parent
-* #"deceased" #"deceased_before_childbirth" ^property[=].valueCode = #deceased
-* #"deceased" #"deceased_in_er" ^property[0].code = #parent
-* #"deceased" #"deceased_in_er" ^property[=].valueCode = #deceased
-* #"discharged" #"healthy" ^property[0].code = #parent
-* #"discharged" #"healthy" ^property[=].valueCode = #discharged
-* #"discharged" #"no_change" ^property[0].code = #parent
-* #"discharged" #"no_change" ^property[=].valueCode = #discharged
-* #"discharged" #"slight_improvement" ^property[0].code = #parent
-* #"discharged" #"slight_improvement" ^property[=].valueCode = #discharged
+* #"deceased_after_28_weeks" ^property[0].code = #parent
+* #"deceased_after_28_weeks" ^property[=].valueCode = #deceased
+* #"deceased_after_childbirth" ^property[0].code = #parent
+* #"deceased_after_childbirth" ^property[=].valueCode = #deceased
+* #"deceased_before_28_weeks" ^property[0].code = #parent
+* #"deceased_before_28_weeks" ^property[=].valueCode = #deceased
+* #"deceased_before_childbirth" ^property[0].code = #parent
+* #"deceased_before_childbirth" ^property[=].valueCode = #deceased
+* #"deceased_in_er" ^property[0].code = #parent
+* #"deceased_in_er" ^property[=].valueCode = #deceased
+* #"healthy" ^property[0].code = #parent
+* #"healthy" ^property[=].valueCode = #discharged
+* #"no_change" ^property[0].code = #parent
+* #"no_change" ^property[=].valueCode = #discharged
+* #"slight_improvement" ^property[0].code = #parent
+* #"slight_improvement" ^property[=].valueCode = #discharged
 
 CodeSystem: DMEDForm003WorkingCapacityCS
 Id: dmed-form-003-working-capacity-cs
@@ -64,6 +66,7 @@ Description: "Source tokens for working_capacity (work capacity at discharge) on
 * ^status = #draft
 * ^experimental = false
 * ^caseSensitive = true
+* ^language = #ru
 * #"recovered" "Восстановилась"
 * #"reduced" "Снизилась"
 * #"temporarily_disabled" "Временно нетрудоспособен"
@@ -78,6 +81,7 @@ Description: "Source tokens for analyses[].title (admission screening) on the DM
 * ^status = #draft
 * ^experimental = false
 * ^caseSensitive = true
+* ^language = #ru
 * #"blood" "Крови (KW, СПИД и другие)"
 * #"feces_back_seeding" "Бакпосев кала"
 * #"pediculosis" "Педикулез"

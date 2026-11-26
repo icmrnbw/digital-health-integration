@@ -1,7 +1,7 @@
 Instance: example-form-003-partial-inpatient-medical-record
 InstanceOf: Bundle
 Usage: #example
-Title: "Example Form 003 - Partial Inpatient Medical Record"
+Title: "Form 003 - Partial inpatient medical record"
 Description: "Synthetic partial DMED document with administrative text and a patient identifier. No discharge, diagnosis, examination, treatment, temperature chart or signature data is asserted."
 * language = #en
 * identifier.system = "urn:ietf:rfc:3986"
