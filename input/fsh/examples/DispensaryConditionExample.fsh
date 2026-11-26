@@ -1,9 +1,10 @@
 Instance: example-dispensary-condition
 InstanceOf: UZCoreCondition
-Title: "Dispensary Registration Condition Example"
+Title: "Example UZ Core Condition - Dispensary Registration"
 Description: "Thalassaemia recorded for Salim when he was placed under dispensary observation, carrying the nature of the disease reported by DMED as `disease_nature`."
 Usage: #example
 
+* language = #uz
 * clinicalStatus = $condition-clinical#active "Active"
 * code = $icd-10#D56 "Thalassaemia"
 * subject = Reference(example-salim)
@@ -11,16 +12,17 @@ Usage: #example
 
 // DMED sent disease_nature = "subacute"; see dmed-dispensary-disease-nature-to-dhp.
 * extension[0].url = "https://dhp.uz/fhir/integrations/StructureDefinition/disease-nature"
-* extension[=].valueCodeableConcept = dispensary-disease-nature-cs#chr-0128-0003 "Subacute"
+* extension[=].valueCodeableConcept = dispensary-disease-nature-cs#chr-0128-0003 "Yarim o'tkir"
 
 Instance: example-dispensary-episode-of-care
 InstanceOf: UZCoreEpisodeOfCare
-Title: "Dispensary Registration EpisodeOfCare Example"
+Title: "Example UZ Core EpisodeOfCare - Dispensary Registration"
 Description: "Salim's active dispensary observation for thalassaemia, opened by DMED on the registration date. The diagnosis role is always `final`, because a patient is placed under dispensary observation only for an established diagnosis."
 Usage: #example
 
+* language = #uz
 * status = #active
-* type[serviceType] = $episode-of-care-type#mserv-0001-00001 "Preventive services"
+* type[serviceType] = $episode-of-care-type#mserv-0001-00001 "Profilaktik"
 * diagnosis[0].condition = Reference(Condition/example-dispensary-condition)
 * diagnosis[0].use = $encounter-diagnosis-use-cs#final "Final"
 * patient = Reference(example-salim)
