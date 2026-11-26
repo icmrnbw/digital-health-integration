@@ -77,7 +77,7 @@ Section code: LOINC `45970-1` "Demographic information section".
 | Bemor FISh | ФИО пациента | Patient.name.text | - | Yusupova Nilufar Rustamovna |
 | Bemor tug'ilgan sanasi | Дата рождения | Patient.birthDate | - | 1988-07-22 |
 | Bemor jinsi | Пол пациента | Patient.gender; gender.extension[gender-other] | [Administrative Gender](https://dhp.uz/fhir/core/en/ValueSet-administrative-gender-vs.html); `other` requires the [Gender Other](https://dhp.uz/fhir/core/en/StructureDefinition-gender-other.html) extension | `female` |
-| Bemor fuqaroligi | Гражданство пациента | Patient.extension[citizenship] | ISO 3166-1 | `UZ` "Uzbekistan" |
+| Bemor fuqaroligi | Гражданство пациента | Patient.extension[citizenship].extension[code] | [ISO 3166](https://dhp.uz/fhir/core/en/ValueSet-iso-3166-2-vs.html) | `UZ` "Uzbekistan" |
 | Bemor Pasport seriyasi va № | Серия и № паспорта | Patient.identifier[passportLocal] | `system` `https://dhp.uz/fhir/core/sid/pid/uz/ppn/local`<br>`type` `PPN` | AC7654321 |
 
 ---
@@ -179,7 +179,7 @@ FHIR requires these elements, but the paper form has no field for them. Set them
 
 | Resource | Element | Code | Value |
 |---|---|---|---|
-| Encounter | status | [Encounter Status](https://dhp.uz/fhir/core/en/ValueSet-encounter-status-vs.html) | `completed` once the stay or visit the extract covers has ended |
+| Encounter | status | [Encounter Status](https://dhp.uz/fhir/core/en/ValueSet-encounter-status-vs.html) | `completed` once the stay or visit the extract covers has ended; `in-progress` for an emergency admission while the stay continues |
 | Condition | clinicalStatus | [Clinical Status](https://dhp.uz/fhir/core/en/ValueSet-clinical-status-vs.html) | `active` while the disease continues, `resolved` once it is over |
 | Observation | status | [Observation Status](https://dhp.uz/fhir/core/en/ValueSet-observation-status-vs.html) | `final` |
 | DiagnosticReport | status | [Diagnostic Report Status](https://dhp.uz/fhir/core/en/ValueSet-diagnostic-report-status-vs.html) | `final` once the results are released |

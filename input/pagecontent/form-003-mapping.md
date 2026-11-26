@@ -113,7 +113,7 @@ Rows 27-32 of the paper form are a single choice field. Each recorded variant is
 | Tez tibbiy yordam transportida keldi | Доставлен транспортом скорой помощи | Observation.valueBoolean | LOINC `LP97912-7` "Ambulance transport" | true |
 | Bemorni tashish usuli | Способ транспортировки пациента | Observation.valueCodeableConcept | `code` [Form 003 Observation Code](CodeSystem-form-003-observation-code-cs.html) `patient-transport-mobility` "Patient transport mobility"<br>`value` [Patient Transport Mobility](CodeSystem-patient-transport-mobility-cs.html) per [transport ConceptMap](ConceptMap-dmed-form-003-transporting-method-cm.html) | `chr-0033-0003` "Yura oladi" |
 | Kasalxonaga yotqizish sababi | Причина госпитализации | Observation.valueCodeableConcept | `code` [Form 003 Observation Code](CodeSystem-form-003-observation-code-cs.html) `hospitalization-reason` "Hospitalization reason"<br>`value` [DMED Form 003 hospitalization reason](ValueSet-dmed-form-003-hospitalization-reason-vs.html) | `disease` "Kasallik" |
-| Kasallik/jarohatdan keyin yotqizishgacha o'tgan vaqt | Время от начала заболевания/травмы до госпитализации | Observation.valueQuantity | LOINC `77977-7` "Illness duration" | 390 |
+| Kasallik/jarohatdan keyin yotqizishgacha o'tgan vaqt | Время от начала заболевания/травмы до госпитализации | Observation.valueQuantity | LOINC `77977-7` "Illness duration"; UCUM `min` | 5760 min |
 | Bemorni kelish usuli | Метод прибытия пациента | Encounter.admission.admitSource | [Admit Source Local](https://dhp.uz/fhir/core/en/CodeSystem-admit-source-local-cs.html) | `mserv-0006-00004` "Emergency medical service" |
 | Bemor yo'llanmasidagi tashxis | Диагноз в направлении | [Condition](https://dhp.uz/fhir/core/en/StructureDefinition-uz-core-condition.html).code; Condition.category | `code` ICD-10<br>`category` [Diagnosis Role](CodeSystem-diagnosis-role-integration.html) `referral` "Referring institution diagnosis" | `J18.9` "Pneumonia, unspecified" |
 | Qabulxonada qo'yilgan tashxis | Диагноз в приёмном отделении | Condition.code; Condition.category | `code` ICD-10<br>`category` [Diagnosis Role](CodeSystem-diagnosis-role-integration.html) `admission` "Admission diagnosis" | `J18.9` "Pneumonia, unspecified" |
@@ -192,9 +192,9 @@ Each diagnosis is one Condition. Its role goes in `Condition.category` as a [Dia
 
 | UZ | RU | FHIR Path | Code | Example |
 |----|----|------------|------|---------|
-| Asosiy | Основное заболевание | Condition.code; Condition.verificationStatus | `code` ICD-10<br>`verificationStatus` `confirmed` "Confirmed" | `J15.9` "Bacterial pneumonia, unspecified" |
-| Asosiy kasallikning asorati | Осложнение основного заболевания | Condition.code | ICD-10 | `J90` "Pleural effusion, not elsewhere classified" |
-| Aniqlangan yo'ldosh kasalliklar | Выявленные сопутствующие заболевания | Condition.code | ICD-10 | `I10` "Essential (primary) hypertension" |
+| Asosiy | Основное заболевание | Condition.code; Condition.category; Condition.verificationStatus | `code` ICD-10<br>`category` [Diagnosis Role](CodeSystem-diagnosis-role-integration.html) `main` "Main diagnosis"<br>`verificationStatus` `confirmed` "Confirmed" | `J15.9` "Bacterial pneumonia, unspecified" |
+| Asosiy kasallikning asorati | Осложнение основного заболевания | Condition.code; Condition.category | `code` ICD-10<br>`category` [Diagnosis Role](CodeSystem-diagnosis-role-integration.html) `complication` "Complication" | `J90` "Pleural effusion, not elsewhere classified" |
+| Aniqlangan yo'ldosh kasalliklar | Выявленные сопутствующие заболевания | Condition.code; Condition.category | `code` ICD-10<br>`category` [Diagnosis Role](CodeSystem-diagnosis-role-integration.html) `concomitant` "Concomitant disease" | `I10` "Essential (primary) hypertension" |
 
 ---
 
@@ -216,7 +216,7 @@ Each diagnosis is one Condition. Its role goes in `Condition.category` as a [Dia
 | UZ | RU | FHIR Path | Code | Example |
 |----|----|------------|------|---------|
 | Dori-darmonlarni buyurish sanasi | Дата назначения лекарства | [MedicationRequest](https://dhp.uz/fhir/core/en/StructureDefinition-uz-core-medicationrequest.html).authoredOn | - | 2026-02-08T11:00:00+05:00 |
-| Buyurilgan dori vositalari nomi | Название назначенного препарата | MedicationRequest.medication.concept | SNOMED CT / ATC / INN | `372670001` "Ceftriaxone" |
+| Buyurilgan dori vositalari nomi | Название назначенного препарата | MedicationRequest.medication.concept | SNOMED CT or [UZ Core Medication Classification](https://dhp.uz/fhir/core/en/ValueSet-medication-classification-vs.html) | `372670001` "Ceftriaxone" |
 | Buyurilgan dori vositalari miqdori | Количество назначенного препарата | MedicationRequest.dosageInstruction.doseAndRate.doseQuantity | UCUM | 2 g |
 | Buyurilgan dori vositalari yuborish uslubi | Способ введения | MedicationRequest.dosageInstruction.route | [Route Code](https://dhp.uz/fhir/core/en/ValueSet-route-code-vs.html) | `47625008` "Intravenous route" |
 | Muolajani bajarish vaqti | Время выполнения лечения | MedicationRequest.dosageInstruction.timing | - | 1x/24h |
@@ -271,7 +271,7 @@ Morning and evening measurements are the same LOINC observation distinguished by
 
 | UZ | RU | FHIR Path | Code | Example |
 |----|----|------------|------|---------|
-| Mazkur yil davomida shu kasallik bo'yicha kasalxonaga yotishi | Госпитализация по данному заболеванию в текущем году | section[hospitalizationSummary].text | Encounter re-admission follows Form 066 | primary |
+| Mazkur yil davomida shu kasallik bo'yicha kasalxonaga yotishi | Госпитализация по данному заболеванию в текущем году | Encounter.admission.reAdmission | [Re-admission Local](https://dhp.uz/fhir/core/en/CodeSystem-re-admission-local-cs.html), as in Form 066 | `first-time` "First time" |
 | Yillik kasalxonaga yotqizilganlarning umumiy soni | Общее количество госпитализаций за год | Observation.valueInteger | [Form 003 Observation Code](CodeSystem-form-003-observation-code-cs.html) `same-condition-hospitalizations-this-year`; includes current stay, same condition | 1 |
 
 ---
@@ -309,8 +309,8 @@ Present only when the patient died. Each cause of death is one Condition, with i
 | UZ | RU | FHIR Path | Code | Example |
 |----|----|------------|------|---------|
 | Kasallik haqidagi yakuniy tibbiy xulosa | Окончательное медицинское заключение о заболевании | section[postmortemConclusion].text | LOINC `47046-8` "Summary of Death Note" | narrative |
-| O'limga olib kelgan bevosita sabab | Непосредственная причина смерти | Condition.code | ICD-10 | - |
-| Asosiy kasallik | Основное заболевание | Condition.code | ICD-10 | - |
+| O'limga olib kelgan bevosita sabab | Непосредственная причина смерти | Condition.code; Condition.category | `code` ICD-10<br>`category` [Diagnosis Role](CodeSystem-diagnosis-role-integration.html) `immediate-cause-of-death` | - |
+| Asosiy kasallik | Основное заболевание | Condition.code; Condition.category | `code` ICD-10<br>`category` [Diagnosis Role](CodeSystem-diagnosis-role-integration.html) `main-disease-death` | - |
 
 ---
 

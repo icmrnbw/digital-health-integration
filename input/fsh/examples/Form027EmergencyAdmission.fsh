@@ -49,6 +49,7 @@ Usage: #inline
 * identifier[=].value = "027"
 * status = #final
 * type.coding[0] = $composition-type-cs#emdoc-0010-0106
+* type.coding[+] = $loinc#34133-9 "Summary of episode note"
 * category[dhpCategory] = $composition-category-cs#Comp-001-0001 "Medical record"
 * category[formCategory] = $document-category-cs#form-027 "Extract from patient's medical record"
 * subject = Reference(urn:uuid:027b0002-1111-2222-3333-444444444444)

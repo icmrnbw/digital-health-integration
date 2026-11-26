@@ -371,7 +371,7 @@ Usage: #inline
 * priority = http://terminology.hl7.org/CodeSystem/v3-ActPriority#EM "Emergency"   // rows 34, 36
 * admission.origin = Reference(urn:uuid:00300005-0000-0000-0000-000000000000)       // row 33
 * admission.admitSource = https://terminology.dhp.uz/fhir/core/CodeSystem/admit-source-local-cs#mserv-0006-00004 "Emergency medical service"  // row 71
-* admission.reAdmission = https://terminology.dhp.uz/fhir/core/CodeSystem/re-admission-local-cs#first-time "First time"                        // row 43
+* admission.reAdmission = $re-admission-local-cs#first-time "First time"                        // row 43
 * subjectStatus = $encounter-local-subject-status-cs#loc-cs-002 "Improved"
 * admission.dischargeDisposition = $discharge-disposition-home-cs#mserv-0004-00004 "Discharged"  // row 55
 * location[0].location = Reference(urn:uuid:00300006-0000-0000-0000-000000000000)   // row 8 ward
@@ -553,7 +553,7 @@ Usage: #inline
 * subject = Reference(urn:uuid:00300002-0000-0000-0000-000000000000)
 * encounter = Reference(urn:uuid:00300003-0000-0000-0000-000000000000)
 * effectiveDateTime = "2026-02-08T10:00:00+05:00"
-* valueQuantity.value = 5760
+* valueQuantity = 5760 'min' "min"
 
 Instance: condition-003-referral-dx
 InstanceOf: UZCoreCondition

@@ -238,13 +238,13 @@ Description: "Maps DMED `analyses[].title` to the admission screening Observatio
 * group[=].element[=].target[=].relationship = #equivalent
 * group[=].element[+].code = #"hbsAg-1"
 * group[=].element[=].display = "Гепатит Б"
-* group[=].element[=].target[+].code = #"5195-3"
-* group[=].element[=].target[=].display = "Hepatitis B virus surface Ag [Presence] in Serum"
+* group[=].element[=].target[+].code = #"5196-1"
+* group[=].element[=].target[=].display = "Hepatitis B virus surface Ag [Presence] in Serum or Plasma by Immunoassay"
 * group[=].element[=].target[=].relationship = #equivalent
 * group[=].element[+].code = #"hcv"
 * group[=].element[=].display = "Гепатит С"
-* group[=].element[=].target[+].code = #"16128-1"
-* group[=].element[=].target[=].display = "Hepatitis C virus Ab [Presence] in Serum"
+* group[=].element[=].target[+].code = #"13955-0"
+* group[=].element[=].target[=].display = "Hepatitis C virus Ab [Presence] in Serum or Plasma by Immunoassay"
 * group[=].element[=].target[=].relationship = #source-is-broader-than-target
 * group[=].element[+].code = #"toxoplasmosis"
 * group[=].element[=].display = "Токсоплазмоз"
@@ -256,10 +256,6 @@ Description: "Maps DMED `analyses[].title` to the admission screening Observatio
 * group[=].element[=].target[+].code = #"24356-8"
 * group[=].element[=].target[=].display = "Urinalysis complete panel - Urine"
 * group[=].element[=].target[=].relationship = #equivalent
-// LOINC has no methodless N. gonorrhoeae presence code; 31906-1 is an antigen test.
-* group[=].element[+].code = #"gonococcus"
-* group[=].element[=].display = "Гонококк"
-* group[=].element[=].noMap = true
 // No LOINC coprology panel; 10704-5 covers only ova and parasites.
 * group[=].element[+].code = #"stool-analysis"
 * group[=].element[=].display = "Анализ кала"
@@ -299,4 +295,11 @@ Description: "Maps DMED `analyses[].title` to the admission screening Observatio
 * group[=].element[=].display = "Абстрактные болезни"
 * group[=].element[=].target[+].code = #"other-diseases"
 * group[=].element[=].target[=].display = "Mavhum kasalliklar"
+* group[=].element[=].target[=].relationship = #equivalent
+* group[+].source = "https://terminology.dhp.uz/fhir/integrations/CodeSystem/dmed-form-003-analyses-cs"
+* group[=].target = "https://terminology.dhp.uz/fhir/integrations/CodeSystem/form111-analysis-test-code-cs"
+* group[=].element[+].code = #"gonococcus"
+* group[=].element[=].display = "Гонококк"
+* group[=].element[=].target[+].code = #"chr-0001-00001"
+* group[=].element[=].target[=].display = "Gonokokk"
 * group[=].element[=].target[=].relationship = #equivalent

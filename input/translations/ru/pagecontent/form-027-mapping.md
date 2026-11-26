@@ -79,7 +79,7 @@
 | Bemor FISh | ФИО пациента | Patient.name.text | - | Yusupova Nilufar Rustamovna |
 | Bemor tug'ilgan sanasi | Дата рождения | Patient.birthDate | - | 1988-07-22 |
 | Bemor jinsi | Пол пациента | Patient.gender; gender.extension[gender-other] | [Administrative Gender](https://dhp.uz/fhir/core/en/ValueSet-administrative-gender-vs.html); для `other` обязательно расширение [Gender Other](https://dhp.uz/fhir/core/en/StructureDefinition-gender-other.html) | `female` |
-| Bemor fuqaroligi | Гражданство пациента | Patient.extension[citizenship] | ISO 3166-1 | `UZ` "Uzbekistan" |
+| Bemor fuqaroligi | Гражданство пациента | Patient.extension[citizenship].extension[code] | [ISO 3166](https://dhp.uz/fhir/core/en/ValueSet-iso-3166-2-vs.html) | `UZ` "Uzbekistan" |
 | Bemor Pasport seriyasi va № | Серия и № паспорта | Patient.identifier[passportLocal] | `system` `https://dhp.uz/fhir/core/sid/pid/uz/ppn/local`<br>`type` `PPN` | AC7654321 |
 
 ---
@@ -181,7 +181,7 @@ FHIR требует эти элементы, но на бумажной форм
 
 | Ресурс | Элемент | Код | Значение |
 |---|---|---|---|
-| Encounter | status | [Encounter Status](https://dhp.uz/fhir/core/en/ValueSet-encounter-status-vs.html) | `completed`, когда пребывание или обращение, о котором выписка, завершено |
+| Encounter | status | [Encounter Status](https://dhp.uz/fhir/core/en/ValueSet-encounter-status-vs.html) | `completed`, когда пребывание или обращение, о котором выписка, завершено; `in-progress` при экстренной госпитализации, пока пребывание продолжается |
 | Condition | clinicalStatus | [Clinical Status](https://dhp.uz/fhir/core/en/ValueSet-clinical-status-vs.html) | `active`, пока заболевание продолжается, `resolved` - когда оно закончилось |
 | Observation | status | [Observation Status](https://dhp.uz/fhir/core/en/ValueSet-observation-status-vs.html) | `final` |
 | DiagnosticReport | status | [Diagnostic Report Status](https://dhp.uz/fhir/core/en/ValueSet-diagnostic-report-status-vs.html) | `final`, когда результаты выданы |
