@@ -18,6 +18,8 @@
 
 Qo'llanma sahifalari [DHP dasturchilar hujjatlari](https://docs.dhp.uz/uz/) uslubida bezatilgan: Onest va JetBrains Mono shriftlari, DHP yashil ranglari va logotipi, yangilangan sarlavha, menyu, jadvallar, eslatmalar va nusxa olish tugmasi bilan kod bloklari. Sarlavhadagi mavzu menyusi yorug', qorong'i yoki tizimdagidek mavzuni tanlaydi.
 
+[Surgical procedure](StructureDefinition-form-066-surgical-procedure.html) (avvalgi nomi Form 066 Surgical Procedure) endi faqat 066-shaklga tegishli emas va [003-shakl](form-003-mapping.html)dagi operatsiyalarni ham profillaydi. Profilning id va kanonik URL manzili o'zgarmagan.
+
 #### Hujjatlashtirish
 
 [Blood Donor Eligibility Flag](StructureDefinition-blood-donor-eligibility-flag.html): chetlatishni muddatidan oldin olib tashlash tavsiflandi - flag `inactive` ga o'tkaziladi, Provenance esa kim va nima sababdan olib tashlaganini qayd etadi ([misol](Provenance-example-blood-donor-deferral-lifted-provenance.html)).

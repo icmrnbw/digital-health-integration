@@ -745,7 +745,7 @@ Usage: #inline
 * requester = Reference(urn:uuid:00300011-0000-0000-0000-000000000000)
 
 Instance: procedure-003-surgery
-InstanceOf: Form066SurgicalProcedure
+InstanceOf: SurgicalProcedure
 Usage: #inline
 * status = #completed
 * category = $sct#387713003 "Surgical procedure (procedure)"
