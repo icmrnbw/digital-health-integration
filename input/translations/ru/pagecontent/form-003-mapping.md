@@ -27,60 +27,6 @@
 
 ---
 
-### Сопоставление значений DMED
-
-Значения титульного листа Формы 003 DMED передаёт своими токенами. Эти ConceptMap задают код, который нужно передать для каждого токена; группа крови и резус-фактор используют те же токены, что и в Форме 111, и переиспользуют её карты.
-
-| Поле DMED | ConceptMap | Куда |
-|----|----|----|
-| `blood_group` | [dmed-form-111-blood-group-cm](ConceptMap-dmed-form-111-blood-group-cm.html) | значение Observation группы крови (LOINC `883-9`) |
-| `rh_factor` | [dmed-form-111-rhesus-factor-cm](ConceptMap-dmed-form-111-rhesus-factor-cm.html) | значение Observation резус-фактора (LOINC `10331-7`) |
-| `transporting_method` | [dmed-form-003-transporting-method-cm](ConceptMap-dmed-form-003-transporting-method-cm.html) | значение Observation способа транспортировки пациента |
-| `result_treatment` | [dmed-form-003-result-treatment-discharge-disposition-cm](ConceptMap-dmed-form-003-result-treatment-discharge-disposition-cm.html) | Encounter.admission.dischargeDisposition |
-| `result_treatment` | [dmed-form-003-result-treatment-death-cm](ConceptMap-dmed-form-003-result-treatment-death-cm.html) | значение Observation контекста смерти: локальный код или SNOMED CT материнской смерти до или после родов |
-| `disease-codes[].type` (заключительные диагнозы) | [dmed-form-027-diagnosis-type-cm](ConceptMap-dmed-form-027-diagnosis-type-cm.html) | Condition.category, подраздел заключительного диагноза; те же токены, что в Формах 027 и 066 |
-| `working_capacity` | [dmed-form-003-working-capacity-cm](ConceptMap-dmed-form-003-working-capacity-cm.html) | значение Observation состояния трудоспособности |
-| `analyses[].title` | [dmed-form-003-analyses-cm](ConceptMap-dmed-form-003-analyses-cm.html) | код Observation или DiagnosticReport обследования при поступлении |
-
-Encounter - тот же, что передаёт Форма 066 по этой госпитализации, с идентификатором госпитализации DMED. Срочность, источник поступления, повторность госпитализации и клиническое состояние (`Encounter.priority`, `admission.admitSource`, `admission.reAdmission`, `subjectStatus`) берутся из карты Формы 066 этой госпитализации по правилам Формы 066, поэтому оба документа передают одинаковые значения. Поля титульного листа `quickly_taken` и `readmission_same_reason` в Encounter не записываются.
-
-Тип оплаты тоже берётся из карты 066 (`payment_type`): он передаётся как `Coverage` (`type` из `coverage-type-cs`, получатель - пациент) в разделе административной информации, по карте типа оплаты Формы 066. `price_list` титульного листа не передаётся.
-
-### Источники DMED, проверенные 23–24 ноября 2026 года
-
-По согласованным границам выгрузки DMED передаём только поля самой формы 003 в DMED и ранее согласованные общие данные Encounter и оплаты из 066. Таблицы ниже описывают также бумажный бланк; они не являются перечнем дополнительных требований к извлечению данных DMED. Лекарственные назначения и исполнения из отдельного модуля курсов лечения для заполнения этого документа не получаем. Полный пример бумажной формы демонстрирует общий профиль, а не состав выгрузки DMED.
-
-На титульном листе есть одно поле `temperature` в градусах Цельсия, а не ряд утренних/вечерних измерений. Значение сохраняется в личной информации по правилу показателей без даты, приведённому ниже. `treatment` («Другие виды лечения») и `comment` — свободный текст. `treatment` сохраняется в `section[surgicalProcedures].text` без придумывания кода процедуры, статуса и времени исполнения. Каждая запись `analyses[]` сохраняет собственные `title`, текстовый `result` и `date_of_conduct` с точностью до даты; время и часовой пояс к такой дате не добавляются. Сохранение и повторное чтение этих полей проверены через тестовый UI. Для незаполненных продолжительности и годового итога API может вернуть ноль, хотя UI показывает отсутствие значения; сам по себе ноль не доказывает заполненность поля. Эти значения по умолчанию не превращаются в зафиксированную нулевую продолжительность или нулевое число госпитализаций.
-
-В проверенном источнике `height`, `weight` и `temperature` титульного листа не содержат собственной даты измерения. Значения без даты и их единицы сохраняются в `section[personalInformation].text`. Структурированное наблюдение жизненного показателя создаём только при установленной исходной дате измерения; дату поступления, создания документа или сохранения вместо неё не подставляем. Стандартные [профили жизненных показателей](https://hl7.org/fhir/R5/observation-vitalsigns.html) требуют `effective[x]`. Проверка официальным ValidationEngine отклоняет наблюдения роста, веса и температуры без даты, но принимает неполный документ с этими значениями в тексте. Текстовый раздел лечения и лабораторный результат с `effectiveDateTime` с точностью до даты также проходят без выдуманной точности.
-
-Остальные текстовые поля титульного листа также сохраняют исходный смысл. `side_effects_medications` — одно объединённое поле препарата и побочных эффектов: сохраняем его в `section[personalInformation].text`, без автоматического выделения кодированной аллергии, препарата или реакции. `working_place` — объединённый текст о работе, учёбе, профессии или инвалидности, а не отдельные кодированные ответы. Его текст сохраняется в личной информации без придумывания отдельных кодов профессии или инвалидности. `report` — заключение для направления на медицинскую экспертизу (`section[expertiseReferralConclusion].text`), а не заключение после смерти. `additional_signs` передаётся в `section[specialMarks].text`, общие замечания `comment` — в `section[administrativeInformation].text`. Текстовое название операции не устанавливает код ICHI; отдельную запись операции ради получения кода для этой выгрузки не запрашиваем.
-
-Документ DMED содержит только имеющиеся данные. Все 20 именованных разделов и все роли заключительного диагноза необязательны. У переданного раздела сохраняются обязательные заголовок, код, допустимые типы ссылок и правила содержимого FHIR; текст, структурированные записи и подразделы используются в пределах правил соответствующего раздела. Требования к заголовку документа и UZ Core сохраняются. Отсутствующие клинические значения и подписи не создаются. См. [пример неполного документа](Bundle-example-form-003-partial-inpatient-medical-record.html). Профиль не заявляет отдельное структурированное покрытие каждого согласия, протокола консилиума и подробного неонатального/почасового листа приложенного бланка.
-
-Титульный лист читается через `GET /api/mis/v2/hospitalizations/{id}/title-page`. Страница также получает госпитализацию и её медицинский случай. Ответ титульного листа содержит только часть полной карты. В UI есть отдельные разделы осмотров, эпикризов, плана обследований, анализов и курсов лечения. Наличие раздела в UI ещё не подтверждает пополевой контракт его выгрузки.
-
-Номер стационарной карты DMED — `hospitalization.number` (например, `38-2026`); он сохраняется в `section[administrativeInformation].text`. Технический идентификатор Encounter остаётся `hospitalization.id` в системе `https://dhp.uz/fhir/core/sid/doc/uz/medical-record-number`, общей с 066. Отдельный Med ID пациента — `patient.number_med_card`; `number` титульного листа — номер договора (`Shartnoma №`). Эти значения не взаимозаменяемы.
-
-Элемент `analyses[]` содержит `title`, `result`, `date_of_conduct`. Результат вводится свободным текстом. `date_of_conduct` передаётся как эффективная дата наблюдения с исходной точностью. `rw-1` и `rw-2` — отдельные записи RW; `hiv`, `hiv_II`, `hiv_express` — отдельные записи ВИЧ. Актуальный токен бакпосева кала — `stool-culture`. Исторические `blood`, `feces_back_seeding`, `abstract_disease` сохранены в кодовой системе для старых данных.
-
-Каждая запись анализа имеет собственный результат. Объединённое историческое название `blood` не подтверждает одновременно результат RW и результат ВИЧ. Названия RW не подтверждают аналит и сыворотку как материал исследования для LOINC `22461-8`. Названия анализов ВИЧ не подтверждают состав антител/антигенов и метод LOINC `56888-1`, поэтому конкретный LOINC пока не назначен. Пока он уточняется, наблюдение может идентифицироваться кодом исходной системы. Положительный и отрицательный результат кодируются существующим `positive-negative-result-vs`, если исходный текст однозначно подтверждает такое значение; исходный текст результата сохраняется. Остальные текстовые результаты можно передавать в `Observation.valueString`.
-
-Метод обезболивания DMED хранит текстом в `surgical_operations[].method_anesthesia`. По решению от 23 ноября он передаётся в `Procedure.note.text` соответствующей операции. Операции на титульном листе являются редактируемыми текстовыми копиями; для кода ICHI отдельно требуется установить источник кодированного вмешательства. Существующий справочник [Anesthesia Method](ValueSet-anesthesia-method-vs.html) сохраняется, но он не подтверждает кодированное значение для этого текстового поля DMED.
-
-Отдельный признак город/село `permanent_residence_areas` исключён из согласованного пейлоада; адрес пациента сохраняется. `hospitalization_reason` передаётся отдельным Observation: код `hospitalization-reason` из [кодов наблюдений 003](CodeSystem-form-003-observation-code-cs.html), значение — из [причин госпитализации DMED](ValueSet-dmed-form-003-hospitalization-reason-vs.html). [Исходная кодовая система](CodeSystem-dmed-form-003-hospitalization-reason-cs.html) сохраняет `disease`, `injury`, `car_accident`, `planned`. Это не переопределяет срочность Encounter из 066.
-
-Годовой итог относится к тому же заболеванию за текущий календарный год и включает текущую госпитализацию: подтверждено Эрнестом 24 ноября 2026 года. Используются код Observation `same-condition-hospitalizations-this-year` из [кодов наблюдений 003](CodeSystem-form-003-observation-code-cs.html) и `valueInteger`; текущую госпитализацию не вычитаем, отсутствующее число не заполняем по умолчанию. Ответ «первично/повторно» титульного листа сохраняется в `section[hospitalizationSummary].text`; повторность общего Encounter по-прежнему берётся из 066.
-
-Бланк содержит собственные дату и время первичного осмотра. Они сохраняются вместе с текстом осмотра в `section[primaryExamination].text`. Это не `Condition.recordedDate`, означающее первое внесение конкретной записи Condition. Таблица диагнозов DMED использует `disease-codes[].date`; исходная дата больничного диагноза сохраняется в `section[admissionInformation].text`, пока не подтверждено её совпадение с первым внесением Condition. В проверенном ответе API больничных диагнозов не было, поэтому такое совпадение не подтверждено.
-
-DMED показывает койко-дни как `ceil((hospitalization_end_date - hospitalization_start_date) / 24 часа)`, если обе даты заполнены. По согласованному правилу DMED этот округлённый счётчик передаётся в `Encounter.length`, UCUM `d`. В `Encounter.actualPeriod` сохраняются исходные даты и время поступления и выписки; они не округляются и не восстанавливаются из счётчика. Здесь `length` — длительность DMED с округлением вверх до дней, поэтому она может отличаться от точного интервала `actualPeriod`. При отсутствии исходных дат счётчик не передаётся. Записи дневника сохраняют собственные исходные дату и время рядом с содержимым в `section[diary].text`. Фронтенд читает `start_at` и при отсутствии показывает `created_at`; проверенный ответ дневника был пустым, заполненный ответ API ещё нужно проверить. Текущее время, подставляемое редактором, не выдаётся за время осмотра или записи дневника.
-
-По подтверждению Эрнеста от 23 ноября 2026 года подпись документа выполняется тем же способом, что и для 066. Для заполнения подписи Provenance нужны фактические данные подписи.
-
-
----
-
 ### Сопоставление полей
 
 ### UZ-003 Медицинская карта стационарного больного - сопоставление с FHIR
@@ -131,8 +77,8 @@ DMED показывает койко-дни как `ceil((hospitalization_end_da
 | Bemorning jinsi | Пол пациента | Patient.gender; Patient.gender.extension[gender-other] | [Administrative Gender](https://dhp.uz/fhir/core/en/ValueSet-administrative-gender-vs.html); `other` requires the [Gender Other](https://dhp.uz/fhir/core/en/StructureDefinition-gender-other.html) extension | male |
 | Med ID raqami | Med ID пациента | Patient.identifier[healthCardId].value | DMED `patient.number_med_card` | HC-2026-00042 |
 | Bemorning yashash joyi | Место жительства пациента | Patient.address:uzAddress (use = home) | - | Toshkent, Yunusobod, 12-mavze, 15-uy |
-| Qon guruhi | Группа крови | [Observation](https://dhp.uz/fhir/core/en/StructureDefinition-uz-core-observation.html).valueCodeableConcept | `code` LOINC `883-9` "ABO group [Type] in Blood"<br>`value` [Blood Group](https://terminology.dhp.uz/fhir/core/ValueSet/blood-group-vs) | A (II) (`112144000`) |
-| Rezus mansubligi | Резус-фактор | Observation.valueCodeableConcept | `code` LOINC `10331-7` "Rh [Type] in Blood"<br>`value` [Blood Rh](https://terminology.dhp.uz/fhir/core/ValueSet/blood-rh-vs) | Rh positive (`165747007`) |
+| Qon guruhi | Группа крови | [Observation](https://dhp.uz/fhir/core/en/StructureDefinition-uz-core-observation.html).valueCodeableConcept | `code` LOINC `883-9` "ABO group [Type] in Blood"<br>`value` [Blood Group](https://terminology.dhp.uz/fhir/core/ValueSet/blood-group-vs) по [ConceptMap группы крови](ConceptMap-dmed-form-111-blood-group-cm.html) | A (II) (`112144000`) |
+| Rezus mansubligi | Резус-фактор | Observation.valueCodeableConcept | `code` LOINC `10331-7` "Rh [Type] in Blood"<br>`value` [Blood Rh](https://terminology.dhp.uz/fhir/core/ValueSet/blood-rh-vs) по [ConceptMap резус-фактора](ConceptMap-dmed-form-111-rhesus-factor-cm.html) | Rh positive (`165747007`) |
 | Bemorning bo'yi | Рост пациента | section[personalInformation].text; Observation.valueQuantity only with a source measurement date | LOINC `8302-2` "Body height" | 178 cm |
 | Bemorning vazni | Вес пациента | section[personalInformation].text; Observation.valueQuantity only with a source measurement date | LOINC `29463-7` "Body weight" | 82 kg |
 | Bemorning harorati | Температура пациента | section[personalInformation].text; Observation.valueQuantity only with a source measurement date | LOINC `8310-5` "Body temperature" | 38.4 Cel |
@@ -167,19 +113,20 @@ DMED показывает койко-дни как `ceil((hospitalization_end_da
 | Bemor yuborilgan shifoxona nomi | Кем направлен больной | Encounter.admission.origin → Organization | - | Yunusobod tuman oilaviy poliklinikasi |
 | Kasalxonaga shoshilinch tarzda keltirilgan | Пациент доставлен экстренно | Encounter.priority | [ActPriority](https://terminology.hl7.org/ValueSet-v3-ActPriority.html) `EM` "emergency" / `R` "routine" | Emergency |
 | Tez tibbiy yordam transportida keldi | Доставлен транспортом скорой помощи | Observation.valueBoolean | LOINC `LP97912-7` "Ambulance transport" | true |
+| Bemorni tashish usuli | Способ транспортировки пациента | Observation.valueCodeableConcept | `code` [Form 003 Observation Code](CodeSystem-form-003-observation-code-cs.html) `patient-transport-mobility` "Patient transport mobility"<br>`value` [Patient Transport Mobility](CodeSystem-patient-transport-mobility-cs.html) по [ConceptMap способа транспортировки](ConceptMap-dmed-form-003-transporting-method-cm.html) | `chr-0033-0003` "Yura oladi" |
 | Kasalxonaga yotqizish sababi | Причина госпитализации | Observation.valueCodeableConcept | `code` [Form 003](CodeSystem-form-003-observation-code-cs.html) `hospitalization-reason`; `value` [DMED reasons](ValueSet-dmed-form-003-hospitalization-reason-vs.html) | disease |
 | Kasallik/jarohatdan keyin yotqizishgacha o'tgan vaqt | Время от начала заболевания/травмы до госпитализации | Observation.valueQuantity | LOINC `77977-7` | 390 |
 | Bemorni kelish usuli | Метод прибытия пациента | Encounter.admission.admitSource | [Admit Source Local](https://dhp.uz/fhir/core/en/CodeSystem-admit-source-local-cs.html) | `mserv-0006-00004` "Emergency medical service" |
 | Bemor yo'llanmasidagi tashxis | Диагноз в направлении | [Condition](https://dhp.uz/fhir/core/en/StructureDefinition-uz-core-condition.html).code; Condition.category | `code` ICD-10<br>`category` [Diagnosis Role](CodeSystem-diagnosis-role-integration.html) `referral` "Referring institution diagnosis" | `J18.9` "Pneumonia, unspecified" |
 | Qabulxonada qo'yilgan tashxis | Диагноз в приёмном отделении | Condition.code; Condition.category | `code` ICD-10<br>`category` [Diagnosis Role](CodeSystem-diagnosis-role-integration.html) `admission` "Admission diagnosis" | `J18.9` "Pneumonia, unspecified" |
-| Kasalxonada qo'yilgan tashxis | Больничный диагноз (строка 39) | Condition.code; section[admissionInformation].text | ICD-10; компонент DMED выбирает диагнозы с источниками `clinical_diagnosis_justification_epicrisis` и `landmark_epicrisis` | - |
+| Kasalxonada qo'yilgan tashxis | Больничный диагноз (строка 39) | Condition.code; section[admissionInformation].text | ICD-10 | - |
 | Tashxis qo'yilgan sana | Дата установления диагноза | section[admissionInformation].text | - | 2026-02-08 |
 
 ---
 
 ### Осмотр при поступлении
 
-Объединённый блок «осмотр при поступлении» разворачивается в отдельный ресурс на каждое исследование.
+Объединённый блок «осмотр при поступлении» разворачивается в отдельный ресурс на каждое исследование. Название анализа DMED (`analyses[].title`) сопоставляется с кодом исследования по [этому ConceptMap](ConceptMap-dmed-form-003-analyses-cm.html).
 
 | UZ | RU | Путь FHIR | Код | Пример |
 |----|----|------------|------|---------|
@@ -243,7 +190,7 @@ DMED показывает койко-дни как `ceil((hospitalization_end_da
 
 ### Заключительный диагноз
 
-Каждый диагноз - это один Condition. Его роль указывается в `Condition.category` кодом из [Diagnosis Role](CodeSystem-diagnosis-role-integration.html), а сам Condition кладётся в [подраздел Composition](StructureDefinition-form-003-inpatient-medical-record-composition.html#k-Composition.section:finalDiagnosis) для этой роли: Основное заболевание → `main`, Осложнение основного заболевания → `complication`, Выявленные сопутствующие заболевания → `concomitant`, Конкурирующее → `competing`, Фоновое → `background`.
+Каждый диагноз - это один Condition. Его роль указывается в `Condition.category` кодом из [Diagnosis Role](CodeSystem-diagnosis-role-integration.html), а сам Condition кладётся в [подраздел Composition](StructureDefinition-form-003-inpatient-medical-record-composition.html#k-Composition.section:finalDiagnosis) для этой роли: Основное заболевание → `main`, Осложнение основного заболевания → `complication`, Выявленные сопутствующие заболевания → `concomitant`, Конкурирующее → `competing`, Фоновое → `background`. Тип диагноза DMED сопоставляется с ролью по [этому ConceptMap](ConceptMap-dmed-form-027-diagnosis-type-cm.html).
 
 | UZ | RU | Путь FHIR | Код | Пример |
 |----|----|------------|------|---------|
@@ -267,8 +214,6 @@ DMED показывает койко-дни как `ceil((hospitalization_end_da
 ---
 
 ### Лист назначения лекарственных средств
-
-Только справочное сопоставление бумажного бланка. В проверенной форме 003 DMED этого листа нет, в согласованную выгрузку DMED он не входит. Из отдельного модуля курсов лечения его не заполняем.
 
 | UZ | RU | Путь FHIR | Код | Пример |
 |----|----|------------|------|---------|
@@ -297,8 +242,6 @@ DMED показывает койко-дни как `ceil((hospitalization_end_da
 ---
 
 ### Температурный лист
-
-Приведённые ниже временные ряды относятся к бумажному бланку. В проверенной форме 003 DMED есть разовая температура в антропометрии, отдельного такого листа нет. Ряды пульса, дыхания и жидкости из других модулей для этой выгрузки не требуем и не собираем.
 
 Утренние и вечерние измерения - это одно и то же LOINC-наблюдение, различаемое по `Observation.effectiveDateTime`.
 
@@ -339,11 +282,11 @@ DMED показывает койко-дни как `ceil((hospitalization_end_da
 
 | UZ | RU | Путь FHIR | Код | Пример |
 |----|----|------------|------|---------|
-| Davolash natijasi (chiqarish) | Результат лечения (выписка) | Encounter.admission.dischargeDisposition | [Encounter Discharge Disposition](https://dhp.uz/fhir/core/en/ValueSet-encounter-discharge-disposition-vs.html): discharged `mserv-0004-00004` "Discharged", transferred `other-hcf` "Other healthcare facility", died `exp` "Expired" | `mserv-0004-00004` "Discharged" |
+| Davolash natijasi (chiqarish) | Результат лечения (выписка) | Encounter.admission.dischargeDisposition | [Encounter Discharge Disposition](https://dhp.uz/fhir/core/en/ValueSet-encounter-discharge-disposition-vs.html): discharged `mserv-0004-00004` "Discharged", transferred `other-hcf` "Other healthcare facility", died `exp` "Expired"; DMED `result_treatment` по [этому ConceptMap](ConceptMap-dmed-form-003-result-treatment-discharge-disposition-cm.html) | `mserv-0004-00004` "Discharged" |
 | Davolash natijasi (klinik holat) | Результат лечения (клинический исход) | Encounter.subjectStatus | [Patient status when receiving care inpatient](https://dhp.uz/fhir/core/en/CodeSystem-encounter-local-subject-status-cs.html) | `loc-cs-002` "Improved" |
-| Vafot etish holati | Контекст смерти | Observation.valueCodeableConcept | `code` [Form 003 Observation Code](CodeSystem-form-003-observation-code-cs.html) `death-context` "Death context"<br>`value` [Death Context](ValueSet-death-context-vs.html), в том числе SNOMED CT `31868001` / `5866003` для материнской смерти до или после родов. Смерть фиксируется только в документе: Patient не обновляется и не содержит `deceased[x]` | - |
+| Vafot etish holati | Контекст смерти | Observation.valueCodeableConcept | `code` [Form 003 Observation Code](CodeSystem-form-003-observation-code-cs.html) `death-context` "Death context"<br>`value` [Death Context](ValueSet-death-context-vs.html) по [ConceptMap контекста смерти](ConceptMap-dmed-form-003-result-treatment-death-cm.html), в том числе SNOMED CT `31868001` / `5866003` для материнской смерти до или после родов. Смерть фиксируется только в документе: Patient не обновляется и не содержит `deceased[x]` | - |
 | Boshqa muassasaga o'tkazilgan | Переведён в другое учреждение | Encounter.admission.destination → Organization | - | - |
-| Ish qobiliyatining holati | Состояние трудоспособности | Observation.valueCodeableConcept | [Work Capacity Status](CodeSystem-work-capacity-status-cs.html) | `chr-0036-0001` "Work capacity fully restored" |
+| Ish qobiliyatining holati | Состояние трудоспособности | Observation.valueCodeableConcept | [Work Capacity Status](CodeSystem-work-capacity-status-cs.html) по [ConceptMap трудоспособности](ConceptMap-dmed-form-003-working-capacity-cm.html) | `chr-0036-0001` "Work capacity fully restored" |
 | Ekspertizaga yuborish uchun xulosa | Заключение для направления на экспертизу | section[expertiseReferralConclusion].text | [Form 003 Composition Section Codes](CodeSystem-form-003-section-cs.html) `expertise-referral-conclusion` "Conclusion for referral to medical expertise" | narrative |
 | Alohida belgilar | Особые признаки | section[specialMarks].text | [Form 003 Composition Section Codes](CodeSystem-form-003-section-cs.html) `special-marks` "Special marks" | narrative |
 

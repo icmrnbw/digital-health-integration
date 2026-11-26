@@ -27,60 +27,6 @@ To'liq namunaviy nusxa uchun [003-shakl statsionar bemorning tibbiy kartasi miso
 
 ---
 
-### DMED qiymatlarini moslashtirish
-
-DMED 003-shakl titul varag'i qiymatlarini o'z tokenlari bilan yuboradi. Ushbu ConceptMap'lar har bir token uchun yuboriladigan kodni beradi; qon guruhi va Rezus mansubligi 111-shakldagi tokenlardan foydalanadi va uning xaritalarini qayta ishlatadi.
-
-| DMED maydoni | ConceptMap | Maqsad |
-|----|----|----|
-| `blood_group` | [dmed-form-111-blood-group-cm](ConceptMap-dmed-form-111-blood-group-cm.html) | qon guruhi Observation qiymati (LOINC `883-9`) |
-| `rh_factor` | [dmed-form-111-rhesus-factor-cm](ConceptMap-dmed-form-111-rhesus-factor-cm.html) | Rezus mansubligi Observation qiymati (LOINC `10331-7`) |
-| `transporting_method` | [dmed-form-003-transporting-method-cm](ConceptMap-dmed-form-003-transporting-method-cm.html) | bemorni tashish usuli Observation qiymati |
-| `result_treatment` | [dmed-form-003-result-treatment-discharge-disposition-cm](ConceptMap-dmed-form-003-result-treatment-discharge-disposition-cm.html) | Encounter.admission.dischargeDisposition |
-| `result_treatment` | [dmed-form-003-result-treatment-death-cm](ConceptMap-dmed-form-003-result-treatment-death-cm.html) | vafot etish holati Observation qiymati: mahalliy kod yoki tug'ruqdan oldin yoki keyin onalar o'limi uchun SNOMED CT |
-| `disease-codes[].type` (yakuniy tashxislar) | [dmed-form-027-diagnosis-type-cm](ConceptMap-dmed-form-027-diagnosis-type-cm.html) | Condition.category, yakuniy tashxis kichik bo'limi; 027 va 066-shakllardagi tokenlar bilan bir xil |
-| `working_capacity` | [dmed-form-003-working-capacity-cm](ConceptMap-dmed-form-003-working-capacity-cm.html) | mehnat qobiliyati holati Observation qiymati |
-| `analyses[].title` | [dmed-form-003-analyses-cm](ConceptMap-dmed-form-003-analyses-cm.html) | qabulda tekshiruv Observation yoki DiagnosticReport kodi |
-
-Encounter - shu gospitalizatsiya bo'yicha 066-shakl yuboradigan Encounter, DMED gospitalizatsiya identifikatori bilan. Shoshilinchlik, qabul manbai, takroriy yotqizish va klinik holat (`Encounter.priority`, `admission.admitSource`, `admission.reAdmission`, `subjectStatus`) shu gospitalizatsiyaning 066-shakl kartasidan 066-shakl qoidalari bo'yicha olinadi, shuning uchun ikkala hujjat bir xil qiymatlarni yuboradi. Titul varag'idagi `quickly_taken` va `readmission_same_reason` maydonlari Encounter ga yozilmaydi.
-
-To'lov turi ham 066-shakl kartasidan (`payment_type`) olinadi: u ma'muriy ma'lumotlar bo'limida `Coverage` sifatida (`type` - `coverage-type-cs` dan, oluvchi - bemor) 066-shakl to'lov turi xaritasi bo'yicha yuboriladi. Titul varag'idagi `price_list` yuborilmaydi.
-
-### 2026-yil 23–24-noyabrda tekshirilgan DMED manbalari
-
-Kelishilgan DMED eksportida faqat DMED 003-shaklining o'zidagi maydonlar hamda oldin kelishilgan 066-shaklning umumiy Encounter va to'lov ma'lumotlari uzatiladi. Quyidagi jadvallar qog'oz shaklni ham tavsiflaydi; ular DMEDdan qo'shimcha ma'lumot yig'ish talablari emas. Alohida davolash kursi modulidan dori buyurish va bajarish yozuvlari ushbu hujjat uchun olinmaydi. To'liq qog'oz shakl namunasi umumiy profilni ko'rsatadi, DMED eksporti tarkibini emas.
-
-Titul varag'ida Selsiy darajasidagi bitta `temperature` maydoni bor, ertalab/kechqurun o'lchovlar qatori emas. Qiymat shaxsiy ma'lumotlarda quyidagi sanasiz ko'rsatkich qoidasiga ko'ra saqlanadi. `treatment` (Boshqa davolash turlari) va `comment` erkin matndir. `treatment` `section[surgicalProcedures].text` da saqlanadi; muolaja kodi, holati yoki bajarish vaqti o'ylab topilmaydi. Har bir `analyses[]` yozuvi o'z `title`, matnli `result` va faqat sanadan iborat `date_of_conduct` ni saqlaydi; vaqt yoki vaqt zonasi qo'shilmaydi. Bu maydonlarni saqlash va qayta o'qish test UI orqali tekshirildi. Davomiylik va yillik jami to'ldirilmaganida API nol qaytarishi, UI esa bo'sh qiymat ko'rsatishi mumkin; nolning o'zi maydon to'ldirilganini tasdiqlamaydi. Bu standart qiymatlar qayd etilgan nol davomiylik yoki nol gospitalizatsiyaga aylantirilmaydi.
-
-Tekshirilgan manbada titul varag'idagi `height`, `weight` va `temperature` ning o'z o'lchov sanasi yo'q. Sanasiz qiymatlar va birliklar `section[personalInformation].text` da saqlanadi. Tuzilmaviy hayotiy ko'rsatkich Observation faqat o'lchov sanasi manbada tasdiqlanganda yaratiladi; uning o'rniga qabul, hujjat yaratish yoki saqlash vaqti qo'yilmaydi. Standart [hayotiy ko'rsatkichlar profillari](https://hl7.org/fhir/R5/observation-vitalsigns.html) `effective[x]` ni talab qiladi. Rasmiy ValidationEngine sanasiz bo'y, vazn va harorat Observationlarini rad etadi, ammo shu qiymatlar matnda saqlangan qisman hujjatni qabul qiladi. Matnli davolash bo'limi va faqat sanali `effectiveDateTime` bilan laboratoriya natijasi ham o'ylab topilgan aniqliksiz tekshiruvdan o'tadi.
-
-Titul varag'idagi boshqa matnli maydonlar ham asl ma'noda saqlanadi. `side_effects_medications` dori va uning nojo'ya ta'sirlari uchun bitta birlashgan maydon: u `section[personalInformation].text` da saqlanadi, kodlangan allergiya, dori yoki reaksiya avtomatik ajratilmaydi. `working_place` ish, o'qish, kasb yoki nogironlik haqidagi birlashgan matndir, alohida kodlangan javoblar emas. Matn shaxsiy ma'lumotlarda saqlanadi, alohida kasb yoki nogironlik kodlari o'ylab topilmaydi. `report` tibbiy ekspertizaga yuborish xulosasi (`section[expertiseReferralConclusion].text`), vafotdan keyingi xulosa emas. `additional_signs` `section[specialMarks].text` da, umumiy `comment` esa `section[administrativeInformation].text` da uzatiladi. Operatsiyaning matnli nomi ICHI kodini belgilamaydi; ushbu eksport uchun kod olish maqsadida alohida operatsiya yozuvi so'ralmaydi.
-
-DMED hujjati faqat mavjud ma'lumotlarni saqlaydi. Barcha 20 nomlangan bo'lim va yakuniy tashxis rollari ixtiyoriy. Yuborilgan bo'lim uchun sarlavha, kod, havola turlari va FHIR mazmun qoidalari saqlanadi; matn, yozuvlar va ichki bo'limlar tegishli bo'lim qoidalari bo'yicha beriladi. Hujjat sarlavhasi va UZ Core talablari saqlanadi. Mavjud bo'lmagan klinik qiymat yoki imzo yaratilmaydi. [Qisman hujjat namunasi](Bundle-example-form-003-partial-inpatient-medical-record.html). Profil qog'oz shakldagi har bir rozilik, konsilium bayonnomasi va batafsil neonatal/soatlik varaqni alohida tuzilmaviy qamrab olishni da'vo qilmaydi.
-
-Titul varag'i `GET /api/mis/v2/hospitalizations/{id}/title-page` orqali olinadi. Sahifa gospitalizatsiya va tibbiy holatni ham oladi. Titul varag'i javobi to'liq statsionar kartaning bir qismidir. UI da ko'riklar, epikrizlar, tekshiruv rejasi, tahlillar va davolash kurslari alohida bo'limlarda mavjud. Bo'limning UI da borligi uning barcha maydonlarini eksport qilish shartnomasini tasdiqlamaydi.
-
-Statsionar karta raqami — `hospitalization.number` (masalan, `38-2026`); u `section[administrativeInformation].text` da saqlanadi. Encounter texnik identifikatori 066 bilan umumiy `https://dhp.uz/fhir/core/sid/doc/uz/medical-record-number` tizimidagi `hospitalization.id` bo'lib qoladi. Bemor Med ID — `patient.number_med_card`; titul varag'idagi `number` — `Shartnoma №`. Bu qiymatlar bir-birining o'rniga ishlatilmaydi.
-
-`analyses[]` elementi `title`, `result`, `date_of_conduct` maydonlarini saqlaydi. Natija erkin matn bilan kiritiladi. `date_of_conduct` kuzatuvning samarali sanasiga manba aniqligida uzatiladi. `rw-1`, `rw-2` va `hiv`, `hiv_II`, `hiv_express` alohida tahlil yozuvlaridir. Najas bakposevining amaldagi tokeni — `stool-culture`. Eski ma'lumotlar uchun `blood`, `feces_back_seeding`, `abstract_disease` manba kod tizimida saqlangan.
-
-Har bir tahlil yozuvining o'z natijasi bor. Eski birlashtirilgan `blood` nomi RW hamda OIV natijalarini birgalikda tasdiqlamaydi. RW nomlari LOINC `22461-8` uchun analit va qon zardobi namunasini tasdiqlamaydi. OIV nomlari LOINC `56888-1` dagi antitana/antigen tarkibi va usulini tasdiqlamaydi; aniq LOINC hali belgilanmagan. Aniqlashtirilguncha kuzatuv manba kod tizimi bilan ifodalanishi mumkin. Musbat va manfiy natijalar manba matni buni aniq tasdiqlasa `positive-negative-result-vs` bilan kodlanadi va asl matn saqlanadi. Boshqa matnli natijalar `Observation.valueString` orqali yuborilishi mumkin.
-
-DMED og'riqsizlantirish usulini `surgical_operations[].method_anesthesia` matnida saqlaydi. 23-noyabr qaroriga ko'ra u tegishli operatsiyaning `Procedure.note.text` maydonida uzatiladi. Titul varag'idagi operatsiyalar tahrirlanadigan matnli nusxalardir; ICHI kodi uchun kodlangan aralashuv manbai alohida aniqlanishi kerak. Mavjud [Anesthesia Method](ValueSet-anesthesia-method-vs.html) ma'lumotnomasi saqlanadi, ammo u DMED erkin matn maydoni uchun kodlangan qiymatni tasdiqlamaydi.
-
-`permanent_residence_areas` shahar/qishloq belgisi kelishilgan payloadga kirmaydi; bemor manzili saqlanadi. `hospitalization_reason` alohida Observation: kodi [003 kuzatuv kodlari](CodeSystem-form-003-observation-code-cs.html) dan `hospitalization-reason`, qiymati [DMED yotqizish sabablari](ValueSet-dmed-form-003-hospitalization-reason-vs.html) dan olinadi. [Manba kod tizimi](CodeSystem-dmed-form-003-hospitalization-reason-cs.html) `disease`, `injury`, `car_accident`, `planned` ni saqlaydi. Bu 066 dan olinadigan shoshilinchlikni o'zgartirmaydi.
-
-Yillik jami shu kasallik bo'yicha joriy kalendar yildagi, joriy gospitalizatsiyani ham o'z ichiga oladigan sondir (Ernest, 2026-yil 24-noyabr). [003 kuzatuv kodlari](CodeSystem-form-003-observation-code-cs.html) dan `same-condition-hospitalizations-this-year` va `valueInteger` ishlatiladi. Joriy holat ayirilmaydi, yo'q qiymatga standart son qo'yilmaydi. Titul varag'idagi birlamchi/takroriy javobi `section[hospitalizationSummary].text` da saqlanadi; umumiy Encounter takroriyligi 066 dan olinadi.
-
-Qog'oz shakl birlamchi ko'rikning o'z sanasi va vaqtini saqlaydi. Ular `section[primaryExamination].text` da ko'rik matni bilan uzatiladi. Bu Condition birinchi yozilgan vaqtini bildiruvchi `Condition.recordedDate` emas. DMED tashxis jadvali `disease-codes[].date` ni o'qiydi; birinchi qayd etish bilan mosligi tasdiqlanmaguncha shifoxona tashxisi sanasi `section[admissionInformation].text` da saqlanadi. Tekshirilgan API javobida shifoxona tashxislari bo'lmagan.
-
-DMED yotoq-kunlarni ikkala sana mavjud bo'lganda `ceil((hospitalization_end_date - hospitalization_start_date) / 24 soat)` sifatida hisoblaydi. Kelishilgan DMED xaritasida yaxlitlangan son `Encounter.length` da UCUM `d` bilan uzatiladi. Qabul qilish va chiqarishning manba sana/vaqtlari `Encounter.actualPeriod` da saqlanadi; ular yaxlitlanmaydi va sondan qayta hisoblanmaydi. Bu yerda `length` DMED davomiyligining kunlargacha yuqoriga yaxlitlangan qiymati, shuning uchun u `actualPeriod` dagi aniq oraliqdan farq qilishi mumkin. Manba sanalari bo'lmasa, son yuborilmaydi. Kundalikning manba sana/vaqti mazmuni bilan `section[diary].text` da saqlanadi. Frontend `start_at`, u yo'q bo'lsa `created_at` ni ko'rsatadi; tekshirilgan kundalik API javobi bo'sh edi. To'ldirilgan javob hali tekshirilishi kerak. Muharrir qo'ygan joriy vaqt ko'rik yoki kundalik vaqti sifatida eksport qilinmaydi.
-
-Ernestning 2026-yil 23-noyabrdagi tasdig'iga ko'ra hujjat 066-shakl bilan bir xil usulda imzolanadi. Provenance imzosini to'ldirish uchun haqiqiy imzo ma'lumotlari zarur.
-
-
----
-
 ### Maydonlarni moslashtirish
 
 ### UZ-003 Statsionar bemorning tibbiy kartasi - FHIR bilan moslashtirish
@@ -131,8 +77,8 @@ Ernestning 2026-yil 23-noyabrdagi tasdig'iga ko'ra hujjat 066-shakl bilan bir xi
 | Bemorning jinsi | Пол пациента | Patient.gender; Patient.gender.extension[gender-other] | [Administrative Gender](https://dhp.uz/fhir/core/en/ValueSet-administrative-gender-vs.html); `other` requires the [Gender Other](https://dhp.uz/fhir/core/en/StructureDefinition-gender-other.html) extension | male |
 | Med ID raqami | Med ID пациента | Patient.identifier[healthCardId].value | DMED `patient.number_med_card` | HC-2026-00042 |
 | Bemorning yashash joyi | Место жительства пациента | Patient.address:uzAddress (use = home) | - | Toshkent, Yunusobod, 12-mavze, 15-uy |
-| Qon guruhi | Группа крови | [Observation](https://dhp.uz/fhir/core/en/StructureDefinition-uz-core-observation.html).valueCodeableConcept | `code` LOINC `883-9` "ABO group [Type] in Blood"<br>`value` [Blood Group](https://terminology.dhp.uz/fhir/core/ValueSet/blood-group-vs) | A (II) (`112144000`) |
-| Rezus mansubligi | Резус-фактор | Observation.valueCodeableConcept | `code` LOINC `10331-7` "Rh [Type] in Blood"<br>`value` [Blood Rh](https://terminology.dhp.uz/fhir/core/ValueSet/blood-rh-vs) | Rh positive (`165747007`) |
+| Qon guruhi | Группа крови | [Observation](https://dhp.uz/fhir/core/en/StructureDefinition-uz-core-observation.html).valueCodeableConcept | `code` LOINC `883-9` "ABO group [Type] in Blood"<br>`value` [Blood Group](https://terminology.dhp.uz/fhir/core/ValueSet/blood-group-vs), [qon guruhi ConceptMap](ConceptMap-dmed-form-111-blood-group-cm.html) bo'yicha | A (II) (`112144000`) |
+| Rezus mansubligi | Резус-фактор | Observation.valueCodeableConcept | `code` LOINC `10331-7` "Rh [Type] in Blood"<br>`value` [Blood Rh](https://terminology.dhp.uz/fhir/core/ValueSet/blood-rh-vs), [Rh omili ConceptMap](ConceptMap-dmed-form-111-rhesus-factor-cm.html) bo'yicha | Rh positive (`165747007`) |
 | Bemorning bo'yi | Рост пациента | section[personalInformation].text; Observation.valueQuantity only with a source measurement date | LOINC `8302-2` "Body height" | 178 cm |
 | Bemorning vazni | Вес пациента | section[personalInformation].text; Observation.valueQuantity only with a source measurement date | LOINC `29463-7` "Body weight" | 82 kg |
 | Bemorning harorati | Температура пациента | section[personalInformation].text; Observation.valueQuantity only with a source measurement date | LOINC `8310-5` "Body temperature" | 38.4 Cel |
@@ -167,19 +113,20 @@ Qog'oz shaklning 27-32-qatorlari bitta tanlov maydonidir. Har bir to'ldirilgan v
 | Bemor yuborilgan shifoxona nomi | Кем направлен больной | Encounter.admission.origin → Organization | - | Yunusobod tuman oilaviy poliklinikasi |
 | Kasalxonaga shoshilinch tarzda keltirilgan | Пациент доставлен экстренно | Encounter.priority | [ActPriority](https://terminology.hl7.org/ValueSet-v3-ActPriority.html) `EM` "emergency" / `R` "routine" | Emergency |
 | Tez tibbiy yordam transportida keldi | Доставлен транспортом скорой помощи | Observation.valueBoolean | LOINC `LP97912-7` "Ambulance transport" | true |
+| Bemorni tashish usuli | Способ транспортировки пациента | Observation.valueCodeableConcept | `code` [Form 003 Observation Code](CodeSystem-form-003-observation-code-cs.html) `patient-transport-mobility` "Patient transport mobility"<br>`value` [Patient Transport Mobility](CodeSystem-patient-transport-mobility-cs.html), [tashish usuli ConceptMap](ConceptMap-dmed-form-003-transporting-method-cm.html) bo'yicha | `chr-0033-0003` "Yura oladi" |
 | Kasalxonaga yotqizish sababi | Причина госпитализации | Observation.valueCodeableConcept | `code` [Form 003](CodeSystem-form-003-observation-code-cs.html) `hospitalization-reason`; `value` [DMED reasons](ValueSet-dmed-form-003-hospitalization-reason-vs.html) | disease |
 | Kasallik/jarohatdan keyin yotqizishgacha o'tgan vaqt | Время от начала заболевания/травмы до госпитализации | Observation.valueQuantity | LOINC `77977-7` | 390 |
 | Bemorni kelish usuli | Метод прибытия пациента | Encounter.admission.admitSource | [Admit Source Local](https://dhp.uz/fhir/core/en/CodeSystem-admit-source-local-cs.html) | `mserv-0006-00004` "Emergency medical service" |
 | Bemor yo'llanmasidagi tashxis | Диагноз в направлении | [Condition](https://dhp.uz/fhir/core/en/StructureDefinition-uz-core-condition.html).code; Condition.category | `code` ICD-10<br>`category` [Diagnosis Role](CodeSystem-diagnosis-role-integration.html) `referral` "Referring institution diagnosis" | `J18.9` "Pneumonia, unspecified" |
 | Qabulxonada qo'yilgan tashxis | Диагноз в приёмном отделении | Condition.code; Condition.category | `code` ICD-10<br>`category` [Diagnosis Role](CodeSystem-diagnosis-role-integration.html) `admission` "Admission diagnosis" | `J18.9` "Pneumonia, unspecified" |
-| Kasalxonada qo'yilgan tashxis | Больничный диагноз (строка 39) | Condition.code; section[admissionInformation].text | ICD-10; DMED komponenti `clinical_diagnosis_justification_epicrisis` va `landmark_epicrisis` manbalaridan tashxislarni tanlaydi | - |
+| Kasalxonada qo'yilgan tashxis | Больничный диагноз (строка 39) | Condition.code; section[admissionInformation].text | ICD-10 | - |
 | Tashxis qo'yilgan sana | Дата установления диагноза | section[admissionInformation].text | - | 2026-02-08 |
 
 ---
 
 ### Qabulda tekshiruv
 
-Birlashtirilgan «qabulda tekshiruv» bloki har bir tekshiruv uchun alohida resursga yoyiladi.
+Birlashtirilgan «qabulda tekshiruv» bloki har bir tekshiruv uchun alohida resursga yoyiladi. DMED tahlil nomi (`analyses[].title`) tekshiruv kodiga [ushbu ConceptMap](ConceptMap-dmed-form-003-analyses-cm.html) bo'yicha moslashtiriladi.
 
 | UZ | RU | FHIR yo'li | Kod | Misol |
 |----|----|------------|------|---------|
@@ -243,7 +190,7 @@ Birlashtirilgan «qabulda tekshiruv» bloki har bir tekshiruv uchun alohida resu
 
 ### Yakuniy tashxis
 
-Har bir tashxis - bitta Condition. Uning roli `Condition.category`da [Diagnosis Role](CodeSystem-diagnosis-role-integration.html) kodi bilan ko'rsatiladi, Condition esa [Composition'ning shu rolga mos quyi bo'limiga](StructureDefinition-form-003-inpatient-medical-record-composition.html#k-Composition.section:finalDiagnosis) qo'yiladi: Asosiy → `main`, Asosiy kasallikning asorati → `complication`, Aniqlangan yo'ldosh kasalliklar → `concomitant`, Raqobat → `competing`, Fon → `background`.
+Har bir tashxis - bitta Condition. Uning roli `Condition.category`da [Diagnosis Role](CodeSystem-diagnosis-role-integration.html) kodi bilan ko'rsatiladi, Condition esa [Composition'ning shu rolga mos quyi bo'limiga](StructureDefinition-form-003-inpatient-medical-record-composition.html#k-Composition.section:finalDiagnosis) qo'yiladi: Asosiy → `main`, Asosiy kasallikning asorati → `complication`, Aniqlangan yo'ldosh kasalliklar → `concomitant`, Raqobat → `competing`, Fon → `background`. DMED tashxis turi rolga [ushbu ConceptMap](ConceptMap-dmed-form-027-diagnosis-type-cm.html) bo'yicha moslashtiriladi.
 
 | UZ | RU | FHIR yo'li | Kod | Misol |
 |----|----|------------|------|---------|
@@ -267,8 +214,6 @@ Har bir tashxis - bitta Condition. Uning roli `Condition.category`da [Diagnosis 
 ---
 
 ### Dori vositalarini buyurish varaqasi
-
-Faqat qog'oz shakl uchun ma'lumotnoma. Tekshirilgan DMED 003-shaklida bu varaq yo'q va u kelishilgan DMED eksportiga kirmaydi. Alohida davolash kursi modulidan to'ldirilmaydi.
 
 | UZ | RU | FHIR yo'li | Kod | Misol |
 |----|----|------------|------|---------|
@@ -297,8 +242,6 @@ Faqat qog'oz shakl uchun ma'lumotnoma. Tekshirilgan DMED 003-shaklida bu varaq y
 ---
 
 ### Harorat jadvali
-
-Quyidagi vaqt qatorlari qog'oz shaklga tegishli. Tekshirilgan DMED 003-shaklida antropometriyadagi bitta harorat bor, alohida bunday jadval yo'q. Bu eksport uchun puls, nafas va suyuqlik qatorlari boshqa modullardan talab qilinmaydi va yig'ilmaydi.
 
 Ertalabki va kechqurungi o'lchovlar bir xil LOINC kuzatuvi bo'lib, `Observation.effectiveDateTime` bo'yicha farqlanadi.
 
@@ -339,11 +282,11 @@ Ertalabki va kechqurungi o'lchovlar bir xil LOINC kuzatuvi bo'lib, `Observation.
 
 | UZ | RU | FHIR yo'li | Kod | Misol |
 |----|----|------------|------|---------|
-| Davolash natijasi (chiqarish) | Результат лечения (выписка) | Encounter.admission.dischargeDisposition | [Encounter Discharge Disposition](https://dhp.uz/fhir/core/en/ValueSet-encounter-discharge-disposition-vs.html): discharged `mserv-0004-00004` "Discharged", transferred `other-hcf` "Other healthcare facility", died `exp` "Expired" | `mserv-0004-00004` "Discharged" |
+| Davolash natijasi (chiqarish) | Результат лечения (выписка) | Encounter.admission.dischargeDisposition | [Encounter Discharge Disposition](https://dhp.uz/fhir/core/en/ValueSet-encounter-discharge-disposition-vs.html): discharged `mserv-0004-00004` "Discharged", transferred `other-hcf` "Other healthcare facility", died `exp` "Expired"; DMED `result_treatment`, [ushbu ConceptMap](ConceptMap-dmed-form-003-result-treatment-discharge-disposition-cm.html) bo'yicha | `mserv-0004-00004` "Discharged" |
 | Davolash natijasi (klinik holat) | Результат лечения (клинический исход) | Encounter.subjectStatus | [Patient status when receiving care inpatient](https://dhp.uz/fhir/core/en/CodeSystem-encounter-local-subject-status-cs.html) | `loc-cs-002` "Improved" |
-| Vafot etish holati | Контекст смерти | Observation.valueCodeableConcept | `code` [Form 003 Observation Code](CodeSystem-form-003-observation-code-cs.html) `death-context` "Death context"<br>`value` [Death Context](ValueSet-death-context-vs.html), shu jumladan tug'ruqdan oldin yoki keyin onalar o'limi uchun SNOMED CT `31868001` / `5866003`. Vafot faqat hujjatda qayd etiladi: Patient yangilanmaydi va `deceased[x]`ni o'z ichiga olmaydi | - |
+| Vafot etish holati | Контекст смерти | Observation.valueCodeableConcept | `code` [Form 003 Observation Code](CodeSystem-form-003-observation-code-cs.html) `death-context` "Death context"<br>`value` [Death Context](ValueSet-death-context-vs.html), [vafot holati ConceptMap](ConceptMap-dmed-form-003-result-treatment-death-cm.html) bo'yicha, shu jumladan tug'ruqdan oldin yoki keyin onalar o'limi uchun SNOMED CT `31868001` / `5866003`. Vafot faqat hujjatda qayd etiladi: Patient yangilanmaydi va `deceased[x]`ni o'z ichiga olmaydi | - |
 | Boshqa muassasaga o'tkazilgan | Переведён в другое учреждение | Encounter.admission.destination → Organization | - | - |
-| Ish qobiliyatining holati | Состояние трудоспособности | Observation.valueCodeableConcept | [Work Capacity Status](CodeSystem-work-capacity-status-cs.html) | `chr-0036-0001` "Work capacity fully restored" |
+| Ish qobiliyatining holati | Состояние трудоспособности | Observation.valueCodeableConcept | [Work Capacity Status](CodeSystem-work-capacity-status-cs.html), [mehnat qobiliyati ConceptMap](ConceptMap-dmed-form-003-working-capacity-cm.html) bo'yicha | `chr-0036-0001` "Work capacity fully restored" |
 | Ekspertizaga yuborish uchun xulosa | Заключение для направления на экспертизу | section[expertiseReferralConclusion].text | [Form 003 Composition Section Codes](CodeSystem-form-003-section-cs.html) `expertise-referral-conclusion` "Conclusion for referral to medical expertise" | narrative |
 | Alohida belgilar | Особые признаки | section[specialMarks].text | [Form 003 Composition Section Codes](CodeSystem-form-003-section-cs.html) `special-marks` "Special marks" | narrative |
 

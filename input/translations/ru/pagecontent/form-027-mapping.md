@@ -23,37 +23,7 @@
 
 Каждый из 8 разделов Composition имеет свой `section.code` и перечисляет ресурсы, относящиеся к этой части формы.
 
-Полный пример экземпляра см. в [примере выписки по Форме 027](Bundle-example-form-027-medical-record-extract.html).
-
----
-
-### Два варианта в DMED
-
-DMED печатает Форму 027 в двух местах. От варианта зависит, что такое Encounter и передаётся ли направление на госпитализацию.
-
-| | A. Направление из поликлиники | B. Приёмный покой без направления |
-|---|---|---|
-| Где в DMED | Госпитализация → Новое направление | Приемный покой → Оформить пациента без направления |
-| Encounter | Амбулаторный приём: `class` `AMB`, `identifier` = `medical_case_id` DMED в `https://dhp.uz/fhir/core/sid/doc/uz/medical-case-number` (нет, если выписка заполнена вручную) | Сама госпитализация, тот же Encounter, что в Формах 066, 003 и 096: `class` `IMP`, `identifier` = идентификатор госпитализации DMED в `https://dhp.uz/fhir/core/sid/doc/uz/medical-record-number` |
-| ServiceRequest на госпитализацию | Передаётся, `identifier` = идентификатор госпитализации DMED | Не передаётся: пациент уже поступил |
-| Composition.type | `emdoc-0010-0106` для обоих вариантов; условия оказания помощи различаются по Encounter.class AMB / IMP | `emdoc-0010-0106` |
-| Пример | [вариант A](Bundle-example-form-027-medical-record-extract.html) | [вариант B](Bundle-example-form-027-emergency-admission.html) |
-
-
----
-
-Форма 027 отправляется при её сохранении в DMED. Документ передаёт статус направления, имеющийся на момент этого сохранения. Последующее изменение только статуса направления не запускает повторную отправку 027 или отдельное фоновое обновление ServiceRequest в согласованном объёме.
-
-### Сопоставление значений DMED
-
-Часть значений формы 027 DMED передаёт своими токенами. Эти ConceptMap задают код, который нужно отправить для каждого токена.
-
-| Поле DMED | ConceptMap | Куда |
-|----|----|----|
-| ключи `disease_codes`, `type` кода диагноза (`main`, `additional`, `critical`, `background`, `competing`) | [dmed-form-027-diagnosis-type-cm](ConceptMap-dmed-form-027-diagnosis-type-cm.html) | Condition.category и код соответствующего подраздела диагнозов из [Diagnosis Role](CodeSystem-diagnosis-role-integration.html) |
-| `hospitalization_type` (`ambulatory`, `hospitalTreatment`) | [dmed-form-027-hospitalization-type-cm](ConceptMap-dmed-form-027-hospitalization-type-cm.html) | ServiceRequest.orderDetail.parameter.value параметра `treatment-setting` |
-| `purpose[]` направления на госпитализацию; `other_purpose` при `other_purpose_checked` | [dmed-form-027-hospitalization-purpose-cm](ConceptMap-dmed-form-027-hospitalization-purpose-cm.html) | ServiceRequest.reason.concept из [Hospitalization purpose](ValueSet-hospitalization-purpose-vs.html) |
-| `status` записи госпитализации DMED, которую создаёт направление | [dmed-form-027-hospitalization-status-cm](ConceptMap-dmed-form-027-hospitalization-status-cm.html) | ServiceRequest.status |
+Форма 027 передаётся либо при направлении с амбулаторного приёма, когда Encounter - это приём (`class` `AMB`), а документ содержит ServiceRequest на госпитализацию, либо при экстренной госпитализации без направления, когда Encounter - это сама госпитализация (`class` `IMP`) и ServiceRequest не передаётся. Примеры экземпляров: [пример направления](Bundle-example-form-027-medical-record-extract.html) и [пример экстренной госпитализации](Bundle-example-form-027-emergency-admission.html).
 
 ---
 

@@ -21,37 +21,7 @@ Form 027 is an extract from a patient's outpatient or inpatient medical record, 
 
 Each of the 8 sections of the Composition carries its own `section.code` and lists the resources belonging to that part of the form.
 
-For a complete reference instance, see the [Form 027 medical record extract example](Bundle-example-form-027-medical-record-extract.html).
-
----
-
-### Two variants in DMED
-
-DMED prints Form 027 in two places. The variant decides what the Encounter is and whether a hospitalization request is sent.
-
-| | A. Referral from an outpatient clinic | B. Emergency admission without a referral |
-|---|---|---|
-| Where in DMED | Hospitalization → New referral | Emergency room → Admit a patient without a referral |
-| Encounter | The outpatient visit: `class` `AMB`, `identifier` = DMED `medical_case_id` in `https://dhp.uz/fhir/core/sid/doc/uz/medical-case-number` (none when the extract is filled in by hand) | The hospitalization itself, the same Encounter Forms 066, 003 and 096 send: `class` `IMP`, `identifier` = DMED hospitalization id in `https://dhp.uz/fhir/core/sid/doc/uz/medical-record-number` |
-| Hospitalization ServiceRequest | Sent, `identifier` = DMED hospitalization id | Not sent: the patient is already admitted |
-| Composition.type | `emdoc-0010-0106` for both settings; Encounter.class distinguishes AMB / IMP | `emdoc-0010-0106` |
-| Example | [variant A](Bundle-example-form-027-medical-record-extract.html) | [variant B](Bundle-example-form-027-emergency-admission.html) |
-
-
----
-
-Form 027 is sent when it is saved in DMED. The document carries the hospitalization request status available at that save. A subsequent change of the referral status alone does not trigger another Form 027 submission or a separate background ServiceRequest update in the agreed scope.
-
-### DMED value mappings
-
-DMED sends some Form 027 values as its own tokens. These ConceptMaps give the code to send for each token.
-
-| DMED field | ConceptMap | Target |
-|----|----|----|
-| `disease_codes` keys, `type` of a disease code (`main`, `additional`, `critical`, `background`, `competing`) | [dmed-form-027-diagnosis-type-cm](ConceptMap-dmed-form-027-diagnosis-type-cm.html) | Condition.category and the code of the matching diagnosis sub-section, from [Diagnosis Role](CodeSystem-diagnosis-role-integration.html) |
-| `hospitalization_type` (`ambulatory`, `hospitalTreatment`) | [dmed-form-027-hospitalization-type-cm](ConceptMap-dmed-form-027-hospitalization-type-cm.html) | ServiceRequest.orderDetail.parameter.value of the `treatment-setting` parameter |
-| `purpose[]` of the hospitalization referral; `other_purpose` when `other_purpose_checked` is set | [dmed-form-027-hospitalization-purpose-cm](ConceptMap-dmed-form-027-hospitalization-purpose-cm.html) | ServiceRequest.reason.concept, from [Hospitalization purpose](ValueSet-hospitalization-purpose-vs.html) |
-| `status` of the DMED hospitalization record the referral creates | [dmed-form-027-hospitalization-status-cm](ConceptMap-dmed-form-027-hospitalization-status-cm.html) | ServiceRequest.status |
+Form 027 is sent either for a referral from an outpatient visit, where the Encounter is the visit (`class` `AMB`) and the document carries the hospitalization ServiceRequest, or for an emergency admission without a referral, where the Encounter is the hospitalization itself (`class` `IMP`) and no ServiceRequest is sent. For reference instances, see the [referral example](Bundle-example-form-027-medical-record-extract.html) and the [emergency admission example](Bundle-example-form-027-emergency-admission.html).
 
 ---
 

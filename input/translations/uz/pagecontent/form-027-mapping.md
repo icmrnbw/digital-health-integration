@@ -23,37 +23,7 @@ Ushbu sahifada [027-shakl](forms-volume-03-diagnostics-laboratory.html) (Tibbiy 
 
 Composition'ning 8 ta bo'limining har biri o'z `section.code`iga ega va shaklning shu qismiga tegishli resurslarni sanab o'tadi.
 
-To'liq namunaviy nusxa uchun [027-shakl ko'chirma misoli](Bundle-example-form-027-medical-record-extract.html)ga qarang.
-
----
-
-### DMED dagi ikki variant
-
-DMED 027-shaklni ikki joyda chop etadi. Variantga qarab Encounter nima ekani va gospitalizatsiyaga yo'llanma yuborilishi belgilanadi.
-
-| | A. Poliklinikadan yo'llanma | B. Qabul bo'limi, yo'llanmasiz |
-|---|---|---|
-| DMED da qayerda | Gospitalizatsiya → Yangi yo'llanma | Qabul bo'limi → Bemorni yo'llanmasiz rasmiylashtirish |
-| Encounter | Ambulator qabul: `class` `AMB`, `identifier` = DMED `medical_case_id`, `https://dhp.uz/fhir/core/sid/doc/uz/medical-case-number` tizimida (ko'chirma qo'lda to'ldirilganda yo'q) | Gospitalizatsiyaning o'zi, 066, 003 va 096-shakllar yuboradigan Encounter: `class` `IMP`, `identifier` = DMED gospitalizatsiya identifikatori, `https://dhp.uz/fhir/core/sid/doc/uz/medical-record-number` tizimida |
-| Gospitalizatsiya ServiceRequest | Yuboriladi, `identifier` = DMED gospitalizatsiya identifikatori | Yuborilmaydi: bemor allaqachon yotqizilgan |
-| Composition.type | Ikkala variant uchun `emdoc-0010-0106`; AMB / IMP sharoiti Encounter.class orqali farqlanadi | `emdoc-0010-0106` |
-| Misol | [A variant](Bundle-example-form-027-medical-record-extract.html) | [B variant](Bundle-example-form-027-emergency-admission.html) |
-
-
----
-
-027-shakl DMEDda saqlanganda yuboriladi. Hujjatda shu saqlash paytidagi yo'llanma holati uzatiladi. Keyinchalik faqat yo'llanma holatining o'zgarishi kelishilgan hajmda 027-shaklni qayta yuborishni yoki ServiceRequest uchun alohida fon yangilanishini ishga tushirmaydi.
-
-### DMED qiymatlarini moslashtirish
-
-DMED 027-shaklning ayrim qiymatlarini o'z tokenlari bilan yuboradi. Ushbu ConceptMap'lar har bir token uchun yuboriladigan kodni belgilaydi.
-
-| DMED maydoni | ConceptMap | Qayerga |
-|----|----|----|
-| `disease_codes` kalitlari, tashxis kodining `type` qiymati (`main`, `additional`, `critical`, `background`, `competing`) | [dmed-form-027-diagnosis-type-cm](ConceptMap-dmed-form-027-diagnosis-type-cm.html) | Condition.category va [Diagnosis Role](CodeSystem-diagnosis-role-integration.html) dan mos tashxis quyi bo'limining kodi |
-| `hospitalization_type` (`ambulatory`, `hospitalTreatment`) | [dmed-form-027-hospitalization-type-cm](ConceptMap-dmed-form-027-hospitalization-type-cm.html) | `treatment-setting` parametrining ServiceRequest.orderDetail.parameter.value qiymati |
-| Gospitalizatsiyaga yo'llanmaning `purpose[]` qiymati; `other_purpose_checked` belgilanganda `other_purpose` | [dmed-form-027-hospitalization-purpose-cm](ConceptMap-dmed-form-027-hospitalization-purpose-cm.html) | [Hospitalization purpose](ValueSet-hospitalization-purpose-vs.html) dan ServiceRequest.reason.concept |
-| Yo'llanma yaratadigan DMED gospitalizatsiya yozuvining `status` qiymati | [dmed-form-027-hospitalization-status-cm](ConceptMap-dmed-form-027-hospitalization-status-cm.html) | ServiceRequest.status |
+027-shakl yoki ambulator qabuldan yo'llanmada yuboriladi - bunda Encounter qabulning o'zi (`class` `AMB`) va hujjat gospitalizatsiya ServiceRequest'ini o'z ichiga oladi, yoki yo'llanmasiz shoshilinch yotqizishda yuboriladi - bunda Encounter gospitalizatsiyaning o'zi (`class` `IMP`) va ServiceRequest yuborilmaydi. Namunaviy nusxalar: [yo'llanma misoli](Bundle-example-form-027-medical-record-extract.html) va [shoshilinch yotqizish misoli](Bundle-example-form-027-emergency-admission.html).
 
 ---
 
