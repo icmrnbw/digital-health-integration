@@ -55,8 +55,8 @@ Usage: #inline
 * status = #in-progress
 * identifier.system = "https://dhp.uz/fhir/core/sid/doc/uz/medical-record-number"
 * identifier.value = "20760"
-* type[nationalType] = https://terminology.dhp.uz/fhir/core/CodeSystem/encounter-type-cs#mserv-0001-00004 "Treatment services"
-* class = http://terminology.hl7.org/CodeSystem/v3-ActCode#IMP "inpatient encounter"
+* type[nationalType] = $encounter-type-cs#mserv-0001-00004 "Treatment services"
+* class = $v3-ActCode#IMP "inpatient encounter"
 * subject = Reference(urn:uuid:00310002-0000-4000-8000-000000000000)
 * actualPeriod.start = "2026-11-24T08:30:00+05:00"
 * serviceProvider = Reference(urn:uuid:00310004-0000-4000-8000-000000000000)

@@ -1,7 +1,7 @@
 CodeSystem: DMEDForm003HospitalizationReasonCS
 Id: dmed-form-003-hospitalization-reason-cs
 Title: "DMED Form 003 hospitalization reason"
-Description: "Source selections of title-page.hospitalization_reason. These mixed disease, injury, accident and planned-admission selections are preserved separately from Encounter priority."
+Description: "Source selections of title-page.hospitalization_reason, kept separate from Encounter priority."
 * insert OriginalCodeSystemDraft(dmed-form-003-hospitalization-reason-cs)
 
 * #disease "Kasallik"

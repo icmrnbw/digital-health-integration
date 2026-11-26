@@ -155,7 +155,7 @@ Instance: practitionerrole-doctor-027-b
 InstanceOf: UZCorePractitionerRole
 Usage: #inline
 * practitioner = Reference(urn:uuid:027b0005-1111-2222-3333-444444444444)
-* code.coding[role] = https://terminology.dhp.uz/fhir/core/CodeSystem/position-and-profession-cs#2211.6 "Medical specialist"
+* code.coding[role] = $position-and-profession-cs#2211.6 "Medical specialist"
 
 
 Instance: condition-main-027-b
