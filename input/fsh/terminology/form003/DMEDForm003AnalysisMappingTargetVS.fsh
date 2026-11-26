@@ -5,5 +5,8 @@ Description: "Target codes used by the Form 003 analysis ConceptMap; source item
 * insert IntegrationsValueSet(dmed-form-003-analysis-mapping-target-vs)
 * ^status = #draft
 * ^experimental = false
+* include $loinc#22461-8
+* include $loinc#56888-1
+* include $loinc#80387-4
 * include $loinc#625-4
 * include Form003ObservationCodeCS#other-diseases
