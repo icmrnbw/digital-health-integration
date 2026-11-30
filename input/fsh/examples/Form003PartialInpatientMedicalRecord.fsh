@@ -38,7 +38,7 @@ Usage: #inline
 * section[administrativeInformation].title = "Administrative information"
 * section[administrativeInformation].code = form-003-section-cs#administrative-information
 * section[administrativeInformation].text.status = #generated
-* section[administrativeInformation].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Inpatient medical card number: DEMO-003-2026. The hospitalization is in progress.</p></div>"
+* section[administrativeInformation].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Inpatient medical card number: 412-2026. The hospitalization is in progress.</p></div>"
 * section[personalInformation].title = "Patient information"
 * section[personalInformation].code = $loinc#LP36348-8 "Patient Information"
 * section[personalInformation].entry = Reference(urn:uuid:00310002-0000-4000-8000-000000000000)
@@ -46,15 +46,21 @@ Usage: #inline
 Instance: patient-003-partial
 InstanceOf: UZCorePatient
 Usage: #inline
-* identifier[healthCardId].value = "DEMO003"
-* name.text = "Demo Patient"
+* identifier[healthCardId].value = "HC-2026-00187"
+* name.use = #official
+* name.text = "Rahimova Gulnora Botirovna"
+* name.family = "Rahimova"
+* name.given[0] = "Gulnora"
+* name.given[+] = "Botirovna"
+* gender = #female
+* birthDate = "1987-06-14"
 
 Instance: encounter-003-partial
 InstanceOf: UZCoreEncounter
 Usage: #inline
 * status = #in-progress
 * identifier.system = "https://dhp.uz/fhir/core/sid/doc/uz/medical-record-number"
-* identifier.value = "20760"
+* identifier.value = "21417"
 * type[nationalType] = $encounter-type-cs#mserv-0001-00004 "Treatment services"
 * class = $v3-ActCode#IMP "inpatient encounter"
 * subject = Reference(urn:uuid:00310002-0000-4000-8000-000000000000)
@@ -64,7 +70,7 @@ Usage: #inline
 Instance: organization-003-partial
 InstanceOf: UZCoreOrganization
 Usage: #inline
-* name = "Demo Hospital"
+* name = "Samarqand viloyat ko'p tarmoqli tibbiyot markazi"
 
 Instance: practitionerrole-003-partial
 InstanceOf: UZCorePractitionerRole
@@ -76,4 +82,6 @@ Usage: #inline
 Instance: practitioner-003-partial
 InstanceOf: UZCorePractitioner
 Usage: #inline
-* name.text = "Demo Clinician"
+* name.use = #official
+* name.text = "Ergashev S.T."
+* name.family = "Ergashev"

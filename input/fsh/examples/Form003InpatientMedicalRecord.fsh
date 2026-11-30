@@ -941,8 +941,8 @@ Instance: obs-003-hospitalization-reason
 InstanceOf: UZCoreObservation
 Usage: #inline
 * status = #final
-* code = form-003-observation-code-cs#hospitalization-reason "Hospitalization reason"
+* code = $sct#1269557005 "Reason for hospital admission"
 * subject = Reference(urn:uuid:00300002-0000-0000-0000-000000000000)
 * encounter = Reference(urn:uuid:00300003-0000-0000-0000-000000000000)
 * effectiveDateTime = "2026-02-08T10:00:00+05:00"
-* valueCodeableConcept = dmed-form-003-hospitalization-reason-cs#disease "Disease"
+* valueCodeableConcept = $sct#64572001 "Disease"

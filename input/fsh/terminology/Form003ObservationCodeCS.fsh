@@ -42,11 +42,6 @@ Description: "Local Observation.code identifiers for observations that have no s
   * ^designation[+].language = #en
   * ^designation[=].value = "Death context"
 
-* #hospitalization-reason "Kasalxonaga yotqizish sababi"
-  * ^designation[0].language = #ru
-  * ^designation[=].value = "Причина госпитализации"
-  * ^designation[+].language = #en
-  * ^designation[=].value = "Hospitalization reason"
 * #same-condition-hospitalizations-this-year "Mazkur yilda shu kasallik bo'yicha jami gospitalizatsiyalar, joriy gospitalizatsiya bilan"
   * ^definition = "Number of hospitalizations for the same condition in the current calendar year, including the current hospitalization."
   * ^designation[0].language = #ru

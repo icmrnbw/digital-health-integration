@@ -420,7 +420,7 @@ Usage: #inline
 // DMED hospitalization_type = hospitalTreatment (Bemor turi: statsionar)
 * orderDetail.parameter.code = hospitalization-referral-order-parameter-cs#treatment-setting "Treatment setting"
 * orderDetail.parameter.valueCodeableConcept = $v3-ActCode#IMP "inpatient encounter"
-* reason[0].concept = hospitalization-purpose-cs#treatment "Treatment"
+* reason[0].concept = $encounter-type-cs#mserv-0001-00004 "Treatment services"
 * reason[+].reference = Reference(urn:uuid:02700008-1111-2222-3333-444444444444)
 * note.text = "Plevral suyuqlik nazorati uchun pulmonologiya bo'limiga."
 

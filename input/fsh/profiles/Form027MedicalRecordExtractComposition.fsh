@@ -86,7 +86,8 @@ Description: "Composition profile for Form 027 (Tibbiy muassasadagi bemorning ti
 * section[referralAndDiagnosis].title ^short = "4. Referral and diagnosis"
 * section[referralAndDiagnosis].code 1..1
 * section[referralAndDiagnosis].code = $loinc#42349-1 "Reason for referral (narrative)"
-* section[referralAndDiagnosis].code ^short = "Main diagnosis, complication, concomitant, background and competing diseases. The institution of items 16-17 is the hospital the patient is referred to: ServiceRequest.performer in the next steps section"
+* section[referralAndDiagnosis].code ^short = "Main diagnosis, complication, concomitant, background and competing diseases"
+* section[referralAndDiagnosis].code ^comment = "The institution of items 16-17 is the hospital the patient is referred to, sent as ServiceRequest.performer in the next steps section."
 * section[referralAndDiagnosis].entry 1..*
 * section[referralAndDiagnosis].entry only Reference(UZCoreEncounter)
 * section[referralAndDiagnosis].entry ^short = "Visit or stay the diagnoses were made in"

@@ -5,29 +5,31 @@ Instance: dmed-form-027-hospitalization-purpose-cm
 InstanceOf: ConceptMap
 Usage: #definition
 Title: "DMED Form 027 purpose mapping"
-Description: "Maps DMED hospitalization referral `purpose[]` to `hospitalization-purpose-cs`, sent in ServiceRequest.reason.concept of the Form 027 hospitalization request. Each DMED value becomes its own reason. DMED has no token for \"other\": when other_purpose_checked is set, send `hospitalization-purpose-cs#other` with the other_purpose text in reason.concept.text."
+Description: "Maps DMED hospitalization referral `purpose[]` to core `encounter-type-cs` for diagnostics, consultation and treatment and to `hospitalization-purpose-cs` for the rest, sent in ServiceRequest.reason.concept of the Form 027 hospitalization request. Each DMED value becomes its own reason. DMED has no token for \"other\": when other_purpose_checked is set, send `hospitalization-purpose-cs#other` with the other_purpose text in reason.concept.text."
 * url = "https://terminology.dhp.uz/fhir/integrations/ConceptMap/dmed-form-027-hospitalization-purpose-cm"
 * name = "DMEDForm027HospitalizationPurposeCM"
 * status = #draft
 * experimental = false
 * publisher = "Uzinfocom"
 * group[+].source = "https://terminology.dhp.uz/fhir/integrations/CodeSystem/dmed-form-027-hospitalization-purpose-cs"
-* group[=].target = "https://terminology.dhp.uz/fhir/integrations/CodeSystem/hospitalization-purpose-cs"
+* group[=].target = "https://terminology.dhp.uz/fhir/core/CodeSystem/encounter-type-cs"
 * group[=].element[+].code = #"diagnostic"
 * group[=].element[=].display = "Диагностика"
-* group[=].element[=].target[+].code = #"diagnostics"
+* group[=].element[=].target[+].code = #"mserv-0001-00002"
 * group[=].element[=].target[=].display = "Diagnostika"
 * group[=].element[=].target[=].relationship = #equivalent
 * group[=].element[+].code = #"consultation"
 * group[=].element[=].display = "Консультация"
-* group[=].element[=].target[+].code = #"consultation"
+* group[=].element[=].target[+].code = #"mserv-0001-00003"
 * group[=].element[=].target[=].display = "Konsultativ"
 * group[=].element[=].target[=].relationship = #equivalent
 * group[=].element[+].code = #"treatment"
 * group[=].element[=].display = "Лечение"
-* group[=].element[=].target[+].code = #"treatment"
+* group[=].element[=].target[+].code = #"mserv-0001-00004"
 * group[=].element[=].target[=].display = "Davolash"
 * group[=].element[=].target[=].relationship = #equivalent
+* group[+].source = "https://terminology.dhp.uz/fhir/integrations/CodeSystem/dmed-form-027-hospitalization-purpose-cs"
+* group[=].target = "https://terminology.dhp.uz/fhir/integrations/CodeSystem/hospitalization-purpose-cs"
 * group[=].element[+].code = #"inspection"
 * group[=].element[=].display = "Осмотр"
 * group[=].element[=].target[+].code = #"examination"

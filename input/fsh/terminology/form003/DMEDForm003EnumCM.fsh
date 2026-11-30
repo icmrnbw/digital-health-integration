@@ -146,6 +146,39 @@ Description: "Maps DMED `result_treatment` deaths to the value of the `death-con
 * group[=].element[=].display = "Скончался"
 * group[=].element[=].noMap = true
 
+Instance: dmed-form-003-hospitalization-reason-cm
+InstanceOf: ConceptMap
+Usage: #definition
+Title: "DMED Form 003 hospitalization reason mapping"
+Description: "Maps DMED `hospitalization_reason` to the SNOMED CT value of the Form 003 \"Reason for hospital admission\" Observation."
+* url = "https://terminology.dhp.uz/fhir/integrations/ConceptMap/dmed-form-003-hospitalization-reason-cm"
+* name = "DMEDForm003HospitalizationReasonCM"
+* status = #draft
+* experimental = false
+* publisher = "Uzinfocom"
+* group[+].source = "https://terminology.dhp.uz/fhir/integrations/CodeSystem/dmed-form-003-hospitalization-reason-cs"
+* group[=].target = "http://snomed.info/sct"
+* group[=].element[+].code = #"disease"
+* group[=].element[=].display = "Kasallik"
+* group[=].element[=].target[+].code = #64572001
+* group[=].element[=].target[=].display = "Disease"
+* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[+].code = #"injury"
+* group[=].element[=].display = "Jarohat"
+* group[=].element[=].target[+].code = #417746004
+* group[=].element[=].target[=].display = "Traumatic injury"
+* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[+].code = #"car_accident"
+* group[=].element[=].display = "Yo'l-transport hodisasi"
+* group[=].element[=].target[+].code = #214031005
+* group[=].element[=].target[=].display = "Motor vehicle traffic accident"
+* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[+].code = #"planned"
+* group[=].element[=].display = "Rejali gospitalizatsiya"
+* group[=].element[=].target[+].code = #103390000
+* group[=].element[=].target[=].display = "Elective"
+* group[=].element[=].target[=].relationship = #equivalent
+
 Instance: dmed-form-003-working-capacity-cm
 InstanceOf: ConceptMap
 Usage: #definition

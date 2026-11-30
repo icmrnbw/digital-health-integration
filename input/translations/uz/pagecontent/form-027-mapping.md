@@ -104,7 +104,6 @@ Har bir tashxis [Diagnosis Role](CodeSystem-diagnosis-role-integration.html) kod
 
 | UZ | RU | FHIR yo'li | Kod | Misol qiymati |
 |----|----|------------|------|---------------|
-| Yo'llagan muassasa | Учреждение, куда направлен пациент | "7. Keyingi tadbirlar" bo'limidagi ServiceRequest.performer: bu yozuv ostida bemor yo'llangan shifoxona chop etiladi | Organization | Toshkent shahar 1-son klinik shifoxonasi |
 | Asosiy tashxis | Основной диагноз | [Condition](https://dhp.uz/fhir/core/en/StructureDefinition-uz-core-condition.html).code | ICD-10 | `J18.9` "Pneumonia, unspecified" |
 | Asorati | Осложнение | Condition.code; category | ICD-10; [Diagnosis Role](CodeSystem-diagnosis-role-integration.html) `complication` | `J90` "Pleural effusion, not elsewhere classified" |
 | Yo'ldosh kasallik | Сопутствующее заболевание | Condition.code; category | ICD-10; [Diagnosis Role](CodeSystem-diagnosis-role-integration.html) `concomitant` | `E66.9` "Obesity, unspecified" |
@@ -155,7 +154,7 @@ Bo'lim kodi: LOINC `74213-0` "Discharge instructions".
 | Bo'lim | Отделение | *(o'sha ServiceRequest)* performer → Organization (bo'lim, shifoxonaning `partOf`) | `system` `https://dhp.uz/fhir/core/sid/uz/department-code` | 118, Pulmonologiya bo'limi |
 | Davolash turi | Вид лечения | *(o'sha ServiceRequest)* orderDetail.parameter: [Hospitalization referral order parameter](CodeSystem-hospitalization-referral-order-parameter-cs.html) dan `treatment-setting` kodi, valueCodeableConcept v3-ActCode `AMB` yoki `IMP`, [davolash turi ConceptMap](ConceptMap-dmed-form-027-hospitalization-type-cm.html) bo'yicha | v3-ActCode | `IMP` "inpatient encounter" |
 | Yo'llanma holati | Статус направления | *(o'sha ServiceRequest)* status | [Yo'llanma holati ConceptMap](ConceptMap-dmed-form-027-hospitalization-status-cm.html) bo'yicha; rad etish sababi note.text ga | `active` |
-| Gospitalizatsiya maqsadi | Цель госпитализации | *(o'sha ServiceRequest)* reason.concept, har bir maqsad uchun bittadan; `other` uchun matn reason.concept.text ga | [Hospitalization purpose](ValueSet-hospitalization-purpose-vs.html), [gospitalizatsiya maqsadi ConceptMap](ConceptMap-dmed-form-027-hospitalization-purpose-cm.html) bo'yicha | `treatment` "Davolash" |
+| Gospitalizatsiya maqsadi | Цель госпитализации | *(o'sha ServiceRequest)* reason.concept, har bir maqsad uchun bittadan; `other` uchun matn reason.concept.text ga | [Hospitalization purpose](ValueSet-hospitalization-purpose-vs.html), [gospitalizatsiya maqsadi ConceptMap](ConceptMap-dmed-form-027-hospitalization-purpose-cm.html) bo'yicha | `mserv-0001-00004` "Davolash" |
 | Yotqazishga asos bo'lgan tashxis | Диагноз, обосновывающий госпитализацию | *(o'sha ServiceRequest)* reason.reference | Condition (asosiy tashxis) | J18.9 |
 | Izoh | Примечание | *(o'sha ServiceRequest)* note.text | - | Plevral suyuqlik nazorati uchun pulmonologiya bo'limiga. |
 | Yo'llovchi shifokor | Направивший врач | *(o'sha ServiceRequest)* requester | PractitionerRole | Ismoilova M.T. |

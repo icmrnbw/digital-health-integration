@@ -1,26 +1,8 @@
 CodeSystem: HospitalizationPurposeCS
 Id: hospitalization-purpose-cs
 Title: "Hospitalization purpose"
-Description: "Purpose of a hospitalization referral (Gospitalizatsiya maqsadi): the multi-select checkbox group on the DMED hospitalization referral that Form 027 item 26 (Shifoxonaga yotqazish) refers to. Used in ServiceRequest.reason of the hospitalization request. No UZ Core code system covers the whole list: encounter-type-cs covers only part of it."
+Description: "Purpose of a hospitalization referral (Gospitalizatsiya maqsadi): the multi-select checkbox group on the DMED hospitalization referral that Form 027 item 26 (Shifoxonaga yotqazish) refers to. Holds the purposes that core encounter-type-cs lacks; diagnostics, consultation and treatment use encounter-type-cs codes. Used in ServiceRequest.reason of the hospitalization request."
 * insert OriginalCodeSystemDraft(hospitalization-purpose-cs)
-
-* #diagnostics "Diagnostika"
-  * ^designation[0].language = #ru
-  * ^designation[=].value = "Диагностика"
-  * ^designation[+].language = #en
-  * ^designation[=].value = "Diagnostics"
-
-* #consultation "Konsultativ"
-  * ^designation[0].language = #ru
-  * ^designation[=].value = "Консультация"
-  * ^designation[+].language = #en
-  * ^designation[=].value = "Consultation"
-
-* #treatment "Davolash"
-  * ^designation[0].language = #ru
-  * ^designation[=].value = "Лечение"
-  * ^designation[+].language = #en
-  * ^designation[=].value = "Treatment"
 
 * #examination "Ko'rik"
   * ^designation[0].language = #ru

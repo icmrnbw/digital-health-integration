@@ -188,7 +188,6 @@ Description: "Composition profile for Form 003 (Statsionar bemorning tibbiy kart
 * section[departmentExamination].title 1..1
 * section[departmentExamination].code 1..1
 * section[departmentExamination].code = form-003-section-cs#department-examination
-* section[departmentExamination].entry 0..*
 * section[departmentExamination].entry only Reference(UZCoreCondition or UZCoreServiceRequest or UZCoreDiagnosticReport)
 
 // ---------------------------------------------------------------------
@@ -335,7 +334,6 @@ Description: "Composition profile for Form 003 (Statsionar bemorning tibbiy kart
 * section[postmortemConclusion].title 1..1
 * section[postmortemConclusion].code 1..1
 * section[postmortemConclusion].code = $loinc#47046-8 "Summary of Death Note"
-* section[postmortemConclusion].text 0..1
 * section[postmortemConclusion].entry 0..0
 * section[postmortemConclusion].section ^slicing.discriminator.type = #value
 * section[postmortemConclusion].section ^slicing.discriminator.path = "code"
