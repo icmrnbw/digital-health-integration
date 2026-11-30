@@ -205,22 +205,22 @@ Description: "Maps DMED `analyses[].title` to the admission screening Observatio
 * group[=].element[=].display = "RW I"
 * group[=].element[=].target[+].code = #"22461-8"
 * group[=].element[=].target[=].display = "Reagin Ab [Presence] in Serum"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #"rw-2"
 * group[=].element[=].display = "RW II"
 * group[=].element[=].target[+].code = #"22461-8"
 * group[=].element[=].target[=].display = "Reagin Ab [Presence] in Serum"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #"hiv"
 * group[=].element[=].display = "ВИЧ 1"
 * group[=].element[=].target[+].code = #"56888-1"
 * group[=].element[=].target[=].display = "HIV 1+2 Ab+HIV1 p24 Ag [Presence] in Serum or Plasma by Immunoassay"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #"hiv_II"
 * group[=].element[=].display = "ВИЧ 2"
 * group[=].element[=].target[+].code = #"56888-1"
 * group[=].element[=].target[=].display = "HIV 1+2 Ab+HIV1 p24 Ag [Presence] in Serum or Plasma by Immunoassay"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #"hiv_express"
 * group[=].element[=].display = "ВИЧ экспресс"
 * group[=].element[=].target[+].code = #"80387-4"
