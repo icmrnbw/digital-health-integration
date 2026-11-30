@@ -59,7 +59,9 @@ jobs:
         run: |
           # Configuration
           # Known baseline from the checks added in publisher 3.0.1-3.0.4; lower back to 0 as it is cleared.
-          MAX_ALLOWED_ERRORS=26
+          # +2: core validator bug (6.8.1+) fails the local target codes of dmed-form-003-analyses-cm because its
+          # targetScope value set carries LOINC valueset-supplement extensions; ignoreWarnings can't suppress errors.
+          MAX_ALLOWED_ERRORS=28
           MAX_ALLOWED_WARNINGS=446
 
           if [ ! -f "output/qa.json" ]; then
@@ -108,11 +110,27 @@ jobs:
 
           echo "✅ QA check passed: $ERRORS errors (≤$MAX_ALLOWED_ERRORS) and $WARNINGS warnings (≤$MAX_ALLOWED_WARNINGS)"
 
+      - name: Upload QA report
+        if: always() && hashFiles('output/qa.json') != ''
+        uses: actions/upload-artifact@v7
+        with:
+          name: ig-qa-${{ github.run_number }}
+          path: output/qa*
+          retention-days: 30
+
+      # Skip the download bundles (full-ig.zip, package tarballs, expansions, package.db):
+      # they are rebuilt by release.yml and make up most of the artifact's size.
       - name: Upload output folder
         if: always() && hashFiles('output/**/*') != ''
         uses: actions/upload-artifact@v7
         with:
           name: ig-output-${{ github.run_number }}
-          path: output/
-          retention-days: 30
+          path: |
+            output/
+            !output/**/*.zip
+            !output/**/*.tgz
+            !output/**/*.pack
+            !output/**/*.db
+            !output/**/expansions.*
+          retention-days: 7
           if-no-files-found: warn

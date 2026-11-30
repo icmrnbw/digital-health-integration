@@ -4,6 +4,12 @@
 # (And include comments like this justifying why)
 # See https://github.com/FHIR/sample-ig/blob/master/input/ignoreWarnings.txt for examples
 
+# Publisher issue where codesystems and valuesets can no longer share the same title, as in the core IG
+There are multiple resources with the same title%
+
+# DMED has two tokens for the same stool culture test, so both map to 625-4 as equivalent
+%The codes stool-culture and feces_back_seeding are both mapped to 625-4 as 'equivalent'%
+
 # Faulty error in IG publisher, this link does work
 The link 'https://dhp.uz/fhir/core/%
 
