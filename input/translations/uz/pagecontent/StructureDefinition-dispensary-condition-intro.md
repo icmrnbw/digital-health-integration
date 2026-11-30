@@ -22,7 +22,7 @@ Har bir holat klinik holatga (`clinicalStatus`) va bemorga (`subject`) ega bo'li
 
 ### JSON ni bosqichma-bosqich qurish
 
-Quyidagi misollar eng kichik yaroqli holatdan har bir kengaytmali holatgacha boradi. Ularning har biri ushbu profil bo'yicha validatsiyadan o'tadi. To'liq namunaviy nusxalar - [yarim o'tkir talassemiya](Condition-example-dispensary-condition.html), [shu yil birinchi marta aniqlangan gipertenziya](Condition-example-dispensary-condition-first-this-year.html) va ulardan birinchisiga havola qiladigan [dispanser kuzatuvi EpisodeOfCare](EpisodeOfCare-example-dispensary-episode-of-care.html).
+Quyidagi misollar eng kichik yaroqli holatdan har bir kengaytmali holatgacha boradi. Ularning har biri ushbu profil bo'yicha validatsiyadan o'tadi. To'liq namunaviy nusxalar - [o'tkir miokard infarkti](Condition-example-dispensary-condition.html), [shu yil birinchi marta aniqlangan gipertenziya](Condition-example-dispensary-condition-first-this-year.html) va ulardan birinchisiga havola qiladigan [dispanser kuzatuvi EpisodeOfCare](EpisodeOfCare-example-dispensary-episode-of-care.html).
 
 #### Eng kichik Dispensary Condition
 
@@ -36,7 +36,7 @@ Asosiy resurs `clinicalStatus` va `subject` ni talab qiladi, va har bir resurs o
     "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
     "code": "active"
   } ] },
-  "code": { "coding": [ { "system": "http://hl7.org/fhir/sid/icd-10", "code": "D56" } ] },
+  "code": { "coding": [ { "system": "http://hl7.org/fhir/sid/icd-10", "code": "I21.9" } ] },
   "subject": { "reference": "Patient/[id]" },
   "recordedDate": "2026-06-17"
 }
@@ -52,13 +52,13 @@ O'tkir va yarim o'tkir kasallikning kechishi, shuning uchun ular HL7 `condition-
   "meta": { "profile": ["https://dhp.uz/fhir/integrations/StructureDefinition/dispensary-condition"] },
   "extension": [ {
     "url": "http://hl7.org/fhir/StructureDefinition/condition-diseaseCourse",
-    "valueCodeableConcept": { "coding": [ { "system": "http://snomed.info/sct", "code": "19939008" } ] }
+    "valueCodeableConcept": { "coding": [ { "system": "http://snomed.info/sct", "code": "424124008" } ] }
   } ],
   "clinicalStatus": { "coding": [ {
     "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
     "code": "active"
   } ] },
-  "code": { "coding": [ { "system": "http://hl7.org/fhir/sid/icd-10", "code": "D56" } ] },
+  "code": { "coding": [ { "system": "http://hl7.org/fhir/sid/icd-10", "code": "I21.9" } ] },
   "subject": { "reference": "Patient/[id]" },
   "recordedDate": "2026-06-17"
 }

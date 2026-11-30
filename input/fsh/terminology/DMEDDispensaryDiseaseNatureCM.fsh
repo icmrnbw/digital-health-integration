@@ -6,7 +6,7 @@ Description: "Maps DMED `disease_nature` values to the code a [Dispensary Condit
 * url = "https://terminology.dhp.uz/fhir/integrations/ConceptMap/dmed-dispensary-disease-nature-to-dhp"
 * name = "DMEDDispensaryDiseaseNatureToDHP"
 * status = #draft
-* experimental = false
+* experimental = true
 * publisher = "Uzinfocom"
 * sourceScopeCanonical = Canonical(DMEDDispensaryDiseaseNatureVS)
 

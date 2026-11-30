@@ -1,13 +1,14 @@
 Instance: example-dispensary-condition
 InstanceOf: DispensaryCondition
-Title: "Example Dispensary Condition - Subacute Thalassaemia"
-Description: "Thalassaemia recorded for Salim when he was placed under dispensary observation. DMED sent `disease_nature` = `subacute`, which goes in the condition-diseaseCourse extension as SNOMED CT."
+Title: "Example Dispensary Condition - Acute Myocardial Infarction"
+Description: "Acute myocardial infarction recorded for Salim when he was placed under dispensary observation. DMED sent `disease_nature` = `acute`, which goes in the condition-diseaseCourse extension as SNOMED CT."
 Usage: #example
 
 * language = #uz
-* extension[diseaseCourse].valueCodeableConcept = $sct#19939008 "Subacute"
+* extension[diseaseCourse].valueCodeableConcept = $sct#424124008 "Sudden onset AND/OR short duration"
 * clinicalStatus = $condition-clinical#active "Active"
-* code = $icd-10#D56 "Thalassaemia"
+* verificationStatus = $condition-ver-status#confirmed "Confirmed"
+* code = $icd-10#I21.9 "Acute myocardial infarction, unspecified"
 * subject = Reference(example-salim)
 * recordedDate = "2026-06-17"
 
@@ -20,6 +21,7 @@ Usage: #example
 * language = #uz
 * extension[episodicity].valueCodeableConcept = dispensary-disease-nature-cs#chr-0128-0005 "Joriy yilda birinchi marta aniqlangan"
 * clinicalStatus = $condition-clinical#active "Active"
+* verificationStatus = $condition-ver-status#confirmed "Confirmed"
 * code = $icd-10#I10 "Essential (primary) hypertension"
 * subject = Reference(example-salim)
 * recordedDate = "2026-09-02"
@@ -27,7 +29,7 @@ Usage: #example
 Instance: example-dispensary-episode-of-care
 InstanceOf: UZCoreEpisodeOfCare
 Title: "Example UZ Core EpisodeOfCare - Dispensary Registration"
-Description: "Salim's active dispensary observation for thalassaemia, opened by DMED on the registration date. The diagnosis role is always `final`, because a patient is placed under dispensary observation only for an established diagnosis."
+Description: "Salim's active dispensary observation after acute myocardial infarction, opened by DMED on the registration date. The diagnosis role is always `final`, because a patient is placed under dispensary observation only for an established diagnosis."
 Usage: #example
 
 * language = #uz

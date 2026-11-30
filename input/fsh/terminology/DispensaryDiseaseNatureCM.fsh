@@ -6,7 +6,7 @@ Description: "Maps the DHP dispensary disease nature codes to SNOMED CT. Where t
 * url = "https://terminology.dhp.uz/fhir/integrations/ConceptMap/dispensary-disease-nature-to-snomed"
 * name = "DispensaryDiseaseNatureToSnomed"
 * status = #draft
-* experimental = false
+* experimental = true
 * publisher = "Uzinfocom"
 
 * group.source = Canonical(DispensaryDiseaseNatureCS)

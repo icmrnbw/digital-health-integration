@@ -22,7 +22,7 @@ Dispensary Condition - это диагноз, по которому пациен
 
 ### Сборка JSON, шаг за шагом
 
-Примеры ниже идут от наименьшего валидного состояния к состоянию с каждым из расширений. Каждый из них проходит валидацию по этому профилю. Полные эталонные экземпляры - [подострая талассемия](Condition-example-dispensary-condition.html), [гипертензия, впервые выявленная в этом году](Condition-example-dispensary-condition-first-this-year.html) и [EpisodeOfCare диспансерного наблюдения](EpisodeOfCare-example-dispensary-episode-of-care.html), который ссылается на первый из них.
+Примеры ниже идут от наименьшего валидного состояния к состоянию с каждым из расширений. Каждый из них проходит валидацию по этому профилю. Полные эталонные экземпляры - [острый инфаркт миокарда](Condition-example-dispensary-condition.html), [гипертензия, впервые выявленная в этом году](Condition-example-dispensary-condition-first-this-year.html) и [EpisodeOfCare диспансерного наблюдения](EpisodeOfCare-example-dispensary-episode-of-care.html), который ссылается на первый из них.
 
 #### Наименьший Dispensary Condition
 
@@ -36,7 +36,7 @@ Dispensary Condition - это диагноз, по которому пациен
     "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
     "code": "active"
   } ] },
-  "code": { "coding": [ { "system": "http://hl7.org/fhir/sid/icd-10", "code": "D56" } ] },
+  "code": { "coding": [ { "system": "http://hl7.org/fhir/sid/icd-10", "code": "I21.9" } ] },
   "subject": { "reference": "Patient/[id]" },
   "recordedDate": "2026-06-17"
 }
@@ -52,13 +52,13 @@ Dispensary Condition - это диагноз, по которому пациен
   "meta": { "profile": ["https://dhp.uz/fhir/integrations/StructureDefinition/dispensary-condition"] },
   "extension": [ {
     "url": "http://hl7.org/fhir/StructureDefinition/condition-diseaseCourse",
-    "valueCodeableConcept": { "coding": [ { "system": "http://snomed.info/sct", "code": "19939008" } ] }
+    "valueCodeableConcept": { "coding": [ { "system": "http://snomed.info/sct", "code": "424124008" } ] }
   } ],
   "clinicalStatus": { "coding": [ {
     "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
     "code": "active"
   } ] },
-  "code": { "coding": [ { "system": "http://hl7.org/fhir/sid/icd-10", "code": "D56" } ] },
+  "code": { "coding": [ { "system": "http://hl7.org/fhir/sid/icd-10", "code": "I21.9" } ] },
   "subject": { "reference": "Patient/[id]" },
   "recordedDate": "2026-06-17"
 }

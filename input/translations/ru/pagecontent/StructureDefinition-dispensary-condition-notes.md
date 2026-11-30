@@ -15,7 +15,7 @@ GET [base]/Condition/[id]/_history
 
 ```
 GET [base]/Condition?patient=Patient/[id]&_profile=https://dhp.uz/fhir/integrations/StructureDefinition/dispensary-condition
-GET [base]/Condition?patient=Patient/[id]&code=http://hl7.org/fhir/sid/icd-10|D56
+GET [base]/Condition?patient=Patient/[id]&code=http://hl7.org/fhir/sid/icd-10|I21.9
 GET [base]/Condition?patient=Patient/[id]&clinical-status=active
 GET [base]/EpisodeOfCare?patient=Patient/[id]&status=active
 ```
@@ -34,7 +34,7 @@ POST [base]/Condition
   "extension": [ { "url": "http://hl7.org/fhir/StructureDefinition/condition-diseaseCourse",
                    "valueCodeableConcept": { ... } } ],
   "clinicalStatus": { ... },
-  "code": { "coding": [ { "system": "http://hl7.org/fhir/sid/icd-10", "code": "D56" } ] },
+  "code": { "coding": [ { "system": "http://hl7.org/fhir/sid/icd-10", "code": "I21.9" } ] },
   "subject": { "reference": "Patient/[id]" },
   ...
 }

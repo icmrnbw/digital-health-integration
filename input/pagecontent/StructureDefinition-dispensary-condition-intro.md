@@ -20,7 +20,7 @@ Each condition must have a clinical status (`clinicalStatus`) and the patient (`
 
 ### Building the JSON, step by step
 
-The examples below go from the smallest valid condition to one with each extension. Each one validates against this profile. The complete reference instances are the [subacute thalassaemia](Condition-example-dispensary-condition.html), the [hypertension first detected this year](Condition-example-dispensary-condition-first-this-year.html) and the [dispensary observation EpisodeOfCare](EpisodeOfCare-example-dispensary-episode-of-care.html) that points to the first one.
+The examples below go from the smallest valid condition to one with each extension. Each one validates against this profile. The complete reference instances are the [acute myocardial infarction](Condition-example-dispensary-condition.html), the [hypertension first detected this year](Condition-example-dispensary-condition-first-this-year.html) and the [dispensary observation EpisodeOfCare](EpisodeOfCare-example-dispensary-episode-of-care.html) that points to the first one.
 
 #### The smallest Dispensary Condition
 
@@ -34,7 +34,7 @@ The base resource requires `clinicalStatus` and `subject`, and every resource na
     "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
     "code": "active"
   } ] },
-  "code": { "coding": [ { "system": "http://hl7.org/fhir/sid/icd-10", "code": "D56" } ] },
+  "code": { "coding": [ { "system": "http://hl7.org/fhir/sid/icd-10", "code": "I21.9" } ] },
   "subject": { "reference": "Patient/[id]" },
   "recordedDate": "2026-06-17"
 }
@@ -50,13 +50,13 @@ Acute and subacute are the course of the disease, so they go in the HL7 `conditi
   "meta": { "profile": ["https://dhp.uz/fhir/integrations/StructureDefinition/dispensary-condition"] },
   "extension": [ {
     "url": "http://hl7.org/fhir/StructureDefinition/condition-diseaseCourse",
-    "valueCodeableConcept": { "coding": [ { "system": "http://snomed.info/sct", "code": "19939008" } ] }
+    "valueCodeableConcept": { "coding": [ { "system": "http://snomed.info/sct", "code": "424124008" } ] }
   } ],
   "clinicalStatus": { "coding": [ {
     "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
     "code": "active"
   } ] },
-  "code": { "coding": [ { "system": "http://hl7.org/fhir/sid/icd-10", "code": "D56" } ] },
+  "code": { "coding": [ { "system": "http://hl7.org/fhir/sid/icd-10", "code": "I21.9" } ] },
   "subject": { "reference": "Patient/[id]" },
   "recordedDate": "2026-06-17"
 }
