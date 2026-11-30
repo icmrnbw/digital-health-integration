@@ -56,8 +56,6 @@ Title: "Form 003 - Inpatient medical record card"
 * entry[=].resource = obs-003-socioeconomic-occupation
 * entry[+].fullUrl  = "urn:uuid:00300024-0000-0000-0000-000000000000"
 * entry[=].resource = obs-003-arrived-by-ambulance
-* entry[+].fullUrl  = "urn:uuid:00300025-0000-0000-0000-000000000000"
-* entry[=].resource = obs-003-onset-to-admission-delay
 * entry[+].fullUrl = "urn:uuid:00300064-0000-0000-0000-000000000000"
 * entry[=].resource = obs-003-hospitalization-reason
 * entry[+].fullUrl  = "urn:uuid:00300026-0000-0000-0000-000000000000"
@@ -179,7 +177,6 @@ Usage: #inline
 * section[=].code = $loinc#LP74442-2 "Admission Information"
 * section[=].entry[0] = Reference(urn:uuid:00300005-0000-0000-0000-000000000000)
 * section[=].entry[+] = Reference(urn:uuid:00300024-0000-0000-0000-000000000000)
-* section[=].entry[+] = Reference(urn:uuid:00300025-0000-0000-0000-000000000000)
 * section[=].entry[+] = Reference(urn:uuid:00300064-0000-0000-0000-000000000000)
 * section[=].entry[+] = Reference(urn:uuid:00300026-0000-0000-0000-000000000000)
 * section[=].entry[+] = Reference(urn:uuid:00300027-0000-0000-0000-000000000000)
@@ -544,16 +541,6 @@ Usage: #inline
 * encounter = Reference(urn:uuid:00300003-0000-0000-0000-000000000000)
 * effectiveDateTime = "2026-02-08T09:55:00+05:00"
 * valueBoolean = true
-
-Instance: obs-003-onset-to-admission-delay
-InstanceOf: UZCoreObservation
-Usage: #inline
-* status = #final
-* code = $loinc#77977-7 "Illness duration"
-* subject = Reference(urn:uuid:00300002-0000-0000-0000-000000000000)
-* encounter = Reference(urn:uuid:00300003-0000-0000-0000-000000000000)
-* effectiveDateTime = "2026-02-08T10:00:00+05:00"
-* valueQuantity = 5760 'min' "min"
 
 Instance: condition-003-referral-dx
 InstanceOf: UZCoreCondition

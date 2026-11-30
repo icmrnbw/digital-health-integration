@@ -115,7 +115,7 @@ Description: "Composition profile for Form 003 (Statsionar bemorning tibbiy kart
 // ---------------------------------------------------------------------
 // Admission information - source rows 33-41, 36a, 71
 // Organization (referring facility), Encounter (priority, admitSource),
-// Observation (arrived by ambulance, onset-to-admission delay),
+// Observation (arrived by ambulance),
 // Condition (referral / admission-department / preliminary diagnosis)
 // ---------------------------------------------------------------------
 * section[admissionInformation] ^short = "Referring facility, emergency admission, transport, referral and admission diagnoses"
