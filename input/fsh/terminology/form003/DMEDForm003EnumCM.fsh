@@ -201,26 +201,36 @@ Description: "Maps DMED `analyses[].title` to the admission screening Observatio
 * group[=].element[+].code = #"blood"
 * group[=].element[=].display = "Крови (KW, СПИД и другие)"
 * group[=].element[=].noMap = true
-// The RW title alone does not establish the analyte and serum specimen of LOINC 22461-8.
+// Reuse the RW code from Forms 111 and 096.
 * group[=].element[+].code = #"rw-1"
 * group[=].element[=].display = "RW I"
-* group[=].element[=].noMap = true
-// The RW title alone does not establish the analyte and serum specimen of LOINC 22461-8.
+* group[=].element[=].target[+].code = #"22461-8"
+* group[=].element[=].target[=].display = "Reagin Ab [Presence] in Serum"
+* group[=].element[=].target[=].relationship = #equivalent
+// Reuse the RW code from Forms 111 and 096.
 * group[=].element[+].code = #"rw-2"
 * group[=].element[=].display = "RW II"
-* group[=].element[=].noMap = true
-// This title does not establish the analyte, specimen and method of LOINC 56888-1.
+* group[=].element[=].target[+].code = #"22461-8"
+* group[=].element[=].target[=].display = "Reagin Ab [Presence] in Serum"
+* group[=].element[=].target[=].relationship = #equivalent
+// Reuse the HIV code from Form 066 and the Form 003 reference example.
 * group[=].element[+].code = #"hiv"
 * group[=].element[=].display = "ВИЧ 1"
-* group[=].element[=].noMap = true
-// This title does not establish the analyte, specimen and method of LOINC 56888-1.
+* group[=].element[=].target[+].code = #"56888-1"
+* group[=].element[=].target[=].display = "HIV 1+2 Ab+HIV1 p24 Ag [Presence] in Serum or Plasma by Immunoassay"
+* group[=].element[=].target[=].relationship = #equivalent
+// Reuse the HIV code from Form 066 and the Form 003 reference example.
 * group[=].element[+].code = #"hiv_II"
 * group[=].element[=].display = "ВИЧ 2"
-* group[=].element[=].noMap = true
-// This title does not establish the analyte, specimen and method of LOINC 56888-1.
+* group[=].element[=].target[+].code = #"56888-1"
+* group[=].element[=].target[=].display = "HIV 1+2 Ab+HIV1 p24 Ag [Presence] in Serum or Plasma by Immunoassay"
+* group[=].element[=].target[=].relationship = #equivalent
+// Reuse the HIV code from Form 066 and the Form 003 reference example.
 * group[=].element[+].code = #"hiv_express"
 * group[=].element[=].display = "ВИЧ экспресс"
-* group[=].element[=].noMap = true
+* group[=].element[=].target[+].code = #"56888-1"
+* group[=].element[=].target[=].display = "HIV 1+2 Ab+HIV1 p24 Ag [Presence] in Serum or Plasma by Immunoassay"
+* group[=].element[=].target[=].relationship = #equivalent
 * group[=].element[+].code = #"stool-culture"
 * group[=].element[=].display = "Бакпосев кала"
 * group[=].element[=].target[+].code = #"625-4"

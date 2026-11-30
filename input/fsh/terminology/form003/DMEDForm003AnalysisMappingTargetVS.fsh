@@ -6,4 +6,6 @@ Description: "Target codes used by the Form 003 analysis ConceptMap; source item
 * ^status = #draft
 * ^experimental = false
 * include $loinc#625-4
+* include $loinc#22461-8
+* include $loinc#56888-1
 * include Form003ObservationCodeCS#other-diseases
