@@ -1,7 +1,7 @@
 CodeSystem: DispensaryDiseaseNatureCS
 Id: dispensary-disease-nature-cs
 Title: "Dispensary disease nature"
-Description: "Nature of the disease recorded when a patient is placed under dispensary observation. Carried on the diagnosis through the [Disease Nature extension](StructureDefinition-disease-nature.html)."
+Description: "Nature of the disease recorded when a patient is placed under dispensary observation. Most codes have a SNOMED CT equivalent in [dispensary-disease-nature-to-snomed](ConceptMap-dispensary-disease-nature-to-snomed.html), which the [Dispensary Condition](StructureDefinition-dispensary-condition.html) uses instead."
 * insert OriginalCodeSystemDraft(dispensary-disease-nature-cs)
 
 * #chr-0128-0001 "Ko'rsatilmagan"

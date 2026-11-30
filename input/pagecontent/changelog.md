@@ -2,7 +2,7 @@
 
 #### Added
 
-Dispensary registration adds the [Disease nature extension](StructureDefinition-disease-nature.html), the five DMED `disease_nature` values and their DHP codes (`chr-0128-0001`–`chr-0128-0005`), value sets and ConceptMaps. The [Condition example](Condition-example-dispensary-condition.html) carries the mapped value; the [EpisodeOfCare example](EpisodeOfCare-example-dispensary-episode-of-care.html) uses preventive services (`mserv-0001-00001`) and the agreed diagnosis role `final`.
+[Dispensary Condition](StructureDefinition-dispensary-condition.html) records the diagnosis for which a patient is placed under dispensary observation. The DMED `disease_nature` value goes in the HL7 `condition-diseaseCourse` extension for acute and subacute, or in the new [Dispensary Disease Episodicity](StructureDefinition-dispensary-disease-episodicity.html) extension for first detected in life or in the current year, as SNOMED CT except the local `chr-0128-0005` for the current year. The [DMED ConceptMap](ConceptMap-dmed-dispensary-disease-nature-to-dhp.html) gives the code for each DMED value, and the [EpisodeOfCare example](EpisodeOfCare-example-dispensary-episode-of-care.html) uses preventive services (`mserv-0001-00001`) and the diagnosis role `final`.
 
 #### Changed
 

@@ -2,7 +2,7 @@ Instance: dispensary-disease-nature-to-snomed
 InstanceOf: ConceptMap
 Usage: #definition
 Title: "Dispensary Disease Nature to SNOMED CT"
-Description: "Maps the DHP dispensary disease nature codes to SNOMED CT."
+Description: "Maps the DHP dispensary disease nature codes to SNOMED CT. Where the relationship is `equivalent`, send the SNOMED CT code instead of the local one."
 * url = "https://terminology.dhp.uz/fhir/integrations/ConceptMap/dispensary-disease-nature-to-snomed"
 * name = "DispensaryDiseaseNatureToSnomed"
 * status = #draft
@@ -10,7 +10,6 @@ Description: "Maps the DHP dispensary disease nature codes to SNOMED CT."
 * publisher = "Uzinfocom"
 
 * group.source = Canonical(DispensaryDiseaseNatureCS)
-* sourceScopeCanonical = Canonical(DispensaryDiseaseNatureVS)
 * group.target = $sct
 * targetScopeCanonical = $sct-vs
 

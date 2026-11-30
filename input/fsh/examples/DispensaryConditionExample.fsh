@@ -1,18 +1,28 @@
 Instance: example-dispensary-condition
-InstanceOf: UZCoreCondition
-Title: "Example UZ Core Condition - Dispensary Registration"
-Description: "Thalassaemia recorded for Salim when he was placed under dispensary observation, carrying the nature of the disease reported by DMED as `disease_nature`."
+InstanceOf: DispensaryCondition
+Title: "Example Dispensary Condition - Subacute Thalassaemia"
+Description: "Thalassaemia recorded for Salim when he was placed under dispensary observation. DMED sent `disease_nature` = `subacute`, which goes in the condition-diseaseCourse extension as SNOMED CT."
 Usage: #example
 
 * language = #uz
+* extension[diseaseCourse].valueCodeableConcept = $sct#19939008 "Subacute"
 * clinicalStatus = $condition-clinical#active "Active"
 * code = $icd-10#D56 "Thalassaemia"
 * subject = Reference(example-salim)
 * recordedDate = "2026-06-17"
 
-// DMED sent disease_nature = "subacute"; see dmed-dispensary-disease-nature-to-dhp.
-* extension[0].url = "https://dhp.uz/fhir/integrations/StructureDefinition/disease-nature"
-* extension[=].valueCodeableConcept = dispensary-disease-nature-cs#chr-0128-0003 "Yarim o'tkir"
+Instance: example-dispensary-condition-first-this-year
+InstanceOf: DispensaryCondition
+Title: "Example Dispensary Condition - Hypertension First Detected This Year"
+Description: "Hypertension recorded for Salim when DMED sent `disease_nature` = `year-firsttime`. SNOMED CT has no concept for the current year, so the Dispensary Disease Episodicity extension carries the local code."
+Usage: #example
+
+* language = #uz
+* extension[episodicity].valueCodeableConcept = dispensary-disease-nature-cs#chr-0128-0005 "Joriy yilda birinchi marta aniqlangan"
+* clinicalStatus = $condition-clinical#active "Active"
+* code = $icd-10#I10 "Essential (primary) hypertension"
+* subject = Reference(example-salim)
+* recordedDate = "2026-09-02"
 
 Instance: example-dispensary-episode-of-care
 InstanceOf: UZCoreEpisodeOfCare
