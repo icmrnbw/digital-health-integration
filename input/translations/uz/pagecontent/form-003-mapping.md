@@ -92,7 +92,7 @@ To'liq namunaviy nusxa uchun [003-shakl statsionar bemorning tibbiy kartasi miso
 
 ### Ijtimoiy-iqtisodiy ma'lumotlar
 
-Qog'oz shaklning 27-32-qatorlari bitta tanlov maydonidir. Har bir to'ldirilgan variant bitta Observation. Kodlanadigan variantlar (kasb, nogironlik) - SNOMED CT kuzatiladigan obyekti va tegishli milliy ValueSet'dan olingan qiymatli [UZCoreSocioeconomicObservation](https://dhp.uz/fhir/core/en/StructureDefinition-uz-core-socioeconomic-observation.html). Ish joyi, o'qish joyi va bolalar muassasasi erkin matn, shuning uchun ular `valueString` bilan oddiy Observation.
+Qog'oz shaklda bu bitta maydon, 6-band, u bemorga qarab to'ldiriladi: ish joyi, kasbi va lavozimi yoki o'qish joyi, bolalar muassasasi yoki nogironlik. Har bir to'ldirilgan variant bitta Observation. Kodlanadigan variantlar (kasb, nogironlik) - SNOMED CT kuzatiladigan obyekti va tegishli milliy ValueSet'dan olingan qiymatli [UZCoreSocioeconomicObservation](https://dhp.uz/fhir/core/en/StructureDefinition-uz-core-socioeconomic-observation.html). Ish joyi, o'qish joyi va bolalar muassasasi erkin matn, shuning uchun ular `valueString` bilan oddiy Observation.
 
 | UZ | RU | FHIR yo'li | Kod | Misol |
 |----|----|------------|------|---------|

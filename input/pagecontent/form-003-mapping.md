@@ -90,7 +90,7 @@ For a complete reference instance, see the [Form 003 inpatient medical record ex
 
 ### Socioeconomic Information
 
-Rows 27-32 of the paper form are a single choice field. Each recorded variant is one Observation. Coded variants (occupation, disability) are a [UZCoreSocioeconomicObservation](https://dhp.uz/fhir/core/en/StructureDefinition-uz-core-socioeconomic-observation.html) with a SNOMED CT observable and a value from the relevant national ValueSet. Workplace, place of study and children's institution are free text, so they are a plain Observation with `valueString`.
+On the paper form this is one field, item 6, filled according to the patient: workplace, occupation and position, or the place of study, children's institution or disability. Each recorded variant is one Observation. Coded variants (occupation, disability) are a [UZCoreSocioeconomicObservation](https://dhp.uz/fhir/core/en/StructureDefinition-uz-core-socioeconomic-observation.html) with a SNOMED CT observable and a value from the relevant national ValueSet. Workplace, place of study and children's institution are free text, so they are a plain Observation with `valueString`.
 
 | UZ | RU | FHIR Path | Code | Example |
 |----|----|------------|------|---------|
