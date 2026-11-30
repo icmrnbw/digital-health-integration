@@ -188,7 +188,7 @@ Instance: dmed-form-003-analyses-cm
 InstanceOf: ConceptMap
 Usage: #definition
 Title: "DMED Form 003 analyses mapping"
-Description: "Maps DMED `analyses[].title` to the admission screening Observation or DiagnosticReport code."
+Description: "Maps DMED `analyses[].title` to the admission screening Observation code."
 * url = "https://terminology.dhp.uz/fhir/integrations/ConceptMap/dmed-form-003-analyses-cm"
 * name = "DMEDForm003AnalysesCM"
 * status = #draft
