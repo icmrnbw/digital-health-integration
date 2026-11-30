@@ -178,7 +178,7 @@ Usage: #inline
 * language = #en
 * status = #completed
 // DMED medical_case_id of the outpatient visit. Not the medical record number system:
-// that one carries DMED hospitalization ids (Forms 066, 003, 096 and the ServiceRequest below).
+// that one carries inpatient medical record numbers, not technical hospitalization ids.
 * identifier[0].system = "https://dhp.uz/fhir/core/sid/doc/uz/medical-case-number"
 * identifier[=].value = "2181164"
 // Class of the DMED medical case the extract is written in (is_inpatient_patient = false), not the referral type.
@@ -404,10 +404,10 @@ Instance: servicerequest-027
 InstanceOf: UZCoreServiceRequest
 Usage: #inline
 * language = #en
-// DMED hospitalization id of the referral: the same value the receiving hospital's
-// Forms 066, 003 and 096 send in Encounter.identifier for the stay.
+// Inpatient medical record number associated with the referral, when assigned.
+// Do not substitute a technical hospitalization id if the number is not assigned.
 * identifier.system = "https://dhp.uz/fhir/core/sid/doc/uz/medical-record-number"
-* identifier.value = "20705"
+* identifier.value = "MRN-027-2026-0001"
 * status = #active
 * intent = #order
 * subject = Reference(urn:uuid:02700002-1111-2222-3333-444444444444)
