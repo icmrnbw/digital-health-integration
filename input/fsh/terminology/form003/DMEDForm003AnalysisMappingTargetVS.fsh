@@ -5,6 +5,10 @@ Description: "Target codes used by the Form 003 analysis ConceptMap; source item
 * insert IntegrationsValueSet(dmed-form-003-analysis-mapping-target-vs)
 * ^status = #draft
 * ^experimental = false
+* ^extension[+].url = $valueset-supplement
+* ^extension[=].valueCanonical = Canonical(Form096LoincSupplementCS)
+* ^extension[+].url = $valueset-supplement
+* ^extension[=].valueCanonical = Canonical(Form111LoincSupplementCS)
 * include $loinc#22461-8
 * include $loinc#56888-1
 * include $loinc#80387-4
