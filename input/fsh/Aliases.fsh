@@ -309,6 +309,7 @@ Alias: $dmed-prescription-uuid = https://dhp.uz/fhir/core/sid/doc/uz/dmed-prescr
 Alias: $dmed-medication-id = https://dhp.uz/fhir/core/sid/medication/uz/dmed
 Alias: $dmed-dispense-id = https://dhp.uz/fhir/core/sid/dispense/uz/dmed
 Alias: $dmed-administration-id = https://dhp.uz/fhir/core/sid/administration/uz/dmed
+Alias: $dmed-treatment-item-id = https://dhp.uz/fhir/core/sid/medication/uz/dmed-treatment-item
 Alias: $dmed-prescription-source = https://dhp.uz/fhir/source/dmed-prescription
 Alias: $inn-medication-name-cs = https://terminology.dhp.uz/fhir/core/CodeSystem/inn-medication-name-cs
 Alias: $medication-doseform-cs = https://terminology.dhp.uz/fhir/core/CodeSystem/medication-doseform-cs

@@ -388,6 +388,23 @@ Description: "Identifier assigned to a medication administration event performed
 * uniqueId[=].value = $dmed-administration-id
 * uniqueId[=].preferred = true
 
+Instance: dmed-treatment-item-identifier-system
+InstanceOf: NamingSystem
+Usage: #definition
+Title: "DMED Treatment Course Stock Item Identifier System"
+Description: "Identifier of a DMED ward stock item administered in a treatment course. One stock item is one batch of a medicine."
+* url = "https://terminology.dhp.uz/fhir/integrations/NamingSystem/dmed-treatment-item-identifier-system"
+* name = "DMEDTreatmentItemIdentifierSystem"
+* status = #active
+* kind = #identifier
+* date = "2026-12-01"
+* publisher = "Uzinfocom"
+* responsible = "DMED"
+* jurisdiction = urn:iso:std:iso:3166#UZ "Uzbekistan"
+* uniqueId[0].type = #uri
+* uniqueId[=].value = $dmed-treatment-item-id
+* uniqueId[=].preferred = true
+
 Instance: blood-registration-number-system
 InstanceOf: NamingSystem
 Description: "Identifier system for blood service registration numbers in Uzbekistan"
