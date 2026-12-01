@@ -164,7 +164,7 @@ Description: "An ordinary prescription for one tablet three times a day for 30 d
 * authoredOn = "2026-09-17T09:00:00+05:00"
 * requester = Reference(PractitionerRole/example-prescriber-role) "Family doctor"
 * reason
-  * concept = $icd-10#E11.9 "Type 2 diabetes mellitus without complications"
+  * concept = $icd-10#E11.9 "Type 2 diabetes mellitus : Without complications"
   * reference = Reference(Condition/example-prescription-condition) "Clinical indication"
 * effectiveDosePeriod.start = "2026-09-17"
 * effectiveDosePeriod.end = "2026-10-16"
@@ -210,7 +210,7 @@ Description: "A 30-day reimbursement prescription awaiting reviewer confirmation
 * identifier[dmedPrescriptionUUID].value = "1ddb576e-7ced-4d26-98af-3a9560eb02f3"
 * status = #active
 * category[0] = $medicationrequest-admin-location#outpatient "Outpatient"
-* category[+] = $medication-request-order-type-cs#rembr-0001-00001 "Rembursatsiyali buyurtma"
+* category[+] = $medication-request-order-type-cs#rembr-0001-00001 "Reimburseable Order"
 * medication = Reference(example-prescription-medication)
 * subject = Reference(Patient/example-prescription-patient) "Example patient"
 * authoredOn = "2026-09-17T09:15:00+05:00"
@@ -343,7 +343,7 @@ RuleSet: PrescriptionExampleOrdinaryBody
 * subject = Reference(Patient/example-prescription-patient) "Example patient"
 * requester = Reference(PractitionerRole/example-prescriber-role) "Family doctor"
 * reason
-  * concept = $icd-10#E11.9 "Type 2 diabetes mellitus without complications"
+  * concept = $icd-10#E11.9 "Type 2 diabetes mellitus : Without complications"
   * reference = Reference(Condition/example-prescription-condition) "Clinical indication"
 * dosageInstruction[0]
   * patientInstruction = "Take one tablet three times a day for 30 days."
@@ -399,7 +399,7 @@ Description: "A reimbursement prescription the clinic reviewer returned to the d
 * status = #on-hold
 * statusReason.text = "Уточните дозировку"
 * category[0] = $medicationrequest-admin-location#outpatient "Outpatient"
-* category[+] = $medication-request-order-type-cs#rembr-0001-00001 "Rembursatsiyali buyurtma"
+* category[+] = $medication-request-order-type-cs#rembr-0001-00001 "Reimburseable Order"
 * medication = Reference(example-prescription-medication)
 * subject = Reference(Patient/example-prescription-patient) "Example patient"
 * authoredOn = "2026-09-17T09:20:00+05:00"

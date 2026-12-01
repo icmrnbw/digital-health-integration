@@ -24,7 +24,7 @@ Description: "Maps the DMED API prescription type to `MedicationRequest.category
 * group[=].target = $medication-request-order-type-cs
 * group[=].element[+].code = #reimbursement
 * group[=].element[=].target[+].code = #rembr-0001-00001
-* group[=].element[=].target[=].display = "Rembursatsiyali buyurtma"
+* group[=].element[=].target[=].display = "Reimburseable Order"
 * group[=].element[=].target[=].relationship = #equivalent
 
 Instance: dmed-prescription-status-to-medication-request-status
