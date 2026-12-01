@@ -60,7 +60,8 @@ Description: "Electronic prescription created in DMED."
 * category ^short = "Always outpatient; a reimbursement prescription also has the UZ Core reimbursable order code rembr-0001-00001"
 * medication only CodeableReference(PrescriptionMedication)
 * subject MS
-* encounter 0..0
+* encounter 0..1 MS
+* encounter ^comment = "The appointment Encounter the prescription was written in, when DMED sends the appointment id and DHP has the Encounter. Not sent otherwise."
 * authoredOn 1..1 MS
 * requester 1..1 MS
 * reason MS

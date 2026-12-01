@@ -81,7 +81,7 @@ Every prescription has `MedicationRequest.category` `outpatient` ([MedicationReq
 ### Preconditions
 
 - The prescriber is authenticated and has an active PractitionerRole.
-- The patient and prescriber are resolved; MedicationRequest.encounter is not populated.
+- The patient and prescriber are resolved; MedicationRequest.encounter refers to the appointment Encounter when DHP has it.
 - Medication and terminology services are available.
 
 ### Scenario
