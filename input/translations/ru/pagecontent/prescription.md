@@ -30,7 +30,7 @@
 | MedicationRequest | [PrescriptionMedicationRequest](StructureDefinition-prescription-medication-request.html) | Электронный рецепт и схема применения. |
 | MedicationDispense | [PrescriptionMedicationDispense](StructureDefinition-prescription-medication-dispense.html) | Лекарство, фактически выданное аптекой. |
 | MedicationAdministration | [PrescriptionMedicationAdministration](StructureDefinition-prescription-medication-administration.html) | Лекарство, введённое медицинским работником. |
-| Provenance | [PrescriptionProvenance](StructureDefinition-prescription-provenance.html) | Подпись, авторство и завершённые действия процесса. |
+| Provenance | [PrescriptionProvenance](StructureDefinition-prescription-provenance.html) | Подпись и авторство. |
 | MeasureReport | [PrescriptionMeasureReport](StructureDefinition-prescription-measure-report.html) | Отчётность по назначению, исполнению и качеству. |
 | AuditEvent | UZ Core AuditEvent | Аудит поиска, доступа, изменения, отмены и отпуска. |
 
@@ -121,7 +121,7 @@
 ### Критерии приёмки
 
 - До согласования аптека не может найти рецепт.
-- Одобрение или возврат на доработку фиксируется в Provenance и AuditEvent.
+- Одобрение или возврат на доработку фиксируется в AuditEvent.
 - Частичный отпуск отклоняется со стабильным кодом PrescriptionErrorCS.
 
 ## Модель статусов

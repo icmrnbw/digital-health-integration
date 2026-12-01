@@ -316,6 +316,8 @@ Title: "Prescription Medication Administration Example"
 Description: "A medication dose from a DMED treatment course administered by healthcare personnel."
 * meta.source = $dmed-prescription-source
 * identifier[dmedAdministration].value = "ADM-A00012076-01"
+* identifier[treatmentCourse].value = "30814"
+* identifier[treatmentCourseOrder].value = "30814-1"
 * status = #completed
 * medication.concept = $atc#N02BE01 "Paracetamol"
 * medication.reference = Reference(example-prescription-course-medication)
@@ -394,21 +396,6 @@ RuleSet: PrescriptionExampleOrdinaryBody
     * system = $ucum
     * code = #d
 
-Instance: example-prescription-approval
-InstanceOf: PrescriptionProvenance
-Usage: #example
-Title: "Prescription Approval Provenance Example"
-Description: "The clinic reviewer approves a reimbursement prescription in DMED."
-* meta.source = $dmed-prescription-source
-* target = Reference(example-reimbursement-prescription)
-* occurredDateTime = "2026-09-17T11:20:00+05:00"
-* recorded = "2026-09-17T11:20:02+05:00"
-* activity = PrescriptionWorkflowActionCS#approve "Approve prescription"
-* patient = Reference(Patient/example-prescription-patient) "Example patient"
-* agent
-  * type = $provenance-participant-type#verifier "Verifier"
-  * who = Reference(PractitionerRole/example-prescription-reviewer-role) "Prescription reviewer"
-
 Instance: example-prescription-on-hold
 InstanceOf: PrescriptionMedicationRequest
 Usage: #example
@@ -459,21 +446,6 @@ Description: "A reimbursement prescription the clinic reviewer returned to the d
     * start = "2026-09-17"
     * end = "2026-10-16"
 
-Instance: example-prescription-revision-request
-InstanceOf: PrescriptionProvenance
-Usage: #example
-Title: "Prescription Revision Request Provenance Example"
-Description: "The clinic reviewer returns a reimbursement prescription for revision."
-* meta.source = $dmed-prescription-source
-* target = Reference(example-prescription-on-hold)
-* occurredDateTime = "2026-09-17T11:05:00+05:00"
-* recorded = "2026-09-17T11:05:02+05:00"
-* activity = PrescriptionWorkflowActionCS#request-revision "Request revision"
-* patient = Reference(Patient/example-prescription-patient) "Example patient"
-* agent
-  * type = $provenance-participant-type#verifier "Verifier"
-  * who = Reference(PractitionerRole/example-prescription-reviewer-role) "Prescription reviewer"
-
 Instance: example-prescription-cancelled
 InstanceOf: PrescriptionMedicationRequest
 Usage: #example
@@ -491,21 +463,6 @@ Description: "An ordinary prescription cancelled by the doctor because of a medi
 * dispenseRequest.validityPeriod
   * start = "2026-09-17"
   * end = "2026-12-15"
-
-Instance: example-prescription-cancellation
-InstanceOf: PrescriptionProvenance
-Usage: #example
-Title: "Prescription Cancellation Provenance Example"
-Description: "The doctor cancels a prescription."
-* meta.source = $dmed-prescription-source
-* target = Reference(example-prescription-cancelled)
-* occurredDateTime = "2026-09-18T09:10:00+05:00"
-* recorded = "2026-09-18T09:10:03+05:00"
-* activity = PrescriptionWorkflowActionCS#cancel "Cancel prescription"
-* patient = Reference(Patient/example-prescription-patient) "Example patient"
-* agent
-  * type = $provenance-participant-type#author "Author"
-  * who = Reference(PractitionerRole/example-prescriber-role) "Family doctor"
 
 Instance: example-prescription-renewed
 InstanceOf: PrescriptionMedicationRequest
@@ -529,6 +486,8 @@ Title: "Prescription Administration Not Done Example"
 Description: "A scheduled dose from a DMED treatment course that was not given."
 * meta.source = $dmed-prescription-source
 * identifier[dmedAdministration].value = "ADM-A00012076-02"
+* identifier[treatmentCourse].value = "30814"
+* identifier[treatmentCourseOrder].value = "30814-1"
 * status = #not-done
 * statusReason.text = "Пациент отказался от процедуры"
 * medication.concept = $atc#N02BE01 "Paracetamol"

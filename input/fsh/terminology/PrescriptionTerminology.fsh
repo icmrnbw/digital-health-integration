@@ -1,63 +1,18 @@
 CodeSystem: PrescriptionWorkflowActionCS
 Id: prescription-workflow-action-cs
 Title: "Prescription Workflow Action Codes"
-Description: "Actions performed during the prescription signing, approval, revision and cancellation workflow."
+Description: "Actions recorded in prescription Provenance. Provenance is sent only with a signature, when a prescription is signed at creation or signed again after editing; status changes are recorded in AuditEvent."
 * ^url = $prescription-workflow-action-cs
 * ^status = #active
 * ^experimental = false
 * ^caseSensitive = true
 * ^content = #complete
 * ^publisher = "Uzinfocom"
-* #create "Create prescription"
-  * ^designation[0].language = #ru
-  * ^designation[=].value = "Создание рецепта"
-  * ^designation[+].language = #uz
-  * ^designation[=].value = "Retsept yaratish"
 * #sign "Sign prescription"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Подписание рецепта"
   * ^designation[+].language = #uz
   * ^designation[=].value = "Retseptni imzolash"
-* #send-for-confirmation "Send for confirmation"
-  * ^designation[0].language = #ru
-  * ^designation[=].value = "Отправка на подтверждение"
-  * ^designation[+].language = #uz
-  * ^designation[=].value = "Tasdiqlashga yuborish"
-* #approve "Approve prescription"
-  * ^designation[0].language = #ru
-  * ^designation[=].value = "Подтверждение рецепта"
-  * ^designation[+].language = #uz
-  * ^designation[=].value = "Retseptni tasdiqlash"
-* #request-revision "Request revision"
-  * ^designation[0].language = #ru
-  * ^designation[=].value = "Возврат на доработку"
-  * ^designation[+].language = #uz
-  * ^designation[=].value = "Qayta ishlashga qaytarish"
-* #update "Update prescription"
-  * ^designation[0].language = #ru
-  * ^designation[=].value = "Изменение рецепта"
-  * ^designation[+].language = #uz
-  * ^designation[=].value = "Retseptni o'zgartirish"
-* #renew "Renew prescription"
-  * ^designation[0].language = #ru
-  * ^designation[=].value = "Продление рецепта"
-  * ^designation[+].language = #uz
-  * ^designation[=].value = "Retseptni uzaytirish"
-* #cancel "Cancel prescription"
-  * ^designation[0].language = #ru
-  * ^designation[=].value = "Отмена рецепта"
-  * ^designation[+].language = #uz
-  * ^designation[=].value = "Retseptni bekor qilish"
-* #dispense "Dispense medication"
-  * ^designation[0].language = #ru
-  * ^designation[=].value = "Отпуск препарата"
-  * ^designation[+].language = #uz
-  * ^designation[=].value = "Dori vositasini berish"
-* #administer "Administer medication"
-  * ^designation[0].language = #ru
-  * ^designation[=].value = "Введение препарата"
-  * ^designation[+].language = #uz
-  * ^designation[=].value = "Dori vositasini yuborish"
 
 ValueSet: PrescriptionWorkflowActionVS
 Id: prescription-workflow-action-vs

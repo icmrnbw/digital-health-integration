@@ -457,3 +457,37 @@ Usage: #definition
 * uniqueId[0].type = #uri
 * uniqueId[=].value = "https://dhp.uz/fhir/core/sid/doc/uz/blood-service-request"
 * uniqueId[=].preferred = true
+
+Instance: dmed-treatment-course-identifier-system
+InstanceOf: NamingSystem
+Usage: #definition
+Title: "DMED Treatment Course Identifier System"
+Description: "Identifier of a DMED treatment course. A medication administration carries it whether or not DHP has the course CarePlan."
+* url = "https://terminology.dhp.uz/fhir/integrations/NamingSystem/dmed-treatment-course-identifier-system"
+* name = "DMEDTreatmentCourseIdentifierSystem"
+* status = #active
+* kind = #identifier
+* date = "2026-12-01"
+* publisher = "Uzinfocom"
+* responsible = "DMED"
+* jurisdiction = urn:iso:std:iso:3166#UZ "Uzbekistan"
+* uniqueId[0].type = #uri
+* uniqueId[=].value = $dmed-treatment-course-id
+* uniqueId[=].preferred = true
+
+Instance: dmed-treatment-course-order-identifier-system
+InstanceOf: NamingSystem
+Usage: #definition
+Title: "DMED Treatment Course Order Identifier System"
+Description: "Identifier of a medication order within a DMED treatment course. Each administration of that order carries it."
+* url = "https://terminology.dhp.uz/fhir/integrations/NamingSystem/dmed-treatment-course-order-identifier-system"
+* name = "DMEDTreatmentCourseOrderIdentifierSystem"
+* status = #active
+* kind = #identifier
+* date = "2026-12-01"
+* publisher = "Uzinfocom"
+* responsible = "DMED"
+* jurisdiction = urn:iso:std:iso:3166#UZ "Uzbekistan"
+* uniqueId[0].type = #uri
+* uniqueId[=].value = $dmed-treatment-course-order-id
+* uniqueId[=].preferred = true

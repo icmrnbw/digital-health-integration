@@ -12,12 +12,21 @@ Description: "Medication administration performed by healthcare personnel in a D
 * identifier ^slicing.discriminator.type = #value
 * identifier ^slicing.discriminator.path = "system"
 * identifier ^slicing.rules = #open
-* identifier contains dmedAdministration 1..1 MS
+* identifier contains
+    dmedAdministration 1..1 MS and
+    treatmentCourse 1..1 MS and
+    treatmentCourseOrder 1..1 MS
 * identifier[dmedAdministration].use 1..1 MS
 * identifier[dmedAdministration].use = #official
 * identifier[dmedAdministration].system 1..1 MS
 * identifier[dmedAdministration].system = $dmed-administration-id
 * identifier[dmedAdministration].value 1..1 MS
+* identifier[treatmentCourse].system 1..1 MS
+* identifier[treatmentCourse].system = $dmed-treatment-course-id
+* identifier[treatmentCourse].value 1..1 MS
+* identifier[treatmentCourseOrder].system 1..1 MS
+* identifier[treatmentCourseOrder].system = $dmed-treatment-course-order-id
+* identifier[treatmentCourseOrder].value 1..1 MS
 * status MS
 * statusReason MS
 * medication only CodeableReference(PrescriptionMedication)

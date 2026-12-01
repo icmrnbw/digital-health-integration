@@ -30,7 +30,7 @@ Self-administration by a patient at home is not recorded as a `MedicationAdminis
 | MedicationRequest | [PrescriptionMedicationRequest](StructureDefinition-prescription-medication-request.html) | The electronic prescription and dosage instructions. |
 | MedicationDispense | [PrescriptionMedicationDispense](StructureDefinition-prescription-medication-dispense.html) | Medication actually handed over by the pharmacy. |
 | MedicationAdministration | [PrescriptionMedicationAdministration](StructureDefinition-prescription-medication-administration.html) | Medication administered by healthcare personnel. |
-| Provenance | [PrescriptionProvenance](StructureDefinition-prescription-provenance.html) | Signature, authorship and completed workflow actions. |
+| Provenance | [PrescriptionProvenance](StructureDefinition-prescription-provenance.html) | Signature and authorship. |
 | MeasureReport | [PrescriptionMeasureReport](StructureDefinition-prescription-measure-report.html) | Prescription activity, fulfilment and quality reporting. |
 | AuditEvent | UZ Core AuditEvent | Access, search, update, cancellation and dispense audit. |
 
@@ -121,7 +121,7 @@ Every prescription has `MedicationRequest.category` `outpatient` ([MedicationReq
 ### Acceptance criteria
 
 - Before approval, the pharmacy cannot find the prescription.
-- The approval or revision event is recorded in Provenance and AuditEvent.
+- The approval or revision event is recorded in AuditEvent.
 - Partial dispensing is rejected with a stable PrescriptionErrorCS code.
 
 ## Status model
