@@ -58,7 +58,7 @@ Every prescription has `MedicationRequest.category` `outpatient` ([MedicationReq
 9. Prescription validity and the reimbursement authorization window are stored separately. Reimbursement uses the sale amount in ChargeItem and keeps the reimbursement benefit separately in ClaimResponse.
 10. Deleted erroneous dispense lines are represented by entered-in-error on both MedicationDispense and ChargeItem, retaining history.
 11. Renewal uses a new DMED identifier. DMED does not retain the relationship to the previous prescription, so priorPrescription and basedOn are not inferred.
-12. MedicationAdministration records a DMED treatment course independently of electronic prescriptions; request and encounter are not populated.
+12. MedicationAdministration records a DMED treatment course independently of electronic prescriptions; request is not populated, encounter and basedOn are filled when DHP has the appointment Encounter and the course CarePlan.
 13. The pharmacy receives only the data needed for its existing dispensing workflow. Trustee identity fields selected for DHP are reviewed separately from DMED's external pharmacy API response.
 
 ## Overall process
@@ -164,7 +164,7 @@ For the external pharmacy mass_issue channel, the complete source batch, GTIN an
 
 ## Medication administration
 
-PrescriptionMedicationAdministration is based on UZ Core MedicationAdministration and records administration by healthcare personnel under a DMED treatment course. It records the patient, time and administering PractitionerRole. request and encounter are not populated. occurenceDateTime is the R5 element spelling. Self-administration at home is outside this profile.
+PrescriptionMedicationAdministration is based on UZ Core MedicationAdministration and records administration by healthcare personnel under a DMED treatment course. It records the patient, time and administering PractitionerRole. request is not populated; encounter and basedOn refer to the appointment Encounter and the course CarePlan when DHP has them. occurenceDateTime is the R5 element spelling. Self-administration at home is outside this profile.
 
 ## Update, renewal and cancellation
 

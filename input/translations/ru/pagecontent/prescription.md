@@ -58,7 +58,7 @@
 9. Срок рецепта и окно финансирования хранятся отдельно. Фактическая стоимость продажи — в ChargeItem, сумма возмещения — отдельно в ClaimResponse.
 10. Ошибочная удалённая строка отпуска переводит MedicationDispense и ChargeItem в entered-in-error с сохранением истории.
 11. Продление имеет новый ID DMED. Связь с прежним рецептом DMED не хранит, поэтому priorPrescription и basedOn не выводим самостоятельно.
-12. MedicationAdministration фиксирует введение по курсу лечения, независимо от электронного рецепта; request и encounter не заполняются.
+12. MedicationAdministration фиксирует введение по курсу лечения, независимо от электронного рецепта; request не заполняется, encounter и basedOn заполняются, если в DHP есть Encounter приёма и CarePlan курса.
 13. Состав данных доверенного лица для DHP выбирается из имеющихся сведений. Текущий ответ внешнему аптечному API проверяется отдельно.
 
 ## Общий процесс
@@ -164,7 +164,7 @@ Medication указывает фактический ТН. GTIN передаёт
 
 ## Введение лекарства
 
-PrescriptionMedicationAdministration основан на UZ Core MedicationAdministration и фиксирует введение медицинским работником по курсу лечения DMED. Передаются пациент, время и исполнивший PractitionerRole; request электронного рецепта и encounter не заполняются. Элемент времени FHIR R5 — occurenceDateTime. Самостоятельный приём дома не передаётся как введение.
+PrescriptionMedicationAdministration основан на UZ Core MedicationAdministration и фиксирует введение медицинским работником по курсу лечения DMED. Передаются пациент, время и исполнивший PractitionerRole; request электронного рецепта не заполняется; encounter и basedOn ссылаются на Encounter приёма и CarePlan курса, если они есть в DHP. Элемент времени FHIR R5 — occurenceDateTime. Самостоятельный приём дома не передаётся как введение.
 
 ## Изменение, продление и отмена
 

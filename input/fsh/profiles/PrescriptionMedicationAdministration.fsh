@@ -22,7 +22,11 @@ Description: "Medication administration performed by healthcare personnel in a D
 * statusReason MS
 * medication only CodeableReference(PrescriptionMedication)
 * subject only Reference(UZCorePatient)
-* encounter 0..0
+* basedOn 0..1 MS
+* basedOn only Reference(UZCoreCarePlan)
+* basedOn ^comment = "The DMED treatment course, when DHP has its CarePlan. DMED sends CarePlan only for courses created at an outpatient appointment; the course and course order ids are always sent in identifier."
+* encounter 0..1 MS
+* encounter ^comment = "The appointment Encounter the treatment course was created in, found by its DMED identifier `<appointment id>-appointment`. Not sent for courses without an appointment."
 * occurence[x] only dateTime
 * occurenceDateTime 1..1 MS
 * recorded 1..1 MS

@@ -319,7 +319,9 @@ Description: "A medication dose from a DMED treatment course administered by hea
 * status = #completed
 * medication.concept = $atc#N02BE01 "Paracetamol"
 * medication.reference = Reference(example-prescription-course-medication)
+* basedOn = Reference(CarePlan/example-prescription-treatment-course) "Treatment course"
 * subject = Reference(Patient/example-prescription-patient) "Example patient"
+* encounter = Reference(Encounter/example-prescription-appointment) "Appointment the course was created in"
 * occurenceDateTime = "2026-09-18T08:00:00+05:00"
 * recorded = "2026-09-18T08:01:00+05:00"
 * performer.actor = Reference(PractitionerRole/example-nurse-role) "Example nurse"
