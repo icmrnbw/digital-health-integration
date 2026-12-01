@@ -317,7 +317,8 @@ Description: "A medication dose from a DMED treatment course administered by hea
 * meta.source = $dmed-prescription-source
 * identifier[dmedAdministration].value = "ADM-A00012076-01"
 * status = #completed
-* medication = Reference(example-prescription-course-medication)
+* medication.concept = $atc#N02BE01 "Paracetamol"
+* medication.reference = Reference(example-prescription-course-medication)
 * subject = Reference(Patient/example-prescription-patient) "Example patient"
 * occurenceDateTime = "2026-09-18T08:00:00+05:00"
 * recorded = "2026-09-18T08:01:00+05:00"
@@ -528,7 +529,8 @@ Description: "A scheduled dose from a DMED treatment course that was not given."
 * identifier[dmedAdministration].value = "ADM-A00012076-02"
 * status = #not-done
 * statusReason.text = "Пациент отказался от процедуры"
-* medication = Reference(example-prescription-course-medication)
+* medication.concept = $atc#N02BE01 "Paracetamol"
+* medication.reference = Reference(example-prescription-course-medication)
 * subject = Reference(Patient/example-prescription-patient) "Example patient"
 * occurenceDateTime = "2026-09-19T08:00:00+05:00"
 * recorded = "2026-09-19T08:15:00+05:00"
