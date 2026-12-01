@@ -4,7 +4,7 @@
 
 [Farmatsevtika qo'mitasi reyestri ATX kodlari xaritasi](ConceptMap-pharmcom-registry-atc-to-who-atc-cm.html) reyestrning joriy WHO ATC da yo'q 76 ta ATX kodini almashtiradi.
 
-[Prescription MedicationDispense](StructureDefinition-prescription-medication-dispense.html) GTIN va Asl Belgisi kodlarini alohida identifikatorlarda uzatadi; berish hodisasining kaliti faqat DMED identifikatoridir. Berishdan bosh tortish `declined` holati va sabab kodi bilan uzatiladi.
+[Prescription MedicationDispense](StructureDefinition-prescription-medication-dispense.html) GTIN va Asl Belgisi kodlarini alohida identifikatorlarda uzatadi; berish hodisasining kaliti faqat DMED identifikatoridir. Berishdan bosh tortish `declined` holati va sabab bilan uzatiladi; DMED da u retseptni ham bekor qiladi.
 
 [Prescription Provenance](StructureDefinition-prescription-provenance.html) UZ Core DeviceRequest’ga ham havola qila oladi — bachadon ichi tizimiga retsept uchun.
 

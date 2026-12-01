@@ -8,7 +8,7 @@ The [Pharmaceutical Committee registry dose form map](ConceptMap-pharmcom-regist
 
 The [Pharmaceutical Committee registry substance map](ConceptMap-pharmcom-registry-substance-to-inn-cm.html) maps 1,426 of the 1,802 [registry active substances](CodeSystem-pharmcom-registry-substance-cs.html) of products that have INN codes, including salts and hydrates, to UZ Core INN codes for `Medication.ingredient`.
 
-[Prescription MedicationDispense](StructureDefinition-prescription-medication-dispense.html) carries the source-reported GTIN and Asl Belgisi package codes as separate identifiers; only the DMED dispense identifier is the event key. A refusal to dispense is sent with status `declined` and a coded reason.
+[Prescription MedicationDispense](StructureDefinition-prescription-medication-dispense.html) carries the source-reported GTIN and Asl Belgisi package codes as separate identifiers; only the DMED dispense identifier is the event key. A refusal to dispense is sent with status `declined` and a reason; in DMED it also cancels the prescription.
 
 [Prescription Provenance](StructureDefinition-prescription-provenance.html) can also target a UZ Core DeviceRequest, for a prescription of an intrauterine system.
 

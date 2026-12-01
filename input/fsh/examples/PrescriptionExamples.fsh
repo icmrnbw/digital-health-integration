@@ -280,7 +280,7 @@ Instance: example-prescription-dispense-declined
 InstanceOf: PrescriptionMedicationDispense
 Usage: #example
 Title: "Prescription Declined Dispense Example"
-Description: "A pharmacy refusal to dispense because the product is unavailable; the prescription stays active."
+Description: "A pharmacy refusal to dispense because the product is unavailable; DMED cancels the prescription at the same time."
 * meta.source = $dmed-prescription-source
 * identifier[dmedDispense].value = "DISP-A00012076-02"
 * status = #declined
