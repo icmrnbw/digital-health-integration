@@ -2,6 +2,12 @@
 
 #### Добавлено
 
+[Dispensary Condition](StructureDefinition-dispensary-condition.html) фиксирует диагноз, по которому пациент взят на диспансерный учёт. Значение DMED `disease_nature` передаётся в расширении HL7 `condition-diseaseCourse` для острого и подострого заболевания или в новом расширении [Dispensary Disease Episodicity](StructureDefinition-dispensary-disease-episodicity.html) для впервые выявленного в жизни или в текущем году, кодами SNOMED CT, кроме локального `chr-0128-0005` для текущего года. [ConceptMap DMED](ConceptMap-dmed-dispensary-disease-nature-to-dhp.html) даёт код для каждого значения DMED.
+
+[Prescription MedicationDispense](StructureDefinition-prescription-medication-dispense.html) передаёт GTIN и коды Асл белгиси отдельными идентификаторами; ключ выдачи — только ID DMED. Отказ в отпуске передаётся со статусом `declined` и причиной; в DMED он также отменяет рецепт.
+
+[Prescription Provenance](StructureDefinition-prescription-provenance.html) может ссылаться и на UZ Core DeviceRequest — для рецепта на внутриматочную систему.
+
 [Интеграция рецептов](prescription.html) описывает, как DMED передаёт в DHP электронные рецепты, отпуск и введение препаратов, с шестью профилями Prescription. ConceptMap переводят тип и статус рецепта DMED, МНН, лекарственную форму, путь введения, режим приёма, период кратности и причину отмены в коды UZ Core и международные коды. Публикуются только бесспорные соответствия, поэтому значение DMED без соответствия отклоняется, пока его не проверят.
 
 [Карта действующих веществ реестра Фармкомитета](ConceptMap-pharmcom-registry-substance-to-inn-cm.html) сопоставляет 1 426 из 1 802 [действующих веществ реестра](CodeSystem-pharmcom-registry-substance-cs.html) в препаратах с кодами МНН, включая соли и гидраты, с кодами МНН UZ Core для `Medication.ingredient`.
@@ -10,13 +16,27 @@
 
 [Карта лекарственных форм реестра Фармкомитета](ConceptMap-pharmcom-registry-dose-form-to-medication-doseform-cm.html) сопоставляет 650 форм реестра с формами UZ Core.
 
-[Prescription MedicationDispense](StructureDefinition-prescription-medication-dispense.html) передаёт GTIN и коды Асл белгиси отдельными идентификаторами; ключ выдачи — только ID DMED. Отказ в отпуске передаётся со статусом `declined` и причиной; в DMED он также отменяет рецепт.
+Кодовые системы токенов DMED и [ConceptMap](form-003-mapping.html) для Формы 003 сопоставляют значения титульного листа (способ транспортировки, результат лечения, трудоспособность, причину госпитализации и обследование при поступлении) с кодами, которые передаёт документ, а группа крови, резус-фактор и тип диагноза переиспользуют карты Форм 111 и 027.
 
-[Prescription Provenance](StructureDefinition-prescription-provenance.html) может ссылаться и на UZ Core DeviceRequest — для рецепта на внутриматочную систему.
+Кодовые системы токенов DMED и [ConceptMap](form-027-mapping.html) для Формы 027 сопоставляют тип диагноза, а также вид, цель и статус госпитализации. Кодовые системы [Hospitalization purpose](CodeSystem-hospitalization-purpose-cs.html) и [Hospitalization referral order parameter](CodeSystem-hospitalization-referral-order-parameter-cs.html) кодируют цели направления, которых нет в core `encounter-type-cs`, и условия лечения, а второй [пример](Bundle-example-form-027-emergency-admission.html) показывает экстренную госпитализацию без направления.
 
 #### Изменено
 
+[Blood Service Operations](CodeSystem-blood-component-processing-cs.html) (ранее Blood component processing operations): добавлен код контроля качества продукта крови.
+
+[Blood ServiceRequest](StructureDefinition-blood-servicerequest.html): добавлены примеры контроля качества продукта крови в статусах active, completed и revoked и пример роли экспедитора PractitionerRole.
+
+[Surgical procedure](StructureDefinition-form-066-surgical-procedure.html) (ранее Form 066 Surgical Procedure) больше не относится только к форме 066 и профилирует также операции в [форме 003](form-003-mapping.html). Идентификатор и канонический URL профиля не изменились.
+
+Разделы Формы 003 и роли заключительного диагноза необязательны, поэтому документ передаёт только имеющиеся данные, как в новом [неполном примере](Bundle-example-form-003-partial-inpatient-medical-record.html). Заключение после смерти кодируется LOINC `47046-8` "Summary of death note" вместо кода протокола вскрытия, время от начала заболевания до госпитализации исключено из текущей интеграции DMED, а годовое число госпитализаций включает текущую. Encounter.identifier сохраняет номер стационарной карты в medical-record-number; номер также остаётся в тексте раздела. Encounter.length передаёт число койко-дней с округлением вверх. Рост, вес и температура без даты измерения передаются в тексте раздела, а метод анестезии - примечанием к операции, поэтому кодовая система и набор значений метода анестезии удалены.
+
 Страницы руководства оформлены в стиле [документации DHP для разработчиков](https://docs.dhp.uz/ru/): шрифты Onest и JetBrains Mono, зелёные цвета и логотип DHP, обновлённые шапка, меню, таблицы, примечания и блоки кода с кнопкой копирования. Меню темы в шапке переключает светлую, тёмную тему или тему как в системе.
+
+[Форма 027](StructureDefinition-form-027-medical-record-extract-composition.html) использует `emdoc-0010-0106` для выписок и из амбулаторной, и из стационарной карты, а различает их `Encounter.class` (`AMB` или `IMP`). Фиксированный `type` больше не содержит прежнее название "Extract from inpatient medical record". Пункт 1 - это Med ID пациента, амбулаторный приём идентифицируется в новой системе [номера случая](NamingSystem-medical-case-number-system.html) вместо системы номера медицинской карты, а фоновые и конкурирующие заболевания передаются вместе с тремя печатаемыми ролями. Направление на госпитализацию передаёт присвоенный номер стационарной карты при его наличии, принимающую больницу и отделение в `performer` и условия лечения как параметр заказа.
+
+#### Документация
+
+[Blood Donor Eligibility Flag](StructureDefinition-blood-donor-eligibility-flag.html): описано досрочное снятие отвода - флаг переводится в `inactive`, а Provenance записывает, кто снял отвод и почему ([пример](Provenance-example-blood-donor-deferral-lifted-provenance.html)).
 
 ### Версия 0.13.1
 
@@ -44,7 +64,7 @@
 
 Страница [Blood Service](blood-service.html) описывает работу службы крови, от регистрации и обследования донора до забора, компонентов, запасов, поставки и трансфузии, через профили UZ Core и [Blood Service Registration Observation](StructureDefinition-blood-service-registration-observation.html). Она описывает объём и гематокрит компонента, осложнения донации и трансфузии, отчёты об остатках, групповые запросы на поставку и выдачу единиц реципиентам.
 
-[Форма 003 - медицинская карта стационарного больного](StructureDefinition-form-003-inpatient-medical-record-composition.html) профилирована как FHIR-документ, охватывающий административные и личные сведения, поступление, осмотр при поступлении, первичный осмотр, план и результаты обследования, диагнозы, операции, листы назначений и процедур, температурный лист, течение болезни, исход лечения, временную нетрудоспособность, патологоанатомическое заключение и ответственных лиц в 20 разделах Composition. Для неё есть пример документа-Bundle и [страница пополевого сопоставления](form-003-mapping.html). Сопутствующая терминология: локальные кодовые системы [метода анестезии](CodeSystem-anesthesia-method-cs.html), [обстоятельств смерти](CodeSystem-death-context-cs.html), [больничной диеты](CodeSystem-hospital-diet-type-cs.html), [способа транспортировки пациента](CodeSystem-patient-transport-mobility-cs.html) и [трудоспособности](CodeSystem-work-capacity-status-cs.html), каждая со своим набором значений, а также коды [наблюдений](CodeSystem-form-003-observation-code-cs.html) и [разделов](CodeSystem-form-003-section-cs.html) Формы 003.
+[Форма 003 - медицинская карта стационарного больного](StructureDefinition-form-003-inpatient-medical-record-composition.html) профилирована как FHIR-документ, охватывающий административные и личные сведения, поступление, осмотр при поступлении, первичный осмотр, план и результаты обследования, диагнозы, операции, листы назначений и процедур, температурный лист, течение болезни, исход лечения, временную нетрудоспособность, патологоанатомическое заключение и ответственных лиц в 20 разделах Composition. Для неё есть пример документа-Bundle и [страница пополевого сопоставления](form-003-mapping.html). Сопутствующая терминология: локальные кодовые системы метода анестезии, [обстоятельств смерти](CodeSystem-death-context-cs.html), [больничной диеты](CodeSystem-hospital-diet-type-cs.html), [способа транспортировки пациента](CodeSystem-patient-transport-mobility-cs.html) и [трудоспособности](CodeSystem-work-capacity-status-cs.html), каждая со своим набором значений, а также коды [наблюдений](CodeSystem-form-003-observation-code-cs.html) и [разделов](CodeSystem-form-003-section-cs.html) Формы 003.
 
 [Форма 027, выписка из медицинской карты пациента](StructureDefinition-form-027-medical-record-extract-composition.html), профилирована как FHIR-документ: регистрационные и личные данные, адрес, направление и диагноз, клинические данные, лечение и рекомендации, последующие мероприятия и ответственные лица в 8 разделах Composition. К ней прилагаются пример документа (Bundle) и [страница пополевого сопоставления](form-027-mapping.html). В кодовую систему [категорий документов](CodeSystem-document-category-cs.html) добавлен код `form-027`.
 
