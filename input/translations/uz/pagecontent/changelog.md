@@ -8,7 +8,7 @@
 
 [Blood InventoryReport](StructureDefinition-blood-inventoryreport.html) qon zaxiralari va utilizatsiyasini qayd etadi; qon guruhi to'plami va hisobot misollari qo'shildi, mahsulot turlari uchun UZ Core to'plami ishlatiladi.
 
-[Dispensary Condition](StructureDefinition-dispensary-condition.html) bemor dispanser hisobiga olingan tashxisni qayd etadi. DMED `disease_nature` qiymati o'tkir va yarim o'tkir kasallik uchun HL7 `condition-diseaseCourse` kengaytmasida yoki hayotda yoki joriy yilda birinchi marta aniqlangan kasallik uchun yangi [Dispensary Disease Episodicity](StructureDefinition-dispensary-disease-episodicity.html) kengaytmasida, joriy yil uchun mahalliy `chr-0128-0005` dan tashqari SNOMED CT kodlari bilan yuboriladi. [DMED ConceptMap](ConceptMap-dmed-dispensary-disease-nature-to-dhp.html) har bir DMED qiymati uchun kodni beradi.
+[Dispensary Condition](StructureDefinition-dispensary-condition.html) bemor dispanser hisobiga olingan tashxisni qayd etadi. DMED `disease_nature` qiymati o'tkir va yarim o'tkir kasallik uchun HL7 `condition-diseaseCourse` kengaytmasida yoki hayotda yoki joriy yilda birinchi marta aniqlangan kasallik uchun yangi [Dispensary Disease Episodicity](StructureDefinition-dispensary-disease-episodicity.html) kengaytmasida, joriy yil uchun mahalliy `chr-0128-0005` dan tashqari SNOMED CT kodlari bilan yuboriladi. [DMED ConceptMap](ConceptMap-dmed-dispensary-disease-nature-to-dhp.html) har bir DMED qiymati uchun kodni beradi. Dispanser hisobi EpisodeOfCare misollari, jumladan 027-shakl, alohida Core `chr-0130-0001` (Dispanser kuzatuvi) turidan foydalanadi.
 
 #### O'zgartirildi
 

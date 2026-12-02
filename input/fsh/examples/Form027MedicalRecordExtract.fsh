@@ -395,7 +395,7 @@ InstanceOf: UZCoreEpisodeOfCare
 Usage: #inline
 * language = #en
 * status = #active
-* type[serviceType] = $episode-of-care-type#mserv-0001-00001 "Preventive services"
+* type[serviceType] = $episode-of-care-type#chr-0130-0001 "Dispensary observation"
 * patient = Reference(urn:uuid:02700002-1111-2222-3333-444444444444)
 * managingOrganization = Reference(urn:uuid:02700004-1111-2222-3333-444444444444)
 
