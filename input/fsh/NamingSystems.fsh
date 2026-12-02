@@ -405,23 +405,6 @@ Description: "Identifier of a DMED ward stock item administered in a treatment c
 * uniqueId[=].value = $dmed-treatment-item-id
 * uniqueId[=].preferred = true
 
-Instance: dmed-deviceusage-identifier-system
-InstanceOf: NamingSystem
-Usage: #definition
-Title: "DMED Dispensary Registration Identifier System"
-Description: "Identifier of a DMED dispensary registration record. A registration with ICD-10 Z30.1 records the insertion of an intrauterine device and is sent as one DeviceUsage."
-* url = "https://terminology.dhp.uz/fhir/integrations/NamingSystem/dmed-deviceusage-identifier-system"
-* name = "DMEDDeviceUsageIdentifierSystem"
-* status = #active
-* kind = #identifier
-* date = "2026-12-01"
-* publisher = "Uzinfocom"
-* responsible = "DMED"
-* jurisdiction = urn:iso:std:iso:3166#UZ "Uzbekistan"
-* uniqueId[0].type = #uri
-* uniqueId[=].value = $dmed-deviceusage-id
-* uniqueId[=].preferred = true
-
 Instance: blood-registration-number-system
 InstanceOf: NamingSystem
 Description: "Identifier system for blood service registration numbers in Uzbekistan"

@@ -310,7 +310,6 @@ Alias: $dmed-medication-id = https://dhp.uz/fhir/core/sid/medication/uz/dmed
 Alias: $dmed-dispense-id = https://dhp.uz/fhir/core/sid/dispense/uz/dmed
 Alias: $dmed-administration-id = https://dhp.uz/fhir/core/sid/administration/uz/dmed
 Alias: $dmed-treatment-item-id = https://dhp.uz/fhir/core/sid/medication/uz/dmed-treatment-item
-Alias: $dmed-deviceusage-id = https://dhp.uz/fhir/core/sid/deviceusage/uz/dmed
 Alias: $dmed-treatment-course-id = https://dhp.uz/fhir/core/sid/careplan/uz/dmed-treatment-course
 Alias: $dmed-treatment-course-order-id = https://dhp.uz/fhir/core/sid/careplan/uz/dmed-treatment-course-order
 Alias: $dmed-prescription-source = https://dhp.uz/fhir/source/dmed-prescription
