@@ -404,10 +404,9 @@ Instance: servicerequest-027
 InstanceOf: UZCoreServiceRequest
 Usage: #inline
 * language = #en
-// Inpatient medical record number associated with the referral, when assigned.
-// Do not substitute a technical hospitalization id if the number is not assigned.
+// Identifier of the hospitalization the referral led to (DMED hospitalization.id); omitted while none exists.
 * identifier.system = "https://dhp.uz/fhir/core/sid/doc/uz/medical-record-number"
-* identifier.value = "MRN-027-2026-0001"
+* identifier.value = "20844"
 * status = #active
 * intent = #order
 * subject = Reference(urn:uuid:02700002-1111-2222-3333-444444444444)

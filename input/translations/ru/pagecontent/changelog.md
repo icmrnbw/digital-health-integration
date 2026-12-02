@@ -28,6 +28,8 @@
 
 [Blood Donor Eligibility Flag](StructureDefinition-blood-donor-eligibility-flag.html): описано досрочное снятие отвода - флаг переводится в `inactive`, а Provenance записывает, кто снял отвод и почему ([пример](Provenance-example-blood-donor-deferral-lifted-provenance.html)).
 
+Страницы сопоставления [Формы 003](form-003-mapping.html) и [Формы 027](form-027-mapping.html) передают в `https://dhp.uz/fhir/core/sid/doc/uz/medical-record-number` идентификатор госпитализации, присвоенный информационной системой (DMED `hospitalization.id`), как в формах 066, 096 и 097, а не номер стационарной карты. Номер карты остаётся в тексте раздела Формы 003.
+
 ### Версия 0.13.1
 
 #### Добавлено

@@ -28,6 +28,8 @@ The guide's pages use the look of the [DHP developer documentation](https://docs
 
 [Blood Donor Eligibility Flag](StructureDefinition-blood-donor-eligibility-flag.html) shows how to record lifting a deferral early: the flag is set to `inactive` and a Provenance records who lifted it and why ([example](Provenance-example-blood-donor-deferral-lifted-provenance.html)).
 
+The [Form 003](form-003-mapping.html) and [Form 027](form-027-mapping.html) mapping pages put the hospitalization identifier assigned by the information system (DMED `hospitalization.id`) into `https://dhp.uz/fhir/core/sid/doc/uz/medical-record-number`, as Forms 066, 096 and 097 do, instead of the inpatient card number. The card number stays in the Form 003 section text.
+
 ### Version 0.13.1
 
 #### Added

@@ -26,6 +26,8 @@ Qo'llanma sahifalari [DHP dasturchilar hujjatlari](https://docs.dhp.uz/uz/) uslu
 
 #### Hujjatlashtirish
 
+[003-shakl](form-003-mapping.html) va [027-shakl](form-027-mapping.html) moslashtirish sahifalari `https://dhp.uz/fhir/core/sid/doc/uz/medical-record-number` ga statsionar karta raqami o'rniga axborot tizimi bergan gospitalizatsiya identifikatorini (DMED `hospitalization.id`) yozadi, 066, 096 va 097-shakllardagi kabi. Karta raqami 003-shakl bo'limi matnida qoladi.
+
 [Blood Donor Eligibility Flag](StructureDefinition-blood-donor-eligibility-flag.html): chetlatishni muddatidan oldin olib tashlash tavsiflandi - flag `inactive` ga o'tkaziladi, Provenance esa kim va nima sababdan olib tashlaganini qayd etadi ([misol](Provenance-example-blood-donor-deferral-lifted-provenance.html)).
 
 ### Versiya 0.13.1
