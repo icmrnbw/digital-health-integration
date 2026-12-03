@@ -2,19 +2,91 @@
 
 #### Added
 
-[Form 027 extract from a patient's medical record](StructureDefinition-form-027-medical-record-extract-composition.html) is profiled as a FHIR Document, covering registration, personal information, residence, referral and diagnosis, clinical information, treatment and recommendations, next steps and responsible persons across 8 Composition sections. It ships an example document Bundle and a [field-by-field mapping page](form-027-mapping.html).
+[Blood InventoryReport](StructureDefinition-blood-inventoryreport.html) reports blood stock snapshots and disposal, with a blood group value set, the UZ Core blood product type value set, and examples.
 
-[Form 003 inpatient medical record](StructureDefinition-form-003-inpatient-medical-record-composition.html) is profiled as a FHIR Document, covering administrative and personal information, admission, admission screening, the primary examination, the examination plan and results, diagnoses, operations, the medication and procedure sheets, the temperature chart, the clinical course, the treatment outcome, temporary disability, the post-mortem conclusion and responsible persons across 20 Composition sections. It ships an example document Bundle and a [field-by-field mapping page](form-003-mapping.html).
+[Dispensary Condition](StructureDefinition-dispensary-condition.html) records the diagnosis for which a patient is placed under dispensary observation. The DMED `disease_nature` value goes in the HL7 `condition-diseaseCourse` extension for acute and subacute, or in the new [Dispensary Disease Episodicity](StructureDefinition-dispensary-disease-episodicity.html) extension for first detected in life or in the current year, as SNOMED CT except the local `chr-0128-0005` for the current year. The [DMED ConceptMap](ConceptMap-dmed-dispensary-disease-nature-to-dhp.html) gives the code for each DMED value.
 
-[Form 044 medical certificate for travelers abroad](StructureDefinition-form-044-travel-clearance-composition.html) is profiled as a FHIR Document, covering personal information, past infectious diseases, the commission's travel clearance with destination country and business trip period, place of residence and the commission chair and members across 5 Composition sections. It ships an example document Bundle and a [field-by-field mapping page](form-044-mapping.html).
+DMED source code systems and [ConceptMaps](form-003-mapping.html) for Form 003 map the title page values for transport mobility, treatment result, work capacity, hospitalization reason and admission screening to the codes the document sends, and blood group, Rh factor and diagnosis type reuse the Form 111 and Form 027 maps.
+
+DMED source code systems and [ConceptMaps](form-027-mapping.html) for Form 027 map diagnosis type and hospitalization type, purpose and status. The [Hospitalization purpose](CodeSystem-hospitalization-purpose-cs.html) and [Hospitalization referral order parameter](CodeSystem-hospitalization-referral-order-parameter-cs.html) code systems code the referral purposes that core `encounter-type-cs` lacks and the treatment setting, and a second [example](Bundle-example-form-027-emergency-admission.html) covers an emergency admission without a referral.
 
 #### Changed
+
+[Blood Service Operations](CodeSystem-blood-component-processing-cs.html), formerly Blood component processing operations, adds a code for blood product quality control.
+
+[Blood ServiceRequest](StructureDefinition-blood-servicerequest.html) adds active, completed and revoked blood product quality control examples and an expeditor PractitionerRole example.
+
+Form 003 sections and final diagnosis roles are optional, so a document carries only the data available, as in the new [partial example](Bundle-example-form-003-partial-inpatient-medical-record.html). The post-mortem conclusion uses LOINC `47046-8` "Summary of death note" instead of the autopsy report code, the onset-to-admission delay is excluded from the current DMED integration, and the annual hospitalization count includes the current stay. Encounter.identifier retains the inpatient medical record number in medical-record-number; the number is also preserved in the section narrative. Encounter.length carries the bed-day count rounded up. Height, weight and temperature without a measurement date go in the section narrative and the anesthesia method is a note on the surgery, so the anesthesia method code system and value set are removed.
+
+[Form 027](StructureDefinition-form-027-medical-record-extract-composition.html) uses `emdoc-0010-0106` for both outpatient and inpatient extracts, and `Encounter.class` (`AMB` or `IMP`) tells them apart. The fixed `type` no longer carries the old display "Extract from inpatient medical record". Item 1 is the patient's Med ID, the outpatient visit is identified in the new [medical case number](NamingSystem-medical-case-number-system.html) system instead of the medical record number system, and background and competing diagnoses are sent alongside the three printed roles. The hospitalization request carries the assigned inpatient medical record number when available, the receiving hospital and department in `performer` and the treatment setting as an order detail.
 
 Form 096 and Form 097 terminology and mappings are extended for the DMED integration. [Fetal presentation](ValueSet-fetal-presentation-vs.html) adds vertex, face, brow, complete breech, incomplete breech (`38049006`) and knee presentation. [Admission laboratory test codes](ValueSet-maternal-laboratory-and-blood-code-vs.html) add the complete blood count, HBsAg, toxoplasmosis, urinalysis, vaginal smear, stool, HIV 1+2, HIV 1, HIV 2 and rapid HIV tests, and a free-text result may go in `valueString`. Gestational age, characteristics of previous pregnancies and special features of delivery reuse the Form 111 codes. The Form 096 mapping adds the condition on discharge or transfer and allows a free-text allergen and amniotic fluid description; the Form 097 mapping adds the durations of the three stages of labor. LOINC `57057-2` is no longer sent in the Form 096 `Composition.type`, which is bound to the national composition type value set.
 
 In [Form 096](form-096-mapping.html) a newborn is no longer a Patient: each newborn is a panel Observation on the mother (code `chr-0035-00013`) whose `hasMember` lists the child's observations, now including birth order (LOINC `73771-8`), sex (LOINC `76689-9`), delivery method (LOINC `57071-3`), fetal complications, death after birth (SNOMED CT `276506001`) and eye prophylaxis as a yes/no Observation; fetal observations reference the panel in `focus`, and the newborn section no longer allows Patient entries. The `form-096-history` and `form-096-current-pregnancy` questionnaires are removed: previous pregnancies, epidemiological history, course of pregnancy and condition on arrival are Observations with `valueString`. Fields sent without a code now have one: prenatal care (LOINC `75204-8`), engagement of the presenting part (SNOMED CT `364610007`), onset of labor (LOINC `56866-7`, now a date), deaths after birth, and the new mother-needs-patronage field (local codes `chr-0035-00028` to `chr-0035-00031`). Yes/no answers use HL7 v2-0532. The diagnosis role `discharge` codes the diagnosis given at an unsatisfactory discharge or transfer. [Form 097](form-097-mapping.html) adds the facility where the mother had prenatal care (LOINC `75204-8` with the Organization as `performer`, now allowed in the mother section) and the interval from rupture of membranes to delivery (LOINC `106790-9`).
 
+[Surgical procedure](StructureDefinition-form-066-surgical-procedure.html), formerly Form 066 Surgical Procedure, is no longer specific to form 066 and also profiles the operations in [form 003](form-003-mapping.html). Its id and canonical URL are unchanged.
+
+The guide's pages use the look of the [DHP developer documentation](https://docs.dhp.uz/): Onest and JetBrains Mono fonts, DHP green colours and logo, and a restyled header, menu, tables, notes and code blocks, which now have a copy button. A theme menu in the header switches between light, dark and the system setting.
+
+#### Documentation
+
+[Blood Donor Eligibility Flag](StructureDefinition-blood-donor-eligibility-flag.html) shows how to record lifting a deferral early: the flag is set to `inactive` and a Provenance records who lifted it and why ([example](Provenance-example-blood-donor-deferral-lifted-provenance.html)).
+
+### Version 0.13.1
+
+#### Added
+
+[Orders](orders.html) adds referral and approval-task integration profiles, supporting terminology, state-funded treatment and SBDL criteria, legal funding resolutions, a hospitalization workflow and discharge-section examples. The functionality moves from UZ Core PR #402 to Integrations; documentation is available in English, Russian and Uzbek.
+
+### Version 0.13.0
+
+#### Added
+
+[Blood Donor Eligibility Flag](StructureDefinition-blood-donor-eligibility-flag.html) based on [UZ Core Flag](https://dhp.uz/fhir/core/en/StructureDefinition-uz-core-flag.html), records whether a donor may give blood or is temporarily or permanently deferred, with [eligibility](Flag-example-blood-donor-eligible.html), [temporary deferral](Flag-example-blood-donor-temporary-deferral.html) and [permanent deferral](Flag-example-blood-donor-permanent-deferral.html) examples. A deferral's `workflow-reason` extension carries the reason from a local [deferral reason](CodeSystem-donor-deferral-reason-cs.html) code system ([ValueSet](ValueSet-donor-deferral-reason-vs.html)).
+
+[Blood Service](blood-service.html) maps the service, from donor registration and testing to collection, components, stock, supply and transfusion, onto UZ Core profiles and [Blood Service Registration Observation](StructureDefinition-blood-service-registration-observation.html). It covers component volume and haematocrit, donation and transfusion complications, stock reports, grouped supply requests and issuing units to recipients.
+
+[Blood Service Registration Observation](StructureDefinition-blood-service-registration-observation.html), based on UZ Core Observation, records a person's registration with the blood service as a blood donor or a recipient. It carries the registration number, patient, effective date and time, encounter and performer. Component slices carry the donor category, donation compensation and donation type for a donor and the ICD-10 diagnosis for a recipient; a recipient registration cannot carry the donor components. Examples cover a staff donor, a reserve donor and a recipient, with a registration Encounter and registrar Practitioner for the recipient.
+
+Supporting terminology: a [blood service observation type](CodeSystem-blood-service-observation-type-cs.html) code system for the registration types ([ValueSet](ValueSet-blood-service-registration-type-vs.html)) and component codes, a [donor category](ValueSet-donor-category-vs.html) value set (SNOMED CT `275561000` for a staff donor, a local [code](CodeSystem-donor-category-cs.html) for a reserve donor), a local [donation compensation](CodeSystem-donation-compensation-cs.html) code system ([ValueSet](ValueSet-donation-compensation-vs.html)), a SNOMED CT [donation type](ValueSet-donation-type-vs.html) value set, and Uzbek and Russian [translations](CodeSystem-blood-service-snomed-translations-cs.html) of the SNOMED CT codes. The registration number uses the new [blood registration number](NamingSystem-blood-registration-number-system.html) identifier system `https://dhp.uz/fhir/core/sid/doc/uz/blood-registration`.
+
+[Blood ServiceRequest](StructureDefinition-blood-servicerequest.html) orders individual tests, panels and component processing operations, with fixed order and donation identifier systems, Patient or Location subjects, BloodLabCodesVS and BloodComponentProcessingCS, SNOMED CT processing codes and 15 examples.
+
+[Blood Transfusion Assessment Observation](StructureDefinition-blood-transfusion-assessment-observation.html) records the ABO, Rh-Hr and biological compatibility tests between a recipient and one blood unit, with SNOMED CT results, and [Blood Recipient History Observation](StructureDefinition-blood-recipient-history-observation.html) records the recipient's transfusion and obstetric history it is based on.
+
+[Form 003 inpatient medical record](StructureDefinition-form-003-inpatient-medical-record-composition.html) is profiled as a FHIR Document, covering administrative and personal information, admission, admission screening, the primary examination, the examination plan and results, diagnoses, operations, the medication and procedure sheets, the temperature chart, the clinical course, the treatment outcome, temporary disability, the post-mortem conclusion and responsible persons across 20 Composition sections. It ships an example document Bundle and a [field-by-field mapping page](form-003-mapping.html). Supporting terminology: local code systems for the anaesthesia method, [context of death](CodeSystem-death-context-cs.html), [hospital diet](CodeSystem-hospital-diet-type-cs.html), [patient transport mobility](CodeSystem-patient-transport-mobility-cs.html) and [work capacity status](CodeSystem-work-capacity-status-cs.html), each with a value set, and the Form 003 [observation](CodeSystem-form-003-observation-code-cs.html) and [section](CodeSystem-form-003-section-cs.html) codes.
+
+[Form 027 extract from a patient's medical record](StructureDefinition-form-027-medical-record-extract-composition.html) is profiled as a FHIR Document, covering registration, personal information, residence, referral and diagnosis, clinical information, treatment and recommendations, next steps and responsible persons across 8 Composition sections. It ships an example document Bundle and a [field-by-field mapping page](form-027-mapping.html). The [document category](CodeSystem-document-category-cs.html) code system adds `form-027`.
+
+[Form 044 medical certificate for travelers abroad](StructureDefinition-form-044-travel-clearance-composition.html) is profiled as a FHIR Document, covering personal information, past infectious diseases, the commission's travel clearance with destination country and business trip period, place of residence and the commission chair and members across 5 Composition sections. It ships an example document Bundle and a [field-by-field mapping page](form-044-mapping.html). The certificate number uses the new [medical certificate number](NamingSystem-medical-certificate-number-system.html) identifier system `https://dhp.uz/fhir/core/sid/doc/uz/medical-certificate-number`, the [document category](CodeSystem-document-category-cs.html) code system adds `form-044`, and local [Form 044 observation codes](CodeSystem-form-044-observation-code-cs.html) cover the travel clearance and the business trip period.
+
+[Search](search.html), opened from a new box in the page header, finds resources by title, name, URL or description, and codes, terms and mappings in code systems, value sets and ConceptMaps, in English, Russian and Uzbek. Results can be narrowed by resource type.
+
+The [donor questionnaire](forms.html#donor-questionnaire) is a 35-question donor interview in Uzbek, Russian and English, with a [completed response example](QuestionnaireResponse-example-donor-questionnaire-response.html), a supporting patient and a [Blood Service step](blood-service.html#interviewing) on which answers can lead to a deferral. The donor deferral reason code system is reused from the donor deferral specification. The blood service program context groups the questionnaire on the Questionnaires page.
+
+#### Changed
+
+CarePlan entries in the [Form 111](StructureDefinition-form-111-pregnant-woman-individual-card-composition.html) Composition reference UZ Core CarePlan instead of any CarePlan.
+
+Each language's JSON copy of a resource now keeps the other languages as `translation` extensions, as the package does; before, the JSON linked from the English, Russian and Uzbek pages had them removed.
+
+ICHI codings in the Form 066 example state ICHI version `2026.9.17`, and the [Cancer Condition](StructureDefinition-cancer-condition.html) example's ICCC-3 coding states version `0.13.0`, as UZ Core 0.13.0 requires.
+
+On every Questionnaire page, the link that opened the form in the NLM form viewer now opens it on the [Questionnaires](forms.html) page instead, and the hepatitis, cervical and breast cancer screening and Form 096 pages link their questionnaires there. The screening risk questionnaire response examples reference their questionnaires without a version.
+
+The [amniotic fluid characteristic](ValueSet-amniotic-fluid-characteristic-vs.html) value set and the Form 096 SNOMED CT supplement use the current display `Amniotic fluid clear` for `168090003`.
+
 The [Form 011](StructureDefinition-form-011-hemodialysis-composition.html), [Form 066](StructureDefinition-form-066-hospital-discharge-composition.html), [Form 066-1](StructureDefinition-form-066-1-psychiatric-discharge-composition.html) and [Form 130](StructureDefinition-form-130-laboratory-test-results-composition.html) Compositions no longer fix `status` to `final`, so a document can follow the [document lifecycle](document-statuses.html) through `preliminary`, `amended` and `entered-in-error`.
+
+The guide depends on [UZ Core 0.13.0](https://dhp.uz/fhir/core/changelog.html). [Narcology and Psychiatry Flag](StructureDefinition-narcology-psychiatry-flag.html) is based on [UZ Core Flag](https://dhp.uz/fhir/core/en/StructureDefinition-uz-core-flag.html) and [Sick Leave CarePlan](StructureDefinition-sick-leave-careplan.html) on [UZ Core CarePlan](https://dhp.uz/fhir/core/en/StructureDefinition-uz-core-careplan.html). The local `flag-status-cs` and `flag-status-vs` are removed: Flag status uses the UZ Core [Flag status](https://dhp.uz/fhir/core/en/ValueSet-flag-status-vs.html) value set, which has the same HL7 codes.
+
+#### Documentation
+
+Each form mapping page links to its [forms overview](forms-overview.html) volume and links each profile only on its first mention. The [hepatitis](hepatitis.html) page's table headers match the other integration pages.
+
+The [Form 066](form-066-mapping.html) and [Form 097](form-097-mapping.html) mapping pages map the medical record number to Encounter.identifier with the `https://dhp.uz/fhir/core/sid/doc/uz/medical-record-number` system, as the examples do, instead of Composition.identifier.
+
+The [forms overview](forms-overview.html) and its 11 volume pages, diagrams included, are available in Russian and Uzbek.
 
 ### Version 0.12.1
 
@@ -29,10 +101,6 @@ Organizations in the [Form 097](form-097-mapping.html) examples are identified b
 The Apgar component score, basic newborn skin colour and newborn care location code systems and value sets (`apgar-component-score-cs`, `newborn-skin-color-basic-cs`, `newborn-care-location-cs` and their `-vs` value sets) are removed. No profile bound them: Form 097 codes the Apgar score with LOINC and skin colour from [Newborn Skin Color Detailed](ValueSet-newborn-skin-color-detailed-vs.html).
 
 [Form 111](StructureDefinition-form-111-pregnant-woman-individual-card-composition.html) registration section entries may also be [UZ Core Socioeconomic Observations](https://dhp.uz/fhir/core/en/StructureDefinition-uz-core-socioeconomic-observation.html). [Previous Pregnancy Outcome](ValueSet-form111-previous-pregnancy-outcome-vs.html) adds miscarriage (SNOMED CT `17369002`). The [Form 111 mapping](form-111-mapping.html) describes the Composition.status lifecycle: `preliminary` while the card is open, `final` once it is closed, `amended` for later corrections and `entered-in-error` if it is withdrawn. The [antenatal card number](NamingSystem-antenatal-card-number-system.html) is carried in EpisodeOfCare.identifier, not Encounter.identifier.
-
-#### Documentation
-
-The [forms overview](forms-overview.html) and its 11 volume pages, diagrams included, are available in Russian and Uzbek.
 
 ### Version 0.12.0
 
@@ -204,7 +272,7 @@ The Forms menu entry and page title have been renamed to Questionnaires.
 
 ##### Narcology
 
-The [narcology registry](narcology.html) is now covered. [Narcology EpisodeOfCare](StructureDefinition-narcology-episode-of-care.html) is the patient's registration and carries the dynamic observation group they are placed in, [Narcology Observation](StructureDefinition-narcology-observation.html) the decision issued by the medical-consultation commission, and [Narcology and Psychiatry Flag](StructureDefinition-narcology-psychiatry-flag.html) the registry information a provider has to know before treating the patient, such as social danger or compulsory treatment. Observation groups are coded with [episode-of-care type groups](ValueSet-narcology-psychiatry-episode-of-care-type-group-vs.html) and the flags with [registry flag](ValueSet-narcology-psychiatry-registry-flag-vs.html) and [flag status](ValueSet-flag-status-vs.html) codes, each of them mapped to SNOMED CT: [type groups](ConceptMap-narcology-psychiatry-episode-of-care-type-group-to-snomed.html), [registry flags](ConceptMap-narcology-psychiatry-registry-flag-to-snomed.html) and [resource types](ConceptMap-type-resource-to-snomed.html).
+The [narcology registry](narcology.html) is now covered. [Narcology EpisodeOfCare](StructureDefinition-narcology-episode-of-care.html) is the patient's registration and carries the dynamic observation group they are placed in, [Narcology Observation](StructureDefinition-narcology-observation.html) the decision issued by the medical-consultation commission, and [Narcology and Psychiatry Flag](StructureDefinition-narcology-psychiatry-flag.html) the registry information a provider has to know before treating the patient, such as social danger or compulsory treatment. Observation groups are coded with [episode-of-care type groups](ValueSet-narcology-psychiatry-episode-of-care-type-group-vs.html) and the flags with [registry flag](ValueSet-narcology-psychiatry-registry-flag-vs.html) and [flag status](https://dhp.uz/fhir/core/en/ValueSet-flag-status-vs.html) codes, each of them mapped to SNOMED CT: [type groups](ConceptMap-narcology-psychiatry-episode-of-care-type-group-to-snomed.html), [registry flags](ConceptMap-narcology-psychiatry-registry-flag-to-snomed.html) and [resource types](ConceptMap-type-resource-to-snomed.html).
 
 ##### Psychiatry
 

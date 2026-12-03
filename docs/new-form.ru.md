@@ -18,7 +18,7 @@
 | 4 | Пример-документ (`Bundle`) | `input/fsh/examples/Form0XX....fsh` |
 | 5 | Страница соответствия полей | `input/pagecontent/form-0XX-mapping.md` |
 | 6 | Вступление к профилю | `input/pagecontent/StructureDefinition-<id профиля>-intro.md` |
-| 7 | Регистрация страницы и пункт меню | блоки `pages:` и `menu:` в `sushi-config.yaml` |
+| 7 | Регистрация страницы и пункт меню | блок `pages:` в `sushi-config.yaml`, пункт в `input/includes/menu.xml` |
 | 8 | Переводы (ru + uz): страницы и `^short` профиля | `input/translations/{ru,uz}/pagecontent/`, `input/translations/{ru,uz}/StructureDefinition-<id профиля>.po` |
 | 9 | Запись в чейнджлоге | `input/pagecontent/changelog.md` (+ переводы) |
 
@@ -245,16 +245,20 @@ Document Information - первая таблица: поля заголовка 
 
 ### 8. Регистрация страницы и меню
 
-В `sushi-config.yaml` новая страница регистрируется в двух местах: в блоке `pages:` (список страниц ведётся вручную - без записи здесь страница не попадёт в IG) и в блоке `menu:` -> `Documents:`:
+Новая страница регистрируется в двух местах. В `sushi-config.yaml`, в блоке `pages:` (список страниц ведётся вручную - без записи здесь страница не попадёт в IG):
 
 ```yaml
 pages:
   form-0XX-mapping.md:
     title: Form 0XX Mapping
+```
 
-menu:
-  Documents:
-    Form 0XX Mapping: form-0XX-mapping.html
+И в `input/includes/menu.xml`, в выпадающем списке `Documents`:
+
+```xml
+      <li>
+        <a href="form-0XX-mapping.html">Form 0XX Mapping</a>
+      </li>
 ```
 
 ### 9. Переводы
@@ -269,8 +273,8 @@ menu:
 
 ## Сборка и проверка
 
-- Полная сборка: `_genonce.sh` (он сам запускает SUSHI, отдельно SUSHI гонять не нужно). Если публикатору не хватает памяти, дайте ему 12 ГБ через переменную окружения: `export JAVA_TOOL_OPTIONS="-Xmx12g"` (macOS/Linux) или `set JAVA_TOOL_OPTIONS=-Xmx12g` (Windows).
-- Правки только в markdown: `./fast-narrative-rebuild.sh` (~12 c) вместо полной сборки.
+- Полная сборка: `scripts/_genonce.sh` (он сам запускает SUSHI, отдельно SUSHI гонять не нужно). Если публикатору не хватает памяти, дайте ему 12 ГБ через переменную окружения: `export JAVA_TOOL_OPTIONS="-Xmx12g"` (macOS/Linux) или `set JAVA_TOOL_OPTIONS=-Xmx12g` (Windows).
+- Правки только в markdown: `scripts/fast-narrative-rebuild.sh` (~12 c) вместо полной сборки.
 - Параллельно две полные сборки не запускайте - они конфликтуют на общем локе `~/.fhir`.
 - После сборки откройте страницу QA (`output/qa.html`) и исправьте новые ошибки и предупреждения.
 - Проверка терминологии: после `sushi .` запустите `python3 .github/scripts/check_terminology.py`; CI запускает её на каждом PR. Она падает, если версия supplement равна версии IG, если у ValueSet нет расширения `valueset-supplement` для supplement, который переводит его коды, и если ValueSet или CodeSystem ничем не используется. Проблемы, существовавшие до проверки, перечислены в `.github/scripts/check_terminology_baseline.txt`: новых строк туда не добавляйте, а исправив проблему, удалите её строку.
@@ -292,5 +296,5 @@ menu:
 - [ ] Запись в `pages:` и пункт меню в `sushi-config.yaml`
 - [ ] Переводы страниц и профиля в `input/translations/{ru,uz}/`
 - [ ] Запись в `changelog.md` (`### In development`) + переводы
-- [ ] Сборка `_genonce.sh` без новых ошибок QA
+- [ ] Сборка `scripts/_genonce.sh` без новых ошибок QA
 - [ ] `check_terminology.py` проходит

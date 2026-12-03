@@ -17,6 +17,7 @@ on:
 permissions:
   contents: write
   pull-requests: write
+  issues: read
 
 jobs:
   release:
@@ -46,6 +47,9 @@ jobs:
             exit 1
           fi
 
+      - name: Check no stopgap still waits on a UZ Core release
+        run: python3 .github/scripts/check_core_release_markers.py --release
+
       - name: Install Jekyll
         run: sudo gem install jekyll
 
@@ -54,7 +58,7 @@ jobs:
 
       - name: Install IG publisher
         run: |
-          # Download the IG Publisher directly rather than via _updatePublisher.sh,
+          # Download the IG Publisher directly rather than via scripts/_updatePublisher.sh,
           # for the same reason as validate-docs.yml: that script gates on
           # `curl -sSf tx.fhir.org`, whose http root returns 404, aborting the build.
           mkdir -p input-cache
@@ -64,10 +68,10 @@ jobs:
 
       - name: Build IG
         env:
-          JAVA_TOOL_OPTIONS: "-Xmx6g -Dfile.encoding=UTF-8"
+          JAVA_TOOL_OPTIONS: "-Xmx8g -Dfile.encoding=UTF-8"
         run: |
           # Run the publisher directly against the working https terminology server;
-          # _genonce.sh would fall back to `-tx n/a` and skip terminology validation.
+          # scripts/_genonce.sh would fall back to `-tx n/a` and skip terminology validation.
           # -publish makes this a publication build. Without it the publisher marks
           # the package notForPublication with a file:// url, which packages2.fhir.org
           # rejects and which turns links from dependent guides into file:// links.
