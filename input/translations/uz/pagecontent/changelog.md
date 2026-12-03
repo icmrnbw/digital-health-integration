@@ -6,7 +6,7 @@
 
 027-shakl uchun DMED tokenlari kod tizimlari va [ConceptMap'lar](form-027-mapping.html) tashxis turini hamda yotqizish turi, maqsadi va holatini moslashtiradi. [Hospitalization purpose](CodeSystem-hospitalization-purpose-cs.html) va [Hospitalization referral order parameter](CodeSystem-hospitalization-referral-order-parameter-cs.html) kod tizimlari core `encounter-type-cs`da yo'q yo'llanma maqsadlarini va davolash sharoitini kodlaydi, ikkinchi [misol](Bundle-example-form-027-emergency-admission.html) esa yo'llanmasiz shoshilinch yotqizishni ko'rsatadi.
 
-066-shakl uchun DMED tokenlari kod tizimlari va [ConceptMap'lar](form-066-mapping.html) tibbiy yordam shakli, yetkazish muddati, o'rin turi, chiqarishdagi holat, to'lov turi, ijtimoiy holat, imtiyoz toifasi va silga qarshi dorilarga chidamlilikni hujjat yuboradigan kodlarga moslaydi. Davolash natijasi va tashxis turi 003 va 027-shakllar xaritalaridan foydalanadi.
+066-shakl uchun DMED tokenlari kod tizimlari va [ConceptMap'lar](form-066-mapping.html) tibbiy yordam shakli, yetkazish muddati, o'rin turi, chiqarishdagi holat, to'lov turi, ijtimoiy holat, imtiyoz toifasi va silga qarshi dorilarga chidamlilikni hujjat yuboradigan kodlarga moslaydi. Davolash natijasi va tashxis turi 003 va 027-shakllar xaritalaridan foydalanadi. DMED `insurance_17_decree` yagona umumiy PF-17 moliyalashtirish kodi `covtp-0001-00015` ga moslashtiriladi; aniq jamg'arma manbadan taxmin qilinmaydi.
 
 [Blood InventoryReport](StructureDefinition-blood-inventoryreport.html) qon zaxiralari va utilizatsiyasini qayd etadi; qon guruhi to'plami va hisobot misollari qo'shildi, mahsulot turlari uchun UZ Core to'plami ishlatiladi.
 
