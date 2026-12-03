@@ -10,6 +10,8 @@ DMED source code systems and [ConceptMaps](form-003-mapping.html) for Form 003 m
 
 DMED source code systems and [ConceptMaps](form-027-mapping.html) for Form 027 map diagnosis type and hospitalization type, purpose and status. The [Hospitalization purpose](CodeSystem-hospitalization-purpose-cs.html) and [Hospitalization referral order parameter](CodeSystem-hospitalization-referral-order-parameter-cs.html) code systems code the referral purposes that core `encounter-type-cs` lacks and the treatment setting, and a second [example](Bundle-example-form-027-emergency-admission.html) covers an emergency admission without a referral.
 
+[Procedure priority](ValueSet-procedure-priority-vs.html) marks an operation as main or concomitant with HL7 v2 table 0418 codes `1` and `2`, with Russian and Uzbek [translations](CodeSystem-procedure-priority-cs.html). [Surgical procedure](StructureDefinition-form-066-surgical-procedure.html) carries it in the optional `category[priority]` slice, and the [form 066](form-066-mapping.html) mapping fills it from DMED `ichi[].is_main`.
+
 #### Changed
 
 [Blood Service Operations](CodeSystem-blood-component-processing-cs.html), formerly Blood component processing operations, adds a code for blood product quality control.
