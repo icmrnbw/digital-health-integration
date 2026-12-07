@@ -4,6 +4,10 @@
 
 Кодовые системы токенов DMED и [ConceptMap](form-066-mapping.html) для Формы 066 сопоставляют форму медицинской помощи, срок доставки, тип койки, состояние при выписке, тип оплаты, социальный статус, категорию льготы и устойчивость к противотуберкулёзным препаратам с кодами, которые передаёт документ. Результат лечения и тип диагноза используют карты Форм 003 и 027. DMED `insurance_17_decree` сопоставляется с одним общим кодом финансирования по УП-17 `covtp-0001-00015`; конкретный фонд не выводится из этого значения.
 
+#### Изменено
+
+[ServiceRequest treatment bases](CodeSystem-orders-service-request-basis-cs.html) обновлены по предоставленному списку DHP, а 48 кодов, которых в нём нет, помечены как устаревшие. Новые [исходные коды DMED](CodeSystem-dmed-orders-service-request-basis-cs.html), их [набор значений](ValueSet-dmed-orders-service-request-basis-vs.html) и [ConceptMap](ConceptMap-dmed-orders-service-request-basis-to-dhp.html) сопоставляют основания лечения DMED с кодами DHP.
+
 ### Версия 0.14.0
 
 #### Добавлено
