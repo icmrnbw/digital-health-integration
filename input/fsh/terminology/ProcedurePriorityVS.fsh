@@ -4,6 +4,7 @@ Title: "Procedure priority"
 Description: "Procedure priorities"
 * insert IntegrationsValueSet(procedure-priority-vs)
 * ^status = #draft
+* ^experimental = true
 * ^extension[0].url = $valueset-supplement
 * ^extension[=].valueCanonical = Canonical(ProcedurePriorityCS)
 

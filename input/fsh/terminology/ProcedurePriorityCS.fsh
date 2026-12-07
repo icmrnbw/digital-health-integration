@@ -1,7 +1,7 @@
 CodeSystem: ProcedurePriorityCS
 Id: procedure-priority-cs
 Title: "Procedure priority translations"
-Description: "Procedure priority (HL7 v2 table 0418) supplement with translations in Uzbek and Russian"
+Description: "Procedure priority supplement with translations in Uzbek and Russian"
 * insert SupplementCodeSystemDraft(procedure-priority-cs, $v2-0418, 3.0.0)
 
 * #1

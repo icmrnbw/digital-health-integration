@@ -179,7 +179,7 @@ Obstetric
 | Neonatal eye prophylaxis | Gonoblenoreya profilaktikasi / Профилактика гонобленнореи | Procedure.code; occurrenceDateTime | `chr-0085-0001` | 096 | 097 | |
 | Recommendations | Tavsiyalar, Maslahat / Рекомендации | CarePlan.description | - | 111 | 003, 027, 096, 097 | Drift: 096 uses Observation with `code.text` only, 097 uses Observation `discharge-recommendations`. 027 sends the follow-up plan as a second CarePlan. |
 | Treatment given | Davolash / Лечение | CarePlan.activity.performedActivity.concept.text | - | 027 | - | |
-| Dispensary observation | Dispanserizatsiya / Диспансеризация | [EpisodeOfCare](https://dhp.uz/fhir/core/en/StructureDefinition-uz-core-episodeofcare.html).type[serviceType] | [Episode of Care Type](https://terminology.dhp.uz/fhir/core/ValueSet/episode-of-care-type-vs) `mserv-0001-00001` "Preventive services" | 027 | - | |
+| Dispensary observation | Dispanserizatsiya / Диспансеризация | [EpisodeOfCare](https://dhp.uz/fhir/core/en/StructureDefinition-uz-core-episodeofcare.html).type[serviceType] | [Episode of Care Type](https://terminology.dhp.uz/fhir/core/ValueSet/episode-of-care-type-vs) `chr-0130-0001` "Dispensary observation" | 027 | - | |
 | Diet table | Parhez stoli, Parhez stoli raqami / Диетический стол | Observation.valueCodeableConcept | `code` LOINC `81663-7` "Diet [Type]"; value Hospital Diet Type (`chr-0042`, from #96) | 003 (#96) | 096 | Not NutritionOrder: the platform does not support it yet. Drift: 096 sends the table number as `valueInteger` with `code.text` only. |
 
 ## Sick leave and work capacity

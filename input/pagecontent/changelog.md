@@ -8,8 +8,6 @@
 
 The dispensary EpisodeOfCare examples, including Form 027, use the dedicated Core type `chr-0130-0001` (Dispensary observation).
 
-#### Documentation
-
 The [Form 003](form-003-mapping.html) and [Form 027](form-027-mapping.html) mapping pages put the hospitalization identifier assigned by the information system (DMED `hospitalization.id`) into `https://dhp.uz/fhir/core/sid/doc/uz/medical-record-number`, as Forms 066, 096 and 097 do, instead of the inpatient card number. The card number stays in the Form 003 section text.
 
 ### Version 0.14.0

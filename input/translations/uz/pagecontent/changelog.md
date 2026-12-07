@@ -6,11 +6,9 @@
 
 #### O'zgartirildi
 
-Dispanser hisobi EpisodeOfCare misollari, jumladan 027-shakl, alohida Core `chr-0130-0001` (Dispanser kuzatuvi) turidan foydalanadi.
-
-#### Hujjatlashtirish
-
 [003-shakl](form-003-mapping.html) va [027-shakl](form-027-mapping.html) moslashtirish sahifalari `https://dhp.uz/fhir/core/sid/doc/uz/medical-record-number` ga statsionar karta raqami o'rniga axborot tizimi bergan gospitalizatsiya identifikatorini (DMED `hospitalization.id`) yozadi, 066, 096 va 097-shakllardagi kabi. Karta raqami 003-shakl bo'limi matnida qoladi.
+
+Dispanser hisobi EpisodeOfCare misollari, jumladan 027-shakl, alohida Core `chr-0130-0001` (Dispanser kuzatuvi) turidan foydalanadi.
 
 ### Versiya 0.14.0
 
