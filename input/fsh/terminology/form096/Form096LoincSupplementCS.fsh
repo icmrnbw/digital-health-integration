@@ -245,6 +245,12 @@ Description: "Uzbek and Russian displays for the LOINC codes listed in the Form 
   * ^designation[+].language = #uz
   * ^designation[=].value = "Tug'ruq turi"
 
+* #81956-5 "Date and time of death [TimeStamp]"
+  * ^designation[0].language = #ru
+  * ^designation[=].value = "Дата и время смерти"
+  * ^designation[+].language = #uz
+  * ^designation[=].value = "Vafot etgan sana va vaqt"
+
 * #10210-3 "Physical findings of General status Narrative"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Состояние при поступлении"

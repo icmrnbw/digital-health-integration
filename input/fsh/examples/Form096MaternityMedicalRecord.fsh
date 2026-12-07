@@ -685,7 +685,7 @@ Usage: #inline
 * code = $loinc#76689-9 "Sex assigned at birth"
 * subject = Reference(urn:uuid:09600002-1111-2222-3333-444444444444)
 * encounter = Reference(urn:uuid:09600003-1111-2222-3333-444444444444)
-* effectiveDateTime = "2026-08-16T12:20:00+05:00"
+* effectiveDateTime = "2026-08-16T12:27:00+05:00"
 * performer = Reference(urn:uuid:09600008-1111-2222-3333-444444444444)
 * valueCodeableConcept = $gender#female "Female"
 
@@ -792,7 +792,7 @@ Usage: #inline
 * encounter = Reference(urn:uuid:09600003-1111-2222-3333-444444444444)
 * effectiveDateTime = "2026-08-16T08:45:00+05:00"
 * performer = Reference(urn:uuid:09600007-1111-2222-3333-444444444444)
-* valueCodeableConcept = $v2-0532#Y "Yes"
+* valueBoolean = true
 
 
 Instance: condition-096-admission
@@ -1642,7 +1642,7 @@ Usage: #inline
 * encounter = Reference(urn:uuid:09600003-1111-2222-3333-444444444444)
 * effectiveDateTime = "2026-08-16T12:37:00+05:00"
 * performer = Reference(urn:uuid:09600007-1111-2222-3333-444444444444)
-* valueString = "Twin delivery; second twin born 12 minutes after the first."
+* valueString = "Twin delivery; second twin born 7 minutes after the first."
 
 
 Instance: observation-096-labor-duration
@@ -1993,7 +1993,7 @@ Usage: #inline
 * encounter = Reference(urn:uuid:09600003-1111-2222-3333-444444444444)
 * effectiveDateTime = "2026-08-16T12:28:00+05:00"
 * performer = Reference(urn:uuid:09600008-1111-2222-3333-444444444444)
-* valueCodeableConcept = $v2-0532#Y "Yes"
+* valueBoolean = true
 * note.text = "Erythromycin ophthalmic ointment applied."
 
 
@@ -2165,9 +2165,9 @@ Usage: #inline
 * code = $form096-newborn-eye-prophylaxis-cs#chr-0085-0001 "Neonatal ocular prophylaxis against gonococcal ophthalmia"
 * subject = Reference(urn:uuid:09600002-1111-2222-3333-444444444444)
 * encounter = Reference(urn:uuid:09600003-1111-2222-3333-444444444444)
-* effectiveDateTime = "2026-08-16T12:28:00+05:00"
+* effectiveDateTime = "2026-08-16T12:34:00+05:00"
 * performer = Reference(urn:uuid:09600008-1111-2222-3333-444444444444)
-* valueCodeableConcept = $v2-0532#Y "Yes"
+* valueBoolean = true
 * note.text = "Erythromycin ophthalmic ointment applied."
 
 
@@ -2515,7 +2515,7 @@ Usage: #inline
 * encounter = Reference(urn:uuid:09600003-1111-2222-3333-444444444444)
 * effectiveDateTime = "2026-08-16T12:20:00+05:00"
 * performer = Reference(urn:uuid:09600008-1111-2222-3333-444444444444)
-* valueCodeableConcept = $v2-0532#N "No"
+* valueBoolean = false
 
 
 Instance: observation-096-newborn-two-birth-order
@@ -2526,7 +2526,7 @@ Usage: #inline
 * code = $loinc#73771-8 "Birth order"
 * subject = Reference(urn:uuid:09600002-1111-2222-3333-444444444444)
 * encounter = Reference(urn:uuid:09600003-1111-2222-3333-444444444444)
-* effectiveDateTime = "2026-08-16T12:20:00+05:00"
+* effectiveDateTime = "2026-08-16T12:27:00+05:00"
 * performer = Reference(urn:uuid:09600008-1111-2222-3333-444444444444)
 * valueInteger = 2
 
@@ -2539,7 +2539,7 @@ Usage: #inline
 * code = $loinc#57071-3 "Obstetric delivery method"
 * subject = Reference(urn:uuid:09600002-1111-2222-3333-444444444444)
 * encounter = Reference(urn:uuid:09600003-1111-2222-3333-444444444444)
-* effectiveDateTime = "2026-08-16T12:20:00+05:00"
+* effectiveDateTime = "2026-08-16T12:27:00+05:00"
 * performer = Reference(urn:uuid:09600008-1111-2222-3333-444444444444)
 * valueCodeableConcept = $sct#289259007 "Vaginal delivery"
 
@@ -2552,9 +2552,9 @@ Usage: #inline
 * code = $form111-general-obs-cs#chr-0035-00029 "Fetal complications"
 * subject = Reference(urn:uuid:09600002-1111-2222-3333-444444444444)
 * encounter = Reference(urn:uuid:09600003-1111-2222-3333-444444444444)
-* effectiveDateTime = "2026-08-16T12:20:00+05:00"
+* effectiveDateTime = "2026-08-16T12:27:00+05:00"
 * performer = Reference(urn:uuid:09600008-1111-2222-3333-444444444444)
-* valueCodeableConcept = $v2-0532#N "No"
+* valueBoolean = false
 
 
 Instance: observation-096-need-patronage
@@ -2567,4 +2567,4 @@ Usage: #inline
 * encounter = Reference(urn:uuid:09600003-1111-2222-3333-444444444444)
 * effectiveDateTime = "2026-08-18T15:00:00+05:00"
 * performer = Reference(urn:uuid:09600007-1111-2222-3333-444444444444)
-* valueCodeableConcept = $v2-0532#N "No"
+* valueBoolean = false

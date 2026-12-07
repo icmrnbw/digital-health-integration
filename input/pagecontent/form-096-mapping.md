@@ -98,10 +98,10 @@ Section code: LOINC `LP74442-2` "Admission Information".
 | OIV ekspress-test | ВИЧ экспресс-тест | Observation.valueCodeableConcept | `code` LOINC `80387-4` "HIV 1+2 Ab [Presence] in Serum, Plasma or Blood by Rapid immunoassay"<br>`value` [Positive / Negative Result](ValueSet-positive-negative-result-vs.html), or `valueString` when the result is free text that does not fit the value set (e.g. `manfiy`, a number) | Negative (`260385009`) |
 | Boshqa tahlil | Другой анализ | Observation.valueString | Any other analysis: `chr-0001-00006` "Other analysis", result in `valueString` | Siydik tahlili: me'yor |
 | Homiladorlikdagi ko'riklar soni | Количество осмотров во время беременности | Observation.valueInteger | [Medical and Obstetric History Codes](ValueSet-pregnancy-obstetric-history-code-vs.html) LOINC `68493-6` "Prenatal visits for this pregnancy #" | 6 |
-| Homiladorlik davrida kuzatilgan | Наблюдалась во время беременности | Observation.valueCodeableConcept | `code` [Medical and Obstetric History Codes](ValueSet-pregnancy-obstetric-history-code-vs.html) LOINC `75204-8` "Prenatal care indicator [CDC.CS]"<br>`value` HL7 [v2-0532](https://terminology.hl7.org/CodeSystem-v2-0532.html) `Y` "Yes" / `N` "No" | Yes (`Y`) |
+| Homiladorlik davrida kuzatilgan | Наблюдалась во время беременности | Observation.valueBoolean | `code` [Medical and Obstetric History Codes](ValueSet-pregnancy-obstetric-history-code-vs.html) LOINC `75204-8` "Prenatal care indicator [CDC.CS]" | true |
 | Qabul tashxisi | Диагноз при поступлении | Condition.code; Condition.category | `code` ICD-10<br>`category` [Diagnosis Role](CodeSystem-diagnosis-role-integration.html) `admission` | Twin pregnancy (`O30.0`) |
 | Klinik tashxis | Клинический диагноз | Condition.code | ICD-10 | Twin pregnancy (`O30.0`) |
-| Yondosh tashxis | Сопутствующий диагноз | Condition.code; Condition.category | `code` ICD-10<br>`category` [Diagnosis Role](CodeSystem-diagnosis-role-integration.html) `concomitant` | Mild anaemia in pregnancy (`O99.0`) |
+| Yondosh tashxis | Сопутствующий диагноз | Condition.code; Condition.category | `code` ICD-10<br>`category` [Diagnosis Role](CodeSystem-diagnosis-role-integration.html) `concomitant` | - |
 | Yakuniy tashxis | Заключительный диагноз | Condition.code; Condition.category | `code` ICD-10<br>`category` [Diagnosis Role](CodeSystem-diagnosis-role-integration.html) `main` | Multiple delivery, all spontaneous (`O84.0`) |
 | Tug'ruqdagi asoratlar | Осложнения родов | Condition.code; Condition.category | `code` ICD-10<br>`category` [Diagnosis Role](CodeSystem-diagnosis-role-integration.html) `complication` | First degree perineal laceration during delivery (`O70.0`) |
 | Tug'ruqdan keyingi asoratlar | Послеродовые осложнения | Condition.code; Condition.category | `code` ICD-10<br>`category` [Diagnosis Role](CodeSystem-diagnosis-role-integration.html) `complication` | Disruption of perineal obstetric wound (`O90.1`) |
@@ -205,7 +205,7 @@ Labor runs from its onset to the delivery of the placenta. The durations are in 
 | UZ | RU | FHIR Path | Code | Example Value |
 |----|----|------------|------|---------------|
 | Tug'ruqning boshlanishi va tugashi, umumiy davomiyligi | Начало и окончание родов, общая продолжительность | Observation.effectivePeriod; valueQuantity | [Labor, Delivery and Newborn Codes](ValueSet-labor-delivery-and-newborn-code-vs.html) SNOMED `271562002` "Total duration of labor" | 06:10 - 12:37, 387 min |
-| Tug'ruqning alohida xususiyatlari | Особенности родов | Observation.valueString | [Labor, Delivery and Newborn Codes](ValueSet-labor-delivery-and-newborn-code-vs.html) `chr-0035-00012` "Special features of delivery", as in Form 111 | Twin delivery, second twin delivered 9 minutes after the first |
+| Tug'ruqning alohida xususiyatlari | Особенности родов | Observation.valueString | [Labor, Delivery and Newborn Codes](ValueSet-labor-delivery-and-newborn-code-vs.html) `chr-0035-00012` "Special features of delivery", as in Form 111 | Twin delivery, second twin delivered 7 minutes after the first |
 | I davr | I период | Observation.valueQuantity | SNOMED `169821004` "Duration of first stage of labor" | 355 min |
 | II davr | II период | Observation.valueQuantity | SNOMED `169822006` "Duration of second stage of labor" | 22 min |
 | III davr; tug'ilishdan yo'ldosh tushguncha | III период; от рождения до выделения последа | Observation.valueQuantity | SNOMED `169823001` "Duration of third stage of labor" | 10 min |
@@ -243,9 +243,9 @@ Form 096 sends no Patient for a newborn. Each newborn is one panel Observation o
 | Kindik uzunligi | Длина пуповины | Observation.valueQuantity (member of the newborn panel) | SNOMED `249194006` "Length of umbilical cord" | 55 cm; 52 cm |
 | Kindik o'ralishi | Обвитие пуповины | Observation.valueBoolean (member of the newborn panel) | `code.text` only, no code yet | false |
 | Kindik xususiyatlari | Особенности пуповины | Observation.valueString (member of the newborn panel) | `code.text` only, no code yet | Three vessels, no true knot |
-| Gonoblenoreya profilaktikasi | Профилактика гонобленнореи | Observation.valueCodeableConcept; note (member of the newborn panel) | `code` [Newborn Eye Prophylaxis Code](ValueSet-newborn-eye-prophylaxis-code-vs.html) `chr-0085-0001` "Neonatal ocular prophylaxis against gonococcal ophthalmia"<br>`value` HL7 [v2-0532](https://terminology.hl7.org/CodeSystem-v2-0532.html) `Y` "Yes" / `N` "No"; drug in `note` | Yes (`Y`) |
-| Homila asoratlari | Осложнения у плода | Observation.valueCodeableConcept; note (member of the newborn panel) | `code` [Labor, Delivery and Newborn Codes](ValueSet-labor-delivery-and-newborn-code-vs.html) `chr-0035-00029` "Fetal complications"<br>`value` HL7 [v2-0532](https://terminology.hl7.org/CodeSystem-v2-0532.html) `Y` "Yes" / `N` "No"; comment in `note` | No (`N`) |
-| Tug'ilgandan keyin vafot etdi | Умер после рождения | Observation.valueDateTime (member of the newborn panel) | SNOMED `276506001` "Neonatal death"; `value` = time of death | - |
+| Gonoblenoreya profilaktikasi | Профилактика гонобленнореи | Observation.valueBoolean; note (member of the newborn panel) | `code` [Newborn Eye Prophylaxis Code](ValueSet-newborn-eye-prophylaxis-code-vs.html) `chr-0085-0001` "Neonatal ocular prophylaxis against gonococcal ophthalmia"; drug in `note` | true |
+| Homila asoratlari | Осложнения у плода | Observation.valueBoolean; note (member of the newborn panel) | `code` [Labor, Delivery and Newborn Codes](ValueSet-labor-delivery-and-newborn-code-vs.html) `chr-0035-00029` "Fetal complications"; comment in `note` | false |
+| Tug'ilgandan keyin vafot etdi | Умер после рождения | Observation.valueDateTime (member of the newborn panel) | LOINC `81956-5` "Date and time of death [TimeStamp]"; `value` = time of death | - |
 | Tirik tug'ilganlar soni | Живорождённых | Observation.valueInteger (`subject` = mother) | LOINC `73773-4` "Number of infants in this delivery delivered alive" | 2 |
 | O'lik tug'ilganlar soni | Мертворождённых | Observation.valueInteger (`subject` = mother) | SNOMED `252112002` "Number of stillbirths" | 0 |
 | Tug'ilgandan keyin vafot etganlar soni | Умерших после рождения | Observation.valueInteger (`subject` = mother) | [Labor, Delivery and Newborn Codes](ValueSet-labor-delivery-and-newborn-code-vs.html) `chr-0035-00030` "Number of infants died after birth" | 0 |
@@ -270,7 +270,7 @@ The rows repeat for each day of observation.
 | Loxiyalar | Лохии | Observation.valueCodeableConcept | `code` SNOMED `364239002` "Lochia feature"<br>`value` SNOMED lochia finding | Lochia rubra, moderate (`278072004`) |
 | Siydik pufagi | Мочевой пузырь | Observation.valueString | SNOMED `249585009` "Urinary bladder finding" | Spontaneous urination |
 | Ich kelishi | Стул | Observation.valueString | SNOMED `39211005` "Bowel action" | Normal |
-| Ona patronajga muhtojmi | Нуждается ли мать в патронаже | Observation.valueCodeableConcept | `code` [Labor, Delivery and Newborn Codes](ValueSet-labor-delivery-and-newborn-code-vs.html) `chr-0035-00028` "Mother needs patronage"<br>`value` HL7 [v2-0532](https://terminology.hl7.org/CodeSystem-v2-0532.html) `Y` "Yes" / `N` "No" | No (`N`) |
+| Ona patronajga muhtojmi | Нуждается ли мать в патронаже | Observation.valueBoolean | `code` [Labor, Delivery and Newborn Codes](ValueSet-labor-delivery-and-newborn-code-vs.html) `chr-0035-00028` "Mother needs patronage" | false |
 | Davolash bo'yicha tavsiyalar | Рекомендации по лечению | Observation.valueString | `code.text` only, no code yet | Breastfeeding support, hydration and routine postpartum monitoring |
 | Parhez stoli | Диетический стол | Observation.valueInteger | `code.text` only, no code yet | 15 |
 

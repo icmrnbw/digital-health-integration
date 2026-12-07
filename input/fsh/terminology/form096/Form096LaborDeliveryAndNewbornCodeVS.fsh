@@ -1,7 +1,7 @@
 ValueSet: Form096LaborDeliveryAndNewbornCodeVS
 Id: labor-delivery-and-newborn-code-vs
 Title: "Form 096 Labor, Delivery and Newborn Codes"
-Description: "Observation.code for the Form 096 labor and newborn fields: time of rupture of membranes, special features of delivery, duration of labor and of each stage, live births and stillbirths in this delivery, and per newborn whether born alive, weight, length, head and chest circumference, general condition and the 1-minute Apgar score; also placenta and membranes completeness, cord length and blood loss. Each newborn is a panel Observation on the mother with the Form 111 code chr-0035-00013 (values from form111-newborn-birth-condition-vs); its members add birth order, sex, delivery method (values from form111-birth-type-vs), fetal complications and death after birth. Also deaths after birth in this delivery, whether the mother needs patronage, and, for Form 097, the hours from rupture of membranes to delivery. Yes/no values come from HL7 v2-0532."
+Description: "Observation.code for the Form 096 labor and newborn fields: time of rupture of membranes, special features of delivery, duration of labor and of each stage, live births and stillbirths in this delivery, and per newborn whether born alive, weight, length, head and chest circumference, general condition and the 1-minute Apgar score; also placenta and membranes completeness, cord length and blood loss. Each newborn is a panel Observation on the mother with the Form 111 code chr-0035-00013 (values from form111-newborn-birth-condition-vs); its members add birth order, sex, delivery method (values from form111-birth-type-vs), fetal complications and death after birth. Also deaths after birth in this delivery, whether the mother needs patronage, and, for Form 097, the hours from rupture of membranes to delivery. Yes/no fields are sent as valueBoolean."
 * insert IntegrationsValueSet(labor-delivery-and-newborn-code-vs)
 * ^status = #draft
 * ^experimental = true
@@ -25,7 +25,7 @@ Description: "Observation.code for the Form 096 labor and newborn fields: time o
 * $loinc#73771-8 "Birth order"
 * $loinc#57071-3 "Obstetric delivery method"
 * $form111-general-obs-cs#chr-0035-00029 "Homila asoratlari"
-* $sct#276506001 "Neonatal death"
+* $loinc#81956-5 "Date and time of death [TimeStamp]"
 * $form111-general-obs-cs#chr-0035-00030 "Tug'ilgandan keyin vafot etganlar soni"
 * $form111-general-obs-cs#chr-0035-00028 "Ona patronajga muhtojmi"
 * $loinc#106790-9 "Hours before delivery when membranes ruptured [Time]"

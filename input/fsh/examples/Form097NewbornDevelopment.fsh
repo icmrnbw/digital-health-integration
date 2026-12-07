@@ -2574,7 +2574,7 @@ Usage: #inline
 * encounter = Reference(urn:uuid:09700100-1111-2222-3333-444444444444)
 * performer = Reference(urn:uuid:09700101-1111-2222-3333-444444444444)
 * effectiveDateTime = "2026-06-01T09:00:00+05:00"
-* valueCodeableConcept = $v2-0532#Y "Yes"
+* valueBoolean = true
 * identifier.system = "urn:ietf:rfc:3986"
 * identifier.value = "urn:uuid:1d77f024-29f4-5311-9833-8ceac022a0bb"
 

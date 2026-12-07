@@ -310,9 +310,3 @@ Description: "Uzbek and Russian displays for the SNOMED CT codes used by Form 09
   * ^designation[=].value = "Расположение предлежащей части"
   * ^designation[+].language = #uz
   * ^designation[=].value = "Oldinda keluvchi qismning joylashuvi"
-
-* #276506001 "Neonatal death"
-  * ^designation[0].language = #ru
-  * ^designation[=].value = "Смерть новорождённого"
-  * ^designation[+].language = #uz
-  * ^designation[=].value = "Yangi tug'ilgan chaqaloq o'limi"
