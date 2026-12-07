@@ -2,11 +2,23 @@
 
 #### Добавлено
 
-[Blood InventoryReport](StructureDefinition-blood-inventoryreport.html) описывает остатки и утилизацию крови; добавлены набор групп крови и примеры отчётов, а для видов продуктов используется набор UZ Core.
-
-[Dispensary Condition](StructureDefinition-dispensary-condition.html) фиксирует диагноз, по которому пациент взят на диспансерный учёт. Значение DMED `disease_nature` передаётся в расширении HL7 `condition-diseaseCourse` для острого и подострого заболевания или в новом расширении [Dispensary Disease Episodicity](StructureDefinition-dispensary-disease-episodicity.html) для впервые выявленного в жизни или в текущем году, кодами SNOMED CT, кроме локального `chr-0128-0005` для текущего года. [ConceptMap DMED](ConceptMap-dmed-dispensary-disease-nature-to-dhp.html) даёт код для каждого значения DMED. Примеры EpisodeOfCare Д-учёта, включая форму 027, используют отдельный тип Core `chr-0130-0001` («Диспансерное наблюдение»).
-
 [Procedure priority](ValueSet-procedure-priority-vs.html) отмечает операцию как основную или сопутствующую кодами `1` и `2` таблицы HL7 v2 0418, с русскими и узбекскими [переводами](CodeSystem-procedure-priority-cs.html). [Surgical procedure](StructureDefinition-form-066-surgical-procedure.html) передаёт его в необязательном срезе `category[priority]`, а [маппинг формы 066](form-066-mapping.html) заполняет его из DMED `ichi[].is_main`.
+
+#### Изменено
+
+Примеры EpisodeOfCare Д-учёта, включая форму 027, используют отдельный тип Core `chr-0130-0001` («Диспансерное наблюдение»).
+
+#### Документация
+
+Страницы сопоставления [Формы 003](form-003-mapping.html) и [Формы 027](form-027-mapping.html) передают в `https://dhp.uz/fhir/core/sid/doc/uz/medical-record-number` идентификатор госпитализации, присвоенный информационной системой (DMED `hospitalization.id`), как в формах 066, 096 и 097, а не номер стационарной карты. Номер карты остаётся в тексте раздела Формы 003.
+
+### Версия 0.14.0
+
+#### Добавлено
+
+[Blood InventoryReport](StructureDefinition-blood-inventoryreport.html) передаёт запасы крови по месту хранения, группе крови и виду продукта как [снимок остатков](InventoryReport-example-blood-inventory-snapshot.html) или [утилизацию](InventoryReport-example-blood-inventory-disposal.html), и страница [Blood Service](blood-service.html#stock) использует его для учёта запасов. Категория каждой позиции берётся из набора значений SNOMED CT [группы крови и резус-фактора](ValueSet-blood-group-rh-vs.html) с узбекскими и русскими [переводами](CodeSystem-blood-group-rh-snomed-cs.html), а продукт - из набора видов продуктов крови UZ Core.
+
+[Dispensary Condition](StructureDefinition-dispensary-condition.html) фиксирует диагноз, по которому пациент взят на диспансерный учёт. Значение DMED `disease_nature` передаётся в расширении HL7 `condition-diseaseCourse` для острого и подострого заболевания или в новом расширении [Dispensary Disease Episodicity](StructureDefinition-dispensary-disease-episodicity.html) для впервые выявленного в жизни или в текущем году, кодами SNOMED CT, кроме локального `chr-0128-0005` для текущего года. [ConceptMap DMED](ConceptMap-dmed-dispensary-disease-nature-to-dhp.html) даёт код для каждого значения DMED. Примеры показывают [острый инфаркт миокарда](Condition-example-dispensary-condition.html) с его [диспансерным EpisodeOfCare](EpisodeOfCare-example-dispensary-episode-of-care.html) и [гипертензию, впервые выявленную в текущем году](Condition-example-dispensary-condition-first-this-year.html).
 
 Кодовые системы токенов DMED и [ConceptMap](form-003-mapping.html) для Формы 003 сопоставляют значения титульного листа (способ транспортировки, результат лечения, трудоспособность, причину госпитализации и обследование при поступлении) с кодами, которые передаёт документ, а группа крови, резус-фактор и тип диагноза переиспользуют карты Форм 111 и 027.
 
@@ -20,7 +32,11 @@
 
 [Surgical procedure](StructureDefinition-form-066-surgical-procedure.html) (ранее Form 066 Surgical Procedure) больше не относится только к форме 066 и профилирует также операции в [форме 003](form-003-mapping.html). Идентификатор и канонический URL профиля не изменились.
 
-Разделы Формы 003 и роли заключительного диагноза необязательны, поэтому документ передаёт только имеющиеся данные, как в новом [неполном примере](Bundle-example-form-003-partial-inpatient-medical-record.html). Заключение после смерти кодируется LOINC `47046-8` "Summary of death note" вместо кода протокола вскрытия, время от начала заболевания до госпитализации исключено из текущей интеграции DMED, а годовое число госпитализаций включает текущую. Encounter.identifier сохраняет номер стационарной карты в medical-record-number; номер также остаётся в тексте раздела. Encounter.length передаёт число койко-дней с округлением вверх. Рост, вес и температура без даты измерения передаются в тексте раздела, а метод анестезии - примечанием к операции, поэтому кодовая система и набор значений метода анестезии удалены.
+Разделы [Формы 003](StructureDefinition-form-003-inpatient-medical-record-composition.html) и роли заключительного диагноза необязательны, поэтому документ передаёт только имеющиеся данные, как в новом [неполном примере](Bundle-example-form-003-partial-inpatient-medical-record.html). Заключение после смерти кодируется LOINC `47046-8` "Summary of death note" вместо кода протокола вскрытия, время от начала заболевания до госпитализации исключено из текущей интеграции DMED, а годовое число госпитализаций включает текущую. Encounter.identifier сохраняет номер стационарной карты в medical-record-number; номер также остаётся в тексте раздела. Encounter.length передаёт число койко-дней с округлением вверх. Рост, вес и температура без даты измерения передаются в тексте раздела, а метод анестезии - примечанием к операции, поэтому кодовая система и набор значений метода анестезии удалены. Раздел административной информации может также ссылаться на Coverage для вида оплаты, а результаты обследования при поступлении берутся из набора значений [Positive / Negative Result](ValueSet-positive-negative-result-vs.html).
+
+Ресурсы [скрининга рака шейки матки и молочной железы](cervical-breast-cancer-screening.html) указывают программу в системе [программы здравоохранения](https://dhp.uz/fhir/core/ru/NamingSystem-uzb-health-program.html) UZ Core, поэтому система имён типа программы скрининга этого руководства удалена. URI системы `https://dhp.uz/fhir/core/sid/prg/uz/program` и значения не изменились.
+
+Руководство зависит от [UZ Core 0.14.0](https://dhp.uz/fhir/core/changelog.html).
 
 Страницы руководства оформлены в стиле [документации DHP для разработчиков](https://docs.dhp.uz/ru/): шрифты Onest и JetBrains Mono, зелёные цвета и логотип DHP, обновлённые шапка, меню, таблицы, примечания и блоки кода с кнопкой копирования. Меню темы в шапке переключает светлую, тёмную тему или тему как в системе.
 
@@ -29,8 +45,6 @@
 #### Документация
 
 [Blood Donor Eligibility Flag](StructureDefinition-blood-donor-eligibility-flag.html): описано досрочное снятие отвода - флаг переводится в `inactive`, а Provenance записывает, кто снял отвод и почему ([пример](Provenance-example-blood-donor-deferral-lifted-provenance.html)).
-
-Страницы сопоставления [Формы 003](form-003-mapping.html) и [Формы 027](form-027-mapping.html) передают в `https://dhp.uz/fhir/core/sid/doc/uz/medical-record-number` идентификатор госпитализации, присвоенный информационной системой (DMED `hospitalization.id`), как в формах 066, 096 и 097, а не номер стационарной карты. Номер карты остаётся в тексте раздела Формы 003.
 
 ### Версия 0.13.1
 
@@ -174,7 +188,7 @@ JSON-копия ресурса на каждом языке теперь сох�
 
 Скрининговые опросники теперь содержат `Questionnaire.code` в SNOMED CT - тот же концепт, что и в идентификаторе типа программы: [предтестовая вероятность ИБС](Questionnaire-IhdPretestQuestionnaire.html), [фертильность](Questionnaire-FertilityQuestionnaire.html), [гельминтозы](Questionnaire-HelminthScreeningQuestionnaire.html), [риск сердечно-сосудистых заболеваний](Questionnaire-CVDRiskScreeningQuestionnaire.html), [сахарный диабет](Questionnaire-DiabetesScreeningQuestionnaire.html), [рак молочной железы](Questionnaire-BreastCancerScreeningQuestionnaire.html), [онкогематология](Questionnaire-OncohematologyScreeningQuestionnaire.html) и [рак шейки матки](Questionnaire-CervicalCancerScreeningQuestionnaire.html). Ранее они содержали код из `screening-code-cs` UZ Core, который UZ Core 0.11.0 удаляет в пользу SNOMED CT. [Цереброваскулярный](Questionnaire-CerebrovascularScreeningQuestionnaire.html) опросник сохраняет `screening-code-cs#mserv-0007-00003`, так как подходящего концепта SNOMED CT для него нет.
 
-Для идентификатора [типа скрининговой программы](NamingSystem-screening-program-type-identifier-system.html) помимо кодов SNOMED CT и `mserv-0007-00003` теперь описано третье значение - `breast-cervical-unspecified`. Его записывает система скрининга ВПЧ на ресурс, созданный в рамках скрининга рака молочной железы и шейки матки, но который нельзя отнести ни к одной из программ: Condition, чей код МКБ-10 не входит ни в один из списков программ или входит в оба, и направление в филиал РСНПМЦОиР или РСНПМЦЗМиР. Такой ресурс содержит ровно один идентификатор типа программы.
+Для идентификатора [типа скрининговой программы](https://dhp.uz/fhir/core/ru/NamingSystem-uzb-health-program.html) помимо кодов SNOMED CT и `mserv-0007-00003` теперь описано третье значение - `breast-cervical-unspecified`. Его записывает система скрининга ВПЧ на ресурс, созданный в рамках скрининга рака молочной железы и шейки матки, но который нельзя отнести ни к одной из программ: Condition, чей код МКБ-10 не входит ни в один из списков программ или входит в оба, и направление в филиал РСНПМЦОиР или РСНПМЦЗМиР. Такой ресурс содержит ровно один идентификатор типа программы.
 
 #### Документация
 
@@ -218,7 +232,7 @@ JSON-копия ресурса на каждом языке теперь сох�
 |---|---|---|
 | [Запись Скрининга](NamingSystem-screening-identifier-system.html) | `https://dhp.uz/fhir/core/sid/uz/screening` | `https://dhp.uz/fhir/core/sid/doc/uz/screening` |
 | [Случай общественного здравоохранения](NamingSystem-ScreeningPublicHealthCaseNamingSystem.html) | `https://dhp.uz/fhir/core/sid/org/uz/screening` | `https://dhp.uz/fhir/core/sid/doc/uz/screening-case` |
-| [Тип программы скрининга](NamingSystem-screening-program-type-identifier-system.html) | `https://dhp.uz/fhir/core/sid/uz/screening-program-type` | `https://dhp.uz/fhir/core/sid/prg/uz/program` |
+| [Тип программы скрининга](https://dhp.uz/fhir/core/ru/NamingSystem-uzb-health-program.html) | `https://dhp.uz/fhir/core/sid/uz/screening-program-type` | `https://dhp.uz/fhir/core/sid/prg/uz/program` |
 
 Система имён для ПИНФЛ Узбекистана удалена. ПИНФЛ - это национальный идентификатор, который UZ Core уже определяет как `https://dhp.uz/fhir/core/sid/pid/uz/ni`; передавайте его в этой системе вместо `https://dhp.uz/fhir/core/sid/uz/pinfl`.
 
@@ -234,7 +248,7 @@ JSON-копия ресурса на каждом языке теперь сох�
 
 Терминология ответов для них включает ответы цереброваскулярного опросника об [артериальном давлении](CodeSystem-cerebrovascular-blood-pressure-status-cs.html), [холестерине](CodeSystem-cerebrovascular-cholesterol-status-cs.html), [сахарном диабете](CodeSystem-cerebrovascular-diabetes-status-cs.html), [заболеваниях сердца](CodeSystem-cerebrovascular-heart-condition-cs.html), [семейном анамнезе](CodeSystem-cerebrovascular-family-history-cs.html), [курении](CodeSystem-cerebrovascular-smoking-status-cs.html), [алкоголе и стрессе](CodeSystem-cerebrovascular-alcohol-stress-level-cs.html) и [физической активности](CodeSystem-cerebrovascular-physical-activity-cs.html), [тип боли в груди при ИБС](CodeSystem-ihd-chest-pain-type-cs.html), а также наборы значений ответов о [сахарном диабете](ValueSet-screening-diabetes-vs.html), [употреблении табака](ValueSet-cvd-tobacco-use-vs.html), [раке шейки матки](ValueSet-cervical-cancer-screening-questionnaire-vs.html) и [фертильности](ValueSet-fertility-questionnaire-vs.html); последние три кодируются в SNOMED CT с узбекскими обозначениями.
 
-Ресурсы, относящиеся к одной скрининговой программе, теперь несут идентификатор из новой системы имён [типа скрининговой программы](NamingSystem-screening-program-type-identifier-system.html) со значением кода программы в SNOMED CT. Его записывают и DMed, и система скрининга ВПЧ на клинических и рабочих ресурсах, но не на Patient, Practitioner и PractitionerRole.
+Ресурсы, относящиеся к одной скрининговой программе, теперь несут идентификатор из новой системы имён [типа скрининговой программы](https://dhp.uz/fhir/core/ru/NamingSystem-uzb-health-program.html) со значением кода программы в SNOMED CT. Его записывают и DMed, и система скрининга ВПЧ на клинических и рабочих ресурсах, но не на Patient, Practitioner и PractitionerRole.
 
 Патоморфологическое заключение получило локальные коды на то, чего нет в SNOMED CT: подтипы [морфологии при гистологии шейки матки](CodeSystem-screening-cervical-histology-morphology-cs.html), типы материала при [биопсии шейки матки](CodeSystem-screening-cervical-material-type-cs.html) и [цитологии молочной железы](CodeSystem-screening-breast-cytology-material-type-cs.html), а также [типы хирургических вмешательств на молочной железе](CodeSystem-screening-breast-surgical-procedure-type-cs.html). [Гистологический тип опухоли молочной железы](ValueSet-screening-breast-histologic-type-vs.html) пополнился восемью подтипами.
 
