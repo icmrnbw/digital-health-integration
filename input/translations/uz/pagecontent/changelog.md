@@ -2,11 +2,11 @@
 
 #### Qo'shildi
 
-[Procedure priority](ValueSet-procedure-priority-vs.html) operatsiyani HL7 v2 0418 jadvalining `1` va `2` kodlari bilan asosiy yoki yondosh deb belgilaydi, rus va o'zbek tillaridagi [tarjimalari](CodeSystem-procedure-priority-cs.html) bilan. [Surgical procedure](StructureDefinition-form-066-surgical-procedure.html) uni ixtiyoriy `category[priority]` kesimida uzatadi, [066-shakl](form-066-mapping.html) moslashtirishi esa uni DMED `ichi[].is_main` dan to'ldiradi.
+[Procedure priority](ValueSet-procedure-priority-vs.html) operatsiyani HL7 v2 0418 jadvalining `1` va `2` kodlari bilan asosiy yoki yondosh deb belgilaydi, rus va o'zbek tillaridagi [tarjimalari](CodeSystem-procedure-priority-cs.html) bilan. [Surgical procedure](StructureDefinition-form-066-surgical-procedure.html) uni ixtiyoriy `category[priority]` kesimida uzatadi, [066-shakl](form-066-mapping.html) moslashtirishi esa uni asosiy va yondosh operatsiyalar uchun to'ldiradi.
 
 #### O'zgartirildi
 
-[003-shakl](form-003-mapping.html) va [027-shakl](form-027-mapping.html) moslashtirish sahifalari `https://dhp.uz/fhir/core/sid/doc/uz/medical-record-number` ga statsionar karta raqami o'rniga axborot tizimi bergan gospitalizatsiya identifikatorini (DMED `hospitalization.id`) yozadi, 066, 096 va 097-shakllardagi kabi. Karta raqami 003-shakl bo'limi matnida qoladi.
+[003-shakl](form-003-mapping.html) va [027-shakl](form-027-mapping.html) `https://dhp.uz/fhir/core/sid/doc/uz/medical-record-number` da statsionar karta raqami o'rniga axborot tizimi bergan gospitalizatsiya identifikatorini uzatadi, karta raqami esa 003-shakl bo'limi matnida qoladi.
 
 Dispanser hisobi EpisodeOfCare misollari, jumladan 027-shakl, alohida Core `chr-0130-0001` (Dispanser kuzatuvi) turidan foydalanadi.
 

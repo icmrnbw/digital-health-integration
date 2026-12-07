@@ -2,13 +2,13 @@
 
 #### Добавлено
 
-[Procedure priority](ValueSet-procedure-priority-vs.html) отмечает операцию как основную или сопутствующую кодами `1` и `2` таблицы HL7 v2 0418, с русскими и узбекскими [переводами](CodeSystem-procedure-priority-cs.html). [Surgical procedure](StructureDefinition-form-066-surgical-procedure.html) передаёт его в необязательном срезе `category[priority]`, а [маппинг формы 066](form-066-mapping.html) заполняет его из DMED `ichi[].is_main`.
+[Procedure priority](ValueSet-procedure-priority-vs.html) отмечает операцию как основную или сопутствующую кодами `1` и `2` таблицы HL7 v2 0418, с русскими и узбекскими [переводами](CodeSystem-procedure-priority-cs.html). [Surgical procedure](StructureDefinition-form-066-surgical-procedure.html) передаёт его в необязательном срезе `category[priority]`, а [маппинг формы 066](form-066-mapping.html) заполняет его для основной и сопутствующих операций.
 
 #### Изменено
 
 Примеры EpisodeOfCare Д-учёта, включая форму 027, используют отдельный тип Core `chr-0130-0001` («Диспансерное наблюдение»).
 
-Страницы сопоставления [Формы 003](form-003-mapping.html) и [Формы 027](form-027-mapping.html) передают в `https://dhp.uz/fhir/core/sid/doc/uz/medical-record-number` идентификатор госпитализации, присвоенный информационной системой (DMED `hospitalization.id`), как в формах 066, 096 и 097, а не номер стационарной карты. Номер карты остаётся в тексте раздела Формы 003.
+[Форма 003](form-003-mapping.html) и [Форма 027](form-027-mapping.html) передают в `https://dhp.uz/fhir/core/sid/doc/uz/medical-record-number` идентификатор госпитализации, присвоенный информационной системой, а не номер стационарной карты, который остаётся в тексте раздела Формы 003.
 
 ### Версия 0.14.0
 

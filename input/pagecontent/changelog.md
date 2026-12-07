@@ -2,13 +2,13 @@
 
 #### Added
 
-[Procedure priority](ValueSet-procedure-priority-vs.html) marks an operation as main or concomitant with HL7 v2 table 0418 codes `1` and `2`, with Russian and Uzbek [translations](CodeSystem-procedure-priority-cs.html). [Surgical procedure](StructureDefinition-form-066-surgical-procedure.html) carries it in the optional `category[priority]` slice, and the [form 066](form-066-mapping.html) mapping fills it from DMED `ichi[].is_main`.
+[Procedure priority](ValueSet-procedure-priority-vs.html) marks an operation as main or concomitant with HL7 v2 table 0418 codes `1` and `2`, with Russian and Uzbek [translations](CodeSystem-procedure-priority-cs.html). [Surgical procedure](StructureDefinition-form-066-surgical-procedure.html) carries it in the optional `category[priority]` slice, which the [form 066](form-066-mapping.html) mapping fills for the main and concomitant operations.
 
 #### Changed
 
-The dispensary EpisodeOfCare examples, including Form 027, use the dedicated Core type `chr-0130-0001` (Dispensary observation).
+[Form 003](form-003-mapping.html) and [Form 027](form-027-mapping.html) send the hospitalization identifier assigned by the information system in `https://dhp.uz/fhir/core/sid/doc/uz/medical-record-number` instead of the inpatient card number, which stays in the Form 003 section text.
 
-The [Form 003](form-003-mapping.html) and [Form 027](form-027-mapping.html) mapping pages put the hospitalization identifier assigned by the information system (DMED `hospitalization.id`) into `https://dhp.uz/fhir/core/sid/doc/uz/medical-record-number`, as Forms 066, 096 and 097 do, instead of the inpatient card number. The card number stays in the Form 003 section text.
+The dispensary EpisodeOfCare examples, including Form 027, use the dedicated Core type `chr-0130-0001` (Dispensary observation).
 
 ### Version 0.14.0
 

@@ -404,7 +404,7 @@ Instance: servicerequest-027
 InstanceOf: UZCoreServiceRequest
 Usage: #inline
 * language = #en
-// DMED referral record id: the referral and its hospitalization are one record (hospitalization.id), as in Forms 003 and 066.
+// Hospitalization identifier; the inpatient Encounter for this referral carries the same value.
 * identifier.system = "https://dhp.uz/fhir/core/sid/doc/uz/medical-record-number"
 * identifier.value = "20844"
 * status = #active
