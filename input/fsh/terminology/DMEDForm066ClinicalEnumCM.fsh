@@ -1,12 +1,12 @@
-Instance: dmed-form-066-medical-care-form-to-priority
+Instance: dmed-form-066-medical-care-form-cm
 InstanceOf: ConceptMap
 Usage: #definition
 Title: "DMED Form 066 Medical Care Form to Encounter Priority"
 Description: "Maps DMED medical_care_form values to the standard or national Encounter priority codes used by Form 066. `urgent` and `planned` are resolved via v3-ActPriority#UR and #EL respectively (both in the UZ Core EncounterPriorityVS). All 4 DMED values match item 2.2 'Yotqizish turi' of the order-399 Form 066 template (2025-12-26, list sheet '2.2.': Tezkor, Shoshilinch, Rejali, Boshqa muassasadan ko'chirilgan) one-to-one - checked 2026-09-21."
-* url = "https://terminology.dhp.uz/fhir/integrations/ConceptMap/dmed-form-066-medical-care-form-to-priority"
-* name = "DMEDForm066MedicalCareFormToPriority"
+* url = "https://terminology.dhp.uz/fhir/integrations/ConceptMap/dmed-form-066-medical-care-form-cm"
+* name = "DMEDForm066MedicalCareFormCM"
 * status = #draft
-* experimental = false
+* experimental = true
 * publisher = "Uzinfocom"
 * group[+].source = Canonical(DMEDForm066MedicalCareFormCS)
 * group[=].target = $v3ActPriority
@@ -33,15 +33,15 @@ Description: "Maps DMED medical_care_form values to the standard or national Enc
 * group[=].element[=].target[=].display = "Transferred from another facility"
 * group[=].element[=].target[=].relationship = #equivalent
 
-Instance: dmed-form-066-urgency-time-to-disease-injury-delay
+Instance: dmed-form-066-urgency-time-cm
 InstanceOf: ConceptMap
 Usage: #definition
 Title: "DMED Form 066 Urgency Time to Disease/Injury Delay"
 Description: "Maps DMED urgency_time values to the Form 066 disease/injury delay code system. The 3 values are item 2.2a 'Kasallik yoki jarohatlangandan so'ng necha soatda' of the order-399 Form 066 template (2025-12-26, list sheet '2.2a.') - checked 2026-09-21."
-* url = "https://terminology.dhp.uz/fhir/integrations/ConceptMap/dmed-form-066-urgency-time-to-disease-injury-delay"
-* name = "DMEDForm066UrgencyTimeToDiseaseInjuryDelay"
+* url = "https://terminology.dhp.uz/fhir/integrations/ConceptMap/dmed-form-066-urgency-time-cm"
+* name = "DMEDForm066UrgencyTimeCM"
 * status = #draft
-* experimental = false
+* experimental = true
 * publisher = "Uzinfocom"
 * group.source = Canonical(DMEDForm066UrgencyTimeCS)
 * group.target = Canonical(DiseaseInjuryDelayCS)
@@ -61,15 +61,15 @@ Description: "Maps DMED urgency_time values to the Form 066 disease/injury delay
 * group.element[=].target[=].display = "After 24 hours"
 * group.element[=].target[=].relationship = #equivalent
 
-Instance: dmed-form-066-bed-type-to-organizational-specialization
+Instance: dmed-form-066-bed-type-cm
 InstanceOf: ConceptMap
 Usage: #definition
 Title: "DMED Form 066 Bed Type to Organizational Specialization"
 Description: "Maps DMED bed_type values to the national organizational specialization code system. Geriatrics maps to organizational-specialization-cs#176.0. All 9 DMED values match item 3.3 'O'rin joy turi' of the order-399 Form 066 template (2025-12-26, list sheet '3.3.') one-to-one, including the composite wording 'Akusherlik va Ginekologik' and 'Narkologiya-Psixiatriya' - i.e. the composites are the form's own categories, not a DMED simplification (checked 2026-09-21). obstetrics_gynecology and narcology_psychiatry are therefore composite categories that organizational-specialization-cs splits further (148.0/150.0 and 157.0/158.0/161.0 respectively) - each now maps to a single canonical target picked 2026-09-16 to minimize expected misclassification; see the inline comment on each element for the reasoning. This is a judgment call, not a confirmed 1:1 fact - revisit if DHP/DMED ever exposes the finer distinction."
-* url = "https://terminology.dhp.uz/fhir/integrations/ConceptMap/dmed-form-066-bed-type-to-organizational-specialization"
-* name = "DMEDForm066BedTypeToOrganizationalSpecialization"
+* url = "https://terminology.dhp.uz/fhir/integrations/ConceptMap/dmed-form-066-bed-type-cm"
+* name = "DMEDForm066BedTypeCM"
 * status = #draft
-* experimental = false
+* experimental = true
 * publisher = "Uzinfocom"
 * group.source = Canonical(DMEDForm066BedTypeCS)
 * group.target = $location-form
@@ -139,15 +139,15 @@ Description: "Maps DMED bed_type values to the national organizational specializ
 * group.element[=].target[=].display = "Geriatrics for adults"
 * group.element[=].target[=].relationship = #equivalent
 
-Instance: dmed-form-066-treatment-outcome-to-subject-status
+Instance: dmed-form-066-treatment-outcome-cm
 InstanceOf: ConceptMap
 Usage: #definition
 Title: "DMED Form 066 Treatment Outcome to Encounter Subject Status"
 Description: "Maps DMED outcome_treatment health-state values to Encounter.subjectStatus, as specified on the Form 066 mapping page. death_certificate has no subject-status target and must not be repurposed as discharge disposition; death disposition is derived from result_treatment through the Form 003 ConceptMap dmed-form-003-result-treatment-discharge-disposition-cm. Confirmed 2026-09-21 against the order-399 Form 066 template (2025-12-26): item 3.7a 'Bemor holati' lists exactly the 4 mapped states (Tuzaldi, Ijobiy o'zgarish bilan, O'zgarishsiz, Og'irlashdi - the very displays of encounter-local-subject-status-cs) and no death value, so the noMap for death_certificate is backed by the form itself."
-* url = "https://terminology.dhp.uz/fhir/integrations/ConceptMap/dmed-form-066-treatment-outcome-to-subject-status"
-* name = "DMEDForm066TreatmentOutcomeToSubjectStatus"
+* url = "https://terminology.dhp.uz/fhir/integrations/ConceptMap/dmed-form-066-treatment-outcome-cm"
+* name = "DMEDForm066TreatmentOutcomeCM"
 * status = #draft
-* experimental = false
+* experimental = true
 * publisher = "Uzinfocom"
 * group[+].source = Canonical(DMEDForm066TreatmentOutcomeCS)
 * group[=].target = $encounter-local-subject-status-cs
@@ -177,15 +177,15 @@ Description: "Maps DMED outcome_treatment health-state values to Encounter.subje
 * group[=].element[=].display = "Констатация смерти"
 * group[=].element[=].noMap = true
 
-Instance: dmed-form-066-tuberculosis-resistance-to-sensitivity
+Instance: dmed-form-066-tuberculosis-resistance-cm
 InstanceOf: ConceptMap
 Usage: #definition
 Title: "DMED Form 066 Tuberculosis Resistance to Drug Susceptibility"
 Description: "Maps DMED tuberculosis_treatment_resistance values to the Form 066 tuberculosis drug susceptibility codes. The 5 values are item 9 'O'pka silida doriga sezgirlik' of the order-399 Form 066 template (2025-12-26, list sheet '9.': Sezgir, Monorezistentlik, Polirezistentlik, Multirezistentlik (MLU), O'ta rezistentlik (ShLU)) one-to-one - checked 2026-09-21."
-* url = "https://terminology.dhp.uz/fhir/integrations/ConceptMap/dmed-form-066-tuberculosis-resistance-to-sensitivity"
-* name = "DMEDForm066TuberculosisResistanceToSensitivity"
+* url = "https://terminology.dhp.uz/fhir/integrations/ConceptMap/dmed-form-066-tuberculosis-resistance-cm"
+* name = "DMEDForm066TuberculosisResistanceCM"
 * status = #draft
-* experimental = false
+* experimental = true
 * publisher = "Uzinfocom"
 * group.source = Canonical(DMEDForm066TuberculosisResistanceCS)
 * group.target = Canonical(TBDrugSensitivityCS)
