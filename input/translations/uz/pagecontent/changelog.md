@@ -2,6 +2,8 @@
 
 #### Qo'shildi
 
+<!-- CORE-RELEASE #200 -->
+
 066-shakl uchun DMED tokenlari kod tizimlari va [ConceptMap'lar](form-066-mapping.html) tibbiy yordam shakli, yetkazish muddati, o'rin turi, chiqarishdagi holat, to'lov turi, ijtimoiy holat, imtiyoz toifasi va silga qarshi dorilarga chidamlilikni hujjat yuboradigan kodlarga moslaydi. Davolash natijasi va tashxis turi 003 va 027-shakllar xaritalaridan foydalanadi. DMED `insurance_17_decree` yagona umumiy PF-17 moliyalashtirish kodi `covtp-0001-00015` ga moslashtiriladi; aniq jamg'arma manbadan taxmin qilinmaydi.
 
 #### O'zgartirildi
