@@ -46,8 +46,8 @@
 | Jinsi | Пол | Patient.gender | AdministrativeGender | male |
 | Fuqaroligi | Гражданство | Patient.extension[nationality] | Local code | Uzbekistan |
 | ID yoki Pasport | ID или паспорт | Patient.identifier[passportLocal] | - | AC1234567 |
-| Ijtimoiy holati | Социальное положение | [UZCoreSocioeconomicObservation](https://dhp.uz/fhir/core/en/StructureDefinition-uz-core-socioeconomic-observation.html).valueCodeableConcept | Local code | Unemployed |
-| Imtiyoz toifasi mavjud | Наличие льготной категории | UZCoreSocioeconomicObservation.valueCodeableConcept | Local code | Medical staff |
+| Ijtimoiy holati | Социальное положение | [UZCoreSocioeconomicObservation](https://dhp.uz/fhir/core/en/StructureDefinition-uz-core-socioeconomic-observation.html).valueCodeableConcept | Local code per [social status ConceptMap](ConceptMap-dmed-form-066-social-status-cm.html) | Unemployed |
+| Imtiyoz toifasi mavjud | Наличие льготной категории | UZCoreSocioeconomicObservation.valueCodeableConcept | Local code per [benefit category ConceptMap](ConceptMap-dmed-form-066-benefit-category-cm.html) | Medical staff |
 | Telefon | Телефон | Patient.telecom[phone].value | - | +998901234567 |
 | E-mail | E-mail | Patient.telecom[email].value | - | test@mail.com |
 | Bemor biriktirilgan muassasa | Прикреплённое учреждение | Patient.managingOrganization | Organization | Yunusobod tuman oilaviy poliklinikasi |
@@ -73,8 +73,8 @@
 | UZ | RU | Путь FHIR | Код | Пример |
 |----|----|------------|------|---------|
 | Tezkor yordam ko'rsatildi | Экстренная помощь оказана | Observation.valueBoolean | LOINC `57276-8` "Emergent care utilized during assessment period [CMS Assessment]" | true |
-| Yotqizish turi | Тип госпитализации | [Encounter](https://dhp.uz/fhir/core/en/StructureDefinition-uz-core-encounter.html).admission.admitSource | Local code | Without referral / Self-referred |
-| Kasallik yoki jarohatlangandan so'ng necha soatda | Через сколько часов после заболевания/травмы | Observation.valueCodeableConcept | Local code | Within first 6 hours |
+| Yotqizish turi | Тип госпитализации | [Encounter](https://dhp.uz/fhir/core/en/StructureDefinition-uz-core-encounter.html).priority | [ActPriority](https://terminology.hl7.org/ValueSet-v3-ActPriority.html) or [Encounter Local Priority](https://dhp.uz/fhir/core/en/CodeSystem-encounter-local-priority-cs.html) per [medical care form ConceptMap](ConceptMap-dmed-form-066-medical-care-form-cm.html) | `EM` "Emergency" |
+| Kasallik yoki jarohatlangandan so'ng necha soatda | Через сколько часов после заболевания/травмы | Observation.valueCodeableConcept | Local code per [urgency time ConceptMap](ConceptMap-dmed-form-066-urgency-time-cm.html) | Within first 6 hours |
 | Tez tibbiy yordam mashinasida keldi | Доставлен скорой помощью | Observation.valueBoolean | LOINC `LP97912-7` "Ambulance transport" | true |
 | Yo'llanma mavjud | Наличие направления | Observation.valueBoolean | LOINC `57133-1` "Referral note" | true |
 | Yo'llagan muassasa | Направившее учреждение | Organization.name | Organization | Yunusobod tuman tibbiyot birlashmasi |
@@ -89,13 +89,13 @@
 |----|----|------------|------|---------|
 | Qabul bo'limi tashxisi | Диагноз при поступлении | Condition.code | ICD-10 | J18.9 |
 | Yotqizilgan sanasi va vaqti | Дата и время госпитализации | Encounter.actualPeriod.start | - | 2026-01-05T10:00:00+05:00 |
-| O'rin joy turi | Тип койки | Encounter.location.form | Local code | Therapy |
+| O'rin joy turi | Тип койки | Encounter.location.form | Local code per [bed type ConceptMap](ConceptMap-dmed-form-066-bed-type-cm.html) | Therapy |
 | Chiqarilgan sanasi va vaqti | Дата и время выписки | Encounter.actualPeriod.end | - | 2026-01-15T14:00:00+05:00 |
 | Jami o'rin kunlar | Койко-дни | Observation.valueQuantity / Encounter.length | LOINC `78033-8` "Hospital stay duration" | 10 days |
 | Shundan, reanimatsiyada | Из них, в реанимации | Observation.valueQuantity | LOINC `LP76050-1` "Intensive care unit" | 0 days |
 | Chiqarilgan bo'lim | Отделение выписки | Organization.name | Local code | Therapeutic department |
-| Shifoxonadan chiqarish holati | Исход госпитализации | Encounter.admission.dischargeDisposition | Local code | Discharged |
-| Bemor holati | Состояние пациента | Encounter.subjectStatus | Local code | Recovered |
+| Shifoxonadan chiqarish holati | Исход госпитализации | Encounter.admission.dischargeDisposition | Local code per [Form 003 treatment result ConceptMap](ConceptMap-dmed-form-003-result-treatment-discharge-disposition-cm.html) | Discharged |
+| Bemor holati | Состояние пациента | Encounter.subjectStatus | Local code per [treatment outcome ConceptMap](ConceptMap-dmed-form-066-treatment-outcome-cm.html) | Recovered |
 
 ---
 
@@ -155,7 +155,7 @@
 
 | UZ | RU | Путь FHIR | Код | Пример |
 |----|----|------------|------|---------|
-| To'lov turi | Тип оплаты | Coverage.type | Local code | State Health Insurance treated case |
+| To'lov turi | Тип оплаты | Coverage.type | Local code per [payment type ConceptMap](ConceptMap-dmed-form-066-payment-type-cm.html) | State Health Insurance treated case |
 
 ---
 
@@ -173,7 +173,7 @@
 
 | UZ | RU | Путь FHIR | Код | Пример |
 |----|----|------------|------|---------|
-| O'pka silida doriga sezgirlik | Чувствительность туберкулёза к препаратам | Observation.valueCodeableConcept | LOINC `18769-0` "Microbial susceptibility tests Set" | Drug-sensitive |
+| O'pka silida doriga sezgirlik | Чувствительность туберкулёза к препаратам | Observation.valueCodeableConcept | LOINC `18769-0` "Microbial susceptibility tests Set" per [tuberculosis resistance ConceptMap](ConceptMap-dmed-form-066-tuberculosis-resistance-cm.html) | Drug-sensitive |
 
 ---
 
@@ -193,25 +193,6 @@
 | Davolovchi shifokor | Лечащий врач | [PractitionerRole](https://dhp.uz/fhir/core/en/StructureDefinition-uz-core-practitioner-role.html).practitioner | Local code | Rasulov B.B. |
 | Bo'lim boshlig'i | Заведующий отделением | PractitionerRole.practitioner | Local code | Qodirov A.A. |
 | Katta hamshira | Старшая медсестра | PractitionerRole.practitioner | Local code | Karimova D.D. |
-
----
-
-### Перевод значений DMED
-
-В этих ConceptMap указан код FHIR для каждого значения DMED в форме 066.
-
-| Поле DMED | ConceptMap |
-|----|----|
-| `medical_care_form` | [dmed-form-066-medical-care-form-cm](ConceptMap-dmed-form-066-medical-care-form-cm.html) |
-| `urgency_time` | [dmed-form-066-urgency-time-cm](ConceptMap-dmed-form-066-urgency-time-cm.html) |
-| `bed_type` | [dmed-form-066-bed-type-cm](ConceptMap-dmed-form-066-bed-type-cm.html) |
-| `outcome_treatment` | [dmed-form-066-treatment-outcome-cm](ConceptMap-dmed-form-066-treatment-outcome-cm.html) |
-| `payment_type` | [dmed-form-066-payment-type-cm](ConceptMap-dmed-form-066-payment-type-cm.html) |
-| `social_status` | [dmed-form-066-social-status-cm](ConceptMap-dmed-form-066-social-status-cm.html) |
-| `benefit_category` | [dmed-form-066-benefit-category-cm](ConceptMap-dmed-form-066-benefit-category-cm.html) |
-| `tuberculosis resistance` | [dmed-form-066-tuberculosis-resistance-cm](ConceptMap-dmed-form-066-tuberculosis-resistance-cm.html) |
-
-Результат лечения (`result_treatment`) и тип диагноза (`disease-codes data[].type`) имеют те же значения DMED, что и в других формах, поэтому форма 066 использует [карту результата лечения формы 003](ConceptMap-dmed-form-003-result-treatment-discharge-disposition-cm.html) и [карту типа диагноза формы 027](ConceptMap-dmed-form-027-diagnosis-type-cm.html). У значения `death_certificate` поля `outcome_treatment` нет кода: смерть передаётся через `result_treatment`. Для полей DMED, которых нет в форме 066 (`arrival_type`, `transportation_kind`, `hospitalization_reason`), карт нет.
 
 ---
 

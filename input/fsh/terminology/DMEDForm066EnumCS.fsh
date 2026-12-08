@@ -4,7 +4,7 @@
 CodeSystem: DMEDForm066MedicalCareFormCS
 Id: dmed-form-066-medical-care-form-cs
 Title: "DMED Form 066 Medical Care Form"
-Description: "Source codes used by DMED data.medical_care_form in Form 066."
+Description: "DMED Form 066 medical care form codes."
 * insert OriginalCodeSystemDraft(dmed-form-066-medical-care-form-cs)
 * ^language = #ru
 * #emergency "Экстренная"
@@ -15,7 +15,7 @@ Description: "Source codes used by DMED data.medical_care_form in Form 066."
 CodeSystem: DMEDForm066UrgencyTimeCS
 Id: dmed-form-066-urgency-time-cs
 Title: "DMED Form 066 Urgency Time"
-Description: "Source codes used by DMED data.urgency_time in Form 066."
+Description: "DMED Form 066 urgency time codes."
 * insert OriginalCodeSystemDraft(dmed-form-066-urgency-time-cs)
 * ^language = #ru
 * #after_24_hours "После 24 часов"
@@ -25,7 +25,7 @@ Description: "Source codes used by DMED data.urgency_time in Form 066."
 CodeSystem: DMEDForm066BedTypeCS
 Id: dmed-form-066-bed-type-cs
 Title: "DMED Form 066 Bed Type"
-Description: "Source codes used by DMED data.bed_type in Form 066."
+Description: "DMED Form 066 bed type codes."
 * insert OriginalCodeSystemDraft(dmed-form-066-bed-type-cs)
 * ^language = #ru
 * #geriatrics "Гериатрия"
@@ -41,7 +41,7 @@ Description: "Source codes used by DMED data.bed_type in Form 066."
 CodeSystem: DMEDForm066TreatmentOutcomeCS
 Id: dmed-form-066-treatment-outcome-cs
 Title: "DMED Form 066 Treatment Outcome"
-Description: "Source codes used by DMED data.outcome_treatment in Form 066."
+Description: "DMED Form 066 treatment outcome codes."
 * insert OriginalCodeSystemDraft(dmed-form-066-treatment-outcome-cs)
 * ^language = #ru
 * #better "Стало лучше"
@@ -53,7 +53,7 @@ Description: "Source codes used by DMED data.outcome_treatment in Form 066."
 CodeSystem: DMEDForm066PaymentTypeCS
 Id: dmed-form-066-payment-type-cs
 Title: "DMED Form 066 Payment Type"
-Description: "Source codes used by DMED data.payment_type in Form 066."
+Description: "DMED Form 066 payment type codes."
 * insert OriginalCodeSystemDraft(dmed-form-066-payment-type-cs)
 * ^language = #ru
 * #fond_VAQF "VAQF - Благотворительный общественный фонд"
@@ -68,7 +68,7 @@ Description: "Source codes used by DMED data.payment_type in Form 066."
 CodeSystem: DMEDForm066TuberculosisResistanceCS
 Id: dmed-form-066-tuberculosis-resistance-cs
 Title: "DMED Form 066 Tuberculosis Treatment Resistance"
-Description: "Source codes used by DMED data.tuberculosis_treatment_resistance in Form 066."
+Description: "DMED Form 066 tuberculosis treatment resistance codes."
 * insert OriginalCodeSystemDraft(dmed-form-066-tuberculosis-resistance-cs)
 * ^language = #ru
 * #extremely_resistant "Чрезвычайная резистентность"
@@ -80,7 +80,7 @@ Description: "Source codes used by DMED data.tuberculosis_treatment_resistance i
 CodeSystem: DMEDForm066SocialStatusCS
 Id: dmed-form-066-social-status-cs
 Title: "DMED Form 066 Social Status"
-Description: "Source codes used by DMED social_status in Form 066."
+Description: "DMED Form 066 social status codes."
 * insert OriginalCodeSystemDraft(dmed-form-066-social-status-cs)
 * ^language = #ru
 * #military "Военная служба"
@@ -93,7 +93,7 @@ Description: "Source codes used by DMED social_status in Form 066."
 CodeSystem: DMEDForm066BenefitCategoryCS
 Id: dmed-form-066-benefit-category-cs
 Title: "DMED Form 066 Benefit Category"
-Description: "Source codes used by DMED beneficiary data[].category in Form 066. The source list was recovered from the web-client translation dictionary and requires backend confirmation."
+Description: "DMED Form 066 benefit category codes."
 * insert OriginalCodeSystemDraft(dmed-form-066-benefit-category-cs)
 * ^language = #ru
 * #cancer_patients "Лица, страдающие онкологическими заболеваниями"

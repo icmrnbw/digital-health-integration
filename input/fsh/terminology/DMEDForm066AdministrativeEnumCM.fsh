@@ -2,7 +2,7 @@ Instance: dmed-form-066-payment-type-cm
 InstanceOf: ConceptMap
 Usage: #definition
 Title: "DMED Form 066 Payment Type to Coverage Type"
-Description: "Maps DMED payment_type values to national coverage type codes. The PF-17 insurance value maps to the general PF-17 coverage type without inferring a specific fund. fond_VAQF maps to its own coverage-type-cs#covtp-0001-00014 code, added 2026-09-16 (previously approximated via the unrelated Sakhovat fund code)."
+Description: "Maps DMED Form 066 payment types to UZ Core coverage types."
 * url = "https://terminology.dhp.uz/fhir/integrations/ConceptMap/dmed-form-066-payment-type-cm"
 * name = "DMEDForm066PaymentTypeCM"
 * status = #draft
@@ -56,7 +56,7 @@ Instance: dmed-form-066-social-status-cm
 InstanceOf: ConceptMap
 Usage: #definition
 Title: "DMED Form 066 Social Status to National Social Status"
-Description: "Maps DMED social_status values to the national social status code system. All 6 DMED values match item 1.9 'Ijtimoiy holati' of the order-399 Form 066 template (2025-12-26, list sheet '1.9.': Ishlaydi, Ishlamaydi, O'quvchi, Talaba, Harbiy xizmatda, Imtiyoz toifasi mavjud) one-to-one - checked 2026-09-21."
+Description: "Maps DMED Form 066 social status values to UZ Core social status codes."
 * url = "https://terminology.dhp.uz/fhir/integrations/ConceptMap/dmed-form-066-social-status-cm"
 * name = "DMEDForm066SocialStatusCM"
 * status = #draft
@@ -99,7 +99,7 @@ Instance: dmed-form-066-benefit-category-cm
 InstanceOf: ConceptMap
 Usage: #definition
 Title: "DMED Form 066 Benefit Category to National Benefits"
-Description: "Maps DMED beneficiary category values to the national benefits code system. All 20 categories now resolved. Revisited 2026-09-17: the hematological-disease category is confirmed by primary legislation - Presidential Decree No. UP-88 dated 2025-05-19 added it as item 19 of Annex 2 to Decree No. UP-3214 (https://lex.uz/ru/docs/170150), the legal basis for benefits-cs. Target code benefits-cs#regis0004.00024 added accordingly (digital-health-ig, next free sequential slot - does not mirror the decree's own item numbering). Also confirmed live in DMED (2026-09-17): the field is an editable dropdown under the patient record (Пациенты -> patient -> 'Изменить учеты' -> 'Льготный пациент'), not read-only as first assumed. Confirmed 2026-09-21 against the order-399 template (2025-12-26): item 1.9a 'Imtiyoz toifasi mavjud' with the attached list sheet '1.9a. Imtiyoz royxati' enumerating exactly these 20 categories (items 1-8, 91, 92, 10-20, including 19 hematological diseases and 20 long-serving state medical workers), so this is a genuine Form 066 field, not a DMED-only one."
+Description: "Maps DMED Form 066 benefit categories to UZ Core benefit codes."
 * url = "https://terminology.dhp.uz/fhir/integrations/ConceptMap/dmed-form-066-benefit-category-cm"
 * name = "DMEDForm066BenefitCategoryCM"
 * status = #draft
