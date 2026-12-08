@@ -107,8 +107,3 @@ The Target Code System http://hl7.org/fhir/sid/icd-10 is not fully defined and p
 
 # CI workflows and editors use the helper scripts in scripts/ and .github/scripts/; the IG Publisher never runs them. Root-folder scripts stay an error and aren't covered by this
 % in sub-folders: %
-
-# CORE-RELEASE #200
-# covtp-0001-00015 (PF-17) is published after uz.dhp.core 0.14.0; the Form 066 payment type map
-# targets it. Remove once the dependency moves to the UZ Core release that has it.
-%The target code 'covtp-0001-00015' is not valid in the code system%
