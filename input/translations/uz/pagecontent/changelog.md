@@ -1,5 +1,19 @@
 ### Ishlab chiqilmoqda
 
+#### Qo'shildi
+
+[Farmatsevtika qo'mitasi reyestri ATX kodlari xaritasi](ConceptMap-pharmcom-registry-atc-to-who-atc-cm.html) reyestrning joriy WHO ATC da yo'q 76 ta ATX kodini almashtiradi.
+
+[Farmatsevtika qo'mitasi reyestri dori shakllari xaritasi](ConceptMap-pharmcom-registry-dose-form-to-medication-doseform-cm.html) reyestrning 650 ta dori shaklini UZ Core dori shakllari bilan bog'laydi.
+
+[Farmatsevtika qo'mitasi reyestri faol moddalar xaritasi](ConceptMap-pharmcom-registry-substance-to-inn-cm.html) INN kodlari bor preparatlardagi 1 802 ta [reyestr faol moddasidan](CodeSystem-pharmcom-registry-substance-cs.html) 1 426 tasini, tuzlar va gidratlar bilan birga, `Medication.ingredient` uchun UZ Core INN kodlari bilan bog'laydi.
+
+[Prescription MedicationDispense](StructureDefinition-prescription-medication-dispense.html) GTIN va Asl Belgisi kodlarini alohida identifikatorlarda uzatadi; berish hodisasining kaliti faqat DMED identifikatoridir. Berishdan bosh tortish `declined` holati va sabab bilan uzatiladi; DMED da u retseptni ham bekor qiladi.
+
+[Prescription Provenance](StructureDefinition-prescription-provenance.html) UZ Core DeviceRequest’ga ham havola qila oladi — bachadon ichi tizimiga retsept uchun.
+
+[Retseptlar integratsiyasi](prescription.html) DMED elektron retseptlar, tasdiqlash, dori berish va dori yuborish ma'lumotlarini DHP ga qanday yuborishini oltita Prescription profili bilan tavsiflaydi. ConceptMap lar DMED retsept turi va holati, INN, dori shakli, yuborish yo'li, qabul qilish vaqti, chastota davri va bekor qilish sababini UZ Core va xalqaro kodlarga o'tkazadi. Faqat shubhasiz moslik e'lon qilinadi, shuning uchun mosligi yo'q DMED qiymati tekshirilguncha rad etiladi. Dori yuborish DMED post omboridagi dori yuborilgan pozitsiyaga havola qiladi: bu seriya raqami va yaroqlilik muddati bo'lgan bitta partiya, uning identifikatori yangi [DMED davolash kursi ombor pozitsiyasi](NamingSystem-dmed-treatment-item-identifier-system.html) identifikator tizimida. Dori yuborish, agar DHP da mavjud bo'lsa, kurs yaratilgan qabul Encounter iga va kursning CarePlan iga havola qiladi va kurs hamda kurs tayinlovi id larini doim yangi [DMED davolash kursi](NamingSystem-dmed-treatment-course-identifier-system.html) va [DMED davolash kursi tayinlovi](NamingSystem-dmed-treatment-course-order-identifier-system.html) identifikator tizimlarida yuboradi. Retsept ham u yozilgan qabul Encounter iga havola qilishi mumkin.
+
 #### O'zgartirildi
 
 [Blood Service Operations](CodeSystem-blood-component-processing-cs.html): plazmani fraksiyalashga yo'naltirish kodi qo'shildi.
@@ -19,18 +33,6 @@
 [Blood InventoryReport](StructureDefinition-blood-inventoryreport.html) qon zaxiralarini saqlash joyi, qon guruhi va mahsulot turi bo'yicha [zaxira holati](InventoryReport-example-blood-inventory-snapshot.html) yoki [utilizatsiya](InventoryReport-example-blood-inventory-disposal.html) sifatida uzatadi, [Blood Service](blood-service.html#stock) sahifasi esa zaxiralarni hisobga olishda undan foydalanadi. Har bir pozitsiya toifasi o'zbek va rus tillaridagi [tarjimalari](CodeSystem-blood-group-rh-snomed-cs.html) bilan SNOMED CT [qon guruhi va Rezus mansubligi](ValueSet-blood-group-rh-vs.html) qiymatlar to'plamidan, mahsulot esa UZ Core qon mahsuloti turlari to'plamidan olinadi.
 
 [Dispensary Condition](StructureDefinition-dispensary-condition.html) bemor dispanser hisobiga olingan tashxisni qayd etadi. DMED `disease_nature` qiymati o'tkir va yarim o'tkir kasallik uchun HL7 `condition-diseaseCourse` kengaytmasida yoki hayotda yoki joriy yilda birinchi marta aniqlangan kasallik uchun yangi [Dispensary Disease Episodicity](StructureDefinition-dispensary-disease-episodicity.html) kengaytmasida, joriy yil uchun mahalliy `chr-0128-0005` dan tashqari SNOMED CT kodlari bilan yuboriladi. [DMED ConceptMap](ConceptMap-dmed-dispensary-disease-nature-to-dhp.html) har bir DMED qiymati uchun kodni beradi. Misollar [o'tkir miokard infarkti](Condition-example-dispensary-condition.html)ni uning [dispanser EpisodeOfCare](EpisodeOfCare-example-dispensary-episode-of-care.html)i bilan va [joriy yilda birinchi marta aniqlangan gipertenziya](Condition-example-dispensary-condition-first-this-year.html)ni ko'rsatadi.
-
-[Farmatsevtika qo'mitasi reyestri ATX kodlari xaritasi](ConceptMap-pharmcom-registry-atc-to-who-atc-cm.html) reyestrning joriy WHO ATC da yo'q 76 ta ATX kodini almashtiradi.
-
-[Farmatsevtika qo'mitasi reyestri dori shakllari xaritasi](ConceptMap-pharmcom-registry-dose-form-to-medication-doseform-cm.html) reyestrning 650 ta dori shaklini UZ Core dori shakllari bilan bog'laydi.
-
-[Farmatsevtika qo'mitasi reyestri faol moddalar xaritasi](ConceptMap-pharmcom-registry-substance-to-inn-cm.html) INN kodlari bor preparatlardagi 1 802 ta [reyestr faol moddasidan](CodeSystem-pharmcom-registry-substance-cs.html) 1 426 tasini, tuzlar va gidratlar bilan birga, `Medication.ingredient` uchun UZ Core INN kodlari bilan bog'laydi.
-
-[Prescription MedicationDispense](StructureDefinition-prescription-medication-dispense.html) GTIN va Asl Belgisi kodlarini alohida identifikatorlarda uzatadi; berish hodisasining kaliti faqat DMED identifikatoridir. Berishdan bosh tortish `declined` holati va sabab bilan uzatiladi; DMED da u retseptni ham bekor qiladi.
-
-[Prescription Provenance](StructureDefinition-prescription-provenance.html) UZ Core DeviceRequest’ga ham havola qila oladi — bachadon ichi tizimiga retsept uchun.
-
-[Retseptlar integratsiyasi](prescription.html) DMED elektron retseptlar, tasdiqlash, dori berish va dori yuborish ma'lumotlarini DHP ga qanday yuborishini oltita Prescription profili bilan tavsiflaydi. ConceptMap lar DMED retsept turi va holati, INN, dori shakli, yuborish yo'li, qabul qilish vaqti, chastota davri va bekor qilish sababini UZ Core va xalqaro kodlarga o'tkazadi. Faqat shubhasiz moslik e'lon qilinadi, shuning uchun mosligi yo'q DMED qiymati tekshirilguncha rad etiladi. Dori yuborish DMED post omboridagi dori yuborilgan pozitsiyaga havola qiladi: bu seriya raqami va yaroqlilik muddati bo'lgan bitta partiya, uning identifikatori yangi [DMED davolash kursi ombor pozitsiyasi](NamingSystem-dmed-treatment-item-identifier-system.html) identifikator tizimida. Dori yuborish, agar DHP da mavjud bo'lsa, kurs yaratilgan qabul Encounter iga va kursning CarePlan iga havola qiladi va kurs hamda kurs tayinlovi id larini doim yangi [DMED davolash kursi](NamingSystem-dmed-treatment-course-identifier-system.html) va [DMED davolash kursi tayinlovi](NamingSystem-dmed-treatment-course-order-identifier-system.html) identifikator tizimlarida yuboradi. Retsept ham u yozilgan qabul Encounter iga havola qilishi mumkin.
 
 #### O'zgartirildi
 
