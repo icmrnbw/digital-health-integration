@@ -8,9 +8,17 @@
 
 #### O'zgartirildi
 
+[Blood Service Operations](CodeSystem-blood-component-processing-cs.html): plazmani fraksiyalashga yo'naltirish kodi qo'shildi.
+
+[Blood ServiceRequest](StructureDefinition-blood-servicerequest.html): yangi muzlatilgan plazma birligi va ijrochi sifatida fraksiyalash korxonasi ko'rsatilgan [fraksiyalashga yo'naltirish misoli](ServiceRequest-example-blood-plasma-fractionation-order.html) qo'shildi.
+
 CI va reliz yig'ishlarida eng so'nggi versiyani yuklab olish o'rniga IG Publisher 3.0.9 aniq belgilandi. Publisher 3.0.10 uchun sayt skriptlari va shablonini alohida moslashtirish kerak; QA chegaralari va ogohlantirishlarni bostirish qoidalari o'zgartirilmadi.
 
-[ServiceRequest treatment bases](CodeSystem-orders-service-request-basis-cs.html) taqdim etilgan DHP ro'yxati asosida yangilandi, unda mavjud bo'lmagan 48 ta kod eskirgan deb belgilandi. Yangi [DMED manba kodlari](CodeSystem-dmed-orders-service-request-basis-cs.html), ularning [qiymatlar to'plami](ValueSet-dmed-orders-service-request-basis-vs.html) va [ConceptMap](ConceptMap-dmed-orders-service-request-basis-to-dhp.html) DMED davolash asoslarini DHP kodlariga moslashtiradi.
+[ServiceRequest treatment bases](CodeSystem-orders-service-request-basis-cs.html) taqdim etilgan DHP ro'yxati asosida yangilandi, unda mavjud bo'lmagan 48 ta kod foydalanishdan chiqarildi, shuning uchun ular yangi ma'lumotlarda ishlatilmaydi. Yangi [DMED manba kodlari](CodeSystem-dmed-orders-service-request-basis-cs.html), ularning [qiymatlar to'plami](ValueSet-dmed-orders-service-request-basis-vs.html) va [ConceptMap](ConceptMap-dmed-orders-service-request-basis-to-dhp.html) DMED davolash asoslarini DHP kodlariga moslashtiradi.
+
+#### Hujjatlashtirish
+
+[Orders](orders.html) sahifasi boshqa integratsiya sahifalari shaklida qayta yozildi: resurslar diagrammasi va har bir resurs uchun bitta moslik jadvali - yo'llanma, har bir tasdiqlash bosqichi, imtiyoz va chiqish epikrizi. Imtiyoz misoli endi sahifada tavsiflanganidek UZ Core ijtimoiy-iqtisodiy kuzatuvi hisoblanadi, mutaxassis rolini urolog kodi bilan urolog egallaydi, respublika komissiyasi bosqichi esa respublika komissiyasi tashkilotiga tegishli.
 
 ### Versiya 0.14.0
 
