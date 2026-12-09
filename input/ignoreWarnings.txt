@@ -108,7 +108,7 @@ The Target Code System http://hl7.org/fhir/sid/icd-10 is not fully defined and p
 # CI workflows and editors use the helper scripts in scripts/ and .github/scripts/; the IG Publisher never runs them. Root-folder scripts stay an error and aren't covered by this
 % in sub-folders: %
 
-# Prescription ConceptMaps from flat source code systems (DMED INN, dose forms and routes, Pharmaceutical
+# Prescription ConceptMaps from flat source code systems (DMED INN, dose forms, routes, intake timing and frequency periods, Pharmaceutical
 # Committee registry substances and dose forms) map several source codes to one target, which the validator
 # reads as a claim about a source hierarchy that these code systems do not have. Listed by exact message so
 # that other ConceptMaps still report it; regenerate this list when these maps change.
@@ -1583,6 +1583,8 @@ The codes 97 and 6020 are both mapped to 003225 as 'equivalent', which means tha
 The codes 98 and 3816 are both mapped to 007134 as 'equivalent', which means that they have the same meaning
 The codes 99 and 2370 are both mapped to 008522 as 'equivalent', which means that they have the same meaning
 The codes 99 and 4283 are both mapped to 008522 as 'equivalent', which means that they have the same meaning
+The codes before_bedtime and before_night are both mapped to HS as 'equivalent', which means that they have the same meaning
+The codes day and full_day are both mapped to d as 'equivalent', which means that they have the same meaning
 
 # WHO ATC is not loaded in the build, and the registry ATC map deliberately maps older ATC codes to current
 # WHO ATC 2026 codes.
