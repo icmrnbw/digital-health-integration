@@ -8,6 +8,8 @@
 
 #### O'zgartirildi
 
+CI va reliz yig'ishlarida eng so'nggi versiyani yuklab olish o'rniga IG Publisher 3.0.9 aniq belgilandi. Publisher 3.0.10 uchun sayt skriptlari va shablonini alohida moslashtirish kerak; QA chegaralari va ogohlantirishlarni bostirish qoidalari o'zgartirilmadi.
+
 [ServiceRequest treatment bases](CodeSystem-orders-service-request-basis-cs.html) taqdim etilgan DHP ro'yxati asosida yangilandi, unda mavjud bo'lmagan 48 ta kod eskirgan deb belgilandi. Yangi [DMED manba kodlari](CodeSystem-dmed-orders-service-request-basis-cs.html), ularning [qiymatlar to'plami](ValueSet-dmed-orders-service-request-basis-vs.html) va [ConceptMap](ConceptMap-dmed-orders-service-request-basis-to-dhp.html) DMED davolash asoslarini DHP kodlariga moslashtiradi.
 
 ### Versiya 0.14.0

@@ -8,6 +8,8 @@ DMED source code systems and [ConceptMaps](form-066-mapping.html) for Form 066 m
 
 #### Changed
 
+CI and release builds use IG Publisher 3.0.9 explicitly instead of downloading the latest version. Publisher 3.0.10 requires a separate migration of the site scripts and template; QA thresholds and warning suppressions are unchanged.
+
 [ServiceRequest treatment bases](CodeSystem-orders-service-request-basis-cs.html) are updated from the supplied DHP list, and the 48 codes absent from it are deprecated. The new [DMED source codes](CodeSystem-dmed-orders-service-request-basis-cs.html), their [value set](ValueSet-dmed-orders-service-request-basis-vs.html) and [ConceptMap](ConceptMap-dmed-orders-service-request-basis-to-dhp.html) map DMED treatment bases to DHP codes.
 
 ### Version 0.14.0
