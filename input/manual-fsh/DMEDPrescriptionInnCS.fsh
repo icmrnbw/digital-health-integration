@@ -1,7 +1,7 @@
 CodeSystem: DMEDPrescriptionInnCS
 Id: dmed-prescription-inn-cs
 Title: "DMED prescription INN"
-Description: "International non-proprietary name (INN) identifiers of the DMED prescriptions API (`inn_id`), with their Uzbek, Russian and English names. A combination INN, such as ibuprofen + paracetamol, is one identifier; its components are separate identifiers. Exported from DMED on 2026-10-05."
+Description: "DMED international non-proprietary names (INN), with their Uzbek, Russian and English names. A combination INN, such as ibuprofen + paracetamol, is one code; its components are separate codes."
 * insert OriginalCodeSystemDraft(dmed-prescription-inn-cs)
 * ^publisher = "Uzinfocom"
 

@@ -32,9 +32,9 @@ Description: "Medication administration performed by healthcare personnel in a D
 * subject only Reference(UZCorePatient)
 * basedOn 0..1 MS
 * basedOn only Reference(UZCoreCarePlan)
-* basedOn ^comment = "The DMED treatment course, when DHP has its CarePlan. DMED sends CarePlan only for courses created at an outpatient appointment; the course and course order ids are always sent in identifier."
+* basedOn ^comment = "The DMED treatment course, when DHP has its CarePlan. DHP has a CarePlan only for courses created at an outpatient appointment; the course and course order ids are always sent in identifier."
 * encounter MS
-* encounter ^comment = "The appointment Encounter the treatment course was created in, found by its DMED identifier `<appointment id>-appointment`. Not sent for courses without an appointment."
+* encounter ^comment = "The appointment Encounter the treatment course was created in, when DHP has it. Not sent for courses without an appointment."
 * occurence[x] only dateTime
 * occurenceDateTime 1..1 MS
 * recorded 1..1 MS
@@ -45,7 +45,7 @@ Description: "Medication administration performed by healthcare personnel in a D
 * dosage.text MS
 * dosage.route 1..1 MS
 * dosage.method MS
-* dosage.method ^comment = "The DMED `administration_method` code from DMEDAdministrationMethodCS, plus the route that the DMED Administration Method to FHIR Route ConceptMap gives for it."
+* dosage.method ^comment = "The DMED administration method code from DMEDAdministrationMethodCS, plus the route that the DMED administration method to FHIR route ConceptMap gives for it."
 * dosage.dose 1..1 MS
 * dosage.dose.value 1..1 MS
 * dosage.dose.unit 1..1 MS

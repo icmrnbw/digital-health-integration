@@ -1,7 +1,7 @@
 CodeSystem: PharmcomRegistryDoseFormCS
 Id: pharmcom-registry-dose-form-cs
 Title: "Pharmaceutical Committee registry dose form"
-Description: "Dose form identifiers of the Pharmaceutical Committee drug registry (`medicine_form_item_id`) with their Russian names. Exported on 2026-11-02, extended on 2026-11-17."
+Description: "Dose forms of the Pharmaceutical Committee drug registry, with their Russian names."
 * insert OriginalCodeSystemDraft(pharmcom-registry-dose-form-cs)
 * ^language = #ru
 * ^publisher = "Uzinfocom"

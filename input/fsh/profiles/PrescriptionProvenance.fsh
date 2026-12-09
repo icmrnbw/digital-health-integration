@@ -2,7 +2,7 @@ Profile: PrescriptionProvenance
 Parent: Provenance
 Id: prescription-provenance
 Title: "Prescription Provenance"
-Description: "Authorship and signature provenance for prescription resources. This integration profile is required because UZCoreProvenance binds activity to signature activity types and allows only PractitionerRole agents."
+Description: "Signature of a prescription version. It derives from base Provenance because UZCoreProvenance does not yet allow MedicationRequest, MedicationDispense or MedicationAdministration as a target; it keeps the UZ Core activity binding."
 * ^status = #draft
 * ^experimental = true
 * insert PrescriptionMetaSource
@@ -12,7 +12,7 @@ Description: "Authorship and signature provenance for prescription resources. Th
 * occurredDateTime 1..1 MS
 * recorded 1..1 MS
 * activity 1..1 MS
-* activity from PrescriptionWorkflowActionVS (required)
+* activity from $provenance-activity-types-vs (required)
 * patient 1..1 MS
 * patient only Reference(UZCorePatient)
 * agent MS

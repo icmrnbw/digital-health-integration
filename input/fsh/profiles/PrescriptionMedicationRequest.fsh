@@ -60,7 +60,7 @@ Description: "Electronic prescription created in DMED."
 * medication only CodeableReference(PrescriptionMedication)
 * subject MS
 * encounter MS
-* encounter ^comment = "The appointment Encounter the prescription was written in, when DMED sends the appointment id and DHP has the Encounter. Not sent otherwise."
+* encounter ^comment = "The appointment Encounter the prescription was written in, when DHP has it. Not sent otherwise."
 * authoredOn 1..1 MS
 * requester 1..1 MS
 * reason MS
@@ -80,9 +80,9 @@ Description: "Electronic prescription created in DMED."
 * dosageInstruction.timing.repeat.periodUnit 1..1 MS
 * dosageInstruction.timing.repeat.boundsDuration MS
 * dosageInstruction.route MS
-* dosageInstruction.route ^comment = "The route that the DMED Prescription Route to FHIR Route ConceptMap gives for `drug_administration_route_id`. Left out when the DMED value names a method rather than a route; the DMED code is then in `method`."
+* dosageInstruction.route ^comment = "The route that the DMED prescription route to FHIR route ConceptMap gives for the DMED route. Left out when the DMED route names a method rather than a route; the DMED code is then in `method`."
 * dosageInstruction.method MS
-* dosageInstruction.method ^comment = "The DMED `drug_administration_route_id` code from DMEDPrescriptionRouteCS when it names a method rather than a route, such as Инстилляция or Капельно."
+* dosageInstruction.method ^comment = "The DMED route code from DMEDPrescriptionRouteCS when it names a method rather than a route, such as Инстилляция or Капельно."
 * dosageInstruction.doseAndRate 1..* MS
 * dosageInstruction.doseAndRate.doseQuantity 1..1 MS
 * dosageInstruction.doseAndRate.doseQuantity.value 1..1 MS

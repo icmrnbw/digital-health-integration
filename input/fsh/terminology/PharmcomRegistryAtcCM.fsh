@@ -2,7 +2,7 @@ Instance: pharmcom-registry-atc-to-who-atc-cm
 InstanceOf: ConceptMap
 Usage: #definition
 Title: "Pharmaceutical Committee registry ATC to current WHO ATC"
-Description: "Maps ATC codes of the Pharmaceutical Committee drug registry (`certificate.atcs[].code`) that are not in the current WHO ATC, mostly codes WHO has moved, to a current WHO ATC code. Checked against WHO ATC 2026 on tx.fhir.org on 2026-11-09."
+Description: "Maps ATC codes of the Pharmaceutical Committee drug registry that are not in the current WHO ATC, mostly codes WHO has moved, to a current WHO ATC code."
 * url = "https://terminology.dhp.uz/fhir/integrations/ConceptMap/pharmcom-registry-atc-to-who-atc-cm"
 * name = "PharmcomRegistryAtcToWhoAtcCM"
 * status = #draft
@@ -10,7 +10,7 @@ Description: "Maps ATC codes of the Pharmaceutical Committee drug registry (`cer
 * publisher = "Uzinfocom"
 
 * group[+].source = $atc
-* group[=].target = $atc
+* group[=].target = "http://www.whocc.no/atc|2026"
 * group[=].element[+].code = #A02DA
 * group[=].element[=].target[+].code = #A03AX13
 * group[=].element[=].target[=].display = "silicones"

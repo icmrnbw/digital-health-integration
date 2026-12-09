@@ -1,24 +1,3 @@
-CodeSystem: PrescriptionWorkflowActionCS
-Id: prescription-workflow-action-cs
-Title: "Prescription workflow action"
-Description: "Actions recorded in prescription Provenance. Provenance is sent only with a signature, when a prescription is signed at creation or signed again after editing; status changes are recorded in AuditEvent."
-* insert OriginalCodeSystemDraft(prescription-workflow-action-cs)
-* ^publisher = "Uzinfocom"
-* #sign "Retseptni imzolash"
-  * ^designation[0].language = #ru
-  * ^designation[=].value = "Подписание рецепта"
-  * ^designation[+].language = #en
-  * ^designation[=].value = "Sign prescription"
-
-ValueSet: PrescriptionWorkflowActionVS
-Id: prescription-workflow-action-vs
-Title: "Prescription workflow action"
-Description: "Allowed actions in the DMED Prescription workflow."
-* insert IntegrationsValueSet(prescription-workflow-action-vs)
-* ^status = #draft
-* ^experimental = true
-* include codes from system PrescriptionWorkflowActionCS
-
 CodeSystem: PrescriptionErrorCS
 Id: prescription-error-cs
 Title: "Prescription integration error"
@@ -83,7 +62,7 @@ Description: "Allowed prescription-specific error codes."
 CodeSystem: DMEDPrescriptionTypeCS
 Id: dmed-prescription-type-cs
 Title: "DMED prescription type"
-Description: "Source codes used by the DMED prescriptions API."
+Description: "DMED prescription types."
 * insert OriginalCodeSystemDraft(dmed-prescription-type-cs)
 * ^language = #en
 * #simple "Ordinary"
@@ -101,7 +80,7 @@ Description: "Source prescription types used by DMED."
 CodeSystem: DMEDPrescriptionStatusCS
 Id: dmed-prescription-status-cs
 Title: "DMED prescription status"
-Description: "Source business statuses observed in GET /api/prescriptions/v1/prescriptions on 2026-09-17. Codes reproduce the DMED API query and payload values exactly."
+Description: "DMED prescription statuses. DMED combines prescription, approval and dispensing states in one status."
 * insert OriginalCodeSystemDraft(dmed-prescription-status-cs)
 * ^language = #en
 * ^publisher = "Uzinfocom"
@@ -145,7 +124,7 @@ Description: "Source statuses used by the DMED Prescription workflow."
 CodeSystem: DMEDPrescriptionRouteCS
 Id: dmed-prescription-route-cs
 Title: "DMED prescription route"
-Description: "Route of administration identifiers of the DMED prescriptions API (`drug_administration_route_id`, dictionary `GET /api/prescriptions/v1/drug-administration-routes`), with their Russian names as DMED shows them. Exported from the DMED test environment on 2026-11-03."
+Description: "DMED prescription routes of administration, with the Russian names DMED shows."
 * insert OriginalCodeSystemDraft(dmed-prescription-route-cs)
 * ^language = #ru
 * ^publisher = "Uzinfocom"
@@ -209,7 +188,7 @@ Description: "Route of administration identifiers of the DMED prescriptions API 
 ValueSet: DMEDPrescriptionRouteVS
 Id: dmed-prescription-route-vs
 Title: "DMED prescription route"
-Description: "All route of administration identifiers of the DMED prescriptions API."
+Description: "All DMED prescription routes of administration."
 * insert IntegrationsValueSet(dmed-prescription-route-vs)
 * ^status = #draft
 * ^experimental = true
@@ -218,7 +197,7 @@ Description: "All route of administration identifiers of the DMED prescriptions 
 CodeSystem: DMEDAdministrationMethodCS
 Id: dmed-administration-method-cs
 Title: "DMED administration method"
-Description: "Administration methods of a DMED treatment course item (`administration_method`). DMED keeps them as a fixed list in its frontend, shared with the anesthesia induction methods of the surgery module; the codes are DMED's own and the displays are its Russian labels. The label of `parenteral` is shown in DMED with a typo (Пареневрально) and is corrected here. Taken from the DMED test environment on 2026-11-04."
+Description: "Administration methods of a DMED treatment course item, with the Russian names DMED shows. DMED shows the name of parenteral with a typo, corrected here."
 * insert OriginalCodeSystemDraft(dmed-administration-method-cs)
 * ^language = #ru
 * ^publisher = "Uzinfocom"

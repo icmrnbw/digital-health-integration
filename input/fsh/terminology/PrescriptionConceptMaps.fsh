@@ -1,8 +1,8 @@
 Instance: dmed-prescription-type-to-medication-request-category
 InstanceOf: ConceptMap
 Usage: #definition
-Title: "DMED Prescription Type to MedicationRequest Category"
-Description: "Maps the DMED API prescription type to `MedicationRequest.category`. Every DMED prescription is outpatient; a reimbursement prescription also gets the UZ Core reimbursable order code. An ordinary prescription is the one without that code."
+Title: "DMED prescription type to MedicationRequest category"
+Description: "Maps the DMED prescription type to `MedicationRequest.category`. Every DMED prescription is outpatient; a reimbursement prescription also gets the UZ Core reimbursable order code. An ordinary prescription is the one without that code."
 * url = "https://terminology.dhp.uz/fhir/integrations/ConceptMap/dmed-prescription-type-to-medication-request-category"
 * name = "DMEDPrescriptionTypeToMedicationRequestCategory"
 * status = #active
@@ -30,8 +30,8 @@ Description: "Maps the DMED API prescription type to `MedicationRequest.category
 Instance: dmed-prescription-status-to-medication-request-status
 InstanceOf: ConceptMap
 Usage: #definition
-Title: "DMED Prescription Status to MedicationRequest Status"
-Description: "Maps DMED workflow statuses to the closest FHIR MedicationRequest clinical status. DMED sends a prescription to DHP only once it is signed, so `not_signed` is not mapped."
+Title: "DMED prescription status to MedicationRequest status"
+Description: "Maps DMED workflow statuses to the closest FHIR MedicationRequest clinical status. DMED sends a prescription to DHP only once it is signed, so not signed is not mapped."
 * url = "https://terminology.dhp.uz/fhir/integrations/ConceptMap/dmed-prescription-status-to-medication-request-status"
 * name = "DMEDPrescriptionStatusToMedicationRequestStatus"
 * status = #active
@@ -67,13 +67,13 @@ Description: "Maps DMED workflow statuses to the closest FHIR MedicationRequest 
 * group.element[=].target[=].comment = "Manual cancellation by a doctor, director or pharmacist, recorded with a cancellation reason."
 * group.element[=].target[+].code = #ended
 * group.element[=].target[=].relationship = #source-is-broader-than-target
-* group.element[=].target[=].comment = "Cancellation by the DMED expiry job after expiration_date: no cancellation reason, author or cancellation time. The prescription expired rather than being cancelled."
+* group.element[=].target[=].comment = "Cancellation by DMED when the prescription expired: no cancellation reason, author or cancellation time. The prescription expired rather than being cancelled."
 
 Instance: dmed-prescription-route-to-fhir-route
 InstanceOf: ConceptMap
 Usage: #definition
-Title: "DMED Prescription Route to FHIR Route"
-Description: "Maps DMED `drug_administration_route_id` to `dosageInstruction.route`: SNOMED CT routes of administration from UZ Core RouteCodeVS, checked against the national route list and the SNOMED CT route hierarchy, and the UZ Core local parenteral route, which SNOMED CT has only as a navigational concept. Инъекционно maps to the parenteral route, as every injection is parenteral. Five DMED values name a method rather than a route (Инстилляция, Капельно, Регионарная анестезия, Для регионарной и инфильтрационной анестезии) or a site without a coded route (Внутриполостное); they have no target, and the prescription carries the DMED code in `dosageInstruction.method` instead of a route."
+Title: "DMED prescription route to FHIR route"
+Description: "Maps the DMED route to `dosageInstruction.route`: SNOMED CT routes of administration from UZ Core RouteCodeVS, checked against the national route list and the SNOMED CT route hierarchy, and the UZ Core local parenteral route, which SNOMED CT has only as a navigational concept. Инъекционно maps to the parenteral route, as every injection is parenteral. Five DMED values name a method rather than a route (Инстилляция, Капельно, Регионарная анестезия, Для регионарной и инфильтрационной анестезии) or a site without a coded route (Внутриполостное); they have no target, and the prescription carries the DMED code in `dosageInstruction.method` instead of a route."
 * url = "https://terminology.dhp.uz/fhir/integrations/ConceptMap/dmed-prescription-route-to-fhir-route"
 * name = "DMEDPrescriptionRouteToFHIRRoute"
 * status = #draft
@@ -333,6 +333,21 @@ Description: "Maps DMED `drug_administration_route_id` to `dosageInstruction.rou
 * group[=].element[=].target[=].display = "Intravitreal route"
 * group[=].element[=].target[=].relationship = #equivalent
 * group[=].element[=].target[=].comment = "DMED spelling variant of intravitreal."
+* group[=].element[+].code = #3869
+* group[=].element[=].display = "Инстилляция"
+* group[=].element[=].noMap = true
+* group[=].element[+].code = #3874
+* group[=].element[=].display = "Внутриполостное"
+* group[=].element[=].noMap = true
+* group[=].element[+].code = #3876
+* group[=].element[=].display = "Для регионарной и инфильтрационной анестезии"
+* group[=].element[=].noMap = true
+* group[=].element[+].code = #3897
+* group[=].element[=].display = "Капельно"
+* group[=].element[=].noMap = true
+* group[=].element[+].code = #3898
+* group[=].element[=].display = "Регионарная анестезия"
+* group[=].element[=].noMap = true
 * group[+].source = Canonical(DMEDPrescriptionRouteCS)
 * group[=].target = $route-codes-cs
 * group[=].element[+].code = #3865
@@ -351,28 +366,12 @@ Description: "Maps DMED `drug_administration_route_id` to `dosageInstruction.rou
 * group[=].element[=].target[+].code = #pharm-0001-0052
 * group[=].element[=].target[=].display = "Parenteral"
 * group[=].element[=].target[=].relationship = #equivalent
-* group[+].source = Canonical(DMEDPrescriptionRouteCS)
-* group[=].element[+].code = #3869
-* group[=].element[=].display = "Инстилляция"
-* group[=].element[=].noMap = true
-* group[=].element[+].code = #3874
-* group[=].element[=].display = "Внутриполостное"
-* group[=].element[=].noMap = true
-* group[=].element[+].code = #3876
-* group[=].element[=].display = "Для регионарной и инфильтрационной анестезии"
-* group[=].element[=].noMap = true
-* group[=].element[+].code = #3897
-* group[=].element[=].display = "Капельно"
-* group[=].element[=].noMap = true
-* group[=].element[+].code = #3898
-* group[=].element[=].display = "Регионарная анестезия"
-* group[=].element[=].noMap = true
 
 Instance: dmed-administration-method-to-fhir-route
 InstanceOf: ConceptMap
 Usage: #definition
-Title: "DMED Administration Method to FHIR Route"
-Description: "Maps the DMED treatment course `administration_method` to UZ Core routes of administration, sent in `MedicationAdministration.dosage.method` next to the DMED code. The DMED list names routes rather than techniques, so the targets are SNOMED CT routes, and `parenteral` maps to the UZ Core local route because SNOMED CT has no parenteral route in its route hierarchy. `subarachnoid` maps to the intrathecal route, which is the same space, and `transmucosal` follows its DMED label Трансбуккально to the buccal route. `combined` and `endoneural` have no route and stay unmapped; for them only the DMED code is sent."
+Title: "DMED administration method to FHIR route"
+Description: "Maps the DMED treatment course administration method to UZ Core routes of administration, sent in `MedicationAdministration.dosage.method` next to the DMED code. The DMED list names routes rather than techniques, so the targets are SNOMED CT routes, and `parenteral` maps to the UZ Core local route because SNOMED CT has no parenteral route in its route hierarchy. `subarachnoid` maps to the intrathecal route, which is the same space, and `transmucosal` follows its DMED label Трансбуккально to the buccal route. `combined` and `endoneural` have no route and stay unmapped; for them only the DMED code is sent."
 * url = "https://terminology.dhp.uz/fhir/integrations/ConceptMap/dmed-administration-method-to-fhir-route"
 * name = "DMEDAdministrationMethodToFHIRRoute"
 * status = #draft

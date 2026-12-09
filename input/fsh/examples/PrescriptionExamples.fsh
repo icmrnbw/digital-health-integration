@@ -5,6 +5,13 @@ Title: "Example UZ Core Organization - Prescribing Clinic"
 Description: "Example outpatient organization used by the prescription workflow examples."
 * name = "Example family polyclinic"
 
+Instance: example-prescription-pharmacy
+InstanceOf: UZCoreOrganization
+Usage: #example
+Title: "Example UZ Core Organization - Dispensing Pharmacy"
+Description: "Pharmacy that dispenses medicines against the prescriptions."
+* name = "Example pharmacy"
+
 Instance: example-prescription-patient
 InstanceOf: UZCorePatient
 Usage: #example
@@ -84,7 +91,7 @@ Description: "Role of the practitioner who approves reimbursement prescriptions.
 * active = true
 * practitioner = Reference(example-prescription-reviewer)
 * organization = Reference(example-prescription-organization)
-* code = $position-and-profession-cs#2211.1 "General practitioner"
+* code = $position-and-profession-cs#1120.185 "Deputy chief physician"
 
 Instance: example-pharmacist-role
 InstanceOf: UZCorePractitionerRole
@@ -93,7 +100,7 @@ Title: "Example UZ Core PractitionerRole - Pharmacist"
 Description: "Role of the pharmacist at the dispensing pharmacy."
 * active = true
 * practitioner = Reference(example-prescription-pharmacist)
-* organization = Reference(example-prescription-organization)
+* organization = Reference(example-prescription-pharmacy)
 * code = $position-and-profession-cs#2262.13 "Pharmacist"
 
 Instance: example-nurse-role
@@ -113,7 +120,7 @@ Title: "Example UZ Core Condition - Prescription Indication"
 Description: "Condition the ordinary prescription is written for."
 * clinicalStatus = $condition-clinical#active "Active"
 * verificationStatus = $condition-ver-status#confirmed "Confirmed"
-* code = $icd-10#J06.9 "Acute upper respiratory infection, unspecified"
+* code = $icd-10#M17.9 "Gonarthrosis, unspecified"
 * subject = Reference(example-prescription-patient)
 * recordedDate = "2026-09-17T08:45:00+05:00"
 * participant.actor = Reference(example-prescriber-role)
@@ -139,7 +146,7 @@ Description: "Paracetamol tablets: a DMED trade name with its Pharmaceutical Com
 * language = #en
 * identifier[dmedMedication].value = "48210"
 * identifier[uzpharmBoxGroupID].value = "102345"
-* code = $atc#N02BE01 "Paracetamol"
+* code = $inn-medication-name-cs#005325 "paracetamol"
 * status = #active
 * doseForm = $medication-doseform-cs#TAB101 "tablets"
 
@@ -153,7 +160,7 @@ Description: "A DMED ward stock item of paracetamol tablets, one batch, administ
 * identifier[+].use = #official
 * identifier[=].system = $dmed-treatment-item-id
 * identifier[=].value = "222"
-* code = $atc#N02BE01 "Paracetamol"
+* code = $inn-medication-name-cs#005325 "paracetamol"
 * status = #active
 * doseForm = $medication-doseform-cs#TAB101 "tablets"
 * batch
@@ -169,12 +176,25 @@ Description: "The batch of paracetamol tablets actually dispensed, shared by all
 * language = #en
 * identifier[dmedMedication].value = "48210"
 * identifier[uzpharmBoxGroupID].value = "102345"
-* code = $atc#N02BE01 "Paracetamol"
+* code = $inn-medication-name-cs#005325 "paracetamol"
 * status = #active
 * doseForm = $medication-doseform-cs#TAB101 "tablets"
 * batch
   * lotNumber = "PCM-0926"
   * expirationDate = "2028-08-31"
+
+Instance: example-prescription-reimbursement-medication
+InstanceOf: PrescriptionMedication
+Usage: #example
+Title: "Example Prescription Medication - Reimbursed Product"
+Description: "Metformin tablets: a DMED trade name on the reimbursement list, with its Pharmaceutical Committee registry identifier."
+* meta.source = $dmed-prescription-source
+* language = #en
+* identifier[dmedMedication].value = "48377"
+* identifier[uzpharmBoxGroupID].value = "104512"
+* code = $inn-medication-name-cs#004274 "metformin"
+* status = #active
+* doseForm = $medication-doseform-cs#TAB101 "tablets"
 
 Instance: example-ordinary-prescription
 InstanceOf: PrescriptionMedicationRequest
@@ -191,7 +211,7 @@ Description: "An ordinary prescription for one tablet three times a day for 30 d
 * authoredOn = "2026-09-17T09:00:00+05:00"
 * requester = Reference(PractitionerRole/example-prescriber-role) "Family doctor"
 * reason
-  * concept = $icd-10#E11.9 "Type 2 diabetes mellitus : Without complications"
+  * concept = $icd-10#M17.9 "Gonarthrosis, unspecified"
   * reference = Reference(Condition/example-prescription-condition) "Clinical indication"
 * effectiveDosePeriod.start = "2026-09-17"
 * effectiveDosePeriod.end = "2026-10-16"
@@ -238,7 +258,7 @@ Description: "A 30-day reimbursement prescription awaiting reviewer confirmation
 * status = #active
 * category[0] = $medicationrequest-admin-location#outpatient "Outpatient"
 * category[+] = $medication-request-order-type-cs#rembr-0001-00001 "Reimburseable Order"
-* medication = Reference(example-prescription-medication)
+* medication = Reference(example-prescription-reimbursement-medication)
 * subject = Reference(Patient/example-prescription-patient) "Example patient"
 * authoredOn = "2026-09-17T09:15:00+05:00"
 * requester = Reference(PractitionerRole/example-prescriber-role) "Family doctor"
@@ -325,11 +345,11 @@ Usage: #example
 Title: "Example Prescription MedicationAdministration - Administration in a Treatment Course"
 Description: "A medication dose from a DMED treatment course administered by healthcare personnel."
 * meta.source = $dmed-prescription-source
-* identifier[dmedAdministration].value = "ADM-A00012076-01"
+* identifier[dmedAdministration].value = "ADM-30814-01"
 * identifier[treatmentCourse].value = "30814"
 * identifier[treatmentCourseOrder].value = "30814-1"
 * status = #completed
-* medication.concept = $atc#N02BE01 "Paracetamol"
+* medication.concept = $inn-medication-name-cs#005325 "paracetamol"
 * medication.reference = Reference(example-prescription-course-medication)
 * basedOn = Reference(CarePlan/example-prescription-treatment-course) "Treatment course"
 * subject = Reference(Patient/example-prescription-patient) "Example patient"
@@ -355,7 +375,7 @@ Description: "Digital signature of a specific prescription version."
 * target = Reference(example-ordinary-prescription)
 * occurredDateTime = "2026-09-17T09:01:00+05:00"
 * recorded = "2026-09-17T09:01:05+05:00"
-* activity = PrescriptionWorkflowActionCS#sign "Sign prescription"
+* activity = $v3-DocumentCompletion#LA "legally authenticated"
 * patient = Reference(Patient/example-prescription-patient) "Example patient"
 * agent
   * type = http://terminology.hl7.org/CodeSystem/provenance-participant-type#author "Author"
@@ -375,7 +395,7 @@ RuleSet: PrescriptionExampleOrdinaryBody
 * subject = Reference(Patient/example-prescription-patient) "Example patient"
 * requester = Reference(PractitionerRole/example-prescriber-role) "Family doctor"
 * reason
-  * concept = $icd-10#E11.9 "Type 2 diabetes mellitus : Without complications"
+  * concept = $icd-10#M17.9 "Gonarthrosis, unspecified"
   * reference = Reference(Condition/example-prescription-condition) "Clinical indication"
 * dosageInstruction[0]
   * patientInstruction = "Take one tablet three times a day for 30 days."
@@ -417,7 +437,7 @@ Description: "A reimbursement prescription the clinic reviewer returned to the d
 * statusReason.text = "Уточните дозировку"
 * category[0] = $medicationrequest-admin-location#outpatient "Outpatient"
 * category[+] = $medication-request-order-type-cs#rembr-0001-00001 "Reimburseable Order"
-* medication = Reference(example-prescription-medication)
+* medication = Reference(example-prescription-reimbursement-medication)
 * subject = Reference(Patient/example-prescription-patient) "Example patient"
 * authoredOn = "2026-09-17T09:20:00+05:00"
 * requester = Reference(PractitionerRole/example-prescriber-role) "Family doctor"
@@ -495,12 +515,12 @@ Usage: #example
 Title: "Example Prescription MedicationAdministration - Administration Not Done"
 Description: "A scheduled dose from a DMED treatment course that was not given."
 * meta.source = $dmed-prescription-source
-* identifier[dmedAdministration].value = "ADM-A00012076-02"
+* identifier[dmedAdministration].value = "ADM-30814-02"
 * identifier[treatmentCourse].value = "30814"
 * identifier[treatmentCourseOrder].value = "30814-1"
 * status = #not-done
 * statusReason.text = "Пациент отказался от процедуры"
-* medication.concept = $atc#N02BE01 "Paracetamol"
+* medication.concept = $inn-medication-name-cs#005325 "paracetamol"
 * medication.reference = Reference(example-prescription-course-medication)
 * subject = Reference(Patient/example-prescription-patient) "Example patient"
 * occurenceDateTime = "2026-09-19T08:00:00+05:00"
@@ -592,14 +612,12 @@ Description: "DHP response to the prescription transaction: the medication alrea
 * timestamp = "2026-09-17T09:01:06+05:00"
 * entry[0].response
   * status = "200 OK"
-  * location = "Medication/example-prescription-medication/_history/1"
-* entry[+].response
-  * status = "201 Created"
-  * location = "MedicationRequest/example-ordinary-prescription/_history/1"
   * etag = "W/\"1\""
 * entry[+].response
   * status = "201 Created"
-  * location = "Provenance/example-prescription-signature/_history/1"
+  * etag = "W/\"1\""
+* entry[+].response
+  * status = "201 Created"
   * etag = "W/\"1\""
 
 Instance: example-prescription-dispense-charge
@@ -619,3 +637,36 @@ Description: "Total sale amount of one DMED dispense line, separate from any rei
   * amount
     * value = 32000
     * currency = #UZS
+
+Instance: example-prescription-appointment
+InstanceOf: UZCoreEncounter
+Usage: #example
+Title: "Example UZ Core Encounter - Appointment"
+Description: "Outpatient appointment at which the doctor started the treatment course."
+* status = #completed
+* type[nationalType] = $encounter-type-cs#mserv-0001-00004 "Treatment services"
+* subject = Reference(example-prescription-patient)
+* participant.type = $v3-ParticipationType#ATND "attender"
+* participant.actor = Reference(PractitionerRole/example-prescriber-role)
+* actualPeriod
+  * start = "2026-09-17T08:30:00+05:00"
+  * end = "2026-09-17T09:00:00+05:00"
+* reason.value.reference = Reference(Condition/example-prescription-condition)
+
+Instance: example-prescription-treatment-course
+InstanceOf: UZCoreCarePlan
+Usage: #example
+Title: "Example UZ Core CarePlan - Treatment Course"
+Description: "The DMED treatment course the administrations belong to."
+* identifier[0].system = $dmed-treatment-course-id
+* identifier[=].value = "30814"
+* status = #active
+* intent = #order
+* subject = Reference(example-prescription-patient)
+* encounter = Reference(example-prescription-appointment)
+* period
+  * start = "2026-09-18"
+  * end = "2026-09-24"
+* created = "2026-09-17T08:55:00+05:00"
+* custodian = Reference(PractitionerRole/example-prescriber-role)
+* addresses.reference = Reference(Condition/example-prescription-condition)

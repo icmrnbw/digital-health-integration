@@ -1,7 +1,7 @@
 CodeSystem: PharmcomRegistrySubstanceCS
 Id: pharmcom-registry-substance-cs
 Title: "Pharmaceutical Committee registry active substance"
-Description: "Active substance identifiers of the Pharmaceutical Committee drug registry (`substance_id`) with their Russian names: every substance marked active (`is_main = Y`) in a product that has INN codes. Exported on 2026-11-02, extended on 2026-11-17."
+Description: "Active substances of the Pharmaceutical Committee drug registry, with their Russian names: every active substance of a product that has INN codes."
 * insert OriginalCodeSystemDraft(pharmcom-registry-substance-cs)
 * ^language = #ru
 * ^publisher = "Uzinfocom"

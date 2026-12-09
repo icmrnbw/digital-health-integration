@@ -2,7 +2,7 @@ Instance: pharmcom-registry-dose-form-to-medication-doseform-cm
 InstanceOf: ConceptMap
 Usage: #definition
 Title: "Pharmaceutical Committee registry dose form to UZ Core dose form"
-Description: "Maps Pharmaceutical Committee drug registry dose forms (`medicine_form_item_id`) to UZ Core dose forms. A form that adds a detail UZ Core does not have maps to the nearest wider form as `source-is-narrower-than-target`; kit solvents map to the UZ Core solvent."
+Description: "Maps Pharmaceutical Committee drug registry dose forms to UZ Core dose forms. A form that adds a detail UZ Core does not have maps to the nearest wider form as `source-is-narrower-than-target`; kit solvents map to the UZ Core solvent."
 * url = "https://terminology.dhp.uz/fhir/integrations/ConceptMap/pharmcom-registry-dose-form-to-medication-doseform-cm"
 * name = "PharmcomRegistryDoseFormToMedicationDoseFormCM"
 * status = #draft

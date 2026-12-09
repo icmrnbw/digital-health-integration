@@ -1,7 +1,7 @@
 ValueSet: DMEDPrescriptionInnVS
 Id: dmed-prescription-inn-vs
 Title: "DMED prescription INN"
-Description: "All INN identifiers of the DMED prescriptions API."
+Description: "All DMED prescription INN codes."
 * insert IntegrationsValueSet(dmed-prescription-inn-vs)
 * ^status = #draft
 * ^experimental = true

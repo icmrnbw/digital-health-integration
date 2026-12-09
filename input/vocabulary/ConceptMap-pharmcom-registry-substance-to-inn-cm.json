@@ -3,7 +3,7 @@
   "id": "pharmcom-registry-substance-to-inn-cm",
   "url": "https://terminology.dhp.uz/fhir/integrations/ConceptMap/pharmcom-registry-substance-to-inn-cm",
   "title": "Pharmaceutical Committee registry active substance to UZ Core INN",
-  "description": "Maps Pharmaceutical Committee drug registry active substances (`substance_id`) to UZ Core INN codes for `Medication.ingredient.item`, built from the registry exports of 2026-11-02 and 2026-11-17. A substance whose name is the INN name maps as `equivalent`. A salt, hydrate or other form of an INN maps to that INN as `source-is-narrower-than-target`: taken from the products where it is the only substance left after the others matched their INN by name, or found by its name without the salt part. A substance with no INN in UZ Core has no mapping and is sent as text.",
+  "description": "Maps Pharmaceutical Committee drug registry active substances to UZ Core INN codes for `Medication.ingredient.item`. A substance whose name is the INN name maps as `equivalent`. A salt, hydrate or other form of an INN maps to that INN as `source-is-narrower-than-target`. A substance with no INN in UZ Core has no mapping and is sent as text.",
   "group": [
     {
       "element": [

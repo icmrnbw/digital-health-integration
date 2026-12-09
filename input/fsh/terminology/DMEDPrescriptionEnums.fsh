@@ -1,7 +1,7 @@
 CodeSystem: DMEDPrescriptionReceiveModeCS
 Id: dmed-prescription-receive-mode-cs
 Title: "DMED prescription intake timing"
-Description: "Values of `drug_appointment.receive_mode` in the DMED prescriptions API: when the patient takes the medicine relative to meals or sleep. Russian names are the DMED interface labels (recipes.locales.json)."
+Description: "DMED prescription intake timing: when the patient takes the medicine relative to meals or sleep, with the Russian names DMED shows."
 * insert OriginalCodeSystemDraft(dmed-prescription-receive-mode-cs)
 * ^language = #ru
 * ^publisher = "Uzinfocom"
@@ -40,7 +40,7 @@ Instance: dmed-prescription-receive-mode-to-event-timing
 InstanceOf: ConceptMap
 Usage: #definition
 Title: "DMED prescription intake timing to FHIR event timing"
-Description: "Maps DMED `receive_mode` to `dosageInstruction.timing.repeat.when`. `before_night` is sent as bedtime (HS), as `before_bedtime` is. `at_any_time` has no target: the prescription carries no `when`."
+Description: "Maps DMED intake timing to `dosageInstruction.timing.repeat.when`. Before the night is sent as bedtime (HS), as before bedtime is. At any time has no target: the prescription carries no `when`."
 * url = "https://terminology.dhp.uz/fhir/integrations/ConceptMap/dmed-prescription-receive-mode-to-event-timing"
 * name = "DMEDPrescriptionReceiveModeToEventTiming"
 * status = #draft
@@ -81,7 +81,7 @@ Description: "Maps DMED `receive_mode` to `dosageInstruction.timing.repeat.when`
 CodeSystem: DMEDPrescriptionFrequencyPeriodCS
 Id: dmed-prescription-frequency-period-cs
 Title: "DMED prescription frequency period"
-Description: "Values of `drug_appointment.administration_frequency_measure` in the DMED prescriptions API: the period that `administration_frequency` counts doses in, as in 3 times a day."
+Description: "DMED prescription frequency period: the period the dose frequency counts doses in, as in 3 times a day."
 * insert OriginalCodeSystemDraft(dmed-prescription-frequency-period-cs)
 * ^language = #ru
 * ^publisher = "Uzinfocom"
@@ -111,7 +111,7 @@ Instance: dmed-prescription-frequency-period-to-units-of-time
 InstanceOf: ConceptMap
 Usage: #definition
 Title: "DMED prescription frequency period to UCUM unit of time"
-Description: "Maps DMED `administration_frequency_measure` to `dosageInstruction.timing.repeat.periodUnit`, with `period` = 1. DMED day and full day are both one day."
+Description: "Maps the DMED frequency period to `dosageInstruction.timing.repeat.periodUnit`, with `period` = 1. DMED day and full day are both one day."
 * url = "https://terminology.dhp.uz/fhir/integrations/ConceptMap/dmed-prescription-frequency-period-to-units-of-time"
 * name = "DMEDPrescriptionFrequencyPeriodToUnitsOfTime"
 * status = #draft
@@ -141,7 +141,7 @@ Description: "Maps DMED `administration_frequency_measure` to `dosageInstruction
 CodeSystem: DMEDPrescriptionCancellationReasonCS
 Id: dmed-prescription-cancellation-reason-cs
 Title: "DMED prescription cancellation reason"
-Description: "Values of `cancellation_reason` in the DMED prescriptions API. The doctor chooses one when cancelling a prescription; a pharmacist who rejects a prescription always sends `other`, with the reason in `cancellation_comment`."
+Description: "DMED prescription cancellation reasons. The doctor chooses one when cancelling a prescription; a pharmacist who rejects a prescription always sends other, with the reason as text."
 * insert OriginalCodeSystemDraft(dmed-prescription-cancellation-reason-cs)
 * ^language = #ru
 * ^publisher = "Uzinfocom"
@@ -165,7 +165,7 @@ Instance: dmed-prescription-cancellation-reason-to-status-reason
 InstanceOf: ConceptMap
 Usage: #definition
 Title: "DMED prescription cancellation reason to MedicationRequest status reason"
-Description: "Maps DMED `cancellation_reason` to `MedicationRequest.statusReason`; `other` has no code; `cancellation_comment` goes to `statusReason.text`."
+Description: "Maps the DMED cancellation reason to `MedicationRequest.statusReason`. Other has no code; the free-text reason goes to `statusReason.text`."
 * url = "https://terminology.dhp.uz/fhir/integrations/ConceptMap/dmed-prescription-cancellation-reason-to-status-reason"
 * name = "DMEDPrescriptionCancellationReasonToMedicationRequestStatusReason"
 * status = #draft

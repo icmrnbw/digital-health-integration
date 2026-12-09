@@ -3,7 +3,7 @@
   "id": "dmed-prescription-inn-to-medication-classification-cm",
   "url": "https://terminology.dhp.uz/fhir/integrations/ConceptMap/dmed-prescription-inn-to-medication-classification-cm",
   "title": "DMED prescription INN to medication classification",
-  "description": "Maps DMED `inn_id` to the code of `Medication.code` and `Medication.ingredient.item`: the UZ Core INN code where the Pharmaceutical Committee registry gives it without doubt, otherwise a WHO ATC code. Built from the Pharmaceutical Committee registry export of 2026-11-02 and the DMED trade name catalogue of 2026-10-05: an INN code is taken only when every registry package of the INN's trade names names the same INN code, or when the registry substance has the same name. Every other `inn_id` that has active DMED trade names, single-substance or combination, gets the most frequent ATC code among those trade names, after upper-casing and replacing Cyrillic look-alike letters with Latin ones; the comment says how many trade names carry it. Some of these codes are level 2 to 4, which is valid in the WHO ATC but coarser than a substance. For a combination the ATC code goes to `Medication.code`, and each component is coded by its own `inn_id` in `Medication.ingredient`. Codes were checked against WHO ATC 2026 on tx.fhir.org; a code that is not there is replaced with its current or nearest valid code, and seven `inn_id` stay unmapped because no ATC code fits them: homeopathic products, a bacterial lysate, a peptide and two dietary supplements that DMED gives unrelated codes. An `inn_id` without a mapping is rejected with `terminology-crosswalk-not-found`.",
+  "description": "Maps DMED INN codes to the code of `Medication.code` and `Medication.ingredient.item`: the UZ Core INN code where one has the same name or the Pharmaceutical Committee registry gives it without doubt, otherwise a WHO ATC code. Every other INN that has active DMED trade names, single-substance or combination, gets the most frequent ATC code among those trade names; the comment says how many trade names carry it. Some of these codes are level 2 to 4, which is valid in the WHO ATC but coarser than a substance. For a combination the ATC code goes to `Medication.code`, and each component is coded by its own INN in `Medication.ingredient`. Codes were checked against WHO ATC 2026; a code that is not there is replaced with its current or nearest valid code, and eight INN stay unmapped because no ATC code fits them, among them homeopathic products, a bacterial lysate, a peptide and two dietary supplements. An INN without a mapping is rejected with `terminology-crosswalk-not-found`.",
   "group": [
     {
       "source": "https://terminology.dhp.uz/fhir/integrations/CodeSystem/dmed-prescription-inn-cs",
@@ -27,6 +27,17 @@
             {
               "code": "001055",
               "display": "bisoprolol",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "4",
+          "display": "Amlodipin",
+          "target": [
+            {
+              "code": "000431",
+              "display": "amlodipin",
               "relationship": "equivalent"
             }
           ]
@@ -65,12 +76,34 @@
           ]
         },
         {
+          "code": "12",
+          "display": "Metformin",
+          "target": [
+            {
+              "code": "004274",
+              "display": "metformin",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
           "code": "13",
           "display": "Beklometazon",
           "target": [
             {
               "code": "000844",
               "display": "beklometazon",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "15",
+          "display": "Eritromisin",
+          "target": [
+            {
+              "code": "009143",
+              "display": "eritromitsin",
               "relationship": "equivalent"
             }
           ]
@@ -98,6 +131,28 @@
           ]
         },
         {
+          "code": "18",
+          "display": "Seftriakson",
+          "target": [
+            {
+              "code": "008594",
+              "display": "seftriakson",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "19",
+          "display": "Sulbaktam",
+          "target": [
+            {
+              "code": "006779",
+              "display": "sulbaktam",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
           "code": "21",
           "display": "Amikasin",
           "target": [
@@ -120,12 +175,56 @@
           ]
         },
         {
+          "code": "23",
+          "display": "Ornidazol",
+          "target": [
+            {
+              "code": "005216",
+              "display": "ornidazol",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
           "code": "24",
           "display": "Klavulan kislotasi",
           "target": [
             {
               "code": "003230",
               "display": "klavulon kislotasi",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "55",
+          "display": "Sefuroksim",
+          "target": [
+            {
+              "code": "008597",
+              "display": "sefuroksim",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "56",
+          "display": "Meloksikam",
+          "target": [
+            {
+              "code": "004069",
+              "display": "meloksikam",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "60",
+          "display": "Sitagliptin",
+          "target": [
+            {
+              "code": "006591",
+              "display": "sitagliptin",
               "relationship": "equivalent"
             }
           ]
@@ -153,12 +252,67 @@
           ]
         },
         {
+          "code": "63",
+          "display": "Ampitsillin",
+          "target": [
+            {
+              "code": "000453",
+              "display": "ampitsillin",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "64",
+          "display": "Atorvastatin",
+          "target": [
+            {
+              "code": "000668",
+              "display": "atorvastatin",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
           "code": "65",
           "display": "Rosuvastatin",
           "target": [
             {
               "code": "005462",
               "display": "perindopril",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "69",
+          "display": "Amoksitsillin",
+          "target": [
+            {
+              "code": "000439",
+              "display": "amoksitsillin",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "70",
+          "display": "Flukonazol",
+          "target": [
+            {
+              "code": "008125",
+              "display": "flukonazol",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "71",
+          "display": "Sefotaksim",
+          "target": [
+            {
+              "code": "008568",
+              "display": "sefotaksim",
               "relationship": "equivalent"
             }
           ]
@@ -208,12 +362,78 @@
           ]
         },
         {
+          "code": "77",
+          "display": "Levofloksasin",
+          "target": [
+            {
+              "code": "003650",
+              "display": "levofloksatsin",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "78",
+          "display": "Sefiksim",
+          "target": [
+            {
+              "code": "008547",
+              "display": "sefiksim",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "79",
+          "display": "Nimesulid",
+          "target": [
+            {
+              "code": "004816",
+              "display": "nimesulid",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "80",
+          "display": "Deksketoprofen",
+          "target": [
+            {
+              "code": "001995",
+              "display": "deksketoprofen",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "81",
+          "display": "Aprotinin",
+          "target": [
+            {
+              "code": "000567",
+              "display": "aprotinin",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
           "code": "82",
           "display": "Ibuprofen",
           "target": [
             {
               "code": "002612",
               "display": "ibuprofen",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "84",
+          "display": "Parasetamol",
+          "target": [
+            {
+              "code": "005325",
+              "display": "paratsetamol",
               "relationship": "equivalent"
             }
           ]
@@ -236,6 +456,39 @@
             {
               "code": "005807",
               "display": "prednizolon",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "92",
+          "display": "Siprofloksasin",
+          "target": [
+            {
+              "code": "008770",
+              "display": "siprofloksatsin",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "93",
+          "display": "Omeprazol",
+          "target": [
+            {
+              "code": "005164",
+              "display": "omeprazol",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "94",
+          "display": "Benzatin benzilpenisillin",
+          "target": [
+            {
+              "code": "000892",
+              "display": "benzatina benzilpenitsillin",
               "relationship": "equivalent"
             }
           ]
@@ -274,6 +527,28 @@
           ]
         },
         {
+          "code": "100",
+          "display": "Sulfametoksazol",
+          "target": [
+            {
+              "code": "006821",
+              "display": "sulfametoksazol",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "101",
+          "display": "Ketoprofen",
+          "target": [
+            {
+              "code": "003224",
+              "display": "ketoprofen",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
           "code": "103",
           "display": "Nifuroksazid",
           "target": [
@@ -291,6 +566,17 @@
             {
               "code": "002781",
               "display": "indapamid",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "112",
+          "display": "Xloramfenikol",
+          "target": [
+            {
+              "code": "008402",
+              "display": "xloramfenikol",
               "relationship": "equivalent"
             }
           ]
@@ -439,12 +725,45 @@
           ]
         },
         {
+          "code": "150",
+          "display": "Deksametazon",
+          "target": [
+            {
+              "code": "001980",
+              "display": "deksametazon",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "151",
+          "display": "Moksifloksasin",
+          "target": [
+            {
+              "code": "004462",
+              "display": "moksifloksatsin",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
           "code": "153",
           "display": "Ambroksol gidroxlorid",
           "target": [
             {
               "code": "000356",
               "display": "ambroksol",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "161",
+          "display": "Trimetoprim",
+          "target": [
+            {
+              "code": "007655",
+              "display": "trimetoprim",
               "relationship": "equivalent"
             }
           ]
@@ -467,6 +786,28 @@
             {
               "code": "001644",
               "display": "gentamitsin",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "173",
+          "display": "Sefoperazon",
+          "target": [
+            {
+              "code": "008566",
+              "display": "sefoperazon",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "179",
+          "display": "Ramipril",
+          "target": [
+            {
+              "code": "006048",
+              "display": "ramipril",
               "relationship": "equivalent"
             }
           ]
@@ -544,6 +885,17 @@
             {
               "code": "003243",
               "display": "klaritromitsin",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "239",
+          "display": "Anidulafungin",
+          "target": [
+            {
+              "code": "000502",
+              "display": "anidulafungin",
               "relationship": "equivalent"
             }
           ]
@@ -659,6 +1011,17 @@
           ]
         },
         {
+          "code": "297",
+          "display": "Askorbin kislotasi",
+          "target": [
+            {
+              "code": "000626",
+              "display": "askorbin kislotasi",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
           "code": "331",
           "display": "Nifuratel",
           "target": [
@@ -692,6 +1055,17 @@
           ]
         },
         {
+          "code": "343",
+          "display": "Telmisartan",
+          "target": [
+            {
+              "code": "007068",
+              "display": "telmisartan",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
           "code": "350",
           "display": "Benzilpenisillin",
           "target": [
@@ -720,6 +1094,28 @@
             {
               "code": "004338",
               "display": "mikonazol",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "378",
+          "display": "Metronidazol",
+          "target": [
+            {
+              "code": "004272",
+              "display": "metronidazol",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "393",
+          "display": "Butokonazol",
+          "target": [
+            {
+              "code": "001269",
+              "display": "butokonazol",
               "relationship": "equivalent"
             }
           ]
@@ -764,6 +1160,17 @@
             {
               "code": "001588",
               "display": "gatifloksatsin",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "431",
+          "display": "Sertakonazol",
+          "target": [
+            {
+              "code": "006525",
+              "display": "sertakonazol",
               "relationship": "equivalent"
             }
           ]
@@ -846,6 +1253,17 @@
           ]
         },
         {
+          "code": "504",
+          "display": "Kandesartan",
+          "target": [
+            {
+              "code": "003068",
+              "display": "kandesartan",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
           "code": "507",
           "display": "Xlorgeksidin",
           "target": [
@@ -896,6 +1314,28 @@
             {
               "code": "007335",
               "display": "tinidazol",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "536",
+          "display": "Naproksen",
+          "target": [
+            {
+              "code": "004601",
+              "display": "naproksen",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "537",
+          "display": "Ezomeprazol",
+          "target": [
+            {
+              "code": "008850",
+              "display": "ezomeprazol",
               "relationship": "equivalent"
             }
           ]
@@ -1330,6 +1770,17 @@
           ]
         },
         {
+          "code": "1916",
+          "display": "Oksiglutation",
+          "target": [
+            {
+              "code": "005039",
+              "display": "oksiglutation",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
           "code": "1917",
           "display": "Tiamin gidroxloridi",
           "target": [
@@ -1369,6 +1820,17 @@
             {
               "code": "008821",
               "display": "edaravon",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "1921",
+          "display": "Arginin",
+          "target": [
+            {
+              "code": "000586",
+              "display": "arginin",
               "relationship": "equivalent"
             }
           ]
@@ -1462,6 +1924,17 @@
           ]
         },
         {
+          "code": "1936",
+          "display": "Levokarnitin",
+          "target": [
+            {
+              "code": "003615",
+              "display": "levokarnitin",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
           "code": "1937",
           "display": "Diazepam",
           "target": [
@@ -1484,12 +1957,34 @@
           ]
         },
         {
+          "code": "1940",
+          "display": "Olmesartan medoksomil",
+          "target": [
+            {
+              "code": "005140",
+              "display": "olmesartan medoksomil",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
           "code": "1941",
           "display": "Inson insulini",
           "target": [
             {
               "code": "002838",
               "display": "odam insulini",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "1942",
+          "display": "Enoksaparin natriy",
+          "target": [
+            {
+              "code": "009026",
+              "display": "enoksaparin natriy",
               "relationship": "equivalent"
             }
           ]
@@ -1858,6 +2353,17 @@
           ]
         },
         {
+          "code": "2009",
+          "display": "Rifamisin",
+          "target": [
+            {
+              "code": "006242",
+              "display": "rifamitsin",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
           "code": "2010",
           "display": "Indometasin",
           "target": [
@@ -1886,6 +2392,17 @@
             {
               "code": "003735",
               "display": "lidokain",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "2013",
+          "display": "Gliserol",
+          "target": [
+            {
+              "code": "001767",
+              "display": "glitserol",
               "relationship": "equivalent"
             }
           ]
@@ -2001,6 +2518,17 @@
           ]
         },
         {
+          "code": "2034",
+          "display": "Metamizol natriy",
+          "target": [
+            {
+              "code": "004159",
+              "display": "metamizol natriy",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
           "code": "2035",
           "display": "Valin",
           "target": [
@@ -2111,12 +2639,34 @@
           ]
         },
         {
+          "code": "2062",
+          "display": "Piratsetam",
+          "target": [
+            {
+              "code": "005612",
+              "display": "piratsetam",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
           "code": "2064",
           "display": "Mannit",
           "target": [
             {
               "code": "003962",
               "display": "mannitola geksanitrat",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "2065",
+          "display": "Tenofovir",
+          "target": [
+            {
+              "code": "007114",
+              "display": "tenofovir",
               "relationship": "equivalent"
             }
           ]
@@ -2188,12 +2738,34 @@
           ]
         },
         {
+          "code": "2074",
+          "display": "Difengidramin",
+          "target": [
+            {
+              "code": "002334",
+              "display": "difengidramin",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
           "code": "2075",
           "display": "Сипрофлоксатсин гидрохлорид",
           "target": [
             {
               "code": "008770",
               "display": "siprofloksatsin",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "2076",
+          "display": "Albendazol",
+          "target": [
+            {
+              "code": "000204",
+              "display": "albendazol",
               "relationship": "equivalent"
             }
           ]
@@ -2298,6 +2870,17 @@
           ]
         },
         {
+          "code": "2088",
+          "display": "Valasiklovir",
+          "target": [
+            {
+              "code": "001312",
+              "display": "valatsiklovir",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
           "code": "2089",
           "display": "Kalsiy rozuvastatin",
           "target": [
@@ -2337,6 +2920,17 @@
             {
               "code": "007649",
               "display": "trimetazidin",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "2094",
+          "display": "Ranitidin",
+          "target": [
+            {
+              "code": "006063",
+              "display": "ranitidin",
               "relationship": "equivalent"
             }
           ]
@@ -2496,6 +3090,17 @@
           ]
         },
         {
+          "code": "2134",
+          "display": "Flutikazon furoat",
+          "target": [
+            {
+              "code": "008196",
+              "display": "flutikazona furoat",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
           "code": "2137",
           "display": "Pantenol",
           "target": [
@@ -2590,6 +3195,17 @@
             {
               "code": "004620",
               "display": "natamitsin",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "2146",
+          "display": "Gidrokortizon",
+          "target": [
+            {
+              "code": "001678",
+              "display": "gidrokortizon",
               "relationship": "equivalent"
             }
           ]
@@ -2749,6 +3365,17 @@
           ]
         },
         {
+          "code": "2172",
+          "display": "Fenobarbital",
+          "target": [
+            {
+              "code": "007947",
+              "display": "fenobarbital",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
           "code": "2174",
           "display": "Riboflavin",
           "target": [
@@ -2843,6 +3470,17 @@
             {
               "code": "003329",
               "display": "kloperastin",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "2205",
+          "display": "Loratadin",
+          "target": [
+            {
+              "code": "003858",
+              "display": "loratadin",
               "relationship": "equivalent"
             }
           ]
@@ -2958,6 +3596,17 @@
           ]
         },
         {
+          "code": "2221",
+          "display": "Etopozid",
+          "target": [
+            {
+              "code": "009282",
+              "display": "etopozid",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
           "code": "2222",
           "display": "Dekstroza",
           "target": [
@@ -3008,6 +3657,17 @@
             {
               "code": "006008",
               "display": "rabeprazol",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "2232",
+          "display": "Loperamid",
+          "target": [
+            {
+              "code": "003847",
+              "display": "loperamid",
               "relationship": "equivalent"
             }
           ]
@@ -3178,6 +3838,17 @@
           ]
         },
         {
+          "code": "2264",
+          "display": "Gidroksixloroxin",
+          "target": [
+            {
+              "code": "001695",
+              "display": "gidroksixloroxin",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
           "code": "2265",
           "display": "Favipiravir",
           "target": [
@@ -3211,6 +3882,17 @@
           ]
         },
         {
+          "code": "2270",
+          "display": "Solifenasin",
+          "target": [
+            {
+              "code": "006617",
+              "display": "solifenatsin",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
           "code": "2274",
           "display": "Pirazinamid",
           "target": [
@@ -3228,6 +3910,17 @@
             {
               "code": "003050",
               "display": "kalsiy folinat",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "2277",
+          "display": "Mebeverin",
+          "target": [
+            {
+              "code": "003993",
+              "display": "mebeverin",
               "relationship": "equivalent"
             }
           ]
@@ -3310,6 +4003,17 @@
           ]
         },
         {
+          "code": "2292",
+          "display": "Memantin",
+          "target": [
+            {
+              "code": "004076",
+              "display": "memantin",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
           "code": "2293",
           "display": "Pramipeksol",
           "target": [
@@ -3376,6 +4080,17 @@
           ]
         },
         {
+          "code": "2310",
+          "display": "Bedakvilin",
+          "target": [
+            {
+              "code": "000822",
+              "display": "bedakvilin",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
           "code": "2311",
           "display": "Ivabradin gidroxlorid",
           "target": [
@@ -3393,6 +4108,17 @@
             {
               "code": "005944",
               "display": "protamina sulfat",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "2314",
+          "display": "Bromokriptin",
+          "target": [
+            {
+              "code": "001164",
+              "display": "bromokriptin",
               "relationship": "equivalent"
             }
           ]
@@ -3497,6 +4223,17 @@
           ]
         },
         {
+          "code": "2330",
+          "display": "Trimeperidin",
+          "target": [
+            {
+              "code": "007647",
+              "display": "trimeperidin",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
           "code": "2331",
           "display": "Amlodipin besilat",
           "target": [
@@ -3580,6 +4317,28 @@
             {
               "code": "003331",
               "display": "klopidogrel",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "2342",
+          "display": "Sefkapen",
+          "target": [
+            {
+              "code": "008551",
+              "display": "sefkapen",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "2343",
+          "display": "Elagoliks",
+          "target": [
+            {
+              "code": "008888",
+              "display": "elagoliks",
               "relationship": "equivalent"
             }
           ]
@@ -3838,6 +4597,17 @@
           ]
         },
         {
+          "code": "2384",
+          "display": "Meglumin",
+          "target": [
+            {
+              "code": "004007",
+              "display": "meglyumin",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
           "code": "2385",
           "display": "Metionin",
           "target": [
@@ -3855,6 +4625,17 @@
             {
               "code": "001682",
               "display": "gidroksizin",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "2393",
+          "display": "Ketotifen",
+          "target": [
+            {
+              "code": "003227",
+              "display": "ketotifen",
               "relationship": "equivalent"
             }
           ]
@@ -4267,6 +5048,17 @@
           ]
         },
         {
+          "code": "2467",
+          "display": "Noradrenalin",
+          "target": [
+            {
+              "code": "009338",
+              "display": "norepinefrin",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
           "code": "2470",
           "display": "Lauromakrogol 400",
           "target": [
@@ -4355,6 +5147,17 @@
           ]
         },
         {
+          "code": "2483",
+          "display": "Estradiol",
+          "target": [
+            {
+              "code": "009171",
+              "display": "estradiol",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
           "code": "2484",
           "display": "Proxlorperazin maleat",
           "target": [
@@ -4377,12 +5180,34 @@
           ]
         },
         {
+          "code": "2488",
+          "display": "Sulfanilamid",
+          "target": [
+            {
+              "code": "006828",
+              "display": "sulfanilamid",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
           "code": "2489",
           "display": "Kalsiy nadroparin",
           "target": [
             {
               "code": "004559",
               "display": "nadroparin kalsiy",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "2491",
+          "display": "Trastuzumab",
+          "target": [
+            {
+              "code": "007564",
+              "display": "trastuzumab",
               "relationship": "equivalent"
             }
           ]
@@ -4542,6 +5367,17 @@
           ]
         },
         {
+          "code": "2571",
+          "display": "Brinzolamid",
+          "target": [
+            {
+              "code": "001130",
+              "display": "brinzolamid",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
           "code": "2572",
           "display": "Ivabradon kislota",
           "target": [
@@ -4570,6 +5406,17 @@
             {
               "code": "006567",
               "display": "simetikon",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "2585",
+          "display": "Yoximbin kislotasi",
+          "target": [
+            {
+              "code": "002930",
+              "display": "yoximbin kislotasi",
               "relationship": "equivalent"
             }
           ]
@@ -4641,12 +5488,34 @@
           ]
         },
         {
+          "code": "2594",
+          "display": "Papaverolin",
+          "target": [
+            {
+              "code": "005315",
+              "display": "papaverolin",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
           "code": "2595",
           "display": "Mannitol geksanitrat",
           "target": [
             {
               "code": "003962",
               "display": "mannitola geksanitrat",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "2602",
+          "display": "Kariprazin",
+          "target": [
+            {
+              "code": "003151",
+              "display": "kariprazin",
               "relationship": "equivalent"
             }
           ]
@@ -5213,6 +6082,17 @@
           ]
         },
         {
+          "code": "2698",
+          "display": "Kloxinozin",
+          "target": [
+            {
+              "code": "003385",
+              "display": "kloxinozin",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
           "code": "2699",
           "display": "Brimonidin",
           "target": [
@@ -5477,6 +6357,17 @@
           ]
         },
         {
+          "code": "2756",
+          "display": "Dekslansoprazol",
+          "target": [
+            {
+              "code": "001997",
+              "display": "dekslansoprazol",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
           "code": "2757",
           "display": "Dezloratadin",
           "target": [
@@ -5730,6 +6621,17 @@
           ]
         },
         {
+          "code": "2796",
+          "display": "Estriol suksinat",
+          "target": [
+            {
+              "code": "009178",
+              "display": "estriola suksinat",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
           "code": "2798",
           "display": "Remdesivir",
           "target": [
@@ -5752,12 +6654,34 @@
           ]
         },
         {
+          "code": "2805",
+          "display": "Ademetionin",
+          "target": [
+            {
+              "code": "000069",
+              "display": "ademetionin",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
           "code": "2806",
           "display": "Repaglinid",
           "target": [
             {
               "code": "006137",
               "display": "repaglinid",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "2808",
+          "display": "Sevelamer",
+          "target": [
+            {
+              "code": "006446",
+              "display": "sevelamer",
               "relationship": "equivalent"
             }
           ]
@@ -5868,6 +6792,17 @@
             {
               "code": "008440",
               "display": "xlorfenamin",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "2825",
+          "display": "Azilsartan",
+          "target": [
+            {
+              "code": "000129",
+              "display": "azilsartan",
               "relationship": "equivalent"
             }
           ]
@@ -5994,6 +6929,17 @@
           ]
         },
         {
+          "code": "2844",
+          "display": "Gansiklovir",
+          "target": [
+            {
+              "code": "001581",
+              "display": "gansiklovir",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
           "code": "2845",
           "display": "Urofollitropin",
           "target": [
@@ -6088,6 +7034,17 @@
             {
               "code": "004075",
               "display": "meldoniy",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "2862",
+          "display": "Alprazolam",
+          "target": [
+            {
+              "code": "000304",
+              "display": "alprazolam",
               "relationship": "equivalent"
             }
           ]
@@ -6324,6 +7281,17 @@
           ]
         },
         {
+          "code": "2903",
+          "display": "Asebutolol",
+          "target": [
+            {
+              "code": "000704",
+              "display": "atsebutolol",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
           "code": "2904",
           "display": "Epirubisin",
           "target": [
@@ -6368,6 +7336,17 @@
           ]
         },
         {
+          "code": "2918",
+          "display": "Labetalol",
+          "target": [
+            {
+              "code": "003518",
+              "display": "labetalol",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
           "code": "2921",
           "display": "Milrinon",
           "target": [
@@ -6385,6 +7364,17 @@
             {
               "code": "003293",
               "display": "klozapin",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "2923",
+          "display": "Galantamin",
+          "target": [
+            {
+              "code": "001534",
+              "display": "galantamin",
               "relationship": "equivalent"
             }
           ]
@@ -6489,6 +7479,17 @@
           ]
         },
         {
+          "code": "2953",
+          "display": "Follitropin alfa",
+          "target": [
+            {
+              "code": "008230",
+              "display": "follitropin alfa",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
           "code": "2954",
           "display": "Mikofenol kislota",
           "target": [
@@ -6517,6 +7518,17 @@
             {
               "code": "003038",
               "display": "kalsifediol",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "2962",
+          "display": "Interferon beta",
+          "target": [
+            {
+              "code": "002847",
+              "display": "interferon beta",
               "relationship": "equivalent"
             }
           ]
@@ -6561,6 +7573,17 @@
             {
               "code": "001787",
               "display": "glyukozamin",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "2968",
+          "display": "Temir karboksimaltoza",
+          "target": [
+            {
+              "code": "002497",
+              "display": "temir karboksimaltoza",
               "relationship": "equivalent"
             }
           ]
@@ -6698,12 +7721,34 @@
           ]
         },
         {
+          "code": "3018",
+          "display": "Lakozamid",
+          "target": [
+            {
+              "code": "003533",
+              "display": "lakosamid",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
           "code": "3019",
           "display": "Fosfokreatinin",
           "target": [
             {
               "code": "008282",
               "display": "fosfokreatinin",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "3021",
+          "display": "Pidotimod",
+          "target": [
+            {
+              "code": "005511",
+              "display": "pidotimod",
               "relationship": "equivalent"
             }
           ]
@@ -6726,6 +7771,28 @@
             {
               "code": "002314",
               "display": "disulfiram",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "3028",
+          "display": "Fluorometolon",
+          "target": [
+            {
+              "code": "008308",
+              "display": "ftormetolon",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "3029",
+          "display": "Dimedrol",
+          "target": [
+            {
+              "code": "002334",
+              "display": "difengidramin",
               "relationship": "equivalent"
             }
           ]
@@ -6808,6 +7875,17 @@
           ]
         },
         {
+          "code": "3041",
+          "display": "Betaksolol",
+          "target": [
+            {
+              "code": "000980",
+              "display": "betaksolol",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
           "code": "3044",
           "display": "Follitropin",
           "target": [
@@ -6858,6 +7936,17 @@
             {
               "code": "002697",
               "display": "izofluran",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "3052",
+          "display": "Nalokson",
+          "target": [
+            {
+              "code": "004577",
+              "display": "nalokson",
               "relationship": "equivalent"
             }
           ]
@@ -6929,6 +8018,17 @@
           ]
         },
         {
+          "code": "3068",
+          "display": "Linestrenol",
+          "target": [
+            {
+              "code": "003776",
+              "display": "linestrenol",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
           "code": "3076",
           "display": "Vardenafil",
           "target": [
@@ -6946,6 +8046,17 @@
             {
               "code": "008149",
               "display": "fluoksetin",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "3081",
+          "display": "Fidaksomisin",
+          "target": [
+            {
+              "code": "008022",
+              "display": "fidaksomitsin",
               "relationship": "equivalent"
             }
           ]
@@ -7105,6 +8216,17 @@
           ]
         },
         {
+          "code": "3111",
+          "display": "Insulin degludek",
+          "target": [
+            {
+              "code": "002830",
+              "display": "insulin degludek",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
           "code": "3113",
           "display": "Mirabergon",
           "target": [
@@ -7248,6 +8370,17 @@
           ]
         },
         {
+          "code": "3135",
+          "display": "Izosorbid",
+          "target": [
+            {
+              "code": "002687",
+              "display": "izosorbid",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
           "code": "3137",
           "display": "Afatinib",
           "target": [
@@ -7287,6 +8420,28 @@
             {
               "code": "004475",
               "display": "mometazon",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "3156",
+          "display": "Aminofenazonom",
+          "target": [
+            {
+              "code": "000401",
+              "display": "aminofenazon",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "3158",
+          "display": "Azoksimer bromid",
+          "target": [
+            {
+              "code": "000140",
+              "display": "azoksimer bromid",
               "relationship": "equivalent"
             }
           ]
@@ -7430,6 +8585,17 @@
             {
               "code": "002008",
               "display": "dekspantenol",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "3184",
+          "display": "Zofenopril",
+          "target": [
+            {
+              "code": "002589",
+              "display": "zofenopril",
               "relationship": "equivalent"
             }
           ]
@@ -7633,6 +8799,17 @@
           ]
         },
         {
+          "code": "3219",
+          "display": "Amorolfin",
+          "target": [
+            {
+              "code": "000445",
+              "display": "amorolfin",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
           "code": "3221",
           "display": "Olopatadin gidroxlorid",
           "target": [
@@ -7672,6 +8849,17 @@
             {
               "code": "008241",
               "display": "fondaparinuks natriy",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "3229",
+          "display": "Srfaleksin",
+          "target": [
+            {
+              "code": "008524",
+              "display": "sefaleksin",
               "relationship": "equivalent"
             }
           ]
@@ -7743,6 +8931,17 @@
           ]
         },
         {
+          "code": "3245",
+          "display": "Ribavirin",
+          "target": [
+            {
+              "code": "006159",
+              "display": "ribavirin",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
           "code": "3248",
           "display": "Tiotropiy bromid suvsiz",
           "target": [
@@ -7776,6 +8975,17 @@
           ]
         },
         {
+          "code": "3253",
+          "display": "Pamidron kislota",
+          "target": [
+            {
+              "code": "005296",
+              "display": "pamidron kislotasi",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
           "code": "3255",
           "display": "Streptokinaza",
           "target": [
@@ -7804,6 +9014,17 @@
             {
               "code": "005872",
               "display": "prokain",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "3258",
+          "display": "Mesna",
+          "target": [
+            {
+              "code": "004132",
+              "display": "mesna",
               "relationship": "equivalent"
             }
           ]
@@ -7848,6 +9069,17 @@
             {
               "code": "005000",
               "display": "oksazepam",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "3274",
+          "display": "Pimekrolimus",
+          "target": [
+            {
+              "code": "005543",
+              "display": "pimekrolimus",
               "relationship": "equivalent"
             }
           ]
@@ -7903,6 +9135,28 @@
             {
               "code": "001630",
               "display": "gemifloksatsin",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "3288",
+          "display": "Proksimetakain",
+          "target": [
+            {
+              "code": "005884",
+              "display": "proksimetakain",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "3293",
+          "display": "Propranolol",
+          "target": [
+            {
+              "code": "005935",
+              "display": "propranolol",
               "relationship": "equivalent"
             }
           ]
@@ -7991,6 +9245,17 @@
             {
               "code": "001024",
               "display": "bilastin",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "3314",
+          "display": "Piribedil",
+          "target": [
+            {
+              "code": "005622",
+              "display": "piribedil",
               "relationship": "equivalent"
             }
           ]
@@ -8161,6 +9426,17 @@
           ]
         },
         {
+          "code": "3346",
+          "display": "Karnitin",
+          "target": [
+            {
+              "code": "003164",
+              "display": "karnitin",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
           "code": "3350",
           "display": "Gozerelin",
           "target": [
@@ -8238,6 +9514,17 @@
           ]
         },
         {
+          "code": "3365",
+          "display": "Mofetil",
+          "target": [
+            {
+              "code": "004519",
+              "display": "mofetil",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
           "code": "3366",
           "display": "Sumatriptan",
           "target": [
@@ -8255,6 +9542,17 @@
             {
               "code": "001242",
               "display": "butamirat",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "3369",
+          "display": "Omalizumab",
+          "target": [
+            {
+              "code": "005156",
+              "display": "omalizumab",
               "relationship": "equivalent"
             }
           ]
@@ -8546,6 +9844,17 @@
           ]
         },
         {
+          "code": "3442",
+          "display": "Metiltiourasil",
+          "target": [
+            {
+              "code": "004212",
+              "display": "metiltiouratsil",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
           "code": "3443",
           "display": "Pomalidomid",
           "target": [
@@ -8574,6 +9883,17 @@
             {
               "code": "002571",
               "display": "zolmitriptan",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "3456",
+          "display": "Agomelatin",
+          "target": [
+            {
+              "code": "000056",
+              "display": "agomelatin",
               "relationship": "equivalent"
             }
           ]
@@ -8618,6 +9938,17 @@
             {
               "code": "001913",
               "display": "dapoksetin",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "3472",
+          "display": "Metilprednizolona atseponat",
+          "target": [
+            {
+              "code": "004205",
+              "display": "metilprednizolon atseponat",
               "relationship": "equivalent"
             }
           ]
@@ -8689,6 +10020,17 @@
           ]
         },
         {
+          "code": "3494",
+          "display": "Tofasitinib",
+          "target": [
+            {
+              "code": "007523",
+              "display": "tofatsitinib",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
           "code": "3502",
           "display": "Midekamisin",
           "target": [
@@ -8706,6 +10048,17 @@
             {
               "code": "002845",
               "display": "interferon alfa",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "3504",
+          "display": "Ergometrin",
+          "target": [
+            {
+              "code": "009131",
+              "display": "ergometrin",
               "relationship": "equivalent"
             }
           ]
@@ -8750,6 +10103,17 @@
             {
               "code": "007167",
               "display": "testosteron",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "3517",
+          "display": "Rifabutin",
+          "target": [
+            {
+              "code": "006236",
+              "display": "rifabutin",
               "relationship": "equivalent"
             }
           ]
@@ -8821,6 +10185,17 @@
           ]
         },
         {
+          "code": "3533",
+          "display": "Zolpidem",
+          "target": [
+            {
+              "code": "002574",
+              "display": "zolpidem",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
           "code": "3541",
           "display": "Ondasetrona gidroxloris",
           "target": [
@@ -8838,6 +10213,17 @@
             {
               "code": "002901",
               "display": "yopamidol",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "3553",
+          "display": "Urapidil",
+          "target": [
+            {
+              "code": "007777",
+              "display": "urapidil",
               "relationship": "equivalent"
             }
           ]
@@ -8926,6 +10312,17 @@
             {
               "code": "008149",
               "display": "fluoksetin",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "3573",
+          "display": "Insulin aspart",
+          "target": [
+            {
+              "code": "002825",
+              "display": "insulin aspart",
               "relationship": "equivalent"
             }
           ]
@@ -9305,6 +10702,17 @@
           ]
         },
         {
+          "code": "3729",
+          "display": "Iopromid",
+          "target": [
+            {
+              "code": "002906",
+              "display": "yopromid",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
           "code": "3731",
           "display": "Xlortalidon",
           "target": [
@@ -9371,6 +10779,17 @@
           ]
         },
         {
+          "code": "3746",
+          "display": "Limaprost",
+          "target": [
+            {
+              "code": "003755",
+              "display": "limaprost",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
           "code": "3747",
           "display": "Klaritromisin granulalari",
           "target": [
@@ -9382,12 +10801,34 @@
           ]
         },
         {
+          "code": "3748",
+          "display": "Gadobutrol",
+          "target": [
+            {
+              "code": "001518",
+              "display": "gadobutrol",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
           "code": "3753",
           "display": "Etonogestrel",
           "target": [
             {
               "code": "009280",
               "display": "etonogestrel",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "3754",
+          "display": "psevdoefedrin",
+          "target": [
+            {
+              "code": "005969",
+              "display": "psevdoefedrin",
               "relationship": "equivalent"
             }
           ]
@@ -9668,6 +11109,17 @@
           ]
         },
         {
+          "code": "3829",
+          "display": "Izosorbid mononitrat",
+          "target": [
+            {
+              "code": "002689",
+              "display": "izosorbida mononitrat",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
           "code": "3830",
           "display": "Framisetin",
           "target": [
@@ -9778,6 +11230,17 @@
           ]
         },
         {
+          "code": "3874",
+          "display": "Indakaterol",
+          "target": [
+            {
+              "code": "002774",
+              "display": "indakaterol",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
           "code": "3878",
           "display": "Relugoliks",
           "target": [
@@ -9806,6 +11269,17 @@
             {
               "code": "009337",
               "display": "netakimab",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "3882",
+          "display": "Siklopentolat",
+          "target": [
+            {
+              "code": "008656",
+              "display": "siklopentolat",
               "relationship": "equivalent"
             }
           ]
@@ -10031,6 +11505,17 @@
           ]
         },
         {
+          "code": "3939",
+          "display": "Sulfaguanidin",
+          "target": [
+            {
+              "code": "006802",
+              "display": "sulfaguanidin",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
           "code": "3940",
           "display": "Azilsartan medoksomil",
           "target": [
@@ -10081,6 +11566,17 @@
             {
               "code": "009082",
               "display": "epirubitsin",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "3962",
+          "display": "Leyprorelin",
+          "target": [
+            {
+              "code": "003662",
+              "display": "leyprorelin",
               "relationship": "equivalent"
             }
           ]
@@ -10163,6 +11659,17 @@
           ]
         },
         {
+          "code": "3980",
+          "display": "Fabomotizol",
+          "target": [
+            {
+              "code": "007798",
+              "display": "fabomotizol",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
           "code": "3981",
           "display": "Pirfenidon",
           "target": [
@@ -10235,6 +11742,17 @@
             {
               "code": "007922",
               "display": "fenindion",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "3998",
+          "display": "Bozentan",
+          "target": [
+            {
+              "code": "001084",
+              "display": "bozentan",
               "relationship": "equivalent"
             }
           ]
@@ -10427,6 +11945,17 @@
           ]
         },
         {
+          "code": "4048",
+          "display": "Metapramin",
+          "target": [
+            {
+              "code": "004170",
+              "display": "metapramin",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
           "code": "4051",
           "display": "Metokarbamol",
           "target": [
@@ -10488,6 +12017,17 @@
             {
               "code": "007216",
               "display": "tiazot kislotasi",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "4084",
+          "display": "Dezonid",
+          "target": [
+            {
+              "code": "002107",
+              "display": "desonid",
               "relationship": "equivalent"
             }
           ]
@@ -10581,6 +12121,17 @@
           ]
         },
         {
+          "code": "4101",
+          "display": "Diltiazem",
+          "target": [
+            {
+              "code": "002219",
+              "display": "diltiazem",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
           "code": "4102",
           "display": "Zanamivir",
           "target": [
@@ -10598,6 +12149,28 @@
             {
               "code": "008447",
               "display": "xolina alfosserat",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "4107",
+          "display": "Buspiron",
+          "target": [
+            {
+              "code": "001231",
+              "display": "buspiron",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "4108",
+          "display": "Silibinin",
+          "target": [
+            {
+              "code": "006553",
+              "display": "silibinin",
               "relationship": "equivalent"
             }
           ]
@@ -10669,6 +12242,17 @@
           ]
         },
         {
+          "code": "4149",
+          "display": "Trospiy xlorid",
+          "target": [
+            {
+              "code": "007725",
+              "display": "trospiy xlorid",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
           "code": "4154",
           "display": "Biklotimol",
           "target": [
@@ -10702,6 +12286,17 @@
           ]
         },
         {
+          "code": "4168",
+          "display": "Morfin glyukuronid",
+          "target": [
+            {
+              "code": "004506",
+              "display": "morfin glyukuronid",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
           "code": "4172",
           "display": "Sekvifenadin",
           "target": [
@@ -10713,12 +12308,45 @@
           ]
         },
         {
+          "code": "4178",
+          "display": "Tegafur",
+          "target": [
+            {
+              "code": "007024",
+              "display": "tegafur",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
           "code": "4179",
           "display": "Naltrekson dekanoat",
           "target": [
             {
               "code": "004580",
               "display": "naltrekson",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "4181",
+          "display": "Avanafil",
+          "target": [
+            {
+              "code": "000028",
+              "display": "avanafil",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "4182",
+          "display": "Galotan",
+          "target": [
+            {
+              "code": "001558",
+              "display": "galotan",
               "relationship": "equivalent"
             }
           ]
@@ -10774,6 +12402,17 @@
             {
               "code": "000940",
               "display": "benserazid",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "4203",
+          "display": "Prifiniy bromid",
+          "target": [
+            {
+              "code": "005855",
+              "display": "prifiniy bromid",
               "relationship": "equivalent"
             }
           ]
@@ -10845,6 +12484,17 @@
           ]
         },
         {
+          "code": "4233",
+          "display": "Peginterferon alfa-2a",
+          "target": [
+            {
+              "code": "005990",
+              "display": "peginterferon alfa-2a",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
           "code": "4243",
           "display": "Karisoprodol",
           "target": [
@@ -10867,12 +12517,34 @@
           ]
         },
         {
+          "code": "4256",
+          "display": "Amtolmetin guasil",
+          "target": [
+            {
+              "code": "000460",
+              "display": "amtolmetin guatsil",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
           "code": "4266",
           "display": "Sitikolinga ekvivalent natriy sitikolin",
           "target": [
             {
               "code": "008792",
               "display": "sitikolin",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "4267",
+          "display": "Trifosmin",
+          "target": [
+            {
+              "code": "007686",
+              "display": "trifosmin",
               "relationship": "equivalent"
             }
           ]
@@ -10988,6 +12660,17 @@
           ]
         },
         {
+          "code": "4303",
+          "display": "Mepivakain",
+          "target": [
+            {
+              "code": "004092",
+              "display": "mepivakain",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
           "code": "4309",
           "display": "Kapsasin",
           "target": [
@@ -10999,12 +12682,122 @@
           ]
         },
         {
+          "code": "4313",
+          "display": "Ganireliks",
+          "target": [
+            {
+              "code": "001575",
+              "display": "ganireliks",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
           "code": "4317",
           "display": "Perindopril",
           "target": [
             {
               "code": "005462",
               "display": "perindopril",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "4525",
+          "display": "Lakozamid",
+          "target": [
+            {
+              "code": "003533",
+              "display": "lakosamid",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "4708",
+          "display": "Gabapentin",
+          "target": [
+            {
+              "code": "001511",
+              "display": "gabapentin",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "4711",
+          "display": "Diklofenak",
+          "target": [
+            {
+              "code": "002203",
+              "display": "diklofenak",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "4770",
+          "display": "Tramadol",
+          "target": [
+            {
+              "code": "007549",
+              "display": "tramadol",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "4782",
+          "display": "Parasetamol",
+          "target": [
+            {
+              "code": "005325",
+              "display": "paratsetamol",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "4845",
+          "display": "Albendazol",
+          "target": [
+            {
+              "code": "000204",
+              "display": "albendazol",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "4876",
+          "display": "Meglyumin",
+          "target": [
+            {
+              "code": "004007",
+              "display": "meglyumin",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "5042",
+          "display": "Rivaroksaban",
+          "target": [
+            {
+              "code": "006169",
+              "display": "rivaroksaban",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "5180",
+          "display": "Norfloksasin",
+          "target": [
+            {
+              "code": "004945",
+              "display": "norfloksatsin",
               "relationship": "equivalent"
             }
           ]
@@ -11027,6 +12820,17 @@
             {
               "code": "007310",
               "display": "tiloron",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "5794",
+          "display": "Oksolin (Dioksotetrahidroksitetrahidronaftalin)",
+          "target": [
+            {
+              "code": "005088",
+              "display": "oksolin kislotasi/",
               "relationship": "equivalent"
             }
           ]
@@ -11074,24 +12878,24 @@
               "relationship": "equivalent"
             }
           ]
+        },
+        {
+          "code": "6654",
+          "display": "Baziliksimab",
+          "target": [
+            {
+              "code": "000757",
+              "display": "baziliksimab",
+              "relationship": "equivalent"
+            }
+          ]
         }
       ]
     },
     {
       "source": "https://terminology.dhp.uz/fhir/integrations/CodeSystem/dmed-prescription-inn-cs",
-      "target": "http://www.whocc.no/atc",
+      "target": "http://www.whocc.no/atc|2026",
       "element": [
-        {
-          "code": "4",
-          "display": "Amlodipin",
-          "target": [
-            {
-              "code": "C08CA01",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; the most frequent ATC code among active DMED trade names (109 of 110)."
-            }
-          ]
-        },
         {
           "code": "6",
           "display": "Asetilsalitsil kislotasi",
@@ -11100,336 +12904,6 @@
               "code": "N02BA01",
               "relationship": "source-is-narrower-than-target",
               "comment": "No UZ Core INN code for this INN; the most frequent ATC code among active DMED trade names (74 of 121)."
-            }
-          ]
-        },
-        {
-          "code": "12",
-          "display": "Metformin",
-          "target": [
-            {
-              "code": "A10BA02",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; the most frequent ATC code among active DMED trade names (239 of 243)."
-            }
-          ]
-        },
-        {
-          "code": "15",
-          "display": "Eritromisin",
-          "target": [
-            {
-              "code": "J01FA01",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; the most frequent ATC code among active DMED trade names (20 of 48)."
-            }
-          ]
-        },
-        {
-          "code": "18",
-          "display": "Seftriakson",
-          "target": [
-            {
-              "code": "J01DD04",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; the most frequent ATC code among active DMED trade names (188 of 211)."
-            }
-          ]
-        },
-        {
-          "code": "19",
-          "display": "Sulbaktam",
-          "target": [
-            {
-              "code": "J01DD54",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; all 2 active DMED trade names carry this ATC code."
-            }
-          ]
-        },
-        {
-          "code": "23",
-          "display": "Ornidazol",
-          "target": [
-            {
-              "code": "J01XD03",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; the most frequent ATC code among active DMED trade names (49 of 63)."
-            }
-          ]
-        },
-        {
-          "code": "55",
-          "display": "Sefuroksim",
-          "target": [
-            {
-              "code": "J01DC02",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; the most frequent ATC code among active DMED trade names (59 of 65)."
-            }
-          ]
-        },
-        {
-          "code": "56",
-          "display": "Meloksikam",
-          "target": [
-            {
-              "code": "M01AC06",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; the most frequent ATC code among active DMED trade names (196 of 204)."
-            }
-          ]
-        },
-        {
-          "code": "60",
-          "display": "Sitagliptin",
-          "target": [
-            {
-              "code": "A10BH01",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; the most frequent ATC code among active DMED trade names (3 of 5)."
-            }
-          ]
-        },
-        {
-          "code": "63",
-          "display": "Ampitsillin",
-          "target": [
-            {
-              "code": "J01CA01",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; the most frequent ATC code among active DMED trade names (190 of 202)."
-            }
-          ]
-        },
-        {
-          "code": "64",
-          "display": "Atorvastatin",
-          "target": [
-            {
-              "code": "C10AA05",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; the most frequent ATC code among active DMED trade names (26 of 30)."
-            }
-          ]
-        },
-        {
-          "code": "69",
-          "display": "Amoksitsillin",
-          "target": [
-            {
-              "code": "J01CA04",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; the most frequent ATC code among active DMED trade names (110 of 121)."
-            }
-          ]
-        },
-        {
-          "code": "70",
-          "display": "Flukonazol",
-          "target": [
-            {
-              "code": "J02AC01",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; the most frequent ATC code among active DMED trade names (359 of 387)."
-            }
-          ]
-        },
-        {
-          "code": "71",
-          "display": "Sefotaksim",
-          "target": [
-            {
-              "code": "J01DD01",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; the most frequent ATC code among active DMED trade names (74 of 82)."
-            }
-          ]
-        },
-        {
-          "code": "77",
-          "display": "Levofloksasin",
-          "target": [
-            {
-              "code": "J01MA12",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; the most frequent ATC code among active DMED trade names (402 of 422)."
-            }
-          ]
-        },
-        {
-          "code": "78",
-          "display": "Sefiksim",
-          "target": [
-            {
-              "code": "J01DD08",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; the most frequent ATC code among active DMED trade names (111 of 123)."
-            }
-          ]
-        },
-        {
-          "code": "79",
-          "display": "Nimesulid",
-          "target": [
-            {
-              "code": "M01AX17",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; the most frequent ATC code among active DMED trade names (120 of 128)."
-            }
-          ]
-        },
-        {
-          "code": "80",
-          "display": "Deksketoprofen",
-          "target": [
-            {
-              "code": "M01AE17",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; the most frequent ATC code among active DMED trade names (101 of 126)."
-            }
-          ]
-        },
-        {
-          "code": "81",
-          "display": "Aprotinin",
-          "target": [
-            {
-              "code": "B02AB01",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; the most frequent ATC code among active DMED trade names (35 of 39)."
-            }
-          ]
-        },
-        {
-          "code": "84",
-          "display": "Parasetamol",
-          "target": [
-            {
-              "code": "N02BE01",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; the most frequent ATC code among active DMED trade names (331 of 354)."
-            }
-          ]
-        },
-        {
-          "code": "92",
-          "display": "Siprofloksasin",
-          "target": [
-            {
-              "code": "J01MA02",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; the most frequent ATC code among active DMED trade names (274 of 293)."
-            }
-          ]
-        },
-        {
-          "code": "93",
-          "display": "Omeprazol",
-          "target": [
-            {
-              "code": "A02BC01",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; the most frequent ATC code among active DMED trade names (151 of 156)."
-            }
-          ]
-        },
-        {
-          "code": "94",
-          "display": "Benzatin benzilpenisillin",
-          "target": [
-            {
-              "code": "J01CE30",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; the most frequent ATC code among active DMED trade names (8 of 10)."
-            }
-          ]
-        },
-        {
-          "code": "100",
-          "display": "Sulfametoksazol",
-          "target": [
-            {
-              "code": "J01EE01",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; all 14 active DMED trade names carry this ATC code."
-            }
-          ]
-        },
-        {
-          "code": "101",
-          "display": "Ketoprofen",
-          "target": [
-            {
-              "code": "M01AE03",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; the most frequent ATC code among active DMED trade names (105 of 178)."
-            }
-          ]
-        },
-        {
-          "code": "112",
-          "display": "Xloramfenikol",
-          "target": [
-            {
-              "code": "D06AX02",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; the most frequent ATC code among active DMED trade names (49 of 120)."
-            }
-          ]
-        },
-        {
-          "code": "150",
-          "display": "Deksametazon",
-          "target": [
-            {
-              "code": "H02AB02",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; the most frequent ATC code among active DMED trade names (103 of 143)."
-            }
-          ]
-        },
-        {
-          "code": "151",
-          "display": "Moksifloksasin",
-          "target": [
-            {
-              "code": "J01MA14",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; the most frequent ATC code among active DMED trade names (100 of 128)."
-            }
-          ]
-        },
-        {
-          "code": "161",
-          "display": "Trimetoprim",
-          "target": [
-            {
-              "code": "J01EE01",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; all 15 active DMED trade names carry this ATC code."
-            }
-          ]
-        },
-        {
-          "code": "173",
-          "display": "Sefoperazon",
-          "target": [
-            {
-              "code": "J01DD12",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; the most frequent ATC code among active DMED trade names (18 of 32)."
-            }
-          ]
-        },
-        {
-          "code": "179",
-          "display": "Ramipril",
-          "target": [
-            {
-              "code": "C09AA05",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; the most frequent ATC code among active DMED trade names (58 of 90)."
             }
           ]
         },
@@ -11445,83 +12919,6 @@
           ]
         },
         {
-          "code": "239",
-          "display": "Anidulafungin",
-          "target": [
-            {
-              "code": "J02AC01",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; the most frequent ATC code among active DMED trade names (1 of 2)."
-            }
-          ]
-        },
-        {
-          "code": "297",
-          "display": "Askorbin kislotasi",
-          "target": [
-            {
-              "code": "A11GA01",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; the most frequent ATC code among active DMED trade names (98 of 109)."
-            }
-          ]
-        },
-        {
-          "code": "343",
-          "display": "Telmisartan",
-          "target": [
-            {
-              "code": "C09CA07",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; the most frequent ATC code among active DMED trade names (88 of 94)."
-            }
-          ]
-        },
-        {
-          "code": "378",
-          "display": "Metronidazol",
-          "target": [
-            {
-              "code": "J01XB01",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; the most frequent ATC code among active DMED trade names (92 of 195)."
-            }
-          ]
-        },
-        {
-          "code": "393",
-          "display": "Butokonazol",
-          "target": [
-            {
-              "code": "G01AF15",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; all 1 active DMED trade names carry this ATC code."
-            }
-          ]
-        },
-        {
-          "code": "431",
-          "display": "Sertakonazol",
-          "target": [
-            {
-              "code": "G01AF19",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; the most frequent ATC code among active DMED trade names (2 of 3)."
-            }
-          ]
-        },
-        {
-          "code": "504",
-          "display": "Kandesartan",
-          "target": [
-            {
-              "code": "C09CA06",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; all 7 active DMED trade names carry this ATC code."
-            }
-          ]
-        },
-        {
           "code": "528",
           "display": "Gozalidon",
           "target": [
@@ -11529,28 +12926,6 @@
               "code": "P01",
               "relationship": "source-is-narrower-than-target",
               "comment": "No UZ Core INN code for this INN; all 2 active DMED trade names carry this ATC code."
-            }
-          ]
-        },
-        {
-          "code": "536",
-          "display": "Naproksen",
-          "target": [
-            {
-              "code": "M01AE02",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; all 10 active DMED trade names carry this ATC code."
-            }
-          ]
-        },
-        {
-          "code": "537",
-          "display": "Ezomeprazol",
-          "target": [
-            {
-              "code": "A02BC05",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; the most frequent ATC code among active DMED trade names (89 of 92)."
             }
           ]
         },
@@ -11632,28 +13007,6 @@
           ]
         },
         {
-          "code": "1916",
-          "display": "Oksiglutation",
-          "target": [
-            {
-              "code": "V03AB32",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code; all DMED trade names of this INN carry this ATC code."
-            }
-          ]
-        },
-        {
-          "code": "1921",
-          "display": "Arginin",
-          "target": [
-            {
-              "code": "B05XB01",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; the most frequent ATC code among active DMED trade names (40 of 76)."
-            }
-          ]
-        },
-        {
           "code": "1927",
           "display": "O‘tlarning chang allergenlari",
           "target": [
@@ -11698,17 +13051,6 @@
           ]
         },
         {
-          "code": "1936",
-          "display": "Levokarnitin",
-          "target": [
-            {
-              "code": "A16AA01",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; the most frequent ATC code among active DMED trade names (413 of 418)."
-            }
-          ]
-        },
-        {
           "code": "1938",
           "display": "Temir (III) gidroksid polimaltozat",
           "target": [
@@ -11716,28 +13058,6 @@
               "code": "B03AB04",
               "relationship": "source-is-narrower-than-target",
               "comment": "No UZ Core INN code for this INN; the most frequent ATC code among active DMED trade names (16 of 43)."
-            }
-          ]
-        },
-        {
-          "code": "1940",
-          "display": "Olmesartan medoksomil",
-          "target": [
-            {
-              "code": "C09CA08",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; all 32 active DMED trade names carry this ATC code."
-            }
-          ]
-        },
-        {
-          "code": "1942",
-          "display": "Enoksaparin natriy",
-          "target": [
-            {
-              "code": "B01AB05",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; the most frequent ATC code among active DMED trade names (136 of 140)."
             }
           ]
         },
@@ -11940,28 +13260,6 @@
           ]
         },
         {
-          "code": "2009",
-          "display": "Rifamisin",
-          "target": [
-            {
-              "code": "J04AB02",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; the most frequent ATC code among active DMED trade names (46 of 48)."
-            }
-          ]
-        },
-        {
-          "code": "2013",
-          "display": "Gliserol",
-          "target": [
-            {
-              "code": "B05CX03",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; the most frequent ATC code among active DMED trade names (8 of 23)."
-            }
-          ]
-        },
-        {
           "code": "2014",
           "display": "Bor kislotasi",
           "target": [
@@ -12002,17 +13300,6 @@
               "code": "M01AX25",
               "relationship": "source-is-narrower-than-target",
               "comment": "No UZ Core INN code for this INN; the most frequent ATC code among active DMED trade names (34 of 40)."
-            }
-          ]
-        },
-        {
-          "code": "2034",
-          "display": "Metamizol natriy",
-          "target": [
-            {
-              "code": "N02BB02",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; the most frequent ATC code among active DMED trade names (89 of 110)."
             }
           ]
         },
@@ -12094,17 +13381,6 @@
           ]
         },
         {
-          "code": "2062",
-          "display": "Piratsetam",
-          "target": [
-            {
-              "code": "N06BX03",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; the most frequent ATC code among active DMED trade names (183 of 184)."
-            }
-          ]
-        },
-        {
           "code": "2063",
           "display": "Etilmetilgidrokshipiridin suksinat",
           "target": [
@@ -12112,17 +13388,6 @@
               "code": "N07XX",
               "relationship": "source-is-narrower-than-target",
               "comment": "No UZ Core INN code for this INN; the most frequent ATC code among active DMED trade names (163 of 166)."
-            }
-          ]
-        },
-        {
-          "code": "2065",
-          "display": "Tenofovir",
-          "target": [
-            {
-              "code": "J05AF05",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; the most frequent ATC code among active DMED trade names (16 of 35)."
             }
           ]
         },
@@ -12138,28 +13403,6 @@
           ]
         },
         {
-          "code": "2074",
-          "display": "Difengidramin",
-          "target": [
-            {
-              "code": "R06AA02",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; the most frequent ATC code among active DMED trade names (106 of 111)."
-            }
-          ]
-        },
-        {
-          "code": "2076",
-          "display": "Albendazol",
-          "target": [
-            {
-              "code": "P02CA03",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; the most frequent ATC code among active DMED trade names (71 of 75)."
-            }
-          ]
-        },
-        {
           "code": "2079",
           "display": "Magniy sulfat",
           "target": [
@@ -12171,17 +13414,6 @@
           ]
         },
         {
-          "code": "2088",
-          "display": "Valasiklovir",
-          "target": [
-            {
-              "code": "J05AB11",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; the most frequent ATC code among active DMED trade names (24 of 27)."
-            }
-          ]
-        },
-        {
           "code": "2090",
           "display": "Natriy tsitrat",
           "target": [
@@ -12189,17 +13421,6 @@
               "code": "G04BX",
               "relationship": "source-is-narrower-than-target",
               "comment": "No UZ Core INN code for this INN; all 2 active DMED trade names carry this ATC code."
-            }
-          ]
-        },
-        {
-          "code": "2094",
-          "display": "Ranitidin",
-          "target": [
-            {
-              "code": "A02BA02",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; the most frequent ATC code among active DMED trade names (38 of 44)."
             }
           ]
         },
@@ -12303,17 +13524,6 @@
           ]
         },
         {
-          "code": "2134",
-          "display": "Flutikazon furoat",
-          "target": [
-            {
-              "code": "R01AD08",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; the most frequent ATC code among active DMED trade names (1 of 3)."
-            }
-          ]
-        },
-        {
           "code": "2135",
           "display": "Pirasin",
           "target": [
@@ -12321,17 +13531,6 @@
               "code": "A11JB",
               "relationship": "source-is-narrower-than-target",
               "comment": "No UZ Core INN code for this INN; the most frequent ATC code among active DMED trade names (14 of 17)."
-            }
-          ]
-        },
-        {
-          "code": "2146",
-          "display": "Gidrokortizon",
-          "target": [
-            {
-              "code": "H02AB09",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; the most frequent ATC code among active DMED trade names (8 of 21)."
             }
           ]
         },
@@ -12420,17 +13619,6 @@
               "code": "A03AD01",
               "relationship": "source-is-narrower-than-target",
               "comment": "No UZ Core INN code; all DMED trade names of this INN carry this ATC code."
-            }
-          ]
-        },
-        {
-          "code": "2172",
-          "display": "Fenobarbital",
-          "target": [
-            {
-              "code": "N03AA02",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; the most frequent ATC code among active DMED trade names (11 of 12)."
             }
           ]
         },
@@ -12534,17 +13722,6 @@
           ]
         },
         {
-          "code": "2205",
-          "display": "Loratadin",
-          "target": [
-            {
-              "code": "R06AX13",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; the most frequent ATC code among active DMED trade names (16 of 19)."
-            }
-          ]
-        },
-        {
           "code": "2215",
           "display": "Gultojixo‘roz guli maydalangan",
           "target": [
@@ -12563,17 +13740,6 @@
               "code": "L03AX18",
               "relationship": "source-is-narrower-than-target",
               "comment": "No UZ Core INN code for this INN; the most frequent ATC code among active DMED trade names (1 of 2)."
-            }
-          ]
-        },
-        {
-          "code": "2221",
-          "display": "Etopozid",
-          "target": [
-            {
-              "code": "L01CB01",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; the most frequent ATC code among active DMED trade names (11 of 13)."
             }
           ]
         },
@@ -12607,17 +13773,6 @@
               "code": "N06BX",
               "relationship": "source-is-narrower-than-target",
               "comment": "No UZ Core INN code for this INN; all 23 active DMED trade names carry this ATC code."
-            }
-          ]
-        },
-        {
-          "code": "2232",
-          "display": "Loperamid",
-          "target": [
-            {
-              "code": "A07DA03",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; the most frequent ATC code among active DMED trade names (27 of 33)."
             }
           ]
         },
@@ -12688,17 +13843,6 @@
           ]
         },
         {
-          "code": "2264",
-          "display": "Gidroksixloroxin",
-          "target": [
-            {
-              "code": "P01BA02",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; the most frequent ATC code among active DMED trade names (12 of 13)."
-            }
-          ]
-        },
-        {
           "code": "2266",
           "display": "Dekametoksin",
           "target": [
@@ -12717,17 +13861,6 @@
               "code": "B03XA01",
               "relationship": "source-is-narrower-than-target",
               "comment": "No UZ Core INN code for this INN; the most frequent ATC code among active DMED trade names (20 of 31)."
-            }
-          ]
-        },
-        {
-          "code": "2270",
-          "display": "Solifenasin",
-          "target": [
-            {
-              "code": "G04BD08",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; the most frequent ATC code among active DMED trade names (21 of 25)."
             }
           ]
         },
@@ -12765,17 +13898,6 @@
           ]
         },
         {
-          "code": "2277",
-          "display": "Mebeverin",
-          "target": [
-            {
-              "code": "A03AA04",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; the most frequent ATC code among active DMED trade names (34 of 39)."
-            }
-          ]
-        },
-        {
           "code": "2280",
           "display": "Sakubtril valsartan natriy kompleksi",
           "target": [
@@ -12794,17 +13916,6 @@
               "code": "A11HA03",
               "relationship": "source-is-narrower-than-target",
               "comment": "No UZ Core INN code; all DMED trade names of this INN carry this ATC code."
-            }
-          ]
-        },
-        {
-          "code": "2292",
-          "display": "Memantin",
-          "target": [
-            {
-              "code": "N06DX01",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; the most frequent ATC code among active DMED trade names (32 of 33)."
             }
           ]
         },
@@ -12864,17 +13975,6 @@
           ]
         },
         {
-          "code": "2310",
-          "display": "Bedakvilin",
-          "target": [
-            {
-              "code": "J04AK",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; all 1 active DMED trade names carry this ATC code."
-            }
-          ]
-        },
-        {
           "code": "2312",
           "display": "Kalsiy xlor",
           "target": [
@@ -12882,17 +13982,6 @@
               "code": "A12AA07",
               "relationship": "source-is-narrower-than-target",
               "comment": "No UZ Core INN code for this INN; the most frequent ATC code among active DMED trade names (25 of 35)."
-            }
-          ]
-        },
-        {
-          "code": "2314",
-          "display": "Bromokriptin",
-          "target": [
-            {
-              "code": "N04BC01",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code; all DMED trade names of this INN carry this ATC code."
             }
           ]
         },
@@ -12941,17 +14030,6 @@
           ]
         },
         {
-          "code": "2330",
-          "display": "Trimeperidin",
-          "target": [
-            {
-              "code": "N01AH01",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; the most frequent ATC code among active DMED trade names (18 of 22)."
-            }
-          ]
-        },
-        {
           "code": "2337",
           "display": "Temir [III] gidroksidi va dekstran kompleksi",
           "target": [
@@ -12959,28 +14037,6 @@
               "code": "B03AB05",
               "relationship": "source-is-narrower-than-target",
               "comment": "No UZ Core INN code for this INN; the most frequent ATC code among active DMED trade names (1 of 2)."
-            }
-          ]
-        },
-        {
-          "code": "2342",
-          "display": "Sefkapen",
-          "target": [
-            {
-              "code": "J01DD16",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code; all DMED trade names of this INN carry this ATC code."
-            }
-          ]
-        },
-        {
-          "code": "2343",
-          "display": "Elagoliks",
-          "target": [
-            {
-              "code": "B05BB",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; all 2 active DMED trade names carry this ATC code."
             }
           ]
         },
@@ -13128,17 +14184,6 @@
           ]
         },
         {
-          "code": "2384",
-          "display": "Meglumin",
-          "target": [
-            {
-              "code": "V08AB01",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; the most frequent ATC code among active DMED trade names (4 of 10)."
-            }
-          ]
-        },
-        {
           "code": "2389",
           "display": "Temir dekstran (temir(III) ga ekvivalent)",
           "target": [
@@ -13157,17 +14202,6 @@
               "code": "D06BB",
               "relationship": "source-is-narrower-than-target",
               "comment": "No UZ Core INN code for this INN; all 1 active DMED trade names carry this ATC code."
-            }
-          ]
-        },
-        {
-          "code": "2393",
-          "display": "Ketotifen",
-          "target": [
-            {
-              "code": "R06AX17",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; the most frequent ATC code among active DMED trade names (21 of 24)."
             }
           ]
         },
@@ -13348,17 +14382,6 @@
           ]
         },
         {
-          "code": "2467",
-          "display": "Noradrenalin",
-          "target": [
-            {
-              "code": "C01CA03",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; all 5 active DMED trade names carry this ATC code."
-            }
-          ]
-        },
-        {
           "code": "2475",
           "display": "Gidroksietilkraxmal 200/0.5",
           "target": [
@@ -13392,17 +14415,6 @@
           ]
         },
         {
-          "code": "2483",
-          "display": "Estradiol",
-          "target": [
-            {
-              "code": "G03CA03",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; the most frequent ATC code among active DMED trade names (3 of 5)."
-            }
-          ]
-        },
-        {
           "code": "2485",
           "display": "Karbendasim",
           "target": [
@@ -13425,17 +14437,6 @@
           ]
         },
         {
-          "code": "2488",
-          "display": "Sulfanilamid",
-          "target": [
-            {
-              "code": "J01EB06",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; the most frequent ATC code among active DMED trade names (60 of 70)."
-            }
-          ]
-        },
-        {
           "code": "2490",
           "display": "Temir (III) gidroksidning polimaltoza kompleksi",
           "target": [
@@ -13443,17 +14444,6 @@
               "code": "B03AB05",
               "relationship": "source-is-narrower-than-target",
               "comment": "No UZ Core INN code for this INN; the most frequent ATC code among active DMED trade names (2 of 4)."
-            }
-          ]
-        },
-        {
-          "code": "2491",
-          "display": "Trastuzumab",
-          "target": [
-            {
-              "code": "L01FD01",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code. The DMED trade names carry L01XC03, which is not in WHO ATC 2026; L01FD01 is used: trastuzumab moved to L01FD01."
             }
           ]
         },
@@ -13623,17 +14613,6 @@
           ]
         },
         {
-          "code": "2571",
-          "display": "Brinzolamid",
-          "target": [
-            {
-              "code": "S01EC04",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; all 5 active DMED trade names carry this ATC code."
-            }
-          ]
-        },
-        {
           "code": "2574",
           "display": "Magniy gidroksid",
           "target": [
@@ -13663,39 +14642,6 @@
               "code": "A03A",
               "relationship": "source-is-narrower-than-target",
               "comment": "No UZ Core INN code for this INN; all 4 active DMED trade names carry this ATC code."
-            }
-          ]
-        },
-        {
-          "code": "2585",
-          "display": "Yoximbin kislotasi",
-          "target": [
-            {
-              "code": "G04BE04",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code; all DMED trade names of this INN carry this ATC code."
-            }
-          ]
-        },
-        {
-          "code": "2594",
-          "display": "Papaverolin",
-          "target": [
-            {
-              "code": "A03AD01",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code; all DMED trade names of this INN carry this ATC code."
-            }
-          ]
-        },
-        {
-          "code": "2602",
-          "display": "Kariprazin",
-          "target": [
-            {
-              "code": "N05AX15",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code; all DMED trade names of this INN carry this ATC code."
             }
           ]
         },
@@ -13843,17 +14789,6 @@
           ]
         },
         {
-          "code": "2698",
-          "display": "Kloxinozin",
-          "target": [
-            {
-              "code": "C01EB",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; all 3 active DMED trade names carry this ATC code."
-            }
-          ]
-        },
-        {
           "code": "2707",
           "display": "Natriy fosfat bir asosli digidrat",
           "target": [
@@ -13938,17 +14873,6 @@
               "code": "L01CD04",
               "relationship": "source-is-narrower-than-target",
               "comment": "No UZ Core INN code for this INN; all 4 active DMED trade names carry this ATC code."
-            }
-          ]
-        },
-        {
-          "code": "2756",
-          "display": "Dekslansoprazol",
-          "target": [
-            {
-              "code": "A02BC03",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; the most frequent ATC code among active DMED trade names (8 of 18)."
             }
           ]
         },
@@ -14041,17 +14965,6 @@
           ]
         },
         {
-          "code": "2796",
-          "display": "Estriol suksinat",
-          "target": [
-            {
-              "code": "G03CA04",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code; all DMED trade names of this INN carry this ATC code."
-            }
-          ]
-        },
-        {
           "code": "2801",
           "display": "Gamma-aminomoy kislota",
           "target": [
@@ -14074,28 +14987,6 @@
           ]
         },
         {
-          "code": "2805",
-          "display": "Ademetionin",
-          "target": [
-            {
-              "code": "A16AA02",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; all 27 active DMED trade names carry this ATC code."
-            }
-          ]
-        },
-        {
-          "code": "2808",
-          "display": "Sevelamer",
-          "target": [
-            {
-              "code": "V03AE02",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; the most frequent ATC code among active DMED trade names (8 of 13)."
-            }
-          ]
-        },
-        {
           "code": "2816",
           "display": "Cho‘kma oltingugurt",
           "target": [
@@ -14114,17 +15005,6 @@
               "code": "A12CB01",
               "relationship": "source-is-narrower-than-target",
               "comment": "No UZ Core INN code for this INN; the most frequent ATC code among active DMED trade names (1 of 4)."
-            }
-          ]
-        },
-        {
-          "code": "2825",
-          "display": "Azilsartan",
-          "target": [
-            {
-              "code": "C09CA09",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code; all DMED trade names of this INN carry this ATC code."
             }
           ]
         },
@@ -14184,17 +15064,6 @@
           ]
         },
         {
-          "code": "2844",
-          "display": "Gansiklovir",
-          "target": [
-            {
-              "code": "S01AD09",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; the most frequent ATC code among active DMED trade names (4 of 7)."
-            }
-          ]
-        },
-        {
           "code": "2853",
           "display": "Dala artishokining yangi barglari quyuq ekstrakti",
           "target": [
@@ -14224,17 +15093,6 @@
               "code": "A05BA",
               "relationship": "source-is-narrower-than-target",
               "comment": "No UZ Core INN code for this INN; all 2 active DMED trade names carry this ATC code."
-            }
-          ]
-        },
-        {
-          "code": "2862",
-          "display": "Alprazolam",
-          "target": [
-            {
-              "code": "N05BA12",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; all 3 active DMED trade names carry this ATC code."
             }
           ]
         },
@@ -14382,17 +15240,6 @@
           ]
         },
         {
-          "code": "2903",
-          "display": "Asebutolol",
-          "target": [
-            {
-              "code": "R05CB01",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; all 4 active DMED trade names carry this ATC code."
-            }
-          ]
-        },
-        {
           "code": "2907",
           "display": "Emoksipin",
           "target": [
@@ -14426,17 +15273,6 @@
           ]
         },
         {
-          "code": "2918",
-          "display": "Labetalol",
-          "target": [
-            {
-              "code": "C07AG01",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code; all DMED trade names of this INN carry this ATC code."
-            }
-          ]
-        },
-        {
           "code": "2920",
           "display": "Tozalangan pnevmokokk kapsulali polisaxarid",
           "target": [
@@ -14444,17 +15280,6 @@
               "code": "J07AL02",
               "relationship": "source-is-narrower-than-target",
               "comment": "No UZ Core INN code; all DMED trade names of this INN carry this ATC code."
-            }
-          ]
-        },
-        {
-          "code": "2923",
-          "display": "Galantamin",
-          "target": [
-            {
-              "code": "N06DA04",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; the most frequent ATC code among active DMED trade names (20 of 24)."
             }
           ]
         },
@@ -14492,17 +15317,6 @@
           ]
         },
         {
-          "code": "2953",
-          "display": "Follitropin alfa",
-          "target": [
-            {
-              "code": "G03GA05",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; the most frequent ATC code among active DMED trade names (13 of 21)."
-            }
-          ]
-        },
-        {
           "code": "2955",
           "display": "Uy changi kanalari allergenlari aralashmasi",
           "target": [
@@ -14536,17 +15350,6 @@
           ]
         },
         {
-          "code": "2962",
-          "display": "Interferon beta",
-          "target": [
-            {
-              "code": "L03AB07",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code; all DMED trade names of this INN carry this ATC code."
-            }
-          ]
-        },
-        {
           "code": "2967",
           "display": "Natriy xondroitin sulfat",
           "target": [
@@ -14554,17 +15357,6 @@
               "code": "M01AX25",
               "relationship": "source-is-narrower-than-target",
               "comment": "No UZ Core INN code; all DMED trade names of this INN carry this ATC code."
-            }
-          ]
-        },
-        {
-          "code": "2968",
-          "display": "Temir karboksimaltoza",
-          "target": [
-            {
-              "code": "B03AC",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; all 3 active DMED trade names carry this ATC code."
             }
           ]
         },
@@ -14679,33 +15471,11 @@
           ]
         },
         {
-          "code": "3018",
-          "display": "Lakozamid",
-          "target": [
-            {
-              "code": "N03AX18",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; all 4 active DMED trade names carry this ATC code."
-            }
-          ]
-        },
-        {
           "code": "3020",
           "display": "Aksaritmin",
           "target": [
             {
               "code": "C01BD01",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code; all DMED trade names of this INN carry this ATC code."
-            }
-          ]
-        },
-        {
-          "code": "3021",
-          "display": "Pidotimod",
-          "target": [
-            {
-              "code": "L03AX05",
               "relationship": "source-is-narrower-than-target",
               "comment": "No UZ Core INN code; all DMED trade names of this INN carry this ATC code."
             }
@@ -14730,28 +15500,6 @@
               "code": "J01BA01",
               "relationship": "source-is-narrower-than-target",
               "comment": "No UZ Core INN code for this INN; the most frequent ATC code among active DMED trade names (4 of 6)."
-            }
-          ]
-        },
-        {
-          "code": "3028",
-          "display": "Fluorometolon",
-          "target": [
-            {
-              "code": "S01BA07",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code; all DMED trade names of this INN carry this ATC code."
-            }
-          ]
-        },
-        {
-          "code": "3029",
-          "display": "Dimedrol",
-          "target": [
-            {
-              "code": "R06AA02",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; all 2 active DMED trade names carry this ATC code."
             }
           ]
         },
@@ -14789,17 +15537,6 @@
           ]
         },
         {
-          "code": "3041",
-          "display": "Betaksolol",
-          "target": [
-            {
-              "code": "S01ED02",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code; all DMED trade names of this INN carry this ATC code."
-            }
-          ]
-        },
-        {
           "code": "3045",
           "display": "Eman po‘stlog‘i",
           "target": [
@@ -14818,17 +15555,6 @@
               "code": "A16AA02",
               "relationship": "source-is-narrower-than-target",
               "comment": "No UZ Core INN code for this INN; all 8 active DMED trade names carry this ATC code."
-            }
-          ]
-        },
-        {
-          "code": "3052",
-          "display": "Nalokson",
-          "target": [
-            {
-              "code": "V03AB15",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; the most frequent ATC code among active DMED trade names (1 of 2)."
             }
           ]
         },
@@ -14888,17 +15614,6 @@
           ]
         },
         {
-          "code": "3068",
-          "display": "Linestrenol",
-          "target": [
-            {
-              "code": "G03AC02",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code; all DMED trade names of this INN carry this ATC code."
-            }
-          ]
-        },
-        {
           "code": "3074",
           "display": "Inozin pranobeks",
           "target": [
@@ -14928,17 +15643,6 @@
               "code": "J01XX",
               "relationship": "source-is-narrower-than-target",
               "comment": "No UZ Core INN code for this INN; all 4 active DMED trade names carry this ATC code."
-            }
-          ]
-        },
-        {
-          "code": "3081",
-          "display": "Fidaksomisin",
-          "target": [
-            {
-              "code": "A07AA12",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code; all DMED trade names of this INN carry this ATC code."
             }
           ]
         },
@@ -15009,17 +15713,6 @@
           ]
         },
         {
-          "code": "3111",
-          "display": "Insulin degludek",
-          "target": [
-            {
-              "code": "A10AE05",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; the most frequent ATC code among active DMED trade names (2 of 5)."
-            }
-          ]
-        },
-        {
           "code": "3116",
           "display": "Xantal kukuni",
           "target": [
@@ -15071,17 +15764,6 @@
               "code": "A06AB06",
               "relationship": "source-is-narrower-than-target",
               "comment": "No UZ Core INN code for this INN; the most frequent ATC code among active DMED trade names (13 of 14)."
-            }
-          ]
-        },
-        {
-          "code": "3135",
-          "display": "Izosorbid",
-          "target": [
-            {
-              "code": "C01DA08",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; the most frequent ATC code among active DMED trade names (3 of 7)."
             }
           ]
         },
@@ -15163,28 +15845,6 @@
           ]
         },
         {
-          "code": "3156",
-          "display": "Aminofenazonom",
-          "target": [
-            {
-              "code": "R05D",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; all 3 active DMED trade names carry this ATC code."
-            }
-          ]
-        },
-        {
-          "code": "3158",
-          "display": "Azoksimer bromid",
-          "target": [
-            {
-              "code": "L03AX",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; the most frequent ATC code among active DMED trade names (6 of 8)."
-            }
-          ]
-        },
-        {
           "code": "3167",
           "display": "Bifidobakteriyalar",
           "target": [
@@ -15245,17 +15905,6 @@
           "target": [
             {
               "code": "G04CX02",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code; all DMED trade names of this INN carry this ATC code."
-            }
-          ]
-        },
-        {
-          "code": "3184",
-          "display": "Zofenopril",
-          "target": [
-            {
-              "code": "C09AA15",
               "relationship": "source-is-narrower-than-target",
               "comment": "No UZ Core INN code; all DMED trade names of this INN carry this ATC code."
             }
@@ -15383,17 +16032,6 @@
           ]
         },
         {
-          "code": "3219",
-          "display": "Amorolfin",
-          "target": [
-            {
-              "code": "D01AE16",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code; all DMED trade names of this INN carry this ATC code."
-            }
-          ]
-        },
-        {
           "code": "3222",
           "display": "Jenshen ekstrakti",
           "target": [
@@ -15410,17 +16048,6 @@
           "target": [
             {
               "code": "C01DA02",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code; all DMED trade names of this INN carry this ATC code."
-            }
-          ]
-        },
-        {
-          "code": "3229",
-          "display": "Srfaleksin",
-          "target": [
-            {
-              "code": "J01DC10",
               "relationship": "source-is-narrower-than-target",
               "comment": "No UZ Core INN code; all DMED trade names of this INN carry this ATC code."
             }
@@ -15471,17 +16098,6 @@
           ]
         },
         {
-          "code": "3245",
-          "display": "Ribavirin",
-          "target": [
-            {
-              "code": "J05AP01",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code; all DMED trade names of this INN carry this ATC code."
-            }
-          ]
-        },
-        {
           "code": "3247",
           "display": "Moychechak gullari",
           "target": [
@@ -15504,17 +16120,6 @@
           ]
         },
         {
-          "code": "3253",
-          "display": "Pamidron kislota",
-          "target": [
-            {
-              "code": "M05BA03",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code; all DMED trade names of this INN carry this ATC code."
-            }
-          ]
-        },
-        {
           "code": "3254",
           "display": "Fon Villebrand omili va qon ivish VIII omili kombinatsiyasida",
           "target": [
@@ -15526,33 +16131,11 @@
           ]
         },
         {
-          "code": "3258",
-          "display": "Mesna",
-          "target": [
-            {
-              "code": "V03AF01",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code; all DMED trade names of this INN carry this ATC code."
-            }
-          ]
-        },
-        {
           "code": "3259",
           "display": "Shuvoq bargli ambroziya allergeni",
           "target": [
             {
               "code": "V01AA10",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code; all DMED trade names of this INN carry this ATC code."
-            }
-          ]
-        },
-        {
-          "code": "3274",
-          "display": "Pimekrolimus",
-          "target": [
-            {
-              "code": "D11AH02",
               "relationship": "source-is-narrower-than-target",
               "comment": "No UZ Core INN code; all DMED trade names of this INN carry this ATC code."
             }
@@ -15603,17 +16186,6 @@
           ]
         },
         {
-          "code": "3288",
-          "display": "Proksimetakain",
-          "target": [
-            {
-              "code": "S01HA",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; all 1 active DMED trade names carry this ATC code."
-            }
-          ]
-        },
-        {
           "code": "3289",
           "display": "Papayya sut sharbati",
           "target": [
@@ -15647,17 +16219,6 @@
           ]
         },
         {
-          "code": "3293",
-          "display": "Propranolol",
-          "target": [
-            {
-              "code": "C07AA05",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code; all DMED trade names of this INN carry this ATC code."
-            }
-          ]
-        },
-        {
           "code": "3294",
           "display": "Inson omili IX",
           "target": [
@@ -15685,17 +16246,6 @@
           "target": [
             {
               "code": "J07BF03",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code; all DMED trade names of this INN carry this ATC code."
-            }
-          ]
-        },
-        {
-          "code": "3314",
-          "display": "Piribedil",
-          "target": [
-            {
-              "code": "N04BC08",
               "relationship": "source-is-narrower-than-target",
               "comment": "No UZ Core INN code; all DMED trade names of this INN carry this ATC code."
             }
@@ -15779,17 +16329,6 @@
           ]
         },
         {
-          "code": "3346",
-          "display": "Karnitin",
-          "target": [
-            {
-              "code": "A16AA01",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; the most frequent ATC code among active DMED trade names (2 of 4)."
-            }
-          ]
-        },
-        {
           "code": "3349",
           "display": "Karboksimetilsellyuloza",
           "target": [
@@ -15834,17 +16373,6 @@
           ]
         },
         {
-          "code": "3365",
-          "display": "Mofetil",
-          "target": [
-            {
-              "code": "L04AA06",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code; all DMED trade names of this INN carry this ATC code."
-            }
-          ]
-        },
-        {
           "code": "3367",
           "display": "Mebeverin gidrxloridi pelletlari",
           "target": [
@@ -15852,17 +16380,6 @@
               "code": "A03AA04",
               "relationship": "source-is-narrower-than-target",
               "comment": "No UZ Core INN code for this INN; the most frequent ATC code among active DMED trade names (4 of 5)."
-            }
-          ]
-        },
-        {
-          "code": "3369",
-          "display": "Omalizumab",
-          "target": [
-            {
-              "code": "R03DX05",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code; all DMED trade names of this INN carry this ATC code."
             }
           ]
         },
@@ -16010,17 +16527,6 @@
           ]
         },
         {
-          "code": "3442",
-          "display": "Metiltiourasil",
-          "target": [
-            {
-              "code": "L03AX",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; the most frequent ATC code among active DMED trade names (2 of 4)."
-            }
-          ]
-        },
-        {
           "code": "3444",
           "display": "BSJ vaksinasi (tirik, kuchsizlantirilgan) (Bacillus Calmette Guerin shtammi)",
           "target": [
@@ -16076,17 +16582,6 @@
           ]
         },
         {
-          "code": "3456",
-          "display": "Agomelatin",
-          "target": [
-            {
-              "code": "N06AX22",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code; all DMED trade names of this INN carry this ATC code."
-            }
-          ]
-        },
-        {
           "code": "3459",
           "display": "Ko‘k yo‘talga qarshi vaksina",
           "target": [
@@ -16125,17 +16620,6 @@
           "target": [
             {
               "code": "N05CM09",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code; all DMED trade names of this INN carry this ATC code."
-            }
-          ]
-        },
-        {
-          "code": "3472",
-          "display": "Metilprednizolona atseponat",
-          "target": [
-            {
-              "code": "D07AC14",
               "relationship": "source-is-narrower-than-target",
               "comment": "No UZ Core INN code; all DMED trade names of this INN carry this ATC code."
             }
@@ -16219,17 +16703,6 @@
           ]
         },
         {
-          "code": "3494",
-          "display": "Tofasitinib",
-          "target": [
-            {
-              "code": "L04AA",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; all 1 active DMED trade names carry this ATC code."
-            }
-          ]
-        },
-        {
           "code": "3500",
           "display": "Melatonin",
           "target": [
@@ -16248,17 +16721,6 @@
               "code": "N07XA",
               "relationship": "source-is-narrower-than-target",
               "comment": "No UZ Core INN code for this INN; all 1 active DMED trade names carry this ATC code."
-            }
-          ]
-        },
-        {
-          "code": "3504",
-          "display": "Ergometrin",
-          "target": [
-            {
-              "code": "G02AB03",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code; all DMED trade names of this INN carry this ATC code."
             }
           ]
         },
@@ -16296,33 +16758,11 @@
           ]
         },
         {
-          "code": "3517",
-          "display": "Rifabutin",
-          "target": [
-            {
-              "code": "J05AX",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; all 5 active DMED trade names carry this ATC code."
-            }
-          ]
-        },
-        {
           "code": "3525",
           "display": "Temir gidroksidining polimaltoza kompleksi",
           "target": [
             {
               "code": "B03AB04",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code; all DMED trade names of this INN carry this ATC code."
-            }
-          ]
-        },
-        {
-          "code": "3533",
-          "display": "Zolpidem",
-          "target": [
-            {
-              "code": "N05CF02",
               "relationship": "source-is-narrower-than-target",
               "comment": "No UZ Core INN code; all DMED trade names of this INN carry this ATC code."
             }
@@ -16369,17 +16809,6 @@
               "code": "D08AX08",
               "relationship": "source-is-narrower-than-target",
               "comment": "No UZ Core INN code for this INN; the most frequent ATC code among active DMED trade names (3 of 4)."
-            }
-          ]
-        },
-        {
-          "code": "3553",
-          "display": "Urapidil",
-          "target": [
-            {
-              "code": "C02CA06",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code; all DMED trade names of this INN carry this ATC code."
             }
           ]
         },
@@ -16479,17 +16908,6 @@
               "code": "M01AX",
               "relationship": "source-is-narrower-than-target",
               "comment": "No UZ Core INN code for this INN; all 1 active DMED trade names carry this ATC code."
-            }
-          ]
-        },
-        {
-          "code": "3573",
-          "display": "Insulin aspart",
-          "target": [
-            {
-              "code": "A10AE04",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; the most frequent ATC code among active DMED trade names (4 of 10)."
             }
           ]
         },
@@ -16802,17 +17220,6 @@
           ]
         },
         {
-          "code": "3729",
-          "display": "Iopromid",
-          "target": [
-            {
-              "code": "V08AB05",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code; all DMED trade names of this INN carry this ATC code."
-            }
-          ]
-        },
-        {
           "code": "3732",
           "display": "Aminokislotalar peptidlari kompleksi",
           "target": [
@@ -16857,28 +17264,6 @@
           ]
         },
         {
-          "code": "3746",
-          "display": "Limaprost",
-          "target": [
-            {
-              "code": "C01EA01",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code; all DMED trade names of this INN carry this ATC code."
-            }
-          ]
-        },
-        {
-          "code": "3748",
-          "display": "Gadobutrol",
-          "target": [
-            {
-              "code": "V08CA09",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code; all DMED trade names of this INN carry this ATC code."
-            }
-          ]
-        },
-        {
           "code": "3752",
           "display": "Gastrodin",
           "target": [
@@ -16886,17 +17271,6 @@
               "code": "N05C",
               "relationship": "source-is-narrower-than-target",
               "comment": "No UZ Core INN code for this INN; all 1 active DMED trade names carry this ATC code."
-            }
-          ]
-        },
-        {
-          "code": "3754",
-          "display": "psevdoefedrin",
-          "target": [
-            {
-              "code": "A12CA01",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code; all DMED trade names of this INN carry this ATC code."
             }
           ]
         },
@@ -17044,17 +17418,6 @@
           ]
         },
         {
-          "code": "3829",
-          "display": "Izosorbid mononitrat",
-          "target": [
-            {
-              "code": "C01DA14",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code; all DMED trade names of this INN carry this ATC code."
-            }
-          ]
-        },
-        {
           "code": "3840",
           "display": "Odam yo‘ldoshi gidrolizati",
           "target": [
@@ -17132,17 +17495,6 @@
           ]
         },
         {
-          "code": "3874",
-          "display": "Indakaterol",
-          "target": [
-            {
-              "code": "R03AC18",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code; all DMED trade names of this INN carry this ATC code."
-            }
-          ]
-        },
-        {
           "code": "3876",
           "display": "Qoraqurt o‘rgimchak zahari",
           "target": [
@@ -17150,17 +17502,6 @@
               "code": "J06AA",
               "relationship": "source-is-narrower-than-target",
               "comment": "No UZ Core INN code for this INN; all 1 active DMED trade names carry this ATC code."
-            }
-          ]
-        },
-        {
-          "code": "3882",
-          "display": "Siklopentolat",
-          "target": [
-            {
-              "code": "S01FA04",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code; all DMED trade names of this INN carry this ATC code."
             }
           ]
         },
@@ -17308,17 +17649,6 @@
           ]
         },
         {
-          "code": "3939",
-          "display": "Sulfaguanidin",
-          "target": [
-            {
-              "code": "A07AB03",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code; all DMED trade names of this INN carry this ATC code."
-            }
-          ]
-        },
-        {
           "code": "3944",
           "display": "Treonil-glutamil-lizil-lizil-arginil-arginil-glutamil-treonil-valil-glutamil-arginil-glutamil-lizil-glutamat",
           "target": [
@@ -17357,17 +17687,6 @@
           "target": [
             {
               "code": "B02BD03",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code; all DMED trade names of this INN carry this ATC code."
-            }
-          ]
-        },
-        {
-          "code": "3962",
-          "display": "Leyprorelin",
-          "target": [
-            {
-              "code": "L02AE02",
               "relationship": "source-is-narrower-than-target",
               "comment": "No UZ Core INN code; all DMED trade names of this INN carry this ATC code."
             }
@@ -17429,17 +17748,6 @@
           ]
         },
         {
-          "code": "3980",
-          "display": "Fabomotizol",
-          "target": [
-            {
-              "code": "N05BX",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; all 1 active DMED trade names carry this ATC code."
-            }
-          ]
-        },
-        {
           "code": "3991",
           "display": "Botulizm toksini E",
           "target": [
@@ -17458,17 +17766,6 @@
               "code": "B03AB",
               "relationship": "source-is-narrower-than-target",
               "comment": "No UZ Core INN code for this INN; all 1 active DMED trade names carry this ATC code."
-            }
-          ]
-        },
-        {
-          "code": "3998",
-          "display": "Bozentan",
-          "target": [
-            {
-              "code": "C02KX01",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; all 4 active DMED trade names carry this ATC code."
             }
           ]
         },
@@ -17590,17 +17887,6 @@
               "code": "N06BX18",
               "relationship": "source-is-narrower-than-target",
               "comment": "No UZ Core INN code for this INN; all 1 active DMED trade names carry this ATC code."
-            }
-          ]
-        },
-        {
-          "code": "4048",
-          "display": "Metapramin",
-          "target": [
-            {
-              "code": "J01XD01",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code; all DMED trade names of this INN carry this ATC code."
             }
           ]
         },
@@ -17748,17 +18034,6 @@
           ]
         },
         {
-          "code": "4084",
-          "display": "Dezonid",
-          "target": [
-            {
-              "code": "D07AB08",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code; all DMED trade names of this INN carry this ATC code."
-            }
-          ]
-        },
-        {
           "code": "4090",
           "display": "Promedol gidroxlorid",
           "target": [
@@ -17803,17 +18078,6 @@
           ]
         },
         {
-          "code": "4101",
-          "display": "Diltiazem",
-          "target": [
-            {
-              "code": "C08DB01",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code; all DMED trade names of this INN carry this ATC code."
-            }
-          ]
-        },
-        {
           "code": "4103",
           "display": "Natriy bikarbonat",
           "target": [
@@ -17832,28 +18096,6 @@
               "code": "L03AX",
               "relationship": "source-is-narrower-than-target",
               "comment": "No UZ Core INN code for this INN; all 1 active DMED trade names carry this ATC code."
-            }
-          ]
-        },
-        {
-          "code": "4107",
-          "display": "Buspiron",
-          "target": [
-            {
-              "code": "A02BC04",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; all 1 active DMED trade names carry this ATC code."
-            }
-          ]
-        },
-        {
-          "code": "4108",
-          "display": "Silibinin",
-          "target": [
-            {
-              "code": "A05BA03",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code; all DMED trade names of this INN carry this ATC code."
             }
           ]
         },
@@ -17946,17 +18188,6 @@
           ]
         },
         {
-          "code": "4149",
-          "display": "Trospiy xlorid",
-          "target": [
-            {
-              "code": "G04BD09",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code; all DMED trade names of this INN carry this ATC code."
-            }
-          ]
-        },
-        {
           "code": "4150",
           "display": "Exinaseya",
           "target": [
@@ -18012,17 +18243,6 @@
           ]
         },
         {
-          "code": "4168",
-          "display": "Morfin glyukuronid",
-          "target": [
-            {
-              "code": "N02AA01",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code; all DMED trade names of this INN carry this ATC code."
-            }
-          ]
-        },
-        {
           "code": "4169",
           "display": "Giossiamin sulfat",
           "target": [
@@ -18067,39 +18287,6 @@
           ]
         },
         {
-          "code": "4178",
-          "display": "Tegafur",
-          "target": [
-            {
-              "code": "L01BC03",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code; all DMED trade names of this INN carry this ATC code."
-            }
-          ]
-        },
-        {
-          "code": "4181",
-          "display": "Avanafil",
-          "target": [
-            {
-              "code": "G04BE10",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code; all DMED trade names of this INN carry this ATC code."
-            }
-          ]
-        },
-        {
-          "code": "4182",
-          "display": "Galotan",
-          "target": [
-            {
-              "code": "N01AB01",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code; all DMED trade names of this INN carry this ATC code."
-            }
-          ]
-        },
-        {
           "code": "4186",
           "display": "Tabiiy allergen ekstrakti tikanli archa",
           "target": [
@@ -18138,17 +18325,6 @@
           "target": [
             {
               "code": "A03BA01",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code; all DMED trade names of this INN carry this ATC code."
-            }
-          ]
-        },
-        {
-          "code": "4203",
-          "display": "Prifiniy bromid",
-          "target": [
-            {
-              "code": "A03AB18",
               "relationship": "source-is-narrower-than-target",
               "comment": "No UZ Core INN code; all DMED trade names of this INN carry this ATC code."
             }
@@ -18243,39 +18419,6 @@
           ]
         },
         {
-          "code": "4233",
-          "display": "Peginterferon alfa-2a",
-          "target": [
-            {
-              "code": "L03AB10",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; the most frequent ATC code among active DMED trade names (1 of 2)."
-            }
-          ]
-        },
-        {
-          "code": "4256",
-          "display": "Amtolmetin guasil",
-          "target": [
-            {
-              "code": "M01AB",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; all 1 active DMED trade names carry this ATC code."
-            }
-          ]
-        },
-        {
-          "code": "4267",
-          "display": "Trifosmin",
-          "target": [
-            {
-              "code": "C01EB10",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; all 1 active DMED trade names carry this ATC code."
-            }
-          ]
-        },
-        {
           "code": "4272",
           "display": "Ranelin kislota",
           "target": [
@@ -18353,17 +18496,6 @@
           ]
         },
         {
-          "code": "4303",
-          "display": "Mepivakain",
-          "target": [
-            {
-              "code": "N01BB03",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code; all DMED trade names of this INN carry this ATC code."
-            }
-          ]
-        },
-        {
           "code": "4306",
           "display": "Timoptin",
           "target": [
@@ -18393,17 +18525,6 @@
               "code": "R01AA08",
               "relationship": "source-is-narrower-than-target",
               "comment": "No UZ Core INN code for this INN; all 1 active DMED trade names carry this ATC code."
-            }
-          ]
-        },
-        {
-          "code": "4313",
-          "display": "Ganireliks",
-          "target": [
-            {
-              "code": "H01CC01",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code; all DMED trade names of this INN carry this ATC code."
             }
           ]
         },
@@ -20652,17 +20773,6 @@
           ]
         },
         {
-          "code": "4525",
-          "display": "Lakozamid",
-          "target": [
-            {
-              "code": "N03AX18",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this combination; all 3 active DMED trade names carry this ATC code."
-            }
-          ]
-        },
-        {
           "code": "4526",
           "display": "Natriy xlorid, Kaliy xlorid, Asetat natriy, Dekstroza, Kalsiy xlor",
           "target": [
@@ -22599,17 +22709,6 @@
           ]
         },
         {
-          "code": "4708",
-          "display": "Gabapentin",
-          "target": [
-            {
-              "code": "A03AA05",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (9 of 10)."
-            }
-          ]
-        },
-        {
           "code": "4709",
           "display": "Magniy oksid, Magniy karbonat",
           "target": [
@@ -22626,17 +22725,6 @@
           "target": [
             {
               "code": "N05CM",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
-            }
-          ]
-        },
-        {
-          "code": "4711",
-          "display": "Diklofenak",
-          "target": [
-            {
-              "code": "M01AB55",
               "relationship": "source-is-narrower-than-target",
               "comment": "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
             }
@@ -23259,17 +23347,6 @@
           ]
         },
         {
-          "code": "4770",
-          "display": "Tramadol",
-          "target": [
-            {
-              "code": "N02AJ14",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
-            }
-          ]
-        },
-        {
           "code": "4771",
           "display": "Valsartan, Amlodipin besilat",
           "target": [
@@ -23385,17 +23462,6 @@
           "target": [
             {
               "code": "B02BX",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this combination; all 3 active DMED trade names carry this ATC code."
-            }
-          ]
-        },
-        {
-          "code": "4782",
-          "display": "Parasetamol",
-          "target": [
-            {
-              "code": "N02BE01",
               "relationship": "source-is-narrower-than-target",
               "comment": "No UZ Core INN code for this combination; all 3 active DMED trade names carry this ATC code."
             }
@@ -24073,17 +24139,6 @@
           ]
         },
         {
-          "code": "4845",
-          "display": "Albendazol",
-          "target": [
-            {
-              "code": "P02CA03",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this combination; all 3 active DMED trade names carry this ATC code."
-            }
-          ]
-        },
-        {
           "code": "4846",
           "display": "Klotrimazol, Klindamisin",
           "target": [
@@ -24399,17 +24454,6 @@
               "code": "V03AX",
               "relationship": "source-is-narrower-than-target",
               "comment": "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
-            }
-          ]
-        },
-        {
-          "code": "4876",
-          "display": "Meglyumin",
-          "target": [
-            {
-              "code": "A16AX01",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this combination; all 5 active DMED trade names carry this ATC code."
             }
           ]
         },
@@ -26141,17 +26185,6 @@
           ]
         },
         {
-          "code": "5042",
-          "display": "Rivaroksaban",
-          "target": [
-            {
-              "code": "B01AF01",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this combination; all 3 active DMED trade names carry this ATC code."
-            }
-          ]
-        },
-        {
           "code": "5043",
           "display": "Piridoksin gidroxlorid, Rifamisin, Izoniazid",
           "target": [
@@ -27499,17 +27532,6 @@
           "target": [
             {
               "code": "M01AH05",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
-            }
-          ]
-        },
-        {
-          "code": "5180",
-          "display": "Norfloksasin",
-          "target": [
-            {
-              "code": "J01RA07",
               "relationship": "source-is-narrower-than-target",
               "comment": "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
             }
@@ -33463,17 +33485,6 @@
               "code": "B05BB",
               "relationship": "source-is-narrower-than-target",
               "comment": "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (7 of 8)."
-            }
-          ]
-        },
-        {
-          "code": "5794",
-          "display": "Oksolin (Dioksotetrahidroksitetrahidronaftalin)",
-          "target": [
-            {
-              "code": "J05AX",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code for this INN; the most frequent ATC code among active DMED trade names (3 of 5)."
             }
           ]
         },
@@ -41086,17 +41097,6 @@
               "code": "J01DE01",
               "relationship": "source-is-narrower-than-target",
               "comment": "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
-            }
-          ]
-        },
-        {
-          "code": "6654",
-          "display": "Baziliksimab",
-          "target": [
-            {
-              "code": "L04AC02",
-              "relationship": "source-is-narrower-than-target",
-              "comment": "No UZ Core INN code. The DMED trade names carry L01XC07, which is not in WHO ATC 2026; L04AC02 is used: basiliximab; DMED gives the bevacizumab code."
             }
           ]
         },

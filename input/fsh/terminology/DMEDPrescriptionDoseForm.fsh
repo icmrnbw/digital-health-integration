@@ -1,7 +1,7 @@
 CodeSystem: DMEDPrescriptionDoseFormCS
 Id: dmed-prescription-dose-form-cs
 Title: "DMED prescription dose form"
-Description: "Dose form identifiers of the DMED prescriptions API (`dosage_form_id`, dictionary `GET /api/prescriptions/v1/dosage-forms`), with their Russian names as DMED shows them. Exported from the DMED test environment on 2026-11-03."
+Description: "DMED prescription dose forms, with the Russian names DMED shows."
 * insert OriginalCodeSystemDraft(dmed-prescription-dose-form-cs)
 * ^language = #ru
 * ^publisher = "Uzinfocom"
@@ -382,7 +382,7 @@ Description: "Dose form identifiers of the DMED prescriptions API (`dosage_form_
 ValueSet: DMEDPrescriptionDoseFormVS
 Id: dmed-prescription-dose-form-vs
 Title: "DMED prescription dose form"
-Description: "All dose form identifiers of the DMED prescriptions API."
+Description: "All DMED prescription dose forms."
 * insert IntegrationsValueSet(dmed-prescription-dose-form-vs)
 * ^status = #draft
 * ^experimental = true
@@ -392,7 +392,7 @@ Instance: dmed-prescription-dose-form-to-medication-doseform-cm
 InstanceOf: ConceptMap
 Usage: #definition
 Title: "DMED prescription dose form to UZ Core dose form"
-Description: "Maps DMED `dosage_form_id` to the UZ Core medication dose form. Forms whose name is the same as a UZ Core dose form, letter for letter or after normalising punctuation, case and ё, and the six forms that got new UZ Core codes map as `equivalent`. The other forms were mapped by hand on 2026-11-04: a DMED form that names several routes or adds a detail UZ Core does not have (Раствор для внутривенного и внутримышечного введения, Таблетки делимые) maps to the nearest wider UZ Core form as `source-is-narrower-than-target`, and the Pharmaceutical Committee registry was used as a hint where a name was unclear (Экстракт, Раствор офтальмологический). A generic DMED form such as Капсулы maps to the generic UZ Core form even where the registry names a more specific one for the product. Three DMED entries are not dose forms and stay unmapped: 3984 Комплекс пептидов для инъекций, 4136 в комплекте с растворителем and 4142 Вазелин; a prescription with one of them is rejected with `terminology-crosswalk-not-found`."
+Description: "Maps the DMED dose form to the UZ Core medication dose form. Forms whose name is the same as a UZ Core dose form, letter for letter or after normalising punctuation, case and ё, and the six forms that got new UZ Core codes map as `equivalent`. The other forms were mapped by hand: a DMED form that names several routes or adds a detail UZ Core does not have (Раствор для внутривенного и внутримышечного введения, Таблетки делимые) maps to the nearest wider UZ Core form as `source-is-narrower-than-target`, and the Pharmaceutical Committee registry was used as a hint where a name was unclear (Экстракт, Раствор офтальмологический). A generic DMED form such as Капсулы maps to the generic UZ Core form even where the registry names a more specific one for the product. Three DMED entries are not dose forms and stay unmapped: 3984 Комплекс пептидов для инъекций, 4136 в комплекте с растворителем and 4142 Вазелин; a prescription with one of them is rejected with `terminology-crosswalk-not-found`."
 * url = "https://terminology.dhp.uz/fhir/integrations/ConceptMap/dmed-prescription-dose-form-to-medication-doseform-cm"
 * name = "DMEDPrescriptionDoseFormToMedicationDoseFormCM"
 * status = #draft

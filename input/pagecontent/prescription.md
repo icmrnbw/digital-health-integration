@@ -1,362 +1,245 @@
-# Prescription Integration
-
-## Scope
-
-This integration describes how DMED exchanges electronic prescriptions with the Digital Health Platform using FHIR R5. It covers ordinary prescriptions, reimbursement prescriptions, reviewer approval, pharmacy dispensing, medication administration by healthcare personnel, audit and reporting.
-
-The functional Prescription specification is normative for business behaviour. The FSH profiles in this guide are normative for the exchanged FHIR representation. Where business terminology used by DMED has no direct FHIR status, the integration keeps the clinical resource status and the DMED workflow status separate.
-
-Self-administration by a patient at home is not recorded as a `MedicationAdministration`. That resource is created when healthcare personnel administer the medication, including injections, infusions and other administrations during an encounter or inpatient stay.
-
-## Actors
-
-| Actor | Responsibility |
-|---|---|
-| Prescriber | Selects the patient and medication, enters the regimen, validates and signs the prescription. |
-| Prescription reviewer | Approves a reimbursement prescription or requests revision. Typical reviewers include a deputy chief physician or a department head. |
-| Pharmacist | Finds an available prescription, checks the permitted data and records the actual dispense. |
-| Nurse or other administering practitioner | Records medication administered to the patient. |
-| Patient | Receives the prescribed medication. |
-| Trustee | Receives medication for the patient. The existing source determines whether the trustee is a relative or a patronage nurse. |
-| State Health Insurance Fund | Defines reimbursement diagnoses, medicines, quantity and duration limits, clinic budgets and contracted pharmacies. |
-| DMED | Executes the clinical workflow and sends validated FHIR resources. |
-| DHP | Validates, stores and exposes resources according to access-control policy. |
-
-## Conformance resources
-
-| Resource | Integration profile | Purpose |
-|---|---|---|
-| Medication | [PrescriptionMedication](StructureDefinition-prescription-medication.html) | Medication selected from the DMED medication dictionary. |
-| MedicationRequest | [PrescriptionMedicationRequest](StructureDefinition-prescription-medicationrequest.html) | The electronic prescription and dosage instructions. |
-| MedicationDispense | [PrescriptionMedicationDispense](StructureDefinition-prescription-medicationdispense.html) | Medication actually handed over by the pharmacy. |
-| MedicationAdministration | [PrescriptionMedicationAdministration](StructureDefinition-prescription-medicationadministration.html) | Medication administered by healthcare personnel. |
-| Provenance | [PrescriptionProvenance](StructureDefinition-prescription-provenance.html) | Signature and authorship. |
-| MeasureReport | [PrescriptionMeasureReport](StructureDefinition-prescription-measurereport.html) | Prescription activity, fulfilment and quality reporting. |
-| AuditEvent | UZ Core AuditEvent | Access, search, update, cancellation and dispense audit. |
-
-Patient, Encounter, Practitioner, PractitionerRole, Organization, Location, Condition and RelatedPerson use the applicable UZ Core profiles. The Core `trustee` extension is reused; this IG does not define a duplicate extension.
-
-## Prescription types
-
-| Prefix | Type | DMED API value | Behaviour |
-|---|---|---|---|
-| `A` | Ordinary | `simple` | Paid ordinary prescription. It becomes available after successful signing. |
-| `R` | Reimbursement | `reimbursement` | Covered by the reimbursement programme. It is hidden from pharmacies until reviewer approval. |
-
-Every prescription has `MedicationRequest.category` `outpatient` ([MedicationRequestAdminLocationVS](https://build.fhir.org/ig/uzinfocom-org/digital-health-ig/en/ValueSet-medicationrequest-admin-location-vs.html)). A reimbursement prescription also has the UZ Core reimbursable order code `rembr-0001-00001`; a prescription without it is ordinary.
-
-## General business rules
+<style>
+/* Even, full-width mapping tables (sections vary in column count). */
+.col-12 table { table-layout: fixed; width: 100%; }
+.col-12 th, .col-12 td { overflow-wrap: anywhere; word-break: break-word; vertical-align: top; }
+</style>
+
+This page documents how DMED electronic prescriptions, their dispensing and medicine administration are represented as FHIR resources.
 
-1. DMED business processes are the source of truth. This integration selects existing data for transmission and maps it to DHP; it does not introduce new DMED workflow restrictions or mandatory data capture.
-2. One prescribed medication is represented by one MedicationRequest. Repeated delivery is idempotent by the DMED identifier.
-3. An initially unsigned prescription is not sent to DHP. A later edit under the same identifier must preserve version and signature history; the availability of complete change events is still to be confirmed.
-4. Dose and quantity use coded units. The dose, prescribed total and dispensed quantity use the agreed local piece unit; pack codes are not quantities.
-5. Course duration and prescription validity are distinct. Course days map to timing.repeat.boundsDuration and course dates to effectiveDosePeriod; validityPeriod is taken from DMED and does not exceed the agreed 90-day limit.
-6. An ordinary prescription may be partially dispensed. DMED may round up to a whole pack; DHP preserves the reported quantity rather than rejecting the event solely for exceeding the prescribed amount. DMED owns the remaining-quantity calculation.
-7. A reimbursement prescription is dispensed in full, in whole packs; there is no partial reimbursement dispense in the existing workflow. Eligibility and funding limits belong to the existing DMED and Reimbursement processes.
-8. Only Prescription writes MedicationRequest and MedicationDispense. Reimbursement writes Claim and ClaimResponse. The signed request exists before Claim is created; Prescription adds its insurance reference asynchronously.
-9. Prescription validity and the reimbursement authorization window are stored separately. Reimbursement uses the sale amount in ChargeItem and keeps the reimbursement benefit separately in ClaimResponse.
-10. Deleted erroneous dispense lines are represented by entered-in-error on both MedicationDispense and ChargeItem, retaining history.
-11. Renewal uses a new DMED identifier. DMED does not retain the relationship to the previous prescription, so priorPrescription and basedOn are not inferred.
-12. MedicationAdministration records a DMED treatment course independently of electronic prescriptions; request is not populated, encounter and basedOn are filled when DHP has the appointment Encounter and the course CarePlan.
-13. The pharmacy receives only the data needed for its existing dispensing workflow. Trustee identity fields selected for DHP are reviewed separately from DMED's external pharmacy API response.
+### Overview {#overview}
 
-## Overall process
+Prescription covers ordinary and reimbursement prescriptions written in DMED, the approval of reimbursement prescriptions by a reviewer, dispensing by a pharmacy and the administration of medicines by healthcare personnel during a treatment course. Reimbursement prescriptions are covered by the State Health Insurance Fund programme, which sets the eligible diagnoses, medicines, quantity and duration limits. DMED runs the workflow and sends each resource to the DHP once it is signed; the data is added as individual, atomic FHIR resources. Resources conform to the Prescription profiles linked in each section, and to [UZ Core](https://dhp.uz/fhir/core/en/artifacts.html) profiles otherwise.
 
-1. The prescriber opens the patient from an outpatient encounter or inpatient record.
-2. The prescriber starts `+ Prescription` and selects A or R.
-3. DMED obtains the medication from INN and pharmaceutical master data.
-4. The prescriber enters route, dose, frequency, course duration, total quantity and patient instructions.
-5. The prescriber selects the patient or a trustee as the receiver.
-6. DMED validates required fields, medication coding, regimen, validity, clinician authority and reimbursement eligibility.
-7. The prescriber signs the prescription.
-8. An ordinary prescription becomes available for dispensing. A reimbursement prescription remains hidden from pharmacies.
-9. The reviewer approves the reimbursement prescription or requests revision.
-10. The pharmacy searches for an available prescription and records `MedicationDispense`.
-11. Healthcare personnel record MedicationAdministration under a treatment course, independently of the electronic prescription.
-12. `Provenance` and `AuditEvent` preserve signature, authorship and access history.
+Where a standard concept exists it is used directly: the UZ Core INN code system, otherwise WHO ATC, for the medicine, SNOMED CT for routes and cancellation reasons, ICD-10 for the diagnosis and UCUM for durations. DMED keeps its own codes for prescription types, statuses, routes, dose forms, INN, intake timing, frequency periods and cancellation reasons; DMED sends them as they are and the [ConceptMaps](#terminology) translate them to the standard codes. Prescription-specific errors use local codes with Uzbek, Russian and English designations. Each section below gives the governing profile, a concrete example resource, and a table of the value set and an example code for every field that carries a code.
 
-## Ordinary prescription
+A typical record links together: the [prescription](#writing-a-prescription) and the [medicine](#choosing-the-medicine) it orders, the [signature](#signing-the-prescription) of the prescription, one [dispense](#dispensing-the-medicine) per pharmacy handover with its [sale amount](#recording-the-sale-amount), and, independently of prescriptions, the [administrations](#administering-the-medicine) of a treatment course. Every resource names the same [patient](#supporting-resources).
 
-### Preconditions
+<div>{% include prescription-model-en.svg %}</div><br clear="all"/>
 
-- The prescriber is authenticated and has an active PractitionerRole.
-- The patient and prescriber are resolved; MedicationRequest.encounter refers to the appointment Encounter when DHP has it.
-- Medication and terminology services are available.
+### Writing a prescription (MedicationRequest) {#writing-a-prescription}
 
-### Scenario
+One MedicationRequest is one prescribed medicine. DMED sends it once the doctor has signed it; an unsigned prescription is not sent, so `draft` is not used. An ordinary prescription (number prefix `A`) is available to pharmacies after signing; a reimbursement prescription (prefix `R`) stays hidden from pharmacies until a reviewer approves it.
 
-1. Select type A.
-2. Select INN, product, dose form and strength.
-3. Enter the regimen and quantity.
-4. Select the receiver when the patient will not collect the medicine.
-5. Validate and sign.
-6. Create the PrescriptionMedicationRequest and its PrescriptionProvenance atomically.
+Profile: [PrescriptionMedicationRequest](StructureDefinition-prescription-medicationrequest.html)
 
-### Acceptance criteria
+Example: [example-ordinary-prescription](MedicationRequest-example-ordinary-prescription.html), [example-reimbursement-prescription](MedicationRequest-example-reimbursement-prescription.html)
 
-- The DMED prescription identifier begins with A and is unique.
-- Initially unsigned prescriptions are not sent to DHP; draft is not used. A signed ordinary prescription is active. Later return to unsigned depends on the available source event mapping.
-- Expected supply duration and validity do not exceed 90 days.
-- The prescription is visible to authorized pharmacies after signing.
+| Information to record | Value set | Example code | Stored in |
+| :--- | :--- | :--- | :--- |
+| Prescription number | - | `A00012076` (required) | `identifier[dmedPrescription]` |
+| Prescription UUID | - | `8fe0325e-79bb-4f0c-9e8a-3f47523578d1` | `identifier[dmedPrescriptionUUID]` |
+| Status | [MedicationRequestStatusVS](https://dhp.uz/fhir/core/ValueSet-medicationrequest-status-vs.html) | `active` | `status` |
+| Status reason | [MedicationRequestStatusReasonVS](https://dhp.uz/fhir/core/ValueSet-medicationrequest-status-reason-vs.html) | `SNOMED CT#438833006` (Administration of medication contraindicated), from [example-prescription-cancelled](MedicationRequest-example-prescription-cancelled.html) | `statusReason` |
+| Status changed | - | `2026-09-18T09:10:00+05:00` | `statusChanged` |
+| Intent | [MedicationRequestIntentVS](https://dhp.uz/fhir/core/ValueSet-medicationrequest-intent-vs.html) | `order` (fixed) | `intent` |
+| Care setting | [MedicationRequestAdminLocationVS](https://dhp.uz/fhir/core/ValueSet-medicationrequest-admin-location-vs.html) | `medicationrequest-admin-location#outpatient` (Outpatient) (required) | `category` |
+| Reimbursement | - | `medication-request-order-type-cs#rembr-0001-00001` (Reimburseable Order), from [example-reimbursement-prescription](MedicationRequest-example-reimbursement-prescription.html) | `category` |
+| Medicine | - | reference to [Medication](#choosing-the-medicine) | `medication.reference` |
+| Patient | - | reference to [Patient](#supporting-resources) | `subject` |
+| Appointment | - | reference to [Encounter](#supporting-resources) | `encounter` |
+| Written on | - | `2026-09-17T09:00:00+05:00` | `authoredOn` |
+| Prescriber | - | reference to [PractitionerRole](#supporting-resources) | `requester` |
+| Diagnosis | [ConditionCodeVS](https://dhp.uz/fhir/core/ValueSet-condition-code-vs.html) | `ICD-10#M17.9` (Gonarthrosis, unspecified) and a reference to [Condition](#supporting-resources) | `reason` |
+| Person who collects the medicine | - | reference to RelatedPerson or PractitionerRole | `extension[trustee]` |
+| Course dates | - | `2026-09-17` to `2026-10-16` | `effectiveDosePeriod` |
+| Doses per period | - | `3` per `1` | `dosageInstruction.timing.repeat.frequency`, `period` |
+| Frequency period | [UnitsOfTime](https://hl7.org/fhir/R5/valueset-units-of-time.html) | `d` | `dosageInstruction.timing.repeat.periodUnit` |
+| Course length | - | `30` `d` (UCUM) | `dosageInstruction.timing.repeat.boundsDuration` |
+| Intake timing | [EventTimingVS](https://dhp.uz/fhir/core/ValueSet-event-timing-vs.html) | - | `dosageInstruction.timing.repeat.when` |
+| Route | [RouteCodeVS](https://dhp.uz/fhir/core/ValueSet-route-code-vs.html) | `SNOMED CT#26643006` (Oral route) | `dosageInstruction.route` |
+| Method | [DMEDPrescriptionRouteVS](ValueSet-dmed-prescription-route-vs.html) | - | `dosageInstruction.method` |
+| Dose | [MedicationTotalVolumeUnitsVS](https://dhp.uz/fhir/core/ValueSet-medication-total-volume-units-vs.html) | `1` `medication-total-volume-local-units-cs#piece` (piece) | `dosageInstruction.doseAndRate.doseQuantity` |
+| Instructions for the patient | - | `Take one tablet three times a day for 30 days.` | `dosageInstruction.patientInstruction` |
+| Total quantity | [MedicationTotalVolumeUnitsVS](https://dhp.uz/fhir/core/ValueSet-medication-total-volume-units-vs.html) | `90` `piece` | `dispenseRequest.quantity` |
+| Supply duration | - | `30` `d` (UCUM, at most 90 days) | `dispenseRequest.expectedSupplyDuration` |
+| Validity | - | `2026-09-17` to `2026-12-15` | `dispenseRequest.validityPeriod` |
+| Reimbursement decision | - | reference to the ClaimResponse | `insurance` |
 
-## Reimbursement prescription
+A reimbursement prescription must have a `reason`. The supply duration of any prescription is at most 90 days, and the course length (`boundsDuration`) and course dates (`effectiveDosePeriod`) are kept apart from the validity of the prescription (`dispenseRequest.validityPeriod`). Dose and quantities use the UZ Core piece unit; pack codes are not quantities.
 
-### Preconditions
+The route comes from the [DMED route](ConceptMap-dmed-prescription-route-to-fhir-route.html) ConceptMap. Five DMED routes name a method rather than a route, such as Инстилляция or Капельно; for them `route` is left out and the DMED code goes to `method`. Each dosage instruction has either a route or a method. The intake timing comes from the [DMED intake timing](ConceptMap-dmed-prescription-receive-mode-to-event-timing.html) ConceptMap and is left out when the patient may take the medicine at any time.
 
-- The prescriber is a family doctor.
-- The patient is on the dispensary register with a diagnosis included in the Fund programme.
-- The selected medication is allowed for that diagnosis.
-- Quantity, duration, monthly INN limit and clinic budget permit the prescription.
+The trustee extension is the UZ Core [trustee](https://dhp.uz/fhir/core/StructureDefinition-trustee.html). A relative is a UZ Core RelatedPerson; a patronage nurse is a UZ Core PractitionerRole. The safe code that DMED gives the patient is never sent to the DHP.
 
-### Scenario
+Renewing a prescription creates a new one with a new number. DMED keeps no link to the earlier prescription, so `priorPrescription` and `basedOn` are left out, as in [example-prescription-renewed](MedicationRequest-example-prescription-renewed.html).
 
-1. Select type R.
-2. DMED validates eligibility and limits.
-3. Select a medication from the Fund list and enter the treatment duration.
-4. Sign the prescription.
-5. The reviewer approves or requests revision.
-6. After approval, the prescription becomes visible to contracted pharmacies.
+The Prescription integration is the only writer of MedicationRequest. The Reimbursement integration creates the Claim for a reimbursement prescription after it is signed and records its decision in a ClaimResponse; Prescription then adds the ClaimResponse to `insurance`. The prescription's `validityPeriod` stays the DMED validity, while the funding window is `ClaimResponse.preAuthPeriod`, and a funding refusal does not change the prescription's status.
 
-### Acceptance criteria
+#### Prescription statuses {#prescription-statuses}
 
-- Before approval, the pharmacy cannot find the prescription.
-- The approval or revision event is recorded in AuditEvent.
-- Partial dispensing is rejected with a stable PrescriptionErrorCS code.
+DMED keeps prescription, approval and dispensing states in one status. The [DMED prescription status](ConceptMap-dmed-prescription-status-to-medication-request-status.html) ConceptMap gives the MedicationRequest status for each:
 
-## Status model
+| DMED status | `status` | Example |
+| :--- | :--- | :--- |
+| Not signed | not sent | - |
+| Not issued | `active` | [example-ordinary-prescription](MedicationRequest-example-ordinary-prescription.html) |
+| Awaiting confirmation | `active` | [example-reimbursement-prescription](MedicationRequest-example-reimbursement-prescription.html) |
+| Revision requested | `on-hold`, with the reviewer's comment in `statusReason.text` | [example-prescription-on-hold](MedicationRequest-example-prescription-on-hold.html) |
+| Approved | `active` | - |
+| Partially issued | `active` | - |
+| Issued | `completed` | - |
+| Expired | `ended` | - |
+| Cancelled | `cancelled`, with the reason in `statusReason`; `ended` when DMED cancelled it because it expired | [example-prescription-cancelled](MedicationRequest-example-prescription-cancelled.html) |
 
-The values below were verified against the live DMED list filter and its `status` query parameter on 17 September 2026. DMED combines prescription, approval and dispensing states in one source field; FHIR keeps those concerns in `MedicationRequest` and `MedicationDispense`.
+The [DMED cancellation reason](ConceptMap-dmed-prescription-cancellation-reason-to-status-reason.html) ConceptMap gives the SNOMED CT reason; a pharmacist who rejects a prescription gives the reason only as text. A later edit of a signed prescription keeps the same number and is a new version of the same resource.
 
-| DMED API code | DMED label | MedicationRequest.status |
-|---|---|---|
-| `not_signed` | Not signed | Not sent initially; no draft resource. Later edits require existing-resource event mapping. |
-| `created` | Not issued | `active` |
-| `awaiting_confirmation` | Awaiting confirmation | `active` |
-| `revision` | Revision requested | `on-hold` |
-| `approve` | Approved | `active` |
-| `partially_issued` | Partially issued | `active` |
-| `issued` | Issued | `completed` |
-| `expired` | Expired | `ended` |
-| `canceled` | Cancelled | `cancelled`; `ended` when the DMED expiry job cancelled it (no cancellation reason) |
-
-`approved` is not a valid FHIR R5 MedicationRequest status. Implementations must not add local strings to the required FHIR status binding.
-
-## Receiver and trustee
-
-When the patient collects the medicine, `MedicationDispense.receiver` references the Patient. When another person collects it, the prescription uses the UZ Core `trustee` extension and the dispense receiver references the same RelatedPerson or PractitionerRole.
-
-A relative is represented by UZ Core RelatedPerson. A patronage nurse is represented by UZ Core PractitionerRole when that trustee type is supplied by DMED. Safe codes and identity evidence are not placed in narrative text, logs or unrestricted audit details.
-
-## Dispensing
-
-The pharmacist uses the existing DMED search and dispensing workflow. One source drug_issues line is one MedicationDispense and one ChargeItem; repeated transmission does not create duplicates.
-
-Medication references the actual trade product. GTIN is in identifier[globalTradeItemID], and each reported Asl Belgisi package code has its own identifier[markingID]. Only identifier[dmedDispense] is the event key; GTIN, package codes and lot numbers must not be used to update or deduplicate dispenses.
-
-When the batch is known, MedicationDispense.medication references a separate Medication of that batch (batch.lotNumber, batch.expirationDate), shared by all dispenses of the batch.
-
-The full sale amount from sale_price is in UZ Core ChargeItem.totalPriceComponent (type base, UZS), linked to the dispense. This is separate from the reimbursement benefit in ClaimResponse. Erroneous source lines mark both the dispense and charge entered-in-error.
-
-Ordinary dispensing may be partial and includes the source's whole-pack rounding. Reimbursement dispensing is full, in whole packs. These describe the existing source process.
-
-For the external pharmacy mass_issue channel, the complete source batch, GTIN and package-code data is included in the DHP exchange contract. For web dispensing, transmit only the trustworthy package codes retained by DMED; the list may be incomplete. Do not infer quantity, sale amount or reimbursement from the code count, reject a dispense solely for missing package codes, or split a full reimbursement dispense to collect codes.
-
-## Medication administration
-
-PrescriptionMedicationAdministration is based on UZ Core MedicationAdministration and records administration by healthcare personnel under a DMED treatment course. It records the patient, time and administering PractitionerRole. request is not populated; encounter and basedOn refer to the appointment Encounter and the course CarePlan when DHP has them. occurenceDateTime is the R5 element spelling. Self-administration at home is outside this profile.
-
-## Update, renewal and cancellation
-
-Use version-aware updates and preserve the history of the same DMED prescription. DMED may return a signed request to unsigned, edit it and sign it again; DHP does not require a ban on that workflow. A prior signature must not be represented as signing changed content. Complete change data and the re-signing event must be confirmed from existing DMED data before that mapping is treated as implemented. Correct existing dispenses and charges are retained.
-
-Renewal creates a new prescription with a new DMED identifier. DMED has no link to the earlier prescription, so priorPrescription and basedOn are not inferred.
-
-Manual cancellation maps to cancelled; expiry, including the expiry job's cancellation without a reason, maps to ended. Resources and their history are retained.
-
-Only Prescription writes MedicationRequest. Reimbursement creates Claim referencing the already stored signed request, then ClaimResponse; Prescription asynchronously adds the insurance reference. validityPeriod remains the DMED prescription period, while ClaimResponse.preAuthPeriod is the separate funding window. A funding refusal does not delete the request or automatically change its clinical status. The refusal reason is supplied as text and is recorded in ClaimResponse.disposition by Reimbursement.
-
-## Observed DMED API contract
-
-The source contract below was captured read-only from the authenticated DMED Prescription screen on 17 September 2026. Authentication tokens, device identifiers, safe codes and personal data are deliberately not published in this guide.
-
-| Method and endpoint | Purpose |
-|---|---|
-| `GET /api/prescriptions/v1/prescriptions` | Paginated list; observed parameters: `page`, `per_page`, `type`, `doctor_id`, `status`. |
-| `GET /api/prescriptions/v1/prescriptions/{uuid}` | Prescription detail. |
-| `GET /api/prescriptions/v1/prescriptions/{uuid}/patient` | Patient context displayed in the detail view. |
-| `GET /api/prescriptions/v1/prescriptions/dispensaries` | Dispensary information used by the detail view. |
-| `GET /api/prescriptions/v1/prescriptions/statistics?clinic_id={id}` | Reimbursement budget and issuance statistics. |
-| `GET /api/prescriptions/v1/prescriptions/export/by-clinic-reimbursement` | Excel export; transport tokens and device identifiers are not FHIR data. |
-
-The list and detail endpoints return the same prescription object at their core. This data-minimized JSON preserves the fields needed by the FHIR mapping; identity/display-only fields and pagination link URLs are omitted.
-
-```json
-{
-  "data": [
-    {
-      "id": 12076,
-      "uuid": "<prescription-uuid>",
-      "safe_code": "<secret-not-exchanged>",
-      "number": "<DMED-business-number>",
-      "status": "not_signed",
-      "type": "simple",
-      "expiration_date": "2026-12-13",
-      "cancellation_reason": null,
-      "cancellation_comment": null,
-      "signed_type": null,
-      "distribution_type": "with-recipe",
-      "created_at": "2026-09-14T09:00:00+05:00",
-      "cancelled_at": null,
-      "approved_at": null,
-      "drug_appointment": {
-        "start_date": "2026-09-14",
-        "end_date": "2026-09-18",
-        "single_dose": "0.5",
-        "administration_frequency": 2,
-        "administration_frequency_measure": "day",
-        "patient_uuid": "<patient-uuid>",
-        "count_days": 5,
-        "doctor_id": 38059,
-        "total_amount": 5,
-        "remaining": null,
-        "receive_mode": null,
-        "inn": { "id": 1, "title": "<INN display>", "code": null, "is_combination": false },
-        "medication": [
-          { "id": 1, "title": "<medication display>", "code": null, "is_combination": false }
-        ],
-        "substance_dosage": {
-          "id": 1,
-          "dosage": 200,
-          "title": "200 milligram",
-          "measurement_unit": { "id": 2, "title": "milligram" },
-          "combination_components": []
-        },
-        "dosage_form": { "id": 1157, "title": "Drops" },
-        "drug_administration_route": { "id": 4, "title": "Ocular" },
-        "drug_administration_times": [],
-        "issues": []
-      },
-      "revision": null,
-      "dispensaries": [],
-      "confidant": null,
-      "cancelled_by": null,
-      "cancelled_clinic": null,
-      "cancelled_pharmacy": null
-    }
-  ],
-  "meta": { "current_page": 1, "per_page": 12, "total": 1, "has_more_pages": false }
-}
-```
-
-The reimbursement statistics response has this observed shape:
-
-```json
-{
-  "total_budget": 0,
-  "balance": 0,
-  "issue_sum": 0,
-  "issued_count": 0,
-  "approve_sum": 0,
-  "approve_count": 0
-}
-```
-
-## DMED to FHIR mapping
-
-### MedicationRequest
-
-| DMED field | FHIR path |
-|---|---|
-| `number` | `MedicationRequest.identifier[dmedPrescription]` |
-| `uuid` | `MedicationRequest.identifier[dmedPrescriptionUUID]` |
-| `type` (`simple` / `reimbursement`) | `MedicationRequest.category`: `outpatient`, plus `rembr-0001-00001` for `reimbursement` |
-| `status` | `MedicationRequest.status` plus dispense state |
-| `drug_appointment.inn` and `drug_appointment.medication` | `MedicationRequest.medication` / referenced Medication |
-| `drug_appointment.patient_uuid` | `MedicationRequest.subject` |
-| Trustee | `MedicationRequest.extension[trustee]` |
-| Encounter | Not populated |
-| `drug_appointment.doctor_id` | `MedicationRequest.requester` |
-| reimbursement diagnosis/eligibility context | `MedicationRequest.reason` |
-| `drug_appointment.start_date` / `end_date` | `MedicationRequest.effectiveDosePeriod` |
-| `administration_frequency`, `administration_frequency_measure`, `drug_administration_times` | `MedicationRequest.dosageInstruction.timing` |
-| `drug_administration_route.id` | `MedicationRequest.dosageInstruction.route` through ConceptMap |
-| `single_dose`, `substance_dosage.measurement_unit` | `MedicationRequest.dosageInstruction.doseAndRate.doseQuantity` |
-| `total_amount` | `MedicationRequest.dispenseRequest.quantity` |
-| `count_days` | `MedicationRequest.dosageInstruction.timing.repeat.boundsDuration` |
-| `created_at`, `expiration_date` | `MedicationRequest.dispenseRequest.validityPeriod` |
-| `cancellation_reason`, `cancellation_comment` | `MedicationRequest.statusReason` and `note` according to access policy |
-| `safe_code` | Not placed in a FHIR clinical resource, narrative or log. |
-
-### MedicationDispense
-
-| DMED field | FHIR path |
-|---|---|
-| Dispense ID | `MedicationDispense.identifier` |
-| Actual medication | `MedicationDispense.medication` |
-| Prescription | `MedicationDispense.authorizingPrescription` |
-| Patient | `MedicationDispense.subject` |
-| Pharmacist | `MedicationDispense.performer.actor` |
-| Actual quantity | `MedicationDispense.quantity` |
-| Handover time | `MedicationDispense.whenHandedOver` |
-| Receiver | `MedicationDispense.receiver` |
-
-### MedicationAdministration
-
-| DMED field | FHIR path |
-|---|---|
-| Administration ID | `MedicationAdministration.identifier` |
-| Electronic prescription | Not populated; administration belongs to a treatment course |
-| Medication | `MedicationAdministration.medication` |
-| Patient | `MedicationAdministration.subject` |
-| Encounter | Not populated |
-| Performed time | `MedicationAdministration.occurenceDateTime` |
-| Performer | `MedicationAdministration.performer.actor` |
-| Route and dose | `MedicationAdministration.dosage` |
-
-## Terminology
-
-The integration reuses UZ Core INN, dose-form, route, medication status, request status, dispense status and unit ValueSets. It defines only prescription-specific types, workflow actions, workflow business statuses, errors and DMED source values.
-
-DMED local values are translated through versioned ConceptMaps. A missing INN, dose form, route or unit mapping is a validation failure; the display text is never used as a substitute code. Only mappings without doubt are published; a source value that has none yet is rejected with `terminology-crosswalk-not-found` until it is reviewed and added.
-
-| DMED field | ConceptMap | Target | Mapped |
-|---|---|---|---|
-| `type` | [DMED prescription type](ConceptMap-dmed-prescription-type-to-medication-request-category.html) | `outpatient` and UZ Core reimbursable order | 2 of 2 |
-| `status` | [DMED prescription status](ConceptMap-dmed-prescription-status-to-medication-request-status.html) | MedicationRequest status | 8 of 9; `not_signed` is never sent |
-| `inn_id` | [DMED INN to medication classification](ConceptMap-dmed-prescription-inn-to-medication-classification-cm.html) | UZ Core INN, otherwise WHO ATC | 1 006 INN and 2 781 ATC: every INN with active trade names except 8 that no ATC code fits; combination components are coded by their own INN |
-| `dosage_form_id` | [DMED dose form](ConceptMap-dmed-prescription-dose-form-to-medication-doseform-cm.html) | UZ Core dose form | 369 of 372 |
-| `drug_administration_route_id` | [DMED route](ConceptMap-dmed-prescription-route-to-fhir-route.html) | SNOMED CT or UZ Core route, otherwise `dosageInstruction.method` | 51 of 56; the other 5 name a method and go to `method` |
-| `receive_mode` | [DMED intake timing](ConceptMap-dmed-prescription-receive-mode-to-event-timing.html) | `timing.repeat.when` | 6 of 7; `at_any_time` sends no `when` |
-| `administration_frequency_measure` | [DMED frequency period](ConceptMap-dmed-prescription-frequency-period-to-units-of-time.html) | `timing.repeat.periodUnit` | 4 of 4 |
-| `cancellation_reason` | [DMED cancellation reason](ConceptMap-dmed-prescription-cancellation-reason-to-status-reason.html) | SNOMED CT, otherwise `statusReason.text` | 1 of 2; `other` sends only text |
-| `administration_method` (treatment course) | [DMED administration method](ConceptMap-dmed-administration-method-to-fhir-route.html) | `MedicationAdministration.dosage.method`, SNOMED CT or UZ Core route | 19 of 21 |
-
-The dose form and route identifiers come from the DMED test environment dictionaries of 2026-11-03, the INN identifiers from the DMED export of 2026-10-05. The INN map is built from the Pharmaceutical Committee registry export of 2026-11-02: an INN code is taken only when every registry package of the INN's trade names names the same code, or when the registry substance has the same name, and every other INN with active trade names, combinations included, gets the most frequent ATC code among them that is in the current WHO ATC. The older Core DMED route CodeSystem uses textual codes and is not treated as the source system for the numeric Prescription API field.
-
-## FHIR exchange
-
-Creation uses a transaction Bundle when Medication, MedicationRequest and Provenance must be stored atomically. Conditional create is performed using the stable identifier. Updates are version-aware. A successful transaction returns a transaction-response Bundle; a failed transaction returns OperationOutcome.
-
-Prescription-specific business errors are carried in `OperationOutcome.issue.details.coding` using [PrescriptionErrorCS](CodeSystem-prescription-error-cs.html) (allowed codes: [PrescriptionErrorVS](ValueSet-prescription-error-vs.html)). `OperationOutcome.issue.code` remains a code from the required FHIR IssueType ValueSet. Field errors include `issue.expression` with a FHIRPath expression.
-
-See the generated examples:
-
-- [ordinary prescription](MedicationRequest-example-ordinary-prescription.html);
-- [reimbursement prescription](MedicationRequest-example-reimbursement-prescription.html);
-- [dispense](MedicationDispense-example-prescription-dispense.html);
-- [administration](MedicationAdministration-example-prescription-administration.html);
-- [signature Provenance](Provenance-example-prescription-signature.html);
-- [transaction Bundle](Bundle-example-prescription-transaction.html);
-- [business-rule OperationOutcome](OperationOutcome-example-prescription-operation-outcome.html).
-
-## Validation checklist
-
-- Validate every resource against its declared `meta.profile`.
-- Resolve every Bundle reference.
-- Validate terminology codes and ConceptMap versions.
-- Reject unknown local codes and naked quantities without `system` and `code`.
-- Enforce identifier idempotency.
-- Apply reimbursement calculations in the responsible component using existing source data, without new restrictions on the DMED workflow.
-- Verify signature data against the exact resource version or Bundle being signed.
-- Record search, read, update, cancellation, approval and dispense audit events without logging the safe code in clear text.
+### Choosing the medicine (Medication) {#choosing-the-medicine}
+
+The medicine of a prescription is a Pharmaceutical Committee registry product chosen in DMED. A dispense references a separate Medication of the batch handed over, shared by all dispenses of that batch, and an administration references the ward stock item it was taken from.
+
+Profile: [PrescriptionMedication](StructureDefinition-prescription-medication.html)
+
+Example: [example-prescription-medication](Medication-example-prescription-medication.html)
+
+| Information to record | Value set | Example code | Stored in |
+| :--- | :--- | :--- | :--- |
+| DMED trade name | - | `48210` | `identifier[dmedMedication]` |
+| Registry box group | - | `102345` | `identifier[uzpharmBoxGroupID]` |
+| Ward stock item | - | `222`, from [example-prescription-course-medication](Medication-example-prescription-course-medication.html) | `identifier` with system `https://dhp.uz/fhir/core/sid/doc/uz/dmed-treatment-item` |
+| Medicine | [MedicationClassificationVS](https://dhp.uz/fhir/core/ValueSet-medication-classification-vs.html) | `inn-medication-name-cs#005325` (paracetamol) (required) | `code` |
+| Status | [MedicationStatusVS](https://dhp.uz/fhir/core/ValueSet-medication-status-vs.html) | `active` (required) | `status` |
+| Dose form | [MedicationDoseFormVS](https://dhp.uz/fhir/core/ValueSet-medication-doseform-vs.html) | `medication-doseform-cs#TAB101` (tablets) (required) | `doseForm` |
+| Batch number | - | `PCM-0926`, from [example-prescription-medication-batch](Medication-example-prescription-medication-batch.html) | `batch.lotNumber` |
+| Expiry date | - | `2028-08-31` | `batch.expirationDate` |
+
+`code` is the UZ Core INN code, or the WHO ATC code when UZ Core has no INN for the medicine, as the [DMED INN](ConceptMap-dmed-prescription-inn-to-medication-classification-cm.html) ConceptMap gives it. A combination product gets its ATC code in `code`, and each component its own INN in `ingredient.item`. The dose form comes from the [DMED dose form](ConceptMap-dmed-prescription-dose-form-to-medication-doseform-cm.html) ConceptMap.
+
+### Signing the prescription (Provenance) {#signing-the-prescription}
+
+A Provenance records the doctor's signature of a prescription version. It is sent with the prescription when the prescription is signed, and again when it is signed after an edit; status changes and approvals are recorded in AuditEvent.
+
+Profile: [PrescriptionProvenance](StructureDefinition-prescription-provenance.html)
+
+Example: [example-prescription-signature](Provenance-example-prescription-signature.html)
+
+| Information to record | Value set | Example code | Stored in |
+| :--- | :--- | :--- | :--- |
+| Signed prescription | - | reference to [MedicationRequest](#writing-a-prescription) | `target` |
+| Activity | [ProvenanceActivityTypesVS](https://dhp.uz/fhir/core/ValueSet-provenance-activity-types-vs.html) | `v3-DocumentCompletion#LA` (legally authenticated) | `activity` |
+| Signed at | - | `2026-09-17T09:01:00+05:00` | `occurredDateTime` |
+| Recorded | - | `2026-09-17T09:01:05+05:00` | `recorded` |
+| Patient | - | reference to [Patient](#supporting-resources) | `patient` |
+| Signing doctor | - | `provenance-participant-type#author` (Author) and a reference to [PractitionerRole](#supporting-resources) | `agent.type`, `agent.who` |
+| Signature | - | `urn:iso-astm:E1762-95:2013#1.2.840.10065.1.12.1.1` (Author's Signature), `application/jose` | `signature` |
+
+The profile derives from base Provenance rather than UZ Core Provenance, because UZ Core Provenance does not yet allow a MedicationRequest as `target`. It keeps the UZ Core activity binding. A signature belongs to one prescription version; a later edit is signed again with a new Provenance.
+
+### Dispensing the medicine (MedicationDispense) {#dispensing-the-medicine}
+
+Each handover by the pharmacy is one MedicationDispense. An ordinary prescription may be dispensed in parts and rounded up to whole packs; a reimbursement prescription is dispensed in full, in whole packs.
+
+Profile: [PrescriptionMedicationDispense](StructureDefinition-prescription-medicationdispense.html)
+
+Example: [example-prescription-dispense](MedicationDispense-example-prescription-dispense.html)
+
+| Information to record | Value set | Example code | Stored in |
+| :--- | :--- | :--- | :--- |
+| Dispense identifier | - | `DISP-A00012076-01` (required) | `identifier[dmedDispense]` |
+| GTIN | - | `09506000134352` | `identifier[globalTradeItemID]` |
+| Package marking codes | - | `010950600013435221DEMO-PACK-001` | `identifier[markingID]` |
+| Status | [MedicationDispenseStatusVS](https://dhp.uz/fhir/core/ValueSet-medicationdispense-status-vs.html) | `completed` | `status` |
+| Reason not dispensed | [MedicationDispenseStatusReasonVS](https://dhp.uz/fhir/core/ValueSet-medicationdispense-status-reason-vs.html) | `medicationdispense-status-reason#frr04` (Product unavailable), from [example-prescription-dispense-declined](MedicationDispense-example-prescription-dispense-declined.html) | `notPerformedReason` |
+| Care setting | [MedicationDispenseAdminLocationVS](https://dhp.uz/fhir/core/ValueSet-medicationdispense-admin-location-vs.html) | `medicationdispense-admin-location#outpatient` (Outpatient) | `category` |
+| Medicine handed over | - | reference to the batch [Medication](#choosing-the-medicine) | `medication.reference` |
+| Patient | - | reference to [Patient](#supporting-resources) | `subject` |
+| Pharmacist | - | reference to [PractitionerRole](#supporting-resources) | `performer.actor` |
+| Prescription | - | reference to [MedicationRequest](#writing-a-prescription) (required) | `authorizingPrescription` |
+| Quantity | [MedicationTotalVolumeUnitsVS](https://dhp.uz/fhir/core/ValueSet-medication-total-volume-units-vs.html) | `80` `piece` | `quantity` |
+| Recorded | - | `2026-09-18T10:40:00+05:00` | `recorded` |
+| Handed over | - | `2026-09-18T10:40:00+05:00` | `whenHandedOver` |
+| Received by | - | reference to [Patient](#supporting-resources), or the trustee | `receiver` |
+
+A completed dispense has a quantity, handover time and receiver; a declined one has a reason and no handover. Only the dispense identifier identifies the event: the GTIN, package codes and batch number must not be used to update or deduplicate dispenses. Package codes may be incomplete for dispenses made in the DMED web interface, so a dispense is not rejected for missing codes and the quantity is not derived from them. A dispense recorded by mistake is set to `entered-in-error` together with its ChargeItem, and its history is kept.
+
+### Recording the sale amount (ChargeItem) {#recording-the-sale-amount}
+
+The full sale amount of a dispense is a UZ Core ChargeItem with the same identifier. It is separate from the reimbursement benefit, which the Reimbursement integration records in ClaimResponse.
+
+Profile: [UZCoreChargeItem](https://dhp.uz/fhir/core/StructureDefinition-uz-core-chargeitem.html)
+
+Example: [example-prescription-dispense-charge](ChargeItem-example-prescription-dispense-charge.html)
+
+| Information to record | Value set | Example code | Stored in |
+| :--- | :--- | :--- | :--- |
+| Dispense identifier | - | `DISP-A00012076-01` | `identifier` |
+| Status | [ChargeItemStatusVS](https://dhp.uz/fhir/core/ValueSet-chargeitem-status-vs.html) | `billable` | `status` |
+| Charge | - | `SNOMED CT#373784005` (Dispensing medication) | `code` |
+| Patient | - | reference to [Patient](#supporting-resources) | `subject` |
+| Dispense | - | reference to [MedicationDispense](#dispensing-the-medicine) | `service` |
+| Sale amount | - | `base`, `32000` UZS | `totalPriceComponent` |
+
+### Administering the medicine (MedicationAdministration) {#administering-the-medicine}
+
+A MedicationAdministration records a dose that a nurse or another member of the staff gave during a DMED treatment course, at a clinic or in hospital. It does not depend on electronic prescriptions, so `request` is not used. Self-administration at home is not recorded.
+
+Profile: [PrescriptionMedicationAdministration](StructureDefinition-prescription-medicationadministration.html)
+
+Example: [example-prescription-administration](MedicationAdministration-example-prescription-administration.html)
+
+| Information to record | Value set | Example code | Stored in |
+| :--- | :--- | :--- | :--- |
+| Administration identifier | - | `ADM-30814-01` (required) | `identifier[dmedAdministration]` |
+| Treatment course | - | `30814` (required) | `identifier[treatmentCourse]` |
+| Course item | - | `30814-1` (required) | `identifier[treatmentCourseOrder]` |
+| Status | [MedicationAdministrationStatusVS](https://dhp.uz/fhir/core/ValueSet-medicationadministration-status-vs.html) | `completed` | `status` |
+| Reason not given | [MedicationAdministrationStatusReasonVS](https://dhp.uz/fhir/core/ValueSet-medicationadministration-status-reason-vs.html) | text `Пациент отказался от процедуры`, from [example-prescription-administration-not-done](MedicationAdministration-example-prescription-administration-not-done.html) | `statusReason` |
+| Medicine | [MedicationClassificationVS](https://dhp.uz/fhir/core/ValueSet-medication-classification-vs.html) | `inn-medication-name-cs#005325` (paracetamol) and a reference to [Medication](#choosing-the-medicine) | `medication` |
+| Treatment course | - | reference to [CarePlan](#supporting-resources) | `basedOn` |
+| Patient | - | reference to [Patient](#supporting-resources) | `subject` |
+| Appointment | - | reference to [Encounter](#supporting-resources) | `encounter` |
+| Given at | - | `2026-09-18T08:00:00+05:00` (required) | `occurenceDateTime` |
+| Recorded | - | `2026-09-18T08:01:00+05:00` | `recorded` |
+| Nurse | - | reference to [PractitionerRole](#supporting-resources) | `performer.actor` |
+| Route | [RouteCodeVS](https://dhp.uz/fhir/core/ValueSet-route-code-vs.html) | `SNOMED CT#26643006` (Oral route) | `dosage.route` |
+| Method | [DMEDAdministrationMethodVS](ValueSet-dmed-administration-method-vs.html) | - | `dosage.method` |
+| Dose | [MedicationTotalVolumeUnitsVS](https://dhp.uz/fhir/core/ValueSet-medication-total-volume-units-vs.html) | `1` `piece` | `dosage.dose` |
+
+`basedOn` and `encounter` are filled when the DHP has the CarePlan of the course and the appointment Encounter, which is the case for courses started at an outpatient appointment; the course identifiers are always sent. `dosage.method` carries the DMED administration method code together with the route that the [DMED administration method](ConceptMap-dmed-administration-method-to-fhir-route.html) ConceptMap gives for it. `occurenceDateTime` is the R5 spelling of the element.
+
+### Sending the data (Bundle) {#sending-the-data}
+
+A prescription is sent as a transaction Bundle with its Medication and Provenance, and a dispense with its batch Medication and ChargeItem, so that each is stored atomically. Each entry uses conditional create on its identifier, so a repeated delivery does not create duplicates; updates are version-aware.
+
+Example: [example-prescription-transaction](Bundle-example-prescription-transaction.html), [example-prescription-dispense-transaction](Bundle-example-prescription-dispense-transaction.html)
+
+A successful transaction returns a transaction-response Bundle, as in [example-prescription-transaction-response](Bundle-example-prescription-transaction-response.html). A failed one returns an OperationOutcome, as in [example-prescription-operation-outcome](OperationOutcome-example-prescription-operation-outcome.html), whose `issue.details` carries a code from [PrescriptionErrorVS](ValueSet-prescription-error-vs.html), `issue.code` a FHIR issue type, and `issue.expression` the FHIRPath of the field in error. A DMED code that has no mapping yet is rejected with `terminology-crosswalk-not-found`; its display text is never used instead of a code.
+
+### Terminology {#terminology}
+
+These ConceptMaps translate the DMED codes. Only mappings without doubt are published; a code without one is rejected until it is reviewed and added.
+
+| DMED code | ConceptMap | Target | Mapped |
+| :--- | :--- | :--- | :--- |
+| Prescription type | [DMED prescription type](ConceptMap-dmed-prescription-type-to-medication-request-category.html) | `outpatient` and UZ Core reimbursable order | 2 of 2 |
+| Prescription status | [DMED prescription status](ConceptMap-dmed-prescription-status-to-medication-request-status.html) | MedicationRequest status | 8 of 9; not signed is never sent |
+| INN | [DMED INN](ConceptMap-dmed-prescription-inn-to-medication-classification-cm.html) | UZ Core INN, otherwise WHO ATC | 1 171 INN and 2 616 ATC: every INN with active trade names except 8 that no ATC code fits |
+| Dose form | [DMED dose form](ConceptMap-dmed-prescription-dose-form-to-medication-doseform-cm.html) | UZ Core dose form | 369 of 372 |
+| Route | [DMED route](ConceptMap-dmed-prescription-route-to-fhir-route.html) | SNOMED CT or UZ Core route, otherwise `dosageInstruction.method` | 51 of 56; the other 5 name a method and go to `method` |
+| Intake timing | [DMED intake timing](ConceptMap-dmed-prescription-receive-mode-to-event-timing.html) | `timing.repeat.when` | 6 of 7; at any time sends no `when` |
+| Frequency period | [DMED frequency period](ConceptMap-dmed-prescription-frequency-period-to-units-of-time.html) | `timing.repeat.periodUnit` | 4 of 4 |
+| Cancellation reason | [DMED cancellation reason](ConceptMap-dmed-prescription-cancellation-reason-to-status-reason.html) | SNOMED CT, otherwise `statusReason.text` | 1 of 2; other sends only text |
+| Administration method | [DMED administration method](ConceptMap-dmed-administration-method-to-fhir-route.html) | SNOMED CT or UZ Core route, sent in `dosage.method` | 19 of 21 |
+
+The INN map takes the UZ Core INN code when one has the same name or the Pharmaceutical Committee registry names it without doubt, and otherwise the most frequent WHO ATC code among the INN's trade names. The [Pharmaceutical Committee registry ATC](ConceptMap-pharmcom-registry-atc-to-who-atc-cm.html), [dose form](ConceptMap-pharmcom-registry-dose-form-to-medication-doseform-cm.html) and [active substance](ConceptMap-pharmcom-registry-substance-to-inn-cm.html) maps translate registry codes the same way. The older UZ Core DMED route code system uses text codes and is not the source of these route codes.
+
+### Supporting resources {#supporting-resources}
+
+These resources are referenced by the records above.
+
+| Resource | Referenced as | Example | Role |
+| :--- | :--- | :--- | :--- |
+| Patient | [UZCorePatient](https://dhp.uz/fhir/core/StructureDefinition-uz-core-patient.html) | [example-prescription-patient](Patient-example-prescription-patient.html) | The patient the medicine is for (`subject`, `patient`, `receiver`) |
+| Condition | [UZCoreCondition](https://dhp.uz/fhir/core/StructureDefinition-uz-core-condition.html) | [example-prescription-condition](Condition-example-prescription-condition.html) | The indication of the ordinary prescription (`reason`) |
+| Condition | [UZCoreCondition](https://dhp.uz/fhir/core/StructureDefinition-uz-core-condition.html) | [example-reimbursement-condition](Condition-example-reimbursement-condition.html) | The diagnosis covered by the reimbursement programme (`reason`) |
+| Encounter | [UZCoreEncounter](https://dhp.uz/fhir/core/StructureDefinition-uz-core-encounter.html) | [example-prescription-appointment](Encounter-example-prescription-appointment.html) | The appointment a prescription or treatment course was created in (`encounter`) |
+| CarePlan | [UZCoreCarePlan](https://dhp.uz/fhir/core/StructureDefinition-uz-core-careplan.html) | [example-prescription-treatment-course](CarePlan-example-prescription-treatment-course.html) | The treatment course an administration belongs to (`basedOn`) |
+| Organization | [UZCoreOrganization](https://dhp.uz/fhir/core/StructureDefinition-uz-core-organization.html) | [example-prescription-organization](Organization-example-prescription-organization.html) | The clinic of the prescriber, reviewer and nurse (`organization` of their roles) |
+| Organization | [UZCoreOrganization](https://dhp.uz/fhir/core/StructureDefinition-uz-core-organization.html) | [example-prescription-pharmacy](Organization-example-prescription-pharmacy.html) | The pharmacy (`organization` of the pharmacist role) |
+| PractitionerRole | [UZCorePractitionerRole](https://dhp.uz/fhir/core/StructureDefinition-uz-core-practitioner-role.html) | [example-prescriber-role](PractitionerRole-example-prescriber-role.html) | The prescribing family doctor (`requester`, `agent.who`, `signature.who`) |
+| PractitionerRole | [UZCorePractitionerRole](https://dhp.uz/fhir/core/StructureDefinition-uz-core-practitioner-role.html) | [example-prescription-reviewer-role](PractitionerRole-example-prescription-reviewer-role.html) | The deputy chief physician who approves reimbursement prescriptions |
+| PractitionerRole | [UZCorePractitionerRole](https://dhp.uz/fhir/core/StructureDefinition-uz-core-practitioner-role.html) | [example-pharmacist-role](PractitionerRole-example-pharmacist-role.html) | The pharmacist (`performer.actor` of the dispense) |
+| PractitionerRole | [UZCorePractitionerRole](https://dhp.uz/fhir/core/StructureDefinition-uz-core-practitioner-role.html) | [example-nurse-role](PractitionerRole-example-nurse-role.html) | The nurse (`performer.actor` of the administration) |
+| Practitioner | [UZCorePractitioner](https://dhp.uz/fhir/core/StructureDefinition-uz-core-practitioner.html) | [example-prescriber](Practitioner-example-prescriber.html) | The family doctor (`practitioner` of the prescriber role) |
+| Practitioner | [UZCorePractitioner](https://dhp.uz/fhir/core/StructureDefinition-uz-core-practitioner.html) | [example-prescription-reviewer](Practitioner-example-prescription-reviewer.html) | The reviewer (`practitioner` of the reviewer role) |
+| Practitioner | [UZCorePractitioner](https://dhp.uz/fhir/core/StructureDefinition-uz-core-practitioner.html) | [example-prescription-pharmacist](Practitioner-example-prescription-pharmacist.html) | The pharmacist (`practitioner` of the pharmacist role) |
+| Practitioner | [UZCorePractitioner](https://dhp.uz/fhir/core/StructureDefinition-uz-core-practitioner.html) | [example-prescription-nurse](Practitioner-example-prescription-nurse.html) | The nurse (`practitioner` of the nurse role) |

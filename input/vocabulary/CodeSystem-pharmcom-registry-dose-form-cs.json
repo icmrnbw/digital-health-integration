@@ -5,7 +5,7 @@
   "name": "PharmcomRegistryDoseFormCS",
   "id": "pharmcom-registry-dose-form-cs",
   "title": "Pharmaceutical Committee registry dose form",
-  "description": "Dose form identifiers of the Pharmaceutical Committee drug registry (`medicine_form_item_id`) with their Russian names. Exported on 2026-11-02, extended on 2026-11-17.",
+  "description": "Dose forms of the Pharmaceutical Committee drug registry, with their Russian names.",
   "url": "https://terminology.dhp.uz/fhir/integrations/CodeSystem/pharmcom-registry-dose-form-cs",
   "concept": [
     {

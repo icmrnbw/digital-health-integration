@@ -1,362 +1,247 @@
-# Интеграция Prescription
-
-## Область применения
-
-Настоящая интеграция описывает обмен электронными рецептами между DMED и Цифровой платформой здравоохранения в формате FHIR R5. Документ охватывает обычные и реимбурсируемые рецепты, согласование реимбурсации, отпуск лекарств аптекой, введение лекарств медицинским работником, аудит и отчётность.
-
-Функциональная спецификация Prescription является источником истины для бизнес-поведения. FSH-профили настоящего руководства определяют нормативное FHIR-представление обмена. Если бизнес-статус DMED не имеет прямого аналога среди статусов FHIR, статус клинического ресурса и статус процесса DMED передаются раздельно.
-
-Самостоятельный приём лекарства пациентом дома не регистрируется как `MedicationAdministration`. Этот ресурс создаётся, когда лекарство вводит медицинский работник, включая инъекции, инфузии и иные введения в рамках обращения или стационарного лечения.
-
-## Участники
-
-| Участник | Ответственность |
-|---|---|
-| Назначающий врач | Выбирает пациента и лекарство, указывает схему лечения, проверяет и подписывает рецепт. |
-| Согласующий | Одобряет реимбурсируемый рецепт либо возвращает его на доработку. Обычно это заместитель главного врача или заведующий отделением. |
-| Фармацевт | Находит доступный рецепт, проверяет разрешённые сведения и регистрирует фактический отпуск. |
-| Медицинская сестра или иной исполнитель | Регистрирует введение лекарства пациенту. |
-| Пациент | Получает назначенное лекарство. |
-| Доверенное лицо | Получает лекарство за пациента. Родственник допускается для обоих типов рецептов; патронажная медсестра — для реимбурсируемого рецепта. |
-| Фонд государственного медицинского страхования | Определяет диагнозы, лекарства, ограничения количества и длительности, бюджеты поликлиник и договорные аптеки программы реимбурсации. |
-| DMED | Выполняет клинический процесс и отправляет проверенные FHIR-ресурсы. |
-| DHP | Проверяет, хранит и предоставляет ресурсы согласно политике доступа. |
-
-## Ресурсы соответствия
-
-| Ресурс | Интеграционный профиль | Назначение |
-|---|---|---|
-| Medication | [PrescriptionMedication](StructureDefinition-prescription-medication.html) | Лекарство, выбранное из справочника DMED. |
-| MedicationRequest | [PrescriptionMedicationRequest](StructureDefinition-prescription-medicationrequest.html) | Электронный рецепт и схема применения. |
-| MedicationDispense | [PrescriptionMedicationDispense](StructureDefinition-prescription-medicationdispense.html) | Лекарство, фактически выданное аптекой. |
-| MedicationAdministration | [PrescriptionMedicationAdministration](StructureDefinition-prescription-medicationadministration.html) | Лекарство, введённое медицинским работником. |
-| Provenance | [PrescriptionProvenance](StructureDefinition-prescription-provenance.html) | Подпись и авторство. |
-| MeasureReport | [PrescriptionMeasureReport](StructureDefinition-prescription-measurereport.html) | Отчётность по назначению, исполнению и качеству. |
-| AuditEvent | UZ Core AuditEvent | Аудит поиска, доступа, изменения, отмены и отпуска. |
-
-Для Patient, Encounter, Practitioner, PractitionerRole, Organization, Location, Condition и RelatedPerson применяются соответствующие профили UZ Core. Повторно используется расширение Core `trustee`; отдельное дублирующее расширение в Integration IG не создаётся.
-
-## Типы рецептов
-
-| Префикс | Тип | Значение API DMED | Поведение |
-|---|---|---|---|
-| `A` | Обычный | `simple` | Платный обычный рецепт. Становится доступным после успешного подписания. |
-| `R` | Реимбурсируемый | `reimbursement` | Рецепт по программе реимбурсации. До согласования скрыт от аптек. |
-
-У каждого рецепта `MedicationRequest.category` = `outpatient` ([MedicationRequestAdminLocationVS](https://build.fhir.org/ig/uzinfocom-org/digital-health-ig/en/ValueSet-medicationrequest-admin-location-vs.html)). У реимбурсируемого рецепта есть ещё код реимбурсационного заказа UZ Core `rembr-0001-00001`; рецепт без него обычный.
-
-## Общие бизнес-правила
+<style>
+/* Even, full-width mapping tables (sections vary in column count). */
+.col-12 table { table-layout: fixed; width: 100%; }
+.col-12 th, .col-12 td { overflow-wrap: anywhere; word-break: break-word; vertical-align: top; }
+</style>
+
+> **Машинный перевод, требуется проверка человеком.** Эта страница автоматически переведена с английского языка с помощью искусственного интеллекта и пока не проверена редактором. При любых расхождениях приоритет имеет оригинальная англоязычная версия.
 
-1. Используем существующие бизнес-процессы DMED: выбираем имеющиеся данные для передачи и определяем их представление в DHP. Новые ограничения и обязательный сбор данных в DMED не вводим.
-2. Одно назначенное лекарство — один MedicationRequest. Повторная передача идемпотентна по идентификатору DMED.
-3. Впервые неподписанный рецепт в DHP не передаётся. Изменения того же рецепта сохраняют версии и историю подписей; полноту события изменения ещё требуется подтвердить.
-4. Разовая доза, назначенное количество и количество отпуска передаются в согласованных штуках лекарственной формы; коды упаковок не являются количеством.
-5. Длительность курса и срок рецепта различаются: count_days — в timing.repeat.boundsDuration, даты курса — в effectiveDosePeriod. validityPeriod берём из DMED с согласованным пределом 90 дней.
-6. Обычный рецепт допускает частичную выдачу и округление до целой упаковки по правилам DMED. DHP сохраняет фактическое количество и не отклоняет событие только из-за превышения назначенного. Остаток рассчитывает DMED.
-7. Льготный рецепт отпускается полностью, целыми упаковками. Частичного льготного отпуска нет. Проверки права и лимитов относятся к существующим процессам DMED и Reimbursement.
-8. MedicationRequest и MedicationDispense записывает Prescription; Claim и ClaimResponse — Reimbursement. Подписанный рецепт передаётся до Claim, затем Prescription асинхронно добавляет insurance.
-9. Срок рецепта и окно финансирования хранятся отдельно. Фактическая стоимость продажи — в ChargeItem, сумма возмещения — отдельно в ClaimResponse.
-10. Ошибочная удалённая строка отпуска переводит MedicationDispense и ChargeItem в entered-in-error с сохранением истории.
-11. Продление имеет новый ID DMED. Связь с прежним рецептом DMED не хранит, поэтому priorPrescription и basedOn не выводим самостоятельно.
-12. MedicationAdministration фиксирует введение по курсу лечения, независимо от электронного рецепта; request не заполняется, encounter и basedOn заполняются, если в DHP есть Encounter приёма и CarePlan курса.
-13. Состав данных доверенного лица для DHP выбирается из имеющихся сведений. Текущий ответ внешнему аптечному API проверяется отдельно.
+На этой странице описано, как электронные рецепты DMED, отпуск по ним и введение лекарств представляются в виде ресурсов FHIR.
 
-## Общий процесс
+### Обзор {#overview}
 
-1. Врач открывает пациента из амбулаторного обращения или стационарной истории.
-2. Врач запускает действие `+ Рецепт` и выбирает тип A или R.
-3. DMED получает лекарство из справочников МНН и фармацевтических препаратов.
-4. Врач указывает путь введения, дозу, частоту, длительность курса, общее количество и инструкцию пациенту.
-5. Врач выбирает получателя: пациента или доверенное лицо.
-6. DMED проверяет обязательные поля, кодирование лекарства, схему, срок действия, полномочия врача и право на реимбурсацию.
-7. Врач подписывает рецепт.
-8. Обычный рецепт становится доступным для отпуска. Реимбурсируемый рецепт остаётся скрытым от аптек.
-9. Согласующий одобряет рецепт либо возвращает его на доработку.
-10. Аптека находит доступный рецепт и регистрирует `MedicationDispense`.
-11. Медицинский работник регистрирует MedicationAdministration по курсу лечения независимо от электронного рецепта.
-12. `Provenance` и `AuditEvent` сохраняют сведения о подписи, авторстве и истории доступа.
+Prescription охватывает обычные и реимбурсируемые рецепты, выписанные в DMED, согласование реимбурсируемых рецептов проверяющим, отпуск в аптеке и введение лекарств медицинским персоналом в ходе курса лечения. Реимбурсируемые рецепты покрываются программой Государственного фонда медицинского страхования, которая определяет допустимые диагнозы, лекарства, ограничения количества и длительности. Процесс ведёт DMED и отправляет каждый ресурс в DHP после подписания; данные добавляются в виде отдельных, атомарных FHIR-ресурсов. Ресурсы соответствуют профилям Prescription, ссылки на которые приведены в каждом разделе, а в остальных случаях - профилям [UZ Core](https://dhp.uz/fhir/core/en/artifacts.html).
 
-## Обычный рецепт
+Там, где существует стандартное понятие, оно используется напрямую: кодовая система МНН UZ Core, а при её отсутствии WHO ATC, для лекарства, SNOMED CT для путей введения и причин отмены, МКБ-10 для диагноза и UCUM для длительности. DMED использует собственные коды для типов и статусов рецептов, путей введения, лекарственных форм, МНН, времени приёма, периодов частоты и причин отмены; DMED отправляет их как есть, а [ConceptMap](#terminology) переводят их в стандартные коды. Ошибки, специфичные для Prescription, используют локальные коды с узбекскими, русскими и английскими обозначениями. В каждом разделе ниже приведены управляющий профиль, конкретный пример ресурса и таблица со справочником и примером кода для каждого поля, содержащего код.
 
-### Предусловия
+Типичная запись связывает воедино: [рецепт](#writing-a-prescription) и назначенное в нём [лекарство](#choosing-the-medicine), [подпись](#signing-the-prescription) рецепта, по одному [отпуску](#dispensing-the-medicine) на каждую выдачу в аптеке с его [суммой продажи](#recording-the-sale-amount), а также, независимо от рецептов, [введения](#administering-the-medicine) в ходе курса лечения. Все ресурсы указывают одного и того же [пациента](#supporting-resources).
 
-- Врач аутентифицирован и имеет действующий PractitionerRole.
-- Определены пациент и назначивший врач; MedicationRequest.encounter ссылается на Encounter приёма, если он есть в DHP.
-- Доступны сервисы лекарственных и терминологических справочников.
+<div>{% include prescription-model-ru.svg %}</div><br clear="all"/>
 
-### Сценарий
+### Выписка рецепта (MedicationRequest) {#writing-a-prescription}
 
-1. Выбрать тип A.
-2. Выбрать МНН, препарат, лекарственную форму и дозировку.
-3. Указать схему и количество.
-4. Выбрать получателя, если лекарство получает не пациент.
-5. Проверить и подписать.
-6. Атомарно создать PrescriptionMedicationRequest и PrescriptionProvenance.
+Один MedicationRequest - одно назначенное лекарство. DMED отправляет его после подписания врачом; неподписанный рецепт не отправляется, поэтому `draft` не используется. Обычный рецепт (префикс номера `A`) доступен аптекам после подписания; реимбурсируемый рецепт (префикс `R`) скрыт от аптек до утверждения проверяющим.
 
-### Критерии приёмки
+Профиль: [PrescriptionMedicationRequest](StructureDefinition-prescription-medicationrequest.html)
 
-- Идентификатор рецепта DMED начинается с A и уникален.
-- Впервые неподписанный рецепт в DHP не передаётся; draft не используется. Подписанный обычный рецепт передаётся как active. Последующий возврат в неподписанное состояние требует маппинга доступного события.
-- Ожидаемая длительность отпуска и срок действия не превышают 90 дней.
-- После подписания рецепт виден уполномоченным аптекам.
+Пример: [example-ordinary-prescription](MedicationRequest-example-ordinary-prescription.html), [example-reimbursement-prescription](MedicationRequest-example-reimbursement-prescription.html)
 
-## Реимбурсируемый рецепт
+| Записываемая информация | Справочник | Пример кода | Где хранится |
+| :--- | :--- | :--- | :--- |
+| Номер рецепта | - | `A00012076` (обязательно) | `identifier[dmedPrescription]` |
+| UUID рецепта | - | `8fe0325e-79bb-4f0c-9e8a-3f47523578d1` | `identifier[dmedPrescriptionUUID]` |
+| Статус | [MedicationRequestStatusVS](https://dhp.uz/fhir/core/ValueSet-medicationrequest-status-vs.html) | `active` | `status` |
+| Причина статуса | [MedicationRequestStatusReasonVS](https://dhp.uz/fhir/core/ValueSet-medicationrequest-status-reason-vs.html) | `SNOMED CT#438833006` (Применение лекарственного средства противопоказано), из [example-prescription-cancelled](MedicationRequest-example-prescription-cancelled.html) | `statusReason` |
+| Статус изменён | - | `2026-09-18T09:10:00+05:00` | `statusChanged` |
+| Намерение | [MedicationRequestIntentVS](https://dhp.uz/fhir/core/ValueSet-medicationrequest-intent-vs.html) | `order` (фиксировано) | `intent` |
+| Условия оказания помощи | [MedicationRequestAdminLocationVS](https://dhp.uz/fhir/core/ValueSet-medicationrequest-admin-location-vs.html) | `medicationrequest-admin-location#outpatient` (Амбулатория) (обязательно) | `category` |
+| Реимбурсация | - | `medication-request-order-type-cs#rembr-0001-00001` (Заказ Реимбурсационный), из [example-reimbursement-prescription](MedicationRequest-example-reimbursement-prescription.html) | `category` |
+| Лекарство | - | ссылка на [Medication](#choosing-the-medicine) | `medication.reference` |
+| Пациент | - | ссылка на [Patient](#supporting-resources) | `subject` |
+| Приём | - | ссылка на [Encounter](#supporting-resources) | `encounter` |
+| Дата выписки | - | `2026-09-17T09:00:00+05:00` | `authoredOn` |
+| Выписавший врач | - | ссылка на [PractitionerRole](#supporting-resources) | `requester` |
+| Диагноз | [ConditionCodeVS](https://dhp.uz/fhir/core/ValueSet-condition-code-vs.html) | `ICD-10#M17.9` (Гонартроз неуточнённый) и ссылка на [Condition](#supporting-resources) | `reason` |
+| Лицо, получающее лекарство | - | ссылка на RelatedPerson или PractitionerRole | `extension[trustee]` |
+| Даты курса | - | с `2026-09-17` по `2026-10-16` | `effectiveDosePeriod` |
+| Приёмов за период | - | `3` за `1` | `dosageInstruction.timing.repeat.frequency`, `period` |
+| Период частоты | [UnitsOfTime](https://hl7.org/fhir/R5/valueset-units-of-time.html) | `d` | `dosageInstruction.timing.repeat.periodUnit` |
+| Длительность курса | - | `30` `d` (UCUM) | `dosageInstruction.timing.repeat.boundsDuration` |
+| Время приёма | [EventTimingVS](https://dhp.uz/fhir/core/ValueSet-event-timing-vs.html) | - | `dosageInstruction.timing.repeat.when` |
+| Путь введения | [RouteCodeVS](https://dhp.uz/fhir/core/ValueSet-route-code-vs.html) | `SNOMED CT#26643006` (Глотание, оральный) | `dosageInstruction.route` |
+| Способ | [DMEDPrescriptionRouteVS](ValueSet-dmed-prescription-route-vs.html) | - | `dosageInstruction.method` |
+| Доза | [MedicationTotalVolumeUnitsVS](https://dhp.uz/fhir/core/ValueSet-medication-total-volume-units-vs.html) | `1` `medication-total-volume-local-units-cs#piece` (штука) | `dosageInstruction.doseAndRate.doseQuantity` |
+| Инструкция для пациента | - | `Take one tablet three times a day for 30 days.` | `dosageInstruction.patientInstruction` |
+| Общее количество | [MedicationTotalVolumeUnitsVS](https://dhp.uz/fhir/core/ValueSet-medication-total-volume-units-vs.html) | `90` `piece` | `dispenseRequest.quantity` |
+| Длительность обеспечения | - | `30` `d` (UCUM, не более 90 дней) | `dispenseRequest.expectedSupplyDuration` |
+| Срок действия | - | с `2026-09-17` по `2026-12-15` | `dispenseRequest.validityPeriod` |
+| Решение о реимбурсации | - | ссылка на ClaimResponse | `insurance` |
 
-### Предусловия
+Реимбурсируемый рецепт должен содержать `reason`. Длительность обеспечения любого рецепта не превышает 90 дней, а длительность курса (`boundsDuration`) и даты курса (`effectiveDosePeriod`) хранятся отдельно от срока действия рецепта (`dispenseRequest.validityPeriod`). Доза и количества указываются в единице UZ Core "штука"; коды упаковок не являются количествами.
 
-- Назначающий врач является семейным врачом.
-- Пациент состоит на диспансерном учёте с диагнозом, включённым в программу Фонда.
-- Выбранное лекарство разрешено для данного диагноза.
-- Количество, длительность, месячный лимит МНН и бюджет поликлиники позволяют выписать рецепт.
+Путь введения берётся из ConceptMap [путей введения DMED](ConceptMap-dmed-prescription-route-to-fhir-route.html). Пять путей DMED называют способ, а не путь введения, например Инстилляция или Капельно; для них `route` не заполняется, а код DMED передаётся в `method`. Каждая инструкция по дозированию содержит либо путь, либо способ. Время приёма берётся из ConceptMap [времени приёма DMED](ConceptMap-dmed-prescription-receive-mode-to-event-timing.html) и не заполняется, если пациент может принимать лекарство в любое время.
 
-### Сценарий
+Расширение trustee - это [trustee](https://dhp.uz/fhir/core/StructureDefinition-trustee.html) UZ Core. Родственник - это RelatedPerson UZ Core; патронажная медсестра - PractitionerRole UZ Core. Защитный код, который DMED выдаёт пациенту, никогда не передаётся в DHP.
 
-1. Выбрать тип R.
-2. DMED проверяет право пациента и ограничения.
-3. Выбрать лекарство из списка Фонда и указать длительность лечения.
-4. Подписать рецепт.
-5. Согласующий одобряет рецепт либо возвращает его на доработку.
-6. После одобрения рецепт становится доступным договорным аптекам.
+Продление рецепта создаёт новый рецепт с новым номером. DMED не хранит связь с предыдущим рецептом, поэтому `priorPrescription` и `basedOn` не заполняются, как в [example-prescription-renewed](MedicationRequest-example-prescription-renewed.html).
 
-### Критерии приёмки
+Интеграция Prescription - единственный источник записи MedicationRequest. Интеграция Reimbursement создаёт Claim для реимбурсируемого рецепта после его подписания и фиксирует решение в ClaimResponse; затем Prescription добавляет ClaimResponse в `insurance`. `validityPeriod` рецепта остаётся сроком действия DMED, окно финансирования - это `ClaimResponse.preAuthPeriod`, а отказ в финансировании не меняет статус рецепта.
 
-- До согласования аптека не может найти рецепт.
-- Одобрение или возврат на доработку фиксируется в AuditEvent.
-- Частичный отпуск отклоняется со стабильным кодом PrescriptionErrorCS.
+#### Статусы рецепта {#prescription-statuses}
 
-## Модель статусов
+DMED хранит состояния рецепта, согласования и отпуска в одном статусе. ConceptMap [статусов рецепта DMED](ConceptMap-dmed-prescription-status-to-medication-request-status.html) задаёт статус MedicationRequest для каждого из них:
 
-Значения ниже проверены 17 сентября 2026 года по реальному фильтру списка DMED и query-параметру `status`. DMED объединяет состояния рецепта, согласования и отпуска в одном исходном поле; в FHIR они разделены между `MedicationRequest` и `MedicationDispense`.
+| Статус DMED | `status` | Пример |
+| :--- | :--- | :--- |
+| Не подписан | не отправляется | - |
+| Не выдан | `active` | [example-ordinary-prescription](MedicationRequest-example-ordinary-prescription.html) |
+| Ожидает подтверждения | `active` | [example-reimbursement-prescription](MedicationRequest-example-reimbursement-prescription.html) |
+| Требует доработки | `on-hold`, комментарий проверяющего в `statusReason.text` | [example-prescription-on-hold](MedicationRequest-example-prescription-on-hold.html) |
+| Утверждён | `active` | - |
+| Частично выдан | `active` | - |
+| Выдан | `completed` | - |
+| Истёк | `ended` | - |
+| Отменён | `cancelled`, причина в `statusReason`; `ended`, если DMED отменил его по истечении срока | [example-prescription-cancelled](MedicationRequest-example-prescription-cancelled.html) |
 
-| Код DMED API | Подпись DMED | MedicationRequest.status |
-|---|---|---|
-| `not_signed` | Не подписан | Первоначально не передаётся, draft не создаётся; поздние изменения требуют маппинга события существующего рецепта |
-| `created` | Не выдан | `active` |
-| `awaiting_confirmation` | Ожидает подтверждения | `active` |
-| `revision` | На доработку | `on-hold` |
-| `approve` | Подтвержден | `active` |
-| `partially_issued` | Частично выдан | `active` |
-| `issued` | Выдан | `completed` |
-| `expired` | Срок истек | `ended` |
-| `canceled` | Отменен | `cancelled`; `ended`, если рецепт отменил крон истечения срока DMED (без причины отмены) |
-
-`approved` не является допустимым статусом MedicationRequest в FHIR R5. Реализации не должны добавлять локальные строки в обязательную привязку статуса FHIR.
-
-## Получатель и доверенное лицо
-
-Если лекарство получает пациент, `MedicationDispense.receiver` ссылается на Patient. Если лекарство получает другой человек, в рецепте используется расширение UZ Core `trustee`, а получатель отпуска ссылается на тот же RelatedPerson или PractitionerRole.
-
-Родственник представляется профилем UZ Core RelatedPerson. Патронажная медсестра представляется UZ Core PractitionerRole при передаче такого типа доверенного лица из DMED. Код безопасности и документы, подтверждающие личность, не помещаются в narrative, журналы или неограниченные поля аудита.
-
-## Отпуск лекарства
-
-Сохраняем существующий процесс поиска и выдачи DMED. Одна строка drug_issues — один MedicationDispense и один ChargeItem; повторная передача не создаёт дубликат.
-
-Medication указывает фактический ТН. GTIN передаётся в identifier[globalTradeItemID], каждый код Асл белгиси — отдельным identifier[markingID]. Ключ выдачи — только identifier[dmedDispense]; GTIN, маркировка и серия не используются для обновления или объединения выдач.
-
-Если партия известна, MedicationDispense.medication ссылается на отдельный Medication этой партии (batch.lotNumber, batch.expirationDate), общий для всех выдач партии.
-
-Полная сумма sale_price строки передаётся в UZ Core ChargeItem.totalPriceComponent (тип base, UZS) со ссылкой на выдачу. Сумма возмещения отдельно хранится в ClaimResponse. Ошибочная строка переводит выдачу и стоимость в entered-in-error.
-
-Обычная выдача может быть частичной и учитывает округление до упаковки в DMED. Льготная — полная, целыми упаковками. Это описание существующего процесса источника.
-
-Внешний аптечный канал mass_issue передаёт в DHP полный набор серии, срока, GTIN и кодов упаковок. Для веб-выдачи передаём только достоверные коды, сохранившиеся в DMED; список может быть неполным. Количество, стоимость и возмещение не выводим из числа кодов, выдачу только из-за неполного списка не отклоняем и полную льготную выдачу ради кодов не дробим.
-
-## Введение лекарства
-
-PrescriptionMedicationAdministration основан на UZ Core MedicationAdministration и фиксирует введение медицинским работником по курсу лечения DMED. Передаются пациент, время и исполнивший PractitionerRole; request электронного рецепта не заполняется; encounter и basedOn ссылаются на Encounter приёма и CarePlan курса, если они есть в DHP. Элемент времени FHIR R5 — occurenceDateTime. Самостоятельный приём дома не передаётся как введение.
-
-## Изменение, продление и отмена
-
-Используем контроль версий и сохраняем историю одного рецепта DMED. DMED может вернуть подписанный рецепт в неподписанное состояние, изменить и подписать повторно; запрет такого процесса не требуется. Прежняя подпись не считается подписью изменённого содержания. Полноту данных изменения и повторной подписи необходимо подтвердить по имеющимся данным DMED до объявления маппинга реализованным. Ранее совершённые корректные выдачи и стоимость сохраняются.
-
-Продление создаёт новый рецепт с новым идентификатором DMED. Связи с предыдущим рецептом DMED не хранит, поэтому priorPrescription и basedOn не выводим самостоятельно.
-
-Ручная отмена — cancelled; истечение срока, в том числе отмена кроном без причины, — ended. Ресурсы и история сохраняются.
-
-MedicationRequest записывает только Prescription. Reimbursement создаёт Claim со ссылкой на уже переданный подписанный рецепт и ClaimResponse; Prescription асинхронно добавляет insurance. validityPeriod остаётся по DMED, окно финансирования хранится отдельно в ClaimResponse.preAuthPeriod. Отказ в финансировании не удаляет рецепт и сам по себе не меняет клинический статус. Причина отказа поступает текстом и записывается Reimbursement в ClaimResponse.disposition.
-
-## Проверенный контракт DMED API
-
-Контракт ниже получен 17 сентября 2026 года в режиме только чтения из авторизованного экрана Prescription в DMED. Токены аутентификации, идентификаторы устройства, защитные коды и персональные данные намеренно не публикуются в руководстве.
-
-| Метод и endpoint | Назначение |
-|---|---|
-| `GET /api/prescriptions/v1/prescriptions` | Постраничный список; проверены параметры `page`, `per_page`, `type`, `doctor_id`, `status`. |
-| `GET /api/prescriptions/v1/prescriptions/{uuid}` | Карточка рецепта. |
-| `GET /api/prescriptions/v1/prescriptions/{uuid}/patient` | Контекст пациента, показываемый в карточке. |
-| `GET /api/prescriptions/v1/prescriptions/dispensaries` | Информация о диспансерном учёте для карточки. |
-| `GET /api/prescriptions/v1/prescriptions/statistics?clinic_id={id}` | Бюджет и статистика отпуска по реимбурсации. |
-| `GET /api/prescriptions/v1/prescriptions/export/by-clinic-reimbursement` | Экспорт Excel; транспортные token и device ID не являются FHIR-данными. |
-
-Список и карточка содержат один и тот же объект рецепта. Следующий минимизированный JSON сохраняет поля, необходимые для FHIR-маппинга; идентификационные/display-поля и URL пагинации исключены.
-
-```json
-{
-  "data": [
-    {
-      "id": 12076,
-      "uuid": "<prescription-uuid>",
-      "safe_code": "<secret-not-exchanged>",
-      "number": "<DMED-business-number>",
-      "status": "not_signed",
-      "type": "simple",
-      "expiration_date": "2026-12-13",
-      "cancellation_reason": null,
-      "cancellation_comment": null,
-      "signed_type": null,
-      "distribution_type": "with-recipe",
-      "created_at": "2026-09-14T09:00:00+05:00",
-      "cancelled_at": null,
-      "approved_at": null,
-      "drug_appointment": {
-        "start_date": "2026-09-14",
-        "end_date": "2026-09-18",
-        "single_dose": "0.5",
-        "administration_frequency": 2,
-        "administration_frequency_measure": "day",
-        "patient_uuid": "<patient-uuid>",
-        "count_days": 5,
-        "doctor_id": 38059,
-        "total_amount": 5,
-        "remaining": null,
-        "receive_mode": null,
-        "inn": { "id": 1, "title": "<INN display>", "code": null, "is_combination": false },
-        "medication": [
-          { "id": 1, "title": "<medication display>", "code": null, "is_combination": false }
-        ],
-        "substance_dosage": {
-          "id": 1,
-          "dosage": 200,
-          "title": "200 milligram",
-          "measurement_unit": { "id": 2, "title": "миллиграмм" },
-          "combination_components": []
-        },
-        "dosage_form": { "id": 1157, "title": "Капли" },
-        "drug_administration_route": { "id": 4, "title": "Окулярный" },
-        "drug_administration_times": [],
-        "issues": []
-      },
-      "revision": null,
-      "dispensaries": [],
-      "confidant": null,
-      "cancelled_by": null,
-      "cancelled_clinic": null,
-      "cancelled_pharmacy": null
-    }
-  ],
-  "meta": { "current_page": 1, "per_page": 12, "total": 1, "has_more_pages": false }
-}
-```
-
-Проверенная структура ответа статистики реимбурсации:
-
-```json
-{
-  "total_budget": 0,
-  "balance": 0,
-  "issue_sum": 0,
-  "issued_count": 0,
-  "approve_sum": 0,
-  "approve_count": 0
-}
-```
-
-## Маппинг DMED в FHIR
-
-### MedicationRequest
-
-| Поле DMED | Путь FHIR |
-|---|---|
-| `number` | `MedicationRequest.identifier[dmedPrescription]` |
-| `uuid` | `MedicationRequest.identifier[dmedPrescriptionUUID]` |
-| `type` (`simple` / `reimbursement`) | `MedicationRequest.category`: `outpatient`, для `reimbursement` ещё `rembr-0001-00001` |
-| `status` | `MedicationRequest.status` плюс состояние отпуска |
-| `drug_appointment.inn` и `drug_appointment.medication` | `MedicationRequest.medication` / связанный Medication |
-| `drug_appointment.patient_uuid` | `MedicationRequest.subject` |
-| Доверенное лицо | `MedicationRequest.extension[trustee]` |
-| Обращение | Не заполняется |
-| `drug_appointment.doctor_id` | `MedicationRequest.requester` |
-| диагноз/контекст права на реимбурсацию | `MedicationRequest.reason` |
-| `drug_appointment.start_date` / `end_date` | `MedicationRequest.effectiveDosePeriod` |
-| `administration_frequency`, `administration_frequency_measure`, `drug_administration_times` | `MedicationRequest.dosageInstruction.timing` |
-| `drug_administration_route.id` | `MedicationRequest.dosageInstruction.route` через ConceptMap |
-| `single_dose`, `substance_dosage.measurement_unit` | `MedicationRequest.dosageInstruction.doseAndRate.doseQuantity` |
-| `total_amount` | `MedicationRequest.dispenseRequest.quantity` |
-| `count_days` | `MedicationRequest.dosageInstruction.timing.repeat.boundsDuration` |
-| `created_at`, `expiration_date` | `MedicationRequest.dispenseRequest.validityPeriod` |
-| `cancellation_reason`, `cancellation_comment` | `MedicationRequest.statusReason` и `note` согласно политике доступа |
-| `safe_code` | Не помещается в клинический FHIR-ресурс, narrative или лог. |
-
-### MedicationDispense
-
-| Поле DMED | Путь FHIR |
-|---|---|
-| Идентификатор отпуска | `MedicationDispense.identifier` |
-| Фактически отпущенное лекарство | `MedicationDispense.medication` |
-| Рецепт | `MedicationDispense.authorizingPrescription` |
-| Пациент | `MedicationDispense.subject` |
-| Фармацевт | `MedicationDispense.performer.actor` |
-| Фактическое количество | `MedicationDispense.quantity` |
-| Время передачи | `MedicationDispense.whenHandedOver` |
-| Получатель | `MedicationDispense.receiver` |
-
-### MedicationAdministration
-
-| Поле DMED | Путь FHIR |
-|---|---|
-| Идентификатор введения | `MedicationAdministration.identifier` |
-| Электронный рецепт | Не заполняется: введение относится к курсу лечения |
-| Лекарство | `MedicationAdministration.medication` |
-| Пациент | `MedicationAdministration.subject` |
-| Обращение | Не заполняется |
-| Время введения | `MedicationAdministration.occurenceDateTime` |
-| Исполнитель | `MedicationAdministration.performer.actor` |
-| Путь введения и доза | `MedicationAdministration.dosage` |
-
-## Терминология
-
-Интеграция повторно использует из UZ Core наборы МНН, лекарственных форм, путей введения, статусов лекарств, статусов назначений, статусов отпуска и единиц измерения. В Integration IG определяются только типы рецептов, действия процесса, бизнес-статусы согласования, ошибки и исходные значения DMED.
-
-Локальные значения DMED переводятся через версионированные ConceptMap. Отсутствие маппинга МНН, лекарственной формы, пути введения или единицы измерения является ошибкой валидации; текст `display` не заменяет код. Публикуются только бесспорные соответствия; исходное значение без соответствия отклоняется с ошибкой `terminology-crosswalk-not-found`, пока его не проверят и не добавят.
-
-| Поле DMED | ConceptMap | Куда | Сопоставлено |
-|---|---|---|---|
-| `type` | [Тип рецепта DMED](ConceptMap-dmed-prescription-type-to-medication-request-category.html) | `outpatient` и реимбурсационный заказ UZ Core | 2 из 2 |
-| `status` | [Статус рецепта DMED](ConceptMap-dmed-prescription-status-to-medication-request-status.html) | статус MedicationRequest | 8 из 9; `not_signed` не передаётся |
-| `inn_id` | [МНН DMED → классификация препаратов](ConceptMap-dmed-prescription-inn-to-medication-classification-cm.html) | код МНН UZ Core, иначе WHO ATC | 1 006 МНН и 2 781 ATC: все МНН с действующими ТН, кроме 8, которым не подходит ни один код ATC; компоненты комбинации кодируются своими МНН |
-| `dosage_form_id` | [Лекарственная форма DMED](ConceptMap-dmed-prescription-dose-form-to-medication-doseform-cm.html) | лекарственная форма UZ Core | 369 из 372 |
-| `drug_administration_route_id` | [Путь введения DMED](ConceptMap-dmed-prescription-route-to-fhir-route.html) | путь введения SNOMED CT или UZ Core, иначе `dosageInstruction.method` | 51 из 56; остальные 5 обозначают способ и идут в `method` |
-| `receive_mode` | [Режим приёма DMED](ConceptMap-dmed-prescription-receive-mode-to-event-timing.html) | `timing.repeat.when` | 6 из 7; для `at_any_time` `when` не передаётся |
-| `administration_frequency_measure` | [Период кратности DMED](ConceptMap-dmed-prescription-frequency-period-to-units-of-time.html) | `timing.repeat.periodUnit` | 4 из 4 |
-| `cancellation_reason` | [Причина отмены DMED](ConceptMap-dmed-prescription-cancellation-reason-to-status-reason.html) | SNOMED CT, иначе `statusReason.text` | 1 из 2; для `other` передаётся только текст |
-| `administration_method` (курс лечения) | [Способ введения DMED](ConceptMap-dmed-administration-method-to-fhir-route.html) | `MedicationAdministration.dosage.method`, путь введения SNOMED CT или UZ Core | 19 из 21 |
-
-Идентификаторы лекарственных форм и путей введения взяты из справочников тестовой среды DMED от 03.11.2026, идентификаторы МНН — из выгрузки DMED от 05.10.2026. Маппинг МНН построен по выгрузке реестра Фармкомитета от 02.11.2026: код МНН берётся, только если все упаковки реестра у торговых наименований этого МНН указывают один код или вещество реестра называется так же, а всем остальным МНН с действующими торговыми наименованиями, включая комбинации, — самый частый среди них код ATC, который есть в текущем WHO ATC. Старый Core CodeSystem путей DMED использует текстовые коды и не считается исходной системой для числового поля Prescription API.
-
-## FHIR-обмен
-
-Для атомарного сохранения Medication, MedicationRequest и Provenance используется транзакционный Bundle. Условное создание выполняется по стабильному идентификатору. Обновления учитывают версию ресурса. Успешная транзакция возвращает Bundle типа `transaction-response`, неуспешная — OperationOutcome.
-
-Специфические бизнес-ошибки рецептов передаются в `OperationOutcome.issue.details.coding` с кодом из [PrescriptionErrorCS](CodeSystem-prescription-error-cs.html) (допустимые коды: [PrescriptionErrorVS](ValueSet-prescription-error-vs.html)). `OperationOutcome.issue.code` остаётся кодом обязательного FHIR-набора IssueType. Для ошибки поля `issue.expression` содержит FHIRPath.
-
-Опубликованные примеры:
-
-- [обычный рецепт](MedicationRequest-example-ordinary-prescription.html);
-- [реимбурсируемый рецепт](MedicationRequest-example-reimbursement-prescription.html);
-- [отпуск](MedicationDispense-example-prescription-dispense.html);
-- [введение](MedicationAdministration-example-prescription-administration.html);
-- [Provenance подписи](Provenance-example-prescription-signature.html);
-- [транзакционный Bundle](Bundle-example-prescription-transaction.html);
-- [OperationOutcome бизнес-правила](OperationOutcome-example-prescription-operation-outcome.html).
-
-## Чек-лист валидации
-
-- Проверить каждый ресурс по профилю из `meta.profile`.
-- Разрешить все ссылки внутри Bundle.
-- Проверить коды терминологии и версии ConceptMap.
-- Отклонять неизвестные локальные коды и Quantity без `system` и `code`.
-- Обеспечить идемпотентность по идентификаторам.
-- Проверять межресурсные ограничения реимбурсации на сервере.
-- Проверять подпись по точной версии ресурса или Bundle, который был подписан.
-- Регистрировать поиск, чтение, изменение, отмену, согласование и отпуск в аудите, не записывая код безопасности открытым текстом.
+ConceptMap [причин отмены DMED](ConceptMap-dmed-prescription-cancellation-reason-to-status-reason.html) задаёт причину в SNOMED CT; фармацевт, отклоняющий рецепт, указывает причину только текстом. Последующее изменение подписанного рецепта сохраняет тот же номер и является новой версией того же ресурса.
+
+### Выбор лекарства (Medication) {#choosing-the-medicine}
+
+Лекарство рецепта - это продукт из реестра Фармацевтического комитета, выбранный в DMED. Отпуск ссылается на отдельный Medication выданной партии, общий для всех отпусков этой партии, а введение - на позицию склада отделения, из которой оно взято.
+
+Профиль: [PrescriptionMedication](StructureDefinition-prescription-medication.html)
+
+Пример: [example-prescription-medication](Medication-example-prescription-medication.html)
+
+| Записываемая информация | Справочник | Пример кода | Где хранится |
+| :--- | :--- | :--- | :--- |
+| Торговое наименование DMED | - | `48210` | `identifier[dmedMedication]` |
+| Группа упаковок реестра | - | `102345` | `identifier[uzpharmBoxGroupID]` |
+| Позиция склада отделения | - | `222`, из [example-prescription-course-medication](Medication-example-prescription-course-medication.html) | `identifier` с системой `https://dhp.uz/fhir/core/sid/doc/uz/dmed-treatment-item` |
+| Лекарство | [MedicationClassificationVS](https://dhp.uz/fhir/core/ValueSet-medication-classification-vs.html) | `inn-medication-name-cs#005325` (парацетамол) (обязательно) | `code` |
+| Статус | [MedicationStatusVS](https://dhp.uz/fhir/core/ValueSet-medication-status-vs.html) | `active` (обязательно) | `status` |
+| Лекарственная форма | [MedicationDoseFormVS](https://dhp.uz/fhir/core/ValueSet-medication-doseform-vs.html) | `medication-doseform-cs#TAB101` (таблетки) (обязательно) | `doseForm` |
+| Номер партии | - | `PCM-0926`, из [example-prescription-medication-batch](Medication-example-prescription-medication-batch.html) | `batch.lotNumber` |
+| Срок годности | - | `2028-08-31` | `batch.expirationDate` |
+
+`code` - это код МНН UZ Core или код WHO ATC, если в UZ Core нет МНН для этого лекарства, как его задаёт ConceptMap [МНН DMED](ConceptMap-dmed-prescription-inn-to-medication-classification-cm.html). Комбинированный продукт получает свой код ATC в `code`, а каждый компонент - собственный МНН в `ingredient.item`. Лекарственная форма берётся из ConceptMap [лекарственных форм DMED](ConceptMap-dmed-prescription-dose-form-to-medication-doseform-cm.html).
+
+### Подписание рецепта (Provenance) {#signing-the-prescription}
+
+Provenance фиксирует подпись врача под версией рецепта. Он отправляется вместе с рецептом при подписании и повторно при подписании после изменения; изменения статуса и согласования фиксируются в AuditEvent.
+
+Профиль: [PrescriptionProvenance](StructureDefinition-prescription-provenance.html)
+
+Пример: [example-prescription-signature](Provenance-example-prescription-signature.html)
+
+| Записываемая информация | Справочник | Пример кода | Где хранится |
+| :--- | :--- | :--- | :--- |
+| Подписанный рецепт | - | ссылка на [MedicationRequest](#writing-a-prescription) | `target` |
+| Действие | [ProvenanceActivityTypesVS](https://dhp.uz/fhir/core/ValueSet-provenance-activity-types-vs.html) | `v3-DocumentCompletion#LA` (юридическое заверение) | `activity` |
+| Время подписи | - | `2026-09-17T09:01:00+05:00` | `occurredDateTime` |
+| Зарегистрировано | - | `2026-09-17T09:01:05+05:00` | `recorded` |
+| Пациент | - | ссылка на [Patient](#supporting-resources) | `patient` |
+| Подписавший врач | - | `provenance-participant-type#author` (Автор) и ссылка на [PractitionerRole](#supporting-resources) | `agent.type`, `agent.who` |
+| Подпись | - | `urn:iso-astm:E1762-95:2013#1.2.840.10065.1.12.1.1` (Author's Signature), `application/jose` | `signature` |
+
+Профиль основан на базовом Provenance, а не на Provenance UZ Core, поскольку Provenance UZ Core пока не допускает MedicationRequest в `target`. Привязка действия UZ Core сохранена. Подпись относится к одной версии рецепта; последующее изменение подписывается снова новым Provenance.
+
+### Отпуск лекарства (MedicationDispense) {#dispensing-the-medicine}
+
+Каждая выдача в аптеке - один MedicationDispense. Обычный рецепт может отпускаться частями с округлением вверх до целых упаковок; реимбурсируемый рецепт отпускается полностью, целыми упаковками.
+
+Профиль: [PrescriptionMedicationDispense](StructureDefinition-prescription-medicationdispense.html)
+
+Пример: [example-prescription-dispense](MedicationDispense-example-prescription-dispense.html)
+
+| Записываемая информация | Справочник | Пример кода | Где хранится |
+| :--- | :--- | :--- | :--- |
+| Идентификатор отпуска | - | `DISP-A00012076-01` (обязательно) | `identifier[dmedDispense]` |
+| GTIN | - | `09506000134352` | `identifier[globalTradeItemID]` |
+| Коды маркировки упаковок | - | `010950600013435221DEMO-PACK-001` | `identifier[markingID]` |
+| Статус | [MedicationDispenseStatusVS](https://dhp.uz/fhir/core/ValueSet-medicationdispense-status-vs.html) | `completed` | `status` |
+| Причина невыдачи | [MedicationDispenseStatusReasonVS](https://dhp.uz/fhir/core/ValueSet-medicationdispense-status-reason-vs.html) | `medicationdispense-status-reason#frr04` (Продукт недоступен), из [example-prescription-dispense-declined](MedicationDispense-example-prescription-dispense-declined.html) | `notPerformedReason` |
+| Условия оказания помощи | [MedicationDispenseAdminLocationVS](https://dhp.uz/fhir/core/ValueSet-medicationdispense-admin-location-vs.html) | `medicationdispense-admin-location#outpatient` (Амбулаторный) | `category` |
+| Выданное лекарство | - | ссылка на [Medication](#choosing-the-medicine) партии | `medication.reference` |
+| Пациент | - | ссылка на [Patient](#supporting-resources) | `subject` |
+| Фармацевт | - | ссылка на [PractitionerRole](#supporting-resources) | `performer.actor` |
+| Рецепт | - | ссылка на [MedicationRequest](#writing-a-prescription) (обязательно) | `authorizingPrescription` |
+| Количество | [MedicationTotalVolumeUnitsVS](https://dhp.uz/fhir/core/ValueSet-medication-total-volume-units-vs.html) | `80` `piece` | `quantity` |
+| Зарегистрировано | - | `2026-09-18T10:40:00+05:00` | `recorded` |
+| Выдано | - | `2026-09-18T10:40:00+05:00` | `whenHandedOver` |
+| Получатель | - | ссылка на [Patient](#supporting-resources) или доверенное лицо | `receiver` |
+
+Завершённый отпуск содержит количество, время выдачи и получателя; отклонённый - причину и не содержит выдачи. Событие идентифицирует только идентификатор отпуска: GTIN, коды упаковок и номер партии нельзя использовать для обновления или дедупликации отпусков. Для отпусков, оформленных в веб-интерфейсе DMED, коды упаковок могут быть неполными, поэтому отпуск не отклоняется из-за отсутствия кодов и количество не выводится из них. Ошибочно зарегистрированный отпуск переводится в `entered-in-error` вместе с его ChargeItem, история сохраняется.
+
+### Запись суммы продажи (ChargeItem) {#recording-the-sale-amount}
+
+Полная сумма продажи по отпуску - это ChargeItem UZ Core с тем же идентификатором. Она отделена от льготы по реимбурсации, которую интеграция Reimbursement фиксирует в ClaimResponse.
+
+Профиль: [UZCoreChargeItem](https://dhp.uz/fhir/core/StructureDefinition-uz-core-chargeitem.html)
+
+Пример: [example-prescription-dispense-charge](ChargeItem-example-prescription-dispense-charge.html)
+
+| Записываемая информация | Справочник | Пример кода | Где хранится |
+| :--- | :--- | :--- | :--- |
+| Идентификатор отпуска | - | `DISP-A00012076-01` | `identifier` |
+| Статус | [ChargeItemStatusVS](https://dhp.uz/fhir/core/ValueSet-chargeitem-status-vs.html) | `billable` | `status` |
+| Начисление | - | `SNOMED CT#373784005` (Выдача лекарств) | `code` |
+| Пациент | - | ссылка на [Patient](#supporting-resources) | `subject` |
+| Отпуск | - | ссылка на [MedicationDispense](#dispensing-the-medicine) | `service` |
+| Сумма продажи | - | `base`, `32000` UZS | `totalPriceComponent` |
+
+### Введение лекарства (MedicationAdministration) {#administering-the-medicine}
+
+MedicationAdministration фиксирует дозу, введённую медсестрой или другим сотрудником в ходе курса лечения DMED в поликлинике или стационаре. Он не зависит от электронных рецептов, поэтому `request` не используется. Самостоятельный приём дома не регистрируется.
+
+Профиль: [PrescriptionMedicationAdministration](StructureDefinition-prescription-medicationadministration.html)
+
+Пример: [example-prescription-administration](MedicationAdministration-example-prescription-administration.html)
+
+| Записываемая информация | Справочник | Пример кода | Где хранится |
+| :--- | :--- | :--- | :--- |
+| Идентификатор введения | - | `ADM-30814-01` (обязательно) | `identifier[dmedAdministration]` |
+| Курс лечения | - | `30814` (обязательно) | `identifier[treatmentCourse]` |
+| Назначение курса | - | `30814-1` (обязательно) | `identifier[treatmentCourseOrder]` |
+| Статус | [MedicationAdministrationStatusVS](https://dhp.uz/fhir/core/ValueSet-medicationadministration-status-vs.html) | `completed` | `status` |
+| Причина невведения | [MedicationAdministrationStatusReasonVS](https://dhp.uz/fhir/core/ValueSet-medicationadministration-status-reason-vs.html) | текст `Пациент отказался от процедуры`, из [example-prescription-administration-not-done](MedicationAdministration-example-prescription-administration-not-done.html) | `statusReason` |
+| Лекарство | [MedicationClassificationVS](https://dhp.uz/fhir/core/ValueSet-medication-classification-vs.html) | `inn-medication-name-cs#005325` (парацетамол) и ссылка на [Medication](#choosing-the-medicine) | `medication` |
+| Курс лечения | - | ссылка на [CarePlan](#supporting-resources) | `basedOn` |
+| Пациент | - | ссылка на [Patient](#supporting-resources) | `subject` |
+| Приём | - | ссылка на [Encounter](#supporting-resources) | `encounter` |
+| Время введения | - | `2026-09-18T08:00:00+05:00` (обязательно) | `occurenceDateTime` |
+| Зарегистрировано | - | `2026-09-18T08:01:00+05:00` | `recorded` |
+| Медсестра | - | ссылка на [PractitionerRole](#supporting-resources) | `performer.actor` |
+| Путь введения | [RouteCodeVS](https://dhp.uz/fhir/core/ValueSet-route-code-vs.html) | `SNOMED CT#26643006` (Глотание, оральный) | `dosage.route` |
+| Способ | [DMEDAdministrationMethodVS](ValueSet-dmed-administration-method-vs.html) | - | `dosage.method` |
+| Доза | [MedicationTotalVolumeUnitsVS](https://dhp.uz/fhir/core/ValueSet-medication-total-volume-units-vs.html) | `1` `piece` | `dosage.dose` |
+
+`basedOn` и `encounter` заполняются, когда в DHP есть CarePlan курса и Encounter приёма, что верно для курсов, начатых на амбулаторном приёме; идентификаторы курса передаются всегда. `dosage.method` содержит код способа введения DMED вместе с путём, который задаёт для него ConceptMap [способов введения DMED](ConceptMap-dmed-administration-method-to-fhir-route.html). `occurenceDateTime` - написание элемента в R5.
+
+### Отправка данных (Bundle) {#sending-the-data}
+
+Рецепт отправляется транзакционным Bundle вместе с Medication и Provenance, а отпуск - с Medication партии и ChargeItem, чтобы каждый сохранялся атомарно. Каждая запись использует условное создание по идентификатору, поэтому повторная доставка не создаёт дубликатов; обновления учитывают версию.
+
+Пример: [example-prescription-transaction](Bundle-example-prescription-transaction.html), [example-prescription-dispense-transaction](Bundle-example-prescription-dispense-transaction.html)
+
+Успешная транзакция возвращает Bundle transaction-response, как в [example-prescription-transaction-response](Bundle-example-prescription-transaction-response.html). Неуспешная возвращает OperationOutcome, как в [example-prescription-operation-outcome](OperationOutcome-example-prescription-operation-outcome.html), где `issue.details` содержит код из [PrescriptionErrorVS](ValueSet-prescription-error-vs.html), `issue.code` - тип проблемы FHIR, а `issue.expression` - FHIRPath ошибочного поля. Код DMED, для которого ещё нет сопоставления, отклоняется с `terminology-crosswalk-not-found`; его отображаемый текст никогда не используется вместо кода.
+
+### Терминология {#terminology}
+
+Эти ConceptMap переводят коды DMED. Публикуются только сопоставления без сомнений; код без сопоставления отклоняется, пока его не проверят и не добавят.
+
+| Код DMED | ConceptMap | Цель | Сопоставлено |
+| :--- | :--- | :--- | :--- |
+| Тип рецепта | [Тип рецепта DMED](ConceptMap-dmed-prescription-type-to-medication-request-category.html) | `outpatient` и реимбурсируемый заказ UZ Core | 2 из 2 |
+| Статус рецепта | [Статус рецепта DMED](ConceptMap-dmed-prescription-status-to-medication-request-status.html) | Статус MedicationRequest | 8 из 9; неподписанный никогда не отправляется |
+| МНН | [МНН DMED](ConceptMap-dmed-prescription-inn-to-medication-classification-cm.html) | МНН UZ Core, иначе WHO ATC | 1 171 МНН и 2 616 ATC: все МНН с действующими торговыми наименованиями, кроме 8, которым не подходит ни один код ATC |
+| Лекарственная форма | [Лекарственная форма DMED](ConceptMap-dmed-prescription-dose-form-to-medication-doseform-cm.html) | Лекарственная форма UZ Core | 369 из 372 |
+| Путь введения | [Путь введения DMED](ConceptMap-dmed-prescription-route-to-fhir-route.html) | SNOMED CT или путь UZ Core, иначе `dosageInstruction.method` | 51 из 56; остальные 5 называют способ и передаются в `method` |
+| Время приёма | [Время приёма DMED](ConceptMap-dmed-prescription-receive-mode-to-event-timing.html) | `timing.repeat.when` | 6 из 7; "в любое время" не передаёт `when` |
+| Период частоты | [Период частоты DMED](ConceptMap-dmed-prescription-frequency-period-to-units-of-time.html) | `timing.repeat.periodUnit` | 4 из 4 |
+| Причина отмены | [Причина отмены DMED](ConceptMap-dmed-prescription-cancellation-reason-to-status-reason.html) | SNOMED CT, иначе `statusReason.text` | 1 из 2; "другое" передаётся только текстом |
+| Способ введения | [Способ введения DMED](ConceptMap-dmed-administration-method-to-fhir-route.html) | SNOMED CT или путь UZ Core, передаётся в `dosage.method` | 19 из 21 |
+
+Сопоставление МНН берёт код МНН UZ Core, если в UZ Core есть МНН с тем же названием или реестр Фармацевтического комитета однозначно его называет, а в остальных случаях - самый частый код WHO ATC среди торговых наименований этого МНН. Сопоставления [ATC](ConceptMap-pharmcom-registry-atc-to-who-atc-cm.html), [лекарственных форм](ConceptMap-pharmcom-registry-dose-form-to-medication-doseform-cm.html) и [действующих веществ](ConceptMap-pharmcom-registry-substance-to-inn-cm.html) реестра Фармацевтического комитета переводят коды реестра тем же способом. Более старая кодовая система путей введения DMED в UZ Core использует текстовые коды и не является источником этих кодов.
+
+### Вспомогательные ресурсы {#supporting-resources}
+
+На эти ресурсы ссылаются записи выше.
+
+| Ресурс | Как указывается | Пример | Роль |
+| :--- | :--- | :--- | :--- |
+| Patient | [UZCorePatient](https://dhp.uz/fhir/core/StructureDefinition-uz-core-patient.html) | [example-prescription-patient](Patient-example-prescription-patient.html) | Пациент, для которого лекарство (`subject`, `patient`, `receiver`) |
+| Condition | [UZCoreCondition](https://dhp.uz/fhir/core/StructureDefinition-uz-core-condition.html) | [example-prescription-condition](Condition-example-prescription-condition.html) | Показание обычного рецепта (`reason`) |
+| Condition | [UZCoreCondition](https://dhp.uz/fhir/core/StructureDefinition-uz-core-condition.html) | [example-reimbursement-condition](Condition-example-reimbursement-condition.html) | Диагноз, покрываемый программой реимбурсации (`reason`) |
+| Encounter | [UZCoreEncounter](https://dhp.uz/fhir/core/StructureDefinition-uz-core-encounter.html) | [example-prescription-appointment](Encounter-example-prescription-appointment.html) | Приём, на котором создан рецепт или курс лечения (`encounter`) |
+| CarePlan | [UZCoreCarePlan](https://dhp.uz/fhir/core/StructureDefinition-uz-core-careplan.html) | [example-prescription-treatment-course](CarePlan-example-prescription-treatment-course.html) | Курс лечения, к которому относится введение (`basedOn`) |
+| Organization | [UZCoreOrganization](https://dhp.uz/fhir/core/StructureDefinition-uz-core-organization.html) | [example-prescription-organization](Organization-example-prescription-organization.html) | Поликлиника выписавшего врача, проверяющего и медсестры (`organization` их ролей) |
+| Organization | [UZCoreOrganization](https://dhp.uz/fhir/core/StructureDefinition-uz-core-organization.html) | [example-prescription-pharmacy](Organization-example-prescription-pharmacy.html) | Аптека (`organization` роли фармацевта) |
+| PractitionerRole | [UZCorePractitionerRole](https://dhp.uz/fhir/core/StructureDefinition-uz-core-practitioner-role.html) | [example-prescriber-role](PractitionerRole-example-prescriber-role.html) | Выписавший семейный врач (`requester`, `agent.who`, `signature.who`) |
+| PractitionerRole | [UZCorePractitionerRole](https://dhp.uz/fhir/core/StructureDefinition-uz-core-practitioner-role.html) | [example-prescription-reviewer-role](PractitionerRole-example-prescription-reviewer-role.html) | Заместитель главного врача, утверждающий реимбурсируемые рецепты |
+| PractitionerRole | [UZCorePractitionerRole](https://dhp.uz/fhir/core/StructureDefinition-uz-core-practitioner-role.html) | [example-pharmacist-role](PractitionerRole-example-pharmacist-role.html) | Фармацевт (`performer.actor` отпуска) |
+| PractitionerRole | [UZCorePractitionerRole](https://dhp.uz/fhir/core/StructureDefinition-uz-core-practitioner-role.html) | [example-nurse-role](PractitionerRole-example-nurse-role.html) | Медсестра (`performer.actor` введения) |
+| Practitioner | [UZCorePractitioner](https://dhp.uz/fhir/core/StructureDefinition-uz-core-practitioner.html) | [example-prescriber](Practitioner-example-prescriber.html) | Семейный врач (`practitioner` роли выписавшего врача) |
+| Practitioner | [UZCorePractitioner](https://dhp.uz/fhir/core/StructureDefinition-uz-core-practitioner.html) | [example-prescription-reviewer](Practitioner-example-prescription-reviewer.html) | Проверяющий (`practitioner` роли проверяющего) |
+| Practitioner | [UZCorePractitioner](https://dhp.uz/fhir/core/StructureDefinition-uz-core-practitioner.html) | [example-prescription-pharmacist](Practitioner-example-prescription-pharmacist.html) | Фармацевт (`practitioner` роли фармацевта) |
+| Practitioner | [UZCorePractitioner](https://dhp.uz/fhir/core/StructureDefinition-uz-core-practitioner.html) | [example-prescription-nurse](Practitioner-example-prescription-nurse.html) | Медсестра (`practitioner` роли медсестры) |

@@ -53,13 +53,13 @@ RuleSet: ScreeningMetaSource
 * obeys smeta-1
 
 Invariant: prescription-meta-1
-Description: "Prescription integration resources identify DMED Prescription as their source"
+Description: "Prescription integration resources identify DMED as their source"
 Severity: #error
-Expression: "meta.source.replaceMatches('#.*$', '') = 'https://dhp.uz/fhir/source/dmed-prescription'"
+Expression: "meta.source.replaceMatches('#.*$', '') = 'https://dhp.uz/fhir/source/dmed'"
 
 RuleSet: PrescriptionMetaSource
 * meta 1..1 MS
 * meta.source 1..1 MS
-* meta.source ^short = "DMED Prescription source URI"
-* meta.source ^comment = "The source URI is fixed to the DMED Prescription integration. A fragment may identify a producing subsystem."
+* meta.source ^short = "https://dhp.uz/fhir/source/dmed"
+* meta.source ^comment = "Identifies DMED as the system that created this resource. A fragment may identify the DMED module."
 * obeys prescription-meta-1

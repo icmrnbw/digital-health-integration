@@ -3,7 +3,7 @@
   "id": "pharmcom-registry-dose-form-to-medication-doseform-cm",
   "url": "https://terminology.dhp.uz/fhir/integrations/ConceptMap/pharmcom-registry-dose-form-to-medication-doseform-cm",
   "title": "Pharmaceutical Committee registry dose form to UZ Core dose form",
-  "description": "Maps Pharmaceutical Committee drug registry dose forms (`medicine_form_item_id`) to UZ Core dose forms. A form that adds a detail UZ Core does not have maps to the nearest wider form as `source-is-narrower-than-target`; kit solvents map to the UZ Core solvent.",
+  "description": "Maps Pharmaceutical Committee drug registry dose forms to UZ Core dose forms. A form that adds a detail UZ Core does not have maps to the nearest wider form as `source-is-narrower-than-target`; kit solvents map to the UZ Core solvent.",
   "name": "PharmcomRegistryDoseFormToMedicationDoseFormCM",
   "status": "draft",
   "experimental": false,
