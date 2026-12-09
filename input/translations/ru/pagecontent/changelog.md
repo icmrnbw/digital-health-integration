@@ -6,9 +6,19 @@
 
 #### Изменено
 
+[Blood Service Operations](CodeSystem-blood-component-processing-cs.html): добавлен код направления плазмы на фракционирование.
+
+[Blood ServiceRequest](StructureDefinition-blood-servicerequest.html): добавлен [пример направления на фракционирование](ServiceRequest-example-blood-plasma-fractionation-order.html) с единицей свежезамороженной плазмы и предприятием по фракционированию в качестве исполнителя.
+
+[ServiceRequest treatment bases](CodeSystem-orders-service-request-basis-cs.html) обновлены по предоставленному списку DHP, а 48 кодов, которых в нём нет, выведены из употребления, поэтому в новых данных их использовать нельзя. Новые [исходные коды DMED](CodeSystem-dmed-orders-service-request-basis-cs.html), их [набор значений](ValueSet-dmed-orders-service-request-basis-vs.html) и [ConceptMap](ConceptMap-dmed-orders-service-request-basis-to-dhp.html) сопоставляют основания лечения DMED с кодами DHP.
+
 Примеры EpisodeOfCare Д-учёта, включая форму 027, и эпизоды учёта [Наркологии](narcology.html), [Психиатрии](psychiatry.html) и [Гепатита](hepatitis.html) используют отдельный тип Core `chr-0130-0001` («Диспансерное наблюдение») вместо `mserv-0001-00004` («Лечебные услуги») или `mserv-0001-00001`.
 
 [Форма 003](form-003-mapping.html) и [Форма 027](form-027-mapping.html) передают в `https://dhp.uz/fhir/core/sid/doc/uz/medical-record-number` идентификатор госпитализации, присвоенный информационной системой, а не номер стационарной карты, который остаётся в тексте раздела Формы 003. Страницы сопоставления и примеры [Формы 066](form-066-mapping.html), [Формы 066-1](form-066-1-mapping.html), [Формы 096](form-096-mapping.html) и [Формы 097](form-097-mapping.html), которые уже передавали этот идентификатор, теперь описывают его так же, а NamingSystem [medical record number](NamingSystem-medical-record-number-system.html) определяет систему как идентификатор госпитализации.
+
+#### Документация
+
+Страница [Orders](orders.html) переписана в формате остальных страниц интеграций: схема ресурсов и по одной таблице соответствия на каждый ресурс - направление, каждый этап согласования, льготу и выписной эпикриз. Пример льготы теперь является социально-экономическим наблюдением UZ Core, как и описано на странице, роль специалиста занимает уролог с кодом уролога, а этап республиканской комиссии принадлежит организации республиканской комиссии.
 
 ### Версия 0.14.0
 

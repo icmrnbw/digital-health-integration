@@ -8,7 +8,17 @@
 
 [003-shakl](form-003-mapping.html) va [027-shakl](form-027-mapping.html) `https://dhp.uz/fhir/core/sid/doc/uz/medical-record-number` da statsionar karta raqami o'rniga axborot tizimi bergan gospitalizatsiya identifikatorini uzatadi, karta raqami esa 003-shakl bo'limi matnida qoladi. Bu identifikatorni avvaldan uzatib kelgan [066-shakl](form-066-mapping.html), [066-1-shakl](form-066-1-mapping.html), [096-shakl](form-096-mapping.html) va [097-shakl](form-097-mapping.html) moslashtirish sahifalari va misollari endi uni xuddi shunday tavsiflaydi, [medical record number](NamingSystem-medical-record-number-system.html) NamingSystem esa tizimni gospitalizatsiya identifikatori sifatida belgilaydi.
 
+[Blood Service Operations](CodeSystem-blood-component-processing-cs.html): plazmani fraksiyalashga yo'naltirish kodi qo'shildi.
+
+[Blood ServiceRequest](StructureDefinition-blood-servicerequest.html): yangi muzlatilgan plazma birligi va ijrochi sifatida fraksiyalash korxonasi ko'rsatilgan [fraksiyalashga yo'naltirish misoli](ServiceRequest-example-blood-plasma-fractionation-order.html) qo'shildi.
+
 Dispanser hisobi EpisodeOfCare misollari, jumladan 027-shakl, hamda [Narkologiya](narcology.html), [Psixiatriya](psychiatry.html) va [Gepatit](hepatitis.html) hisob epizodlari `mserv-0001-00004` (Davolash xizmatlari) yoki `mserv-0001-00001` o'rniga alohida Core `chr-0130-0001` (Dispanser kuzatuvi) turidan foydalanadi.
+
+[ServiceRequest treatment bases](CodeSystem-orders-service-request-basis-cs.html) taqdim etilgan DHP ro'yxati asosida yangilandi, unda mavjud bo'lmagan 48 ta kod foydalanishdan chiqarildi, shuning uchun ular yangi ma'lumotlarda ishlatilmaydi. Yangi [DMED manba kodlari](CodeSystem-dmed-orders-service-request-basis-cs.html), ularning [qiymatlar to'plami](ValueSet-dmed-orders-service-request-basis-vs.html) va [ConceptMap](ConceptMap-dmed-orders-service-request-basis-to-dhp.html) DMED davolash asoslarini DHP kodlariga moslashtiradi.
+
+#### Hujjatlashtirish
+
+[Orders](orders.html) sahifasi boshqa integratsiya sahifalari shaklida qayta yozildi: resurslar diagrammasi va har bir resurs uchun bitta moslik jadvali - yo'llanma, har bir tasdiqlash bosqichi, imtiyoz va chiqish epikrizi. Imtiyoz misoli endi sahifada tavsiflanganidek UZ Core ijtimoiy-iqtisodiy kuzatuvi hisoblanadi, mutaxassis rolini urolog kodi bilan urolog egallaydi, respublika komissiyasi bosqichi esa respublika komissiyasi tashkilotiga tegishli.
 
 ### Versiya 0.14.0
 
