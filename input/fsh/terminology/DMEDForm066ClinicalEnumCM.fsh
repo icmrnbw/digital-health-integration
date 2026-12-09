@@ -93,10 +93,7 @@ Description: "Maps DMED Form 066 bed types to UZ Core organizational specializat
 * group.element[=].target[=].relationship = #source-is-broader-than-target
 * group.element[+].code = #obstetrics_gynecology
 * group.element[=].display = "Акушеро-гинекологический"
-// Canonical single target (16.09.2026): DMED does not distinguish obstetrics from gynecology in this
-// bed type, but organizational-specialization-cs does. Maternity/obstetrics wards typically carry
-// materially higher bed-turnover than standalone gynecology wards, so #148.0 is picked as the default
-// to minimize expected misclassification - not a discovered fact, a judgment call pending confirmation.
+// DMED does not distinguish obstetrics from gynecology in this bed type; it maps to obstetrics (#148.0).
 * group.element[=].target[+].code = #148.0
 * group.element[=].target[=].display = "For pregnant women, women in labor and postpartum women (except pregnancy pathologies)"
 * group.element[=].target[=].relationship = #source-is-broader-than-target
@@ -118,10 +115,7 @@ Description: "Maps DMED Form 066 bed types to UZ Core organizational specializat
 * group.element[=].target[=].relationship = #source-is-broader-than-target
 * group.element[+].code = #narcology_psychiatry
 * group.element[=].display = "Наркология-психиатрия"
-// Canonical single target (16.09.2026): general psychiatric admissions materially outnumber
-// narcology-specific ones in most bed-fund statistics, and pediatric narcology/psychiatry wards
-// are uncommon, so adult psychiatry (#157.0) is picked as the default to minimize expected
-// misclassification - a judgment call pending confirmation, not a discovered fact.
+// DMED has one bed type for narcology and psychiatry; it maps to adult psychiatry (#157.0).
 * group.element[=].target[+].code = #157.0
 * group.element[=].target[=].display = "Adult psychiatry (psychoneurology)"
 * group.element[=].target[=].relationship = #source-is-broader-than-target
