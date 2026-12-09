@@ -46,8 +46,8 @@
 | Jinsi | Пол | Patient.gender | AdministrativeGender | male |
 | Fuqaroligi | Гражданство | Patient.extension[nationality] | Local code | Uzbekistan |
 | ID yoki Pasport | ID или паспорт | Patient.identifier[passportLocal] | - | AC1234567 |
-| Ijtimoiy holati | Социальное положение | [UZCoreSocioeconomicObservation](https://dhp.uz/fhir/core/en/StructureDefinition-uz-core-socioeconomic-observation.html).valueCodeableConcept | Local code per [social status ConceptMap](ConceptMap-dmed-form-066-social-status-cm.html) | Unemployed |
-| Imtiyoz toifasi mavjud | Наличие льготной категории | UZCoreSocioeconomicObservation.valueCodeableConcept | Local code per [benefit category ConceptMap](ConceptMap-dmed-form-066-benefit-category-cm.html) | Medical staff |
+| Ijtimoiy holati | Социальное положение | [UZCoreSocioeconomicObservation](https://dhp.uz/fhir/core/en/StructureDefinition-uz-core-socioeconomic-observation.html).valueCodeableConcept | [Social Status](https://terminology.dhp.uz/fhir/core/ValueSet/social-status-vs) per [social status ConceptMap](ConceptMap-dmed-form-066-social-status-cm.html) | Unemployed |
+| Imtiyoz toifasi mavjud | Наличие льготной категории | UZCoreSocioeconomicObservation.valueCodeableConcept | [Benefits](https://terminology.dhp.uz/fhir/core/ValueSet/benefits-vs) per [benefit category ConceptMap](ConceptMap-dmed-form-066-benefit-category-cm.html) | Medical staff |
 | Telefon | Телефон | Patient.telecom[phone].value | - | +998901234567 |
 | E-mail | E-mail | Patient.telecom[email].value | - | test@mail.com |
 | Bemor biriktirilgan muassasa | Прикреплённое учреждение | Patient.managingOrganization | Organization | Yunusobod tuman oilaviy poliklinikasi |
@@ -74,7 +74,7 @@
 |----|----|------------|------|---------|
 | Tezkor yordam ko'rsatildi | Экстренная помощь оказана | Observation.valueBoolean | LOINC `57276-8` "Emergent care utilized during assessment period [CMS Assessment]" | true |
 | Yotqizish turi | Тип госпитализации | [Encounter](https://dhp.uz/fhir/core/en/StructureDefinition-uz-core-encounter.html).priority | [ActPriority](https://terminology.hl7.org/ValueSet-v3-ActPriority.html) or [Encounter Local Priority](https://dhp.uz/fhir/core/en/CodeSystem-encounter-local-priority-cs.html) per [medical care form ConceptMap](ConceptMap-dmed-form-066-medical-care-form-cm.html) | `EM` "Emergency" |
-| Kasallik yoki jarohatlangandan so'ng necha soatda | Через сколько часов после заболевания/травмы | Observation.valueCodeableConcept | Local code per [urgency time ConceptMap](ConceptMap-dmed-form-066-urgency-time-cm.html) | Within first 6 hours |
+| Kasallik yoki jarohatlangandan so'ng necha soatda | Через сколько часов после заболевания/травмы | Observation.valueCodeableConcept | [Disease/Injury Delay](CodeSystem-disease-injury-delay-cs.html) per [urgency time ConceptMap](ConceptMap-dmed-form-066-urgency-time-cm.html) | Within first 6 hours |
 | Tez tibbiy yordam mashinasida keldi | Доставлен скорой помощью | Observation.valueBoolean | LOINC `LP97912-7` "Ambulance transport" | true |
 | Yo'llanma mavjud | Наличие направления | Observation.valueBoolean | LOINC `57133-1` "Referral note" | true |
 | Yo'llagan muassasa | Направившее учреждение | Organization.name | Organization | Yunusobod tuman tibbiyot birlashmasi |
@@ -89,13 +89,13 @@
 |----|----|------------|------|---------|
 | Qabul bo'limi tashxisi | Диагноз при поступлении | Condition.code | ICD-10 | J18.9 |
 | Yotqizilgan sanasi va vaqti | Дата и время госпитализации | Encounter.actualPeriod.start | - | 2026-01-05T10:00:00+05:00 |
-| O'rin joy turi | Тип койки | Encounter.location.form | Local code per [bed type ConceptMap](ConceptMap-dmed-form-066-bed-type-cm.html) | Therapy |
+| O'rin joy turi | Тип койки | Encounter.location.form | [Organizational Specialization](https://terminology.dhp.uz/fhir/core/ValueSet/organizational-specialization-vs) per [bed type ConceptMap](ConceptMap-dmed-form-066-bed-type-cm.html) | Therapy |
 | Chiqarilgan sanasi va vaqti | Дата и время выписки | Encounter.actualPeriod.end | - | 2026-01-15T14:00:00+05:00 |
 | Jami o'rin kunlar | Койко-дни | Observation.valueQuantity / Encounter.length | LOINC `78033-8` "Hospital stay duration" | 10 days |
 | Shundan, reanimatsiyada | Из них, в реанимации | Observation.valueQuantity | LOINC `LP76050-1` "Intensive care unit" | 0 days |
 | Chiqarilgan bo'lim | Отделение выписки | Organization.name | Local code | Therapeutic department |
-| Shifoxonadan chiqarish holati | Исход госпитализации | Encounter.admission.dischargeDisposition | Local code per [Form 003 treatment result ConceptMap](ConceptMap-dmed-form-003-result-treatment-discharge-disposition-cm.html) | Discharged |
-| Bemor holati | Состояние пациента | Encounter.subjectStatus | Local code per [treatment outcome ConceptMap](ConceptMap-dmed-form-066-treatment-outcome-cm.html) | Recovered |
+| Shifoxonadan chiqarish holati | Исход госпитализации | Encounter.admission.dischargeDisposition | [Encounter Discharge Disposition](https://terminology.dhp.uz/fhir/core/ValueSet/encounter-discharge-disposition-vs) per [Form 003 treatment result ConceptMap](ConceptMap-dmed-form-003-result-treatment-discharge-disposition-cm.html) | Discharged |
+| Bemor holati | Состояние пациента | Encounter.subjectStatus | [Encounter Subject Status](https://terminology.dhp.uz/fhir/core/ValueSet/encounter-subject-status-vs) per [treatment outcome ConceptMap](ConceptMap-dmed-form-066-treatment-outcome-cm.html) | Recovered |
 
 ---
 
@@ -155,7 +155,7 @@
 
 | UZ | RU | Путь FHIR | Код | Пример |
 |----|----|------------|------|---------|
-| To'lov turi | Тип оплаты | Coverage.type | Local code per [payment type ConceptMap](ConceptMap-dmed-form-066-payment-type-cm.html) | State Health Insurance treated case |
+| To'lov turi | Тип оплаты | Coverage.type | [Coverage Type](https://terminology.dhp.uz/fhir/core/ValueSet/coverage-type-vs) per [payment type ConceptMap](ConceptMap-dmed-form-066-payment-type-cm.html) | State Health Insurance treated case |
 
 ---
 
