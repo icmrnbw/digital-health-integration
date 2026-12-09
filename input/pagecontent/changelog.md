@@ -6,9 +6,9 @@
 
 #### Changed
 
-[Form 003](form-003-mapping.html) and [Form 027](form-027-mapping.html) send the hospitalization identifier assigned by the information system in `https://dhp.uz/fhir/core/sid/doc/uz/medical-record-number` instead of the inpatient card number, which stays in the Form 003 section text.
+[Form 003](form-003-mapping.html) and [Form 027](form-027-mapping.html) send the hospitalization identifier assigned by the information system in `https://dhp.uz/fhir/core/sid/doc/uz/medical-record-number` instead of the inpatient card number, which stays in the Form 003 section text. The [Form 066](form-066-mapping.html), [Form 066-1](form-066-1-mapping.html), [Form 096](form-096-mapping.html) and [Form 097](form-097-mapping.html) mapping pages and examples, which already sent this identifier, now describe it the same way, and the [medical record number](NamingSystem-medical-record-number-system.html) NamingSystem defines the system as the hospitalization identifier.
 
-The dispensary EpisodeOfCare examples, including Form 027, use the dedicated Core type `chr-0130-0001` (Dispensary observation).
+The dispensary EpisodeOfCare examples, including Form 027, and the [Narcology](narcology.html), [Psychiatry](psychiatry.html) and [Hepatitis](hepatitis.html) registration episodes use the dedicated Core type `chr-0130-0001` (Dispensary observation) instead of `mserv-0001-00004` (Treatment services) or `mserv-0001-00001`.
 
 ### Version 0.14.0
 

@@ -1,7 +1,7 @@
 // Form 027, variant B: the extract DMED prints when the emergency room admits a
 // patient without a referral (Priyomniy pokoy -> "Oformit patsienta bez napravleniya").
 // The document describes the hospitalization itself: the Encounter is the stay that
-// subsequent documents describe (identifier = inpatient medical record number), and no
+// subsequent documents describe (identifier = the hospitalization identifier in the medical record number system), and no
 // hospitalization ServiceRequest is sent because the patient is already admitted.
 
 Instance: example-form-027-emergency-admission

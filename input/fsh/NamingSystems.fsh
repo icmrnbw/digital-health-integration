@@ -77,10 +77,10 @@ Usage: #definition
 * name = "UzbekistanMedicalRecordNumberSystem"
 * status = #active
 * kind = #identifier
-* date = "2026-06-22"
+* date = "2026-12-08"
 * publisher = "Uzinfocom"
 * responsible = "Uzinfocom"
-* description = "Identifier system used for medical record numbers assigned to encounters and inpatient records in the Digital Health Platform."
+* description = "Hospitalization identifier: the identifier a medical information system assigns to an inpatient stay. Inpatient Forms 003, 027, 066, 066-1, 096 and 097 send it in Encounter.identifier, and Form 027 also in the hospitalization ServiceRequest.identifier, so documents about one stay carry the same value. The card number printed on a form is not sent in this system: it is unique only within one hospital."
 * jurisdiction = urn:iso:std:iso:3166#UZ "Uzbekistan"
 * uniqueId[0].type = #uri
 * uniqueId[=].value = "https://dhp.uz/fhir/core/sid/doc/uz/medical-record-number"
