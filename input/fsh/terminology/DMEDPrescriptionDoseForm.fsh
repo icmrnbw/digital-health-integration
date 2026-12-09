@@ -106,7 +106,7 @@ Description: "Dose form identifiers of the DMED prescriptions API (`dosage_form_
 * #3887 "Раствор офтальмологический"
 * #3888 "Таблетки жевательные/растворимые"
 * #3889 "Лиофилизат для приготовления раствора для внутривенного и внутримышечного введения"
-* #3890 "Раствор изотонический  для инъекций"
+* #3890 "Раствор изотонический для инъекций"
 * #3891 "таблетки, покрытые кишечнорастворимой пленочной оболочкой"
 * #3892 "Настойка"
 * #3893 "Раствор для внутривенного и подкожного введения"
@@ -128,7 +128,7 @@ Description: "Dose form identifiers of the DMED prescriptions API (`dosage_form_
 * #3909 "Суспензия для ингаляций"
 * #3910 "Лиофилизат"
 * #3911 "Лиофилизат для приготовления раствора для инъекций, местного и наружного применения"
-* #3912 "Раствор для инъекций  для внутривенного введения"
+* #3912 "Раствор для инъекций для внутривенного введения"
 * #3913 "Раствор для местного и наружного применения"
 * #3914 "Раствор для внутрисуставного введения"
 * #3915 "Спрей для наружного применения"
@@ -150,7 +150,7 @@ Description: "Dose form identifiers of the DMED prescriptions API (`dosage_form_
 * #3931 "Раствор оральный"
 * #3932 "концентрат для приготовления раствора для инъекций"
 * #3933 "Сироп для детей"
-* #3934 "Таблетки пролонгированного действия, покрытые  оболочкой"
+* #3934 "Таблетки пролонгированного действия, покрытые оболочкой"
 * #3935 "Пастилки для рассасывания"
 * #3936 "Концентрат для приготовления инфузионного раствора для внутривенного введения"
 * #3937 "лиофилизированный порошок для приготовления раствора для инфузий"
@@ -205,7 +205,7 @@ Description: "Dose form identifiers of the DMED prescriptions API (`dosage_form_
 * #3986 "Концентрат для приготовления раствора для внутривенных инфузий"
 * #3987 "Лиофилизированный порошок для приготовления раствора для инстилляции"
 * #3988 "Раствор для внутривенного, внутримышечного и парабульбарного введения"
-* #3989 "Таблетки замедленного  высвобождения"
+* #3989 "Таблетки замедленного высвобождения"
 * #3990 "Спрей сублингвальный"
 * #3991 "Раствор для клизмы"
 * #3992 "Суппозитории для вагинального или ректального применения"
@@ -229,7 +229,7 @@ Description: "Dose form identifiers of the DMED prescriptions API (`dosage_form_
 * #4010 "Раствор для внутримышечного и внутрисуставного введения"
 * #4011 "Лиофилизат для приготовления раствора для инъекций и местного применения"
 * #4012 "Таблетки для рассасывания гомеопатические"
-* #4013 "Таблетки, покрытые  пленочной оболочкой  с пролонгированным высвобождением"
+* #4013 "Таблетки, покрытые пленочной оболочкой с пролонгированным высвобождением"
 * #4014 "Таблетки-лиофилизат"
 * #4015 "Реагент для получения, лиофилизат для приготовления раствора"
 * #4016 "Имплантат с пролонгированным высвобождением для подкожного введения"
@@ -903,7 +903,7 @@ Description: "Maps DMED `dosage_form_id` to the UZ Core medication dose form. Fo
 * group[=].element[=].target[=].display = "inyeksiya uchun eritma tayyorlash uchun liofilizat"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #3890
-* group[=].element[=].display = "Раствор изотонический  для инъекций"
+* group[=].element[=].display = "Раствор изотонический для инъекций"
 * group[=].element[=].target[+].code = #SOL123
 * group[=].element[=].target[=].display = "inyeksiya uchun eritma"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
@@ -1013,7 +1013,7 @@ Description: "Maps DMED `dosage_form_id` to the UZ Core medication dose form. Fo
 * group[=].element[=].target[=].display = "liofilizat"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #3912
-* group[=].element[=].display = "Раствор для инъекций  для внутривенного введения"
+* group[=].element[=].display = "Раствор для инъекций для внутривенного введения"
 * group[=].element[=].target[+].code = #SOL106
 * group[=].element[=].target[=].display = "vena ichiga yuborish uchun eritma"
 * group[=].element[=].target[=].relationship = #equivalent
@@ -1123,7 +1123,7 @@ Description: "Maps DMED `dosage_form_id` to the UZ Core medication dose form. Fo
 * group[=].element[=].target[=].display = "sirop"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #3934
-* group[=].element[=].display = "Таблетки пролонгированного действия, покрытые  оболочкой"
+* group[=].element[=].display = "Таблетки пролонгированного действия, покрытые оболочкой"
 * group[=].element[=].target[+].code = #TAB121
 * group[=].element[=].target[=].display = "taʼsiri uzaytirilgan tabletkalar"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
@@ -1393,7 +1393,7 @@ Description: "Maps DMED `dosage_form_id` to the UZ Core medication dose form. Fo
 * group[=].element[=].target[=].display = "inyeksiya uchun eritma"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #3989
-* group[=].element[=].display = "Таблетки замедленного  высвобождения"
+* group[=].element[=].display = "Таблетки замедленного высвобождения"
 * group[=].element[=].target[+].code = #TAB121
 * group[=].element[=].target[=].display = "taʼsiri uzaytirilgan tabletkalar"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
@@ -1513,7 +1513,7 @@ Description: "Maps DMED `dosage_form_id` to the UZ Core medication dose form. Fo
 * group[=].element[=].target[=].display = "shimish uchun tabletkalar"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #4013
-* group[=].element[=].display = "Таблетки, покрытые  пленочной оболочкой  с пролонгированным высвобождением"
+* group[=].element[=].display = "Таблетки, покрытые пленочной оболочкой с пролонгированным высвобождением"
 * group[=].element[=].target[+].code = #TAB121
 * group[=].element[=].target[=].display = "taʼsiri uzaytirilgan tabletkalar"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target

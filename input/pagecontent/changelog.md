@@ -2,7 +2,7 @@
 
 #### Added
 
-[Prescription MedicationDispense](StructureDefinition-prescription-medication-dispense.html) carries the source-reported GTIN and Asl Belgisi package codes as separate identifiers; only the DMED dispense identifier is the event key. A refusal to dispense is sent with status `declined` and a reason; in DMED it also cancels the prescription.
+[Prescription MedicationDispense](StructureDefinition-prescription-medicationdispense.html) carries the source-reported GTIN and Asl Belgisi package codes as separate identifiers; only the DMED dispense identifier is the event key. A refusal to dispense is sent with status `declined` and a reason; in DMED it also cancels the prescription.
 
 [Prescription Provenance](StructureDefinition-prescription-provenance.html) can also target a UZ Core DeviceRequest, for a prescription of an intrauterine system.
 

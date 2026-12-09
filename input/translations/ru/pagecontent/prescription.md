@@ -27,11 +27,11 @@
 | Ресурс | Интеграционный профиль | Назначение |
 |---|---|---|
 | Medication | [PrescriptionMedication](StructureDefinition-prescription-medication.html) | Лекарство, выбранное из справочника DMED. |
-| MedicationRequest | [PrescriptionMedicationRequest](StructureDefinition-prescription-medication-request.html) | Электронный рецепт и схема применения. |
-| MedicationDispense | [PrescriptionMedicationDispense](StructureDefinition-prescription-medication-dispense.html) | Лекарство, фактически выданное аптекой. |
-| MedicationAdministration | [PrescriptionMedicationAdministration](StructureDefinition-prescription-medication-administration.html) | Лекарство, введённое медицинским работником. |
+| MedicationRequest | [PrescriptionMedicationRequest](StructureDefinition-prescription-medicationrequest.html) | Электронный рецепт и схема применения. |
+| MedicationDispense | [PrescriptionMedicationDispense](StructureDefinition-prescription-medicationdispense.html) | Лекарство, фактически выданное аптекой. |
+| MedicationAdministration | [PrescriptionMedicationAdministration](StructureDefinition-prescription-medicationadministration.html) | Лекарство, введённое медицинским работником. |
 | Provenance | [PrescriptionProvenance](StructureDefinition-prescription-provenance.html) | Подпись и авторство. |
-| MeasureReport | [PrescriptionMeasureReport](StructureDefinition-prescription-measure-report.html) | Отчётность по назначению, исполнению и качеству. |
+| MeasureReport | [PrescriptionMeasureReport](StructureDefinition-prescription-measurereport.html) | Отчётность по назначению, исполнению и качеству. |
 | AuditEvent | UZ Core AuditEvent | Аудит поиска, доступа, изменения, отмены и отпуска. |
 
 Для Patient, Encounter, Practitioner, PractitionerRole, Organization, Location, Condition и RelatedPerson применяются соответствующие профили UZ Core. Повторно используется расширение Core `trustee`; отдельное дублирующее расширение в Integration IG не создаётся.

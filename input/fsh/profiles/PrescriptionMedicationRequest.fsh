@@ -1,38 +1,37 @@
-Invariant: prescription-request-identifier
+Invariant: prescription-mr-1
 Description: "Exactly one DMED prescription business identifier is present"
 Severity: #error
 Expression: "identifier.where(system = 'https://dhp.uz/fhir/core/sid/doc/uz/dmed-prescription').count() = 1"
 
-Invariant: prescription-outpatient-category
+Invariant: prescription-mr-2
 Description: "The prescription is categorised as outpatient"
 Severity: #error
 Expression: "category.coding.where(system = 'http://terminology.hl7.org/CodeSystem/medicationrequest-admin-location' and code = 'outpatient').exists()"
 
-Invariant: prescription-reimbursement-reason
+Invariant: prescription-mr-3
 Description: "A reimbursement prescription has a clinical reason or diagnosis"
 Severity: #error
 Expression: "category.coding.where(system = 'https://terminology.dhp.uz/fhir/core/CodeSystem/medication-request-order-type-cs' and code = 'rembr-0001-00001').exists() implies reason.exists()"
 
-Invariant: prescription-max-duration
+Invariant: prescription-mr-4
 Description: "A prescription, ordinary or reimbursement, supplies no more than 90 days"
 Severity: #error
 Expression: "dispenseRequest.expectedSupplyDuration.code = 'd' and dispenseRequest.expectedSupplyDuration.value <= 90"
 
-Invariant: prescription-route-or-method
+Invariant: prescription-mr-5
 Description: "Each dosage instruction has a route, or a method when DMED gives a method rather than a route"
 Severity: #error
 Expression: "dosageInstruction.all(route.exists() or method.exists())"
 
 Profile: PrescriptionMedicationRequest
 Parent: UZCoreMedicationRequest
-Id: prescription-medication-request
-Title: "Prescription Medication Request"
+Id: prescription-medicationrequest
+Title: "Prescription MedicationRequest"
 Description: "Electronic prescription created in DMED."
-* ^status = #active
+* ^status = #draft
 * ^experimental = true
-* ^publisher = "Uzinfocom"
 * insert PrescriptionMetaSource
-* obeys prescription-request-identifier and prescription-outpatient-category and prescription-reimbursement-reason and prescription-max-duration and prescription-route-or-method
+* obeys prescription-mr-1 and prescription-mr-2 and prescription-mr-3 and prescription-mr-4 and prescription-mr-5
 
 * identifier 1..* MS
 * identifier ^slicing.discriminator.type = #value
@@ -60,7 +59,7 @@ Description: "Electronic prescription created in DMED."
 * category ^short = "Always outpatient; a reimbursement prescription also has the UZ Core reimbursable order code rembr-0001-00001"
 * medication only CodeableReference(PrescriptionMedication)
 * subject MS
-* encounter 0..1 MS
+* encounter MS
 * encounter ^comment = "The appointment Encounter the prescription was written in, when DMED sends the appointment id and DHP has the Encounter. Not sent otherwise."
 * authoredOn 1..1 MS
 * requester 1..1 MS
@@ -80,7 +79,7 @@ Description: "Electronic prescription created in DMED."
 * dosageInstruction.timing.repeat.period 1..1 MS
 * dosageInstruction.timing.repeat.periodUnit 1..1 MS
 * dosageInstruction.timing.repeat.boundsDuration MS
-* dosageInstruction.route 0..1 MS
+* dosageInstruction.route MS
 * dosageInstruction.route ^comment = "The route that the DMED Prescription Route to FHIR Route ConceptMap gives for `drug_administration_route_id`. Left out when the DMED value names a method rather than a route; the DMED code is then in `method`."
 * dosageInstruction.method MS
 * dosageInstruction.method ^comment = "The DMED `drug_administration_route_id` code from DMEDPrescriptionRouteCS when it names a method rather than a route, such as Инстилляция or Капельно."

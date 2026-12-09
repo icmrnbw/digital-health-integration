@@ -8381,7 +8381,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 14 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4319
-* group[=].element[=].display = "Piridoksin gidroxlorid  , Tiamin, L-lizin gidroxlorid, Povidon, Karnitin, Siprogeptadin"
+* group[=].element[=].display = "Piridoksin gidroxlorid, Tiamin, L-lizin gidroxlorid, Povidon, Karnitin, Siprogeptadin"
 * group[=].element[=].target[+].code = #A11A
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -8411,12 +8411,12 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 91 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4325
-* group[=].element[=].display = "Kaliy xlorid, Glisin, Sorbitol  , L-Asparagin kislotasi, Magniy xlorid deksagidrat, L-arginin, L-Leysin, L-fenilalanin, L-lizin gidroxlorid, L-valin, L-izoleysin, L-Glyutamin kislota, L-gistidin, L-metionin, L-triptofan, Natriy atsetat trigidrat, Natriy gidroksid, L-alanin"
+* group[=].element[=].display = "Kaliy xlorid, Glisin, Sorbitol, L-Asparagin kislotasi, Magniy xlorid deksagidrat, L-arginin, L-Leysin, L-fenilalanin, L-lizin gidroxlorid, L-valin, L-izoleysin, L-Glyutamin kislota, L-gistidin, L-metionin, L-triptofan, Natriy atsetat trigidrat, Natriy gidroksid, L-alanin"
 * group[=].element[=].target[+].code = #B05BA10
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 51 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4326
-* group[=].element[=].display = "L-arginin gidroxlorid  , L-Leysin, L-fenilalanin, L-valin, L-izoleysin, L-reonin, L-metionin, L-triptofan, L-lizin asetat"
+* group[=].element[=].display = "L-arginin gidroxlorid, L-Leysin, L-fenilalanin, L-valin, L-izoleysin, L-reonin, L-metionin, L-triptofan, L-lizin asetat"
 * group[=].element[=].target[+].code = #B05BA01
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 6 active DMED trade names carry this ATC code."
@@ -8436,7 +8436,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (36 of 85)."
 * group[=].element[+].code = #4330
-* group[=].element[=].display = "Piridoksin gidroxlorid  , Pirasin"
+* group[=].element[=].display = "Piridoksin gidroxlorid, Pirasin"
 * group[=].element[=].target[+].code = #A11JB
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 5 active DMED trade names carry this ATC code."
@@ -8466,7 +8466,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 3 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4336
-* group[=].element[=].display = "Glisin, L-arginin gidroxlorid  , L-Asparagin kislotasi, L-Leysin, L-lizin gidroxlorid"
+* group[=].element[=].display = "Glisin, L-arginin gidroxlorid, L-Asparagin kislotasi, L-Leysin, L-lizin gidroxlorid"
 * group[=].element[=].target[+].code = #B05BA01
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -8496,12 +8496,12 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (11 of 32)."
 * group[=].element[+].code = #4342
-* group[=].element[=].display = "L-arginin gidroxlorid  , L-fenilalanin, L-Glyutamin kislota, Ksilitol, L-Glisin, L-alanin"
+* group[=].element[=].display = "L-arginin gidroxlorid, L-fenilalanin, L-Glyutamin kislota, Ksilitol, L-Glisin, L-alanin"
 * group[=].element[=].target[+].code = #B05BA10
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4343
-* group[=].element[=].display = "Natriy xlorid, Kaliy xlorid, Kalsiy xlorid, Magniy xlorid  , Glyukoza, Asetat natriy, Ksilitol"
+* group[=].element[=].display = "Natriy xlorid, Kaliy xlorid, Kalsiy xlorid, Magniy xlorid, Glyukoza, Asetat natriy, Ksilitol"
 * group[=].element[=].target[+].code = #B05BB
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 7 active DMED trade names carry this ATC code."
@@ -8511,7 +8511,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 76 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4345
-* group[=].element[=].display = "L-arginin gidroxlorid  , Levokarnitin"
+* group[=].element[=].display = "L-arginin gidroxlorid, Levokarnitin"
 * group[=].element[=].target[+].code = #B05XB
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (23 of 52)."
@@ -8521,7 +8521,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 4 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4347
-* group[=].element[=].display = "Parasetamol, Kofein  , Propifenazon"
+* group[=].element[=].display = "Parasetamol, Kofein, Propifenazon"
 * group[=].element[=].target[+].code = #N02BE71
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (29 of 40)."
@@ -8536,12 +8536,12 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 4 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4350
-* group[=].element[=].display = "Kofein  , Natriy benzoat (Emprove ® Exp)"
+* group[=].element[=].display = "Kofein, Natriy benzoat (Emprove ® Exp)"
 * group[=].element[=].target[+].code = #N06BC01
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4351
-* group[=].element[=].display = "Natriy xlorid, Kaliy xlorid, Sorbitol  , Natriy laktat, Magniy xlorid deksagidrat, Kalsiy digidrati xlorid"
+* group[=].element[=].display = "Natriy xlorid, Kaliy xlorid, Sorbitol, Natriy laktat, Magniy xlorid deksagidrat, Kalsiy digidrati xlorid"
 * group[=].element[=].target[+].code = #B05BB04
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (82 of 170)."
@@ -8551,7 +8551,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (57 of 100)."
 * group[=].element[+].code = #4353
-* group[=].element[=].display = "Piridoksin gidroxlorid  , Magniy laktat  , Magniy pidolat"
+* group[=].element[=].display = "Piridoksin gidroxlorid, Magniy laktat, Magniy pidolat"
 * group[=].element[=].target[+].code = #A11JB
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 6 active DMED trade names carry this ATC code."
@@ -8601,7 +8601,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (6 of 10)."
 * group[=].element[+].code = #4363
-* group[=].element[=].display = "Natriy xlorid, Kaliy xlorid, Magniy xlorid  , Sorbitol  , Natriy laktat, Kalsiy xlor"
+* group[=].element[=].display = "Natriy xlorid, Kaliy xlorid, Magniy xlorid, Sorbitol, Natriy laktat, Kalsiy xlor"
 * group[=].element[=].target[+].code = #B05CB
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (10 of 25)."
@@ -8661,7 +8661,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 5 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4375
-* group[=].element[=].display = "Natriy xlorid, Kaliy xlorid, Kalsiy xlorid, Magniy xlorid  , Sorbitol  , Natriy laktat"
+* group[=].element[=].display = "Natriy xlorid, Kaliy xlorid, Kalsiy xlorid, Magniy xlorid, Sorbitol, Natriy laktat"
 * group[=].element[=].target[+].code = #B05CB
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (144 of 165)."
@@ -8711,7 +8711,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 9 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4386
-* group[=].element[=].display = "Natriy xlorid, Kaliy xlorid, Kalsiy xlorid, Magniy xlorid  , Qahrabo kislotasi"
+* group[=].element[=].display = "Natriy xlorid, Kaliy xlorid, Kalsiy xlorid, Magniy xlorid, Qahrabo kislotasi"
 * group[=].element[=].target[+].code = #B05CB
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (12 of 25)."
@@ -8736,7 +8736,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 20 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4391
-* group[=].element[=].display = "Glisin, Sorbitol  , L-arginin, L-Leysin, L-fenilalanin, L-valin, L-izoleysin, L-lizin"
+* group[=].element[=].display = "Glisin, Sorbitol, L-arginin, L-Leysin, L-fenilalanin, L-valin, L-izoleysin, L-lizin"
 * group[=].element[=].target[+].code = #B05BA01
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 4 active DMED trade names carry this ATC code."
@@ -8746,7 +8746,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4393
-* group[=].element[=].display = "Prokain  , Sulfokamfor kislota"
+* group[=].element[=].display = "Prokain, Sulfokamfor kislota"
 * group[=].element[=].target[+].code = #R07AB
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 6 active DMED trade names carry this ATC code."
@@ -8776,7 +8776,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 7 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4399
-* group[=].element[=].display = "Piridoksin gidroxlorid  , Doksilamin"
+* group[=].element[=].display = "Piridoksin gidroxlorid, Doksilamin"
 * group[=].element[=].target[+].code = #R06AA59
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 9 active DMED trade names carry this ATC code."
@@ -8796,7 +8796,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (37 of 41)."
 * group[=].element[+].code = #4403
-* group[=].element[=].display = "Natriy xlorid, Kaliy xlorid, Kalsiy xlorid, Magniy xlorid  , Qahrabo kislotasi, Natriy gidrokarbonat"
+* group[=].element[=].display = "Natriy xlorid, Kaliy xlorid, Kalsiy xlorid, Magniy xlorid, Qahrabo kislotasi, Natriy gidrokarbonat"
 * group[=].element[=].target[+].code = #B05CB
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (52 of 117)."
@@ -8811,7 +8811,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (3 of 4)."
 * group[=].element[+].code = #4406
-* group[=].element[=].display = "Natriy xlorid, Kaliy xlorid, Magniy xlorid  , Asetat natriy, Kalsiy xlor"
+* group[=].element[=].display = "Natriy xlorid, Kaliy xlorid, Magniy xlorid, Asetat natriy, Kalsiy xlor"
 * group[=].element[=].target[+].code = #B05BB01
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
@@ -8821,7 +8821,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4408
-* group[=].element[=].display = "Sorbitol  , Kaliy asparaginat, Magniy asparaginat"
+* group[=].element[=].display = "Sorbitol, Kaliy asparaginat, Magniy asparaginat"
 * group[=].element[=].target[+].code = #A12CX
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (6 of 11)."
@@ -8836,7 +8836,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 5 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4411
-* group[=].element[=].display = "Natriy xlorid, Kaliy xlorid, Sorbitol  , Magniy xlorid deksagidrat, Kalsiy digidrati xlorid, Natriy laktat"
+* group[=].element[=].display = "Natriy xlorid, Kaliy xlorid, Sorbitol, Magniy xlorid deksagidrat, Kalsiy digidrati xlorid, Natriy laktat"
 * group[=].element[=].target[+].code = #B05BB04
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 10 active DMED trade names carry this ATC code."
@@ -8886,7 +8886,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4422
-* group[=].element[=].display = "Natriy xlorid, Kaliy xlorid, Kalsiy xlorid, Magniy xlorid  , Asetat natriy, Ksilitol"
+* group[=].element[=].display = "Natriy xlorid, Kaliy xlorid, Kalsiy xlorid, Magniy xlorid, Asetat natriy, Ksilitol"
 * group[=].element[=].target[+].code = #B05XA31
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (18 of 29)."
@@ -8916,7 +8916,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (49 of 70)."
 * group[=].element[+].code = #4428
-* group[=].element[=].display = "Glisin, Arginin, Glyukoza, Valin, Leysin, Fenilalanin  , Alanin, Metionin, Lizin"
+* group[=].element[=].display = "Glisin, Arginin, Glyukoza, Valin, Leysin, Fenilalanin, Alanin, Metionin, Lizin"
 * group[=].element[=].target[+].code = #B05BA10
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 3 active DMED trade names carry this ATC code."
@@ -8951,7 +8951,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (7 of 13)."
 * group[=].element[+].code = #4435
-* group[=].element[=].display = "Natriy xlorid, Kaliy xlorid, Magniy xlorid  , Asetat natriy, Natriy glyukonat"
+* group[=].element[=].display = "Natriy xlorid, Kaliy xlorid, Magniy xlorid, Asetat natriy, Natriy glyukonat"
 * group[=].element[=].target[+].code = #B05CB
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 6 active DMED trade names carry this ATC code."
@@ -8961,7 +8961,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 6 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4437
-* group[=].element[=].display = "L-arginin gidroxlorid  , Natriy sitikolin, Levokarnitin"
+* group[=].element[=].display = "L-arginin gidroxlorid, Natriy sitikolin, Levokarnitin"
 * group[=].element[=].target[+].code = #B05BB
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (38 of 41)."
@@ -9016,7 +9016,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4448
-* group[=].element[=].display = "Askorbin kislotasi, Nikotinamid, Kalsiy pantotenat , A-tokoferol asetat, Rutin"
+* group[=].element[=].display = "Askorbin kislotasi, Nikotinamid, Kalsiy pantotenat, A-tokoferol asetat, Rutin"
 * group[=].element[=].target[+].code = #A11BA
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -9041,12 +9041,12 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 10 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4453
-* group[=].element[=].display = "Kofein  , Ketorolak trometanin, Dimedrol"
+* group[=].element[=].display = "Kofein, Ketorolak trometanin, Dimedrol"
 * group[=].element[=].target[+].code = #A10BB09
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 5 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4454
-* group[=].element[=].display = "Natriy xlorid, Kaliy xlorid, Sorbitol  , Natriy laktat, Magniy xlorid quruq modda hisobida, Quruq modda hisobida kalsiy xlorid"
+* group[=].element[=].display = "Natriy xlorid, Kaliy xlorid, Sorbitol, Natriy laktat, Magniy xlorid quruq modda hisobida, Quruq modda hisobida kalsiy xlorid"
 * group[=].element[=].target[+].code = #B05BB
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (6 of 10)."
@@ -9056,7 +9056,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 36 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4456
-* group[=].element[=].display = "Glisin, Arginin, Valin, Izoleysin, Leysin, Fenilalanin  , Alanin, Metionin, Triptofan, Glutamin kislotasi"
+* group[=].element[=].display = "Glisin, Arginin, Valin, Izoleysin, Leysin, Fenilalanin, Alanin, Metionin, Triptofan, Glutamin kislotasi"
 * group[=].element[=].target[+].code = #B05BA10
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
@@ -9066,7 +9066,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (18 of 38)."
 * group[=].element[+].code = #4458
-* group[=].element[=].display = "Glisin, L-sistein gidroxlorid, Arginin, Asparigin kislota, L-lizin gidroxlorid, Valin, Izoleysin, Leysin, Fenilalanin  , Prolin, Alanin, L-serin, L-Tirozin, Metionin, Triptofan, Gistidin gidroxlorid, Treonin"
+* group[=].element[=].display = "Glisin, L-sistein gidroxlorid, Arginin, Asparigin kislota, L-lizin gidroxlorid, Valin, Izoleysin, Leysin, Fenilalanin, Prolin, Alanin, L-serin, L-Tirozin, Metionin, Triptofan, Gistidin gidroxlorid, Treonin"
 * group[=].element[=].target[+].code = #A11CC05
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
@@ -9176,7 +9176,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 12 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4480
-* group[=].element[=].display = "Natriy xlorid, Kaliy xlorid, Magniy xlorid  , Kalsiy xlor  , Natriy laktat eritmasi (birikma)"
+* group[=].element[=].display = "Natriy xlorid, Kaliy xlorid, Magniy xlorid, Kalsiy xlor, Natriy laktat eritmasi (birikma)"
 * group[=].element[=].target[+].code = #B05BB01
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -9196,7 +9196,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 10 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4484
-* group[=].element[=].display = "Natriy xlorid, Kaliy xlorid, Kalsiy xlorid, Magniy xlorid  , Natriy laktat, Ksilitol, Gidroksietilkraxmal, Inyeksiya uchun suv"
+* group[=].element[=].display = "Natriy xlorid, Kaliy xlorid, Kalsiy xlorid, Magniy xlorid, Natriy laktat, Ksilitol, Gidroksietilkraxmal, Inyeksiya uchun suv"
 * group[=].element[=].target[+].code = #B05BB
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 8 active DMED trade names carry this ATC code."
@@ -9216,7 +9216,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 7 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4488
-* group[=].element[=].display = "Glisin, Arginin, Sorbitol  , L-lizin gidroxlorid, Valin, Izoleysin, Leysin, Fenilalanin  , Alanin, Metionin, Treonin"
+* group[=].element[=].display = "Glisin, Arginin, Sorbitol, L-lizin gidroxlorid, Valin, Izoleysin, Leysin, Fenilalanin, Alanin, Metionin, Treonin"
 * group[=].element[=].target[+].code = #B05BB02
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 3 active DMED trade names carry this ATC code."
@@ -9231,7 +9231,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (24 of 30)."
 * group[=].element[+].code = #4491
-* group[=].element[=].display = "Glisin, Sorbitol  , L-arginin, L-Leysin, L-fenilalanin, L-lizin gidroxlorid, L-izoleysin, L-Glyutamin kislota, L-metionin, L-alanin"
+* group[=].element[=].display = "Glisin, Sorbitol, L-arginin, L-Leysin, L-fenilalanin, L-lizin gidroxlorid, L-izoleysin, L-Glyutamin kislota, L-metionin, L-alanin"
 * group[=].element[=].target[+].code = #B05BA10
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
@@ -9266,7 +9266,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 4 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4499
-* group[=].element[=].display = "Tiamin gidroxloridi, Piridoksin gidroxlorid  , Nikotinamid, Temir ammoniy sitrat, Foliy kislotasi"
+* group[=].element[=].display = "Tiamin gidroxloridi, Piridoksin gidroxlorid, Nikotinamid, Temir ammoniy sitrat, Foliy kislotasi"
 * group[=].element[=].target[+].code = #B03AE03
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -9291,7 +9291,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (47 of 51)."
 * group[=].element[+].code = #4504
-* group[=].element[=].display = "Natriy xlorid, Kaliy xlorid, Kalsiy xlorid, Magniy xlorid  , L-gistidin gidroxlorid monogidrat, Triptofan, Gistidin gidroxlorid, A-ketoglutar kislota"
+* group[=].element[=].display = "Natriy xlorid, Kaliy xlorid, Kalsiy xlorid, Magniy xlorid, L-gistidin gidroxlorid monogidrat, Triptofan, Gistidin gidroxlorid, A-ketoglutar kislota"
 * group[=].element[=].target[+].code = #B05XA16
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 3 active DMED trade names carry this ATC code."
@@ -9371,7 +9371,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4520
-* group[=].element[=].display = "Siprofloksasin, Deksametazon, Natriy xlorid, Bor kislotasi , Etil spirti 70%"
+* group[=].element[=].display = "Siprofloksasin, Deksametazon, Natriy xlorid, Bor kislotasi, Etil spirti 70%"
 * group[=].element[=].target[+].code = #S03CA01
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -9391,7 +9391,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4524
-* group[=].element[=].display = "Natriy xlorid, Kaliy xlorid, Magniy xlorid  , Asetat natriy, Gidroksietilkraxmal, Kalsiy xlor"
+* group[=].element[=].display = "Natriy xlorid, Kaliy xlorid, Magniy xlorid, Asetat natriy, Gidroksietilkraxmal, Kalsiy xlor"
 * group[=].element[=].target[+].code = #B05AA07
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
@@ -9421,7 +9421,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (8 of 10)."
 * group[=].element[+].code = #4530
-* group[=].element[=].display = "Sianokobalamin, Piridoksin gidroxlorid  , Lidokain gidroxlorid, Tiamin"
+* group[=].element[=].display = "Sianokobalamin, Piridoksin gidroxlorid, Lidokain gidroxlorid, Tiamin"
 * group[=].element[=].target[+].code = #A11E
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 7 active DMED trade names carry this ATC code."
@@ -9431,7 +9431,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4532
-* group[=].element[=].display = "Montelukast  , Levosetirizin gidroxlorid"
+* group[=].element[=].display = "Montelukast, Levosetirizin gidroxlorid"
 * group[=].element[=].target[+].code = #R03DC53
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
@@ -9461,7 +9461,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4538
-* group[=].element[=].display = "Rux oksidi  , Salisil kislotasi"
+* group[=].element[=].display = "Rux oksidi, Salisil kislotasi"
 * group[=].element[=].target[+].code = #D08AX
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (11 of 21)."
@@ -9476,7 +9476,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 5 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4541
-* group[=].element[=].display = "Parasetamol, Naproksen, Kofein  , Drotaverin, Feniramin"
+* group[=].element[=].display = "Parasetamol, Naproksen, Kofein, Drotaverin, Feniramin"
 * group[=].element[=].target[+].code = #N02BB72
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -9486,7 +9486,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4543
-* group[=].element[=].display = "Sorbitol  , Natriy laktat"
+* group[=].element[=].display = "Sorbitol, Natriy laktat"
 * group[=].element[=].target[+].code = #B05XA31
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
@@ -9521,7 +9521,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (36 of 54)."
 * group[=].element[+].code = #4550
-* group[=].element[=].display = "Drospirenon, Etinilestradiol  , Suvsiz laktoza"
+* group[=].element[=].display = "Drospirenon, Etinilestradiol, Suvsiz laktoza"
 * group[=].element[=].target[+].code = #G03AA12
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -9536,12 +9536,12 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 8 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4553
-* group[=].element[=].display = "Natriy xlorid, Kaliy xlorid, Kalsiy xlorid, Magniy xlorid  , Sorbitol  , Natriy laktat eritmasi"
+* group[=].element[=].display = "Natriy xlorid, Kaliy xlorid, Kalsiy xlorid, Magniy xlorid, Sorbitol, Natriy laktat eritmasi"
 * group[=].element[=].target[+].code = #B05CB
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (18 of 24)."
 * group[=].element[+].code = #4554
-* group[=].element[=].display = "Sorbitol  , Magniy aspartat , Kaliy L-aspartat"
+* group[=].element[=].display = "Sorbitol, Magniy aspartat, Kaliy L-aspartat"
 * group[=].element[=].target[+].code = #A12BA
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 7 active DMED trade names carry this ATC code."
@@ -9556,7 +9556,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (5 of 10)."
 * group[=].element[+].code = #4557
-* group[=].element[=].display = "Levosetirizin gidroxlorid , Montelukast natriy"
+* group[=].element[=].display = "Levosetirizin gidroxlorid, Montelukast natriy"
 * group[=].element[=].target[+].code = #R03DC53
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (23 of 26)."
@@ -9571,7 +9571,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4560
-* group[=].element[=].display = "Glisin, Arginin, Asparigin kislota, Valin, Izoleysin, Leysin, Fenilalanin  , Metionin, Gistidin, Lizin"
+* group[=].element[=].display = "Glisin, Arginin, Asparigin kislota, Valin, Izoleysin, Leysin, Fenilalanin, Metionin, Gistidin, Lizin"
 * group[=].element[=].target[+].code = #B05BA01
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -9591,7 +9591,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4565
-* group[=].element[=].display = "Rux oksidi  , Gidrotalsit, Kartoshka kraxmali"
+* group[=].element[=].display = "Rux oksidi, Gidrotalsit, Kartoshka kraxmali"
 * group[=].element[=].target[+].code = #D08A
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 14 active DMED trade names carry this ATC code."
@@ -9626,7 +9626,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 9 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4572
-* group[=].element[=].display = "Siprofloksasin, Deksametazon, Natriy xlorid, Bor kislotasi , Asetat natriy, Polisorbat, Edetat natriy, Etil spirti 70%, Benzalkoniy xlorid"
+* group[=].element[=].display = "Siprofloksasin, Deksametazon, Natriy xlorid, Bor kislotasi, Asetat natriy, Polisorbat, Edetat natriy, Etil spirti 70%, Benzalkoniy xlorid"
 * group[=].element[=].target[+].code = #S03CA01
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 4 active DMED trade names carry this ATC code."
@@ -9671,7 +9671,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (20 of 21)."
 * group[=].element[+].code = #4581
-* group[=].element[=].display = "Glisin, L-arginin gidroxlorid  , L-Asparagin kislotasi, L-Leysin, L-fenilalanin, L-lizin gidroxlorid, L-valin, L-izoleysin, L-reonin, L-gistidin, Glyutamin kislota, Alanin, Metionin"
+* group[=].element[=].display = "Glisin, L-arginin gidroxlorid, L-Asparagin kislotasi, L-Leysin, L-fenilalanin, L-lizin gidroxlorid, L-valin, L-izoleysin, L-reonin, L-gistidin, Glyutamin kislota, Alanin, Metionin"
 * group[=].element[=].target[+].code = #B05BA01
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
@@ -9686,7 +9686,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 11 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4584
-* group[=].element[=].display = "Parasetamol, Fenilefrin, Kofein  , Deksxlorfeniramin"
+* group[=].element[=].display = "Parasetamol, Fenilefrin, Kofein, Deksxlorfeniramin"
 * group[=].element[=].target[+].code = #N02BE71
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 8 active DMED trade names carry this ATC code."
@@ -9696,7 +9696,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (4 of 8)."
 * group[=].element[+].code = #4586
-* group[=].element[=].display = "Амброксол , Цетиризин"
+* group[=].element[=].display = "Амброксол, Цетиризин"
 * group[=].element[=].target[+].code = #R05CB06
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (4 of 5)."
@@ -9716,7 +9716,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 12 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4590
-* group[=].element[=].display = "Natriy xlorid, Kaliy xlorid, Sorbitol  , Natriy tsitrat"
+* group[=].element[=].display = "Natriy xlorid, Kaliy xlorid, Sorbitol, Natriy tsitrat"
 * group[=].element[=].target[+].code = #A07CA
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
@@ -9726,17 +9726,17 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4592
-* group[=].element[=].display = "Natriy xlorid, Kaliy xlorid, Kalsiy xlorid, Magniy xlorid  , Asetat natriy"
+* group[=].element[=].display = "Natriy xlorid, Kaliy xlorid, Kalsiy xlorid, Magniy xlorid, Asetat natriy"
 * group[=].element[=].target[+].code = #B05BB
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 7 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4593
-* group[=].element[=].display = "Tiamin gidroxloridi, Piridoksin gidroxlorid  , Riboflafin natriy fosfat, Nikotinamid, Kalsiy pantotenat"
+* group[=].element[=].display = "Tiamin gidroxloridi, Piridoksin gidroxlorid, Riboflafin natriy fosfat, Nikotinamid, Kalsiy pantotenat"
 * group[=].element[=].target[+].code = #A11EA
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (2 of 4)."
 * group[=].element[+].code = #4594
-* group[=].element[=].display = "Askorbin kislotasi, Tiamin gidroxloridi, Piridoksin gidroxlorid  , Nikotinamid, Rux sulfat, Riboflavin, Foliy kislotasi, Temir sulfati"
+* group[=].element[=].display = "Askorbin kislotasi, Tiamin gidroxloridi, Piridoksin gidroxlorid, Nikotinamid, Rux sulfat, Riboflavin, Foliy kislotasi, Temir sulfati"
 * group[=].element[=].target[+].code = #B03AE02
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -9766,7 +9766,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 4 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4602
-* group[=].element[=].display = "Parasetamol, Askorbin kislotasi, Fenilefrin, Kofein  , Terpingidrat"
+* group[=].element[=].display = "Parasetamol, Askorbin kislotasi, Fenilefrin, Kofein, Terpingidrat"
 * group[=].element[=].target[+].code = #N02BE51
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 8 active DMED trade names carry this ATC code."
@@ -9776,7 +9776,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (8 of 11)."
 * group[=].element[+].code = #4605
-* group[=].element[=].display = "Glisin, Sorbitol  , L-arginin, L-Leysin, L-fenilalanin, L-lizin gidroxlorid, L-valin, L-izoleysin"
+* group[=].element[=].display = "Glisin, Sorbitol, L-arginin, L-Leysin, L-fenilalanin, L-lizin gidroxlorid, L-valin, L-izoleysin"
 * group[=].element[=].target[+].code = #B05BA01
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 5 active DMED trade names carry this ATC code."
@@ -9806,7 +9806,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 6 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4611
-* group[=].element[=].display = "Natriy xlorid, Kaliy xlorid, Magniy xlorid  , Sorbitol  , Kalsiy xlor  , Natriy laktat eritmasi (birikma)"
+* group[=].element[=].display = "Natriy xlorid, Kaliy xlorid, Magniy xlorid, Sorbitol, Kalsiy xlor, Natriy laktat eritmasi (birikma)"
 * group[=].element[=].target[+].code = #B05
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 6 active DMED trade names carry this ATC code."
@@ -9826,7 +9826,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (9 of 17)."
 * group[=].element[+].code = #4615
-* group[=].element[=].display = "Sorbitol  , Benzokain, Alyuminiy gidroksid, Magniy gidroksid"
+* group[=].element[=].display = "Sorbitol, Benzokain, Alyuminiy gidroksid, Magniy gidroksid"
 * group[=].element[=].target[+].code = #A02AX
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 4 active DMED trade names carry this ATC code."
@@ -9876,12 +9876,12 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4625
-* group[=].element[=].display = "Askorbin kislotasi, Tiamin gidroxloridi, Piridoksin gidroxlorid  , Riboflafin natriy fosfat, Nikotinamid, Alfa-lipoy kislotasi, Pikrin kislota, Soxta kashtan, Ammoniy xlorid, Metall kumush, Oddiy zirk, Kalsiy fosforikum, Cho‘chqa tog‘ayi, Panjasimon simisifuga, Tukli xin daraxti, Kolosint, Koenzim A, Mis asetat, Cho‘chqa orqa umurtqa diski, Cho‘chqa kindigi, Buyrakusti bezi, Qizil simob oksidi, Kaliy karbonat, Botqoq bagulnik, Suyak iligi, Nadid, To‘mtoq bargli psevdognafalium, Dasht lolaqizg‘aldoq (Pulsatilla pratensis), Boychechak, javdar shoxchalari, Dorivor sepiya, Oltingugurt, Metallsimon rux, Silikat kislota, Dietiloksal sirka kislotali natriy"
+* group[=].element[=].display = "Askorbin kislotasi, Tiamin gidroxloridi, Piridoksin gidroxlorid, Riboflafin natriy fosfat, Nikotinamid, Alfa-lipoy kislotasi, Pikrin kislota, Soxta kashtan, Ammoniy xlorid, Metall kumush, Oddiy zirk, Kalsiy fosforikum, Cho‘chqa tog‘ayi, Panjasimon simisifuga, Tukli xin daraxti, Kolosint, Koenzim A, Mis asetat, Cho‘chqa orqa umurtqa diski, Cho‘chqa kindigi, Buyrakusti bezi, Qizil simob oksidi, Kaliy karbonat, Botqoq bagulnik, Suyak iligi, Nadid, To‘mtoq bargli psevdognafalium, Dasht lolaqizg‘aldoq (Pulsatilla pratensis), Boychechak, javdar shoxchalari, Dorivor sepiya, Oltingugurt, Metallsimon rux, Silikat kislota, Dietiloksal sirka kislotali natriy"
 * group[=].element[=].target[+].code = #M09AX
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4626
-* group[=].element[=].display = "L-arginin gidroxlorid  , Sorbitol  , L-Leysin, L-fenilalanin, L-lizin gidroxlorid, L-valin, L-izoleysin"
+* group[=].element[=].display = "L-arginin gidroxlorid, Sorbitol, L-Leysin, L-fenilalanin, L-lizin gidroxlorid, L-valin, L-izoleysin"
 * group[=].element[=].target[+].code = #B05BA10
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 3 active DMED trade names carry this ATC code."
@@ -9911,7 +9911,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (1 of 5)."
 * group[=].element[+].code = #4632
-* group[=].element[=].display = "Levokarnitin  , Argini gidroxlorid"
+* group[=].element[=].display = "Levokarnitin, Argini gidroxlorid"
 * group[=].element[=].target[+].code = #B05XB
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 3 active DMED trade names carry this ATC code."
@@ -9921,7 +9921,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4634
-* group[=].element[=].display = "Natriy xlorid, Kaliy xlorid, Magniy xlorid  , Asetat natriy, Ksilitol"
+* group[=].element[=].display = "Natriy xlorid, Kaliy xlorid, Magniy xlorid, Asetat natriy, Ksilitol"
 * group[=].element[=].target[+].code = #B05XA31
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 11 active DMED trade names carry this ATC code."
@@ -9961,7 +9961,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (10 of 11)."
 * group[=].element[+].code = #4642
-* group[=].element[=].display = "Natriy xlorid, Kaliy xlorid, Magniy xlorid  , Asetat natriy, Gidroksietilkraxmal"
+* group[=].element[=].display = "Natriy xlorid, Kaliy xlorid, Magniy xlorid, Asetat natriy, Gidroksietilkraxmal"
 * group[=].element[=].target[+].code = #B05AA
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 4 active DMED trade names carry this ATC code."
@@ -9991,7 +9991,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 11 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4648
-* group[=].element[=].display = "Lamivudin  , Dolutegravir, Krasavka barglari quruq ekstrakti"
+* group[=].element[=].display = "Lamivudin, Dolutegravir, Krasavka barglari quruq ekstrakti"
 * group[=].element[=].target[+].code = #J05AR13
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
@@ -10001,7 +10001,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4650
-* group[=].element[=].display = "Natriy xlorid, Kaliy xlorid, Kalsiy xlor  , Natriy laktat eritmasi"
+* group[=].element[=].display = "Natriy xlorid, Kaliy xlorid, Kalsiy xlor, Natriy laktat eritmasi"
 * group[=].element[=].target[+].code = #B05BB01
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 6 active DMED trade names carry this ATC code."
@@ -10016,7 +10016,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 4 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4653
-* group[=].element[=].display = "Natriy xlorid, Kaliy xlorid, Magniy xlorid  , Sorbitol  , Natriy laktat, Kalsiy glukonat"
+* group[=].element[=].display = "Natriy xlorid, Kaliy xlorid, Magniy xlorid, Sorbitol, Natriy laktat, Kalsiy glukonat"
 * group[=].element[=].target[+].code = #B05CB
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 6 active DMED trade names carry this ATC code."
@@ -10051,7 +10051,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4661
-* group[=].element[=].display = "Sorbitol  , Etilmetilgidrokshipiridin suksinat"
+* group[=].element[=].display = "Sorbitol, Etilmetilgidrokshipiridin suksinat"
 * group[=].element[=].target[+].code = #N07XX
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 7 active DMED trade names carry this ATC code."
@@ -10086,7 +10086,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4669
-* group[=].element[=].display = "Parasetamol, Askorbin kislotasi, Fenilefrin, Kofein  , Feniramin"
+* group[=].element[=].display = "Parasetamol, Askorbin kislotasi, Fenilefrin, Kofein, Feniramin"
 * group[=].element[=].target[+].code = #N02BE
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (7 of 8)."
@@ -10106,7 +10106,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4673
-* group[=].element[=].display = "Serebrolizin kontsentrati  , Natriy gidroksid, Inyeksiya uchun suv"
+* group[=].element[=].display = "Serebrolizin kontsentrati, Natriy gidroksid, Inyeksiya uchun suv"
 * group[=].element[=].target[+].code = #N06BX
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 8 active DMED trade names carry this ATC code."
@@ -10146,7 +10146,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4681
-* group[=].element[=].display = "Циластатин , Имипенем"
+* group[=].element[=].display = "Циластатин, Имипенем"
 * group[=].element[=].target[+].code = #J01DH51
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 10 active DMED trade names carry this ATC code."
@@ -10186,7 +10186,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (4 of 5)."
 * group[=].element[+].code = #4689
-* group[=].element[=].display = "Sianokobalamin, Piridoksin gidroxlorid  , Foliy kislotasi, Feredetat natriy"
+* group[=].element[=].display = "Sianokobalamin, Piridoksin gidroxlorid, Foliy kislotasi, Feredetat natriy"
 * group[=].element[=].target[+].code = #B03AE03
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
@@ -10196,7 +10196,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4691
-* group[=].element[=].display = "Sorbitol  , Mannitol"
+* group[=].element[=].display = "Sorbitol, Mannitol"
 * group[=].element[=].target[+].code = #V07AB
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -10256,12 +10256,12 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4703
-* group[=].element[=].display = "Tiamin gidroxloridi, Piridoksin gidroxlorid  , Riboflafin natriy fosfat, Nikotinamid, Dekspantenol"
+* group[=].element[=].display = "Tiamin gidroxloridi, Piridoksin gidroxlorid, Riboflafin natriy fosfat, Nikotinamid, Dekspantenol"
 * group[=].element[=].target[+].code = #A11EA
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4704
-* group[=].element[=].display = "Tiamin gidroxloridi, Piridoksin gidroxlorid  , Riboflafin natriy fosfat, Nikotinamid"
+* group[=].element[=].display = "Tiamin gidroxloridi, Piridoksin gidroxlorid, Riboflafin natriy fosfat, Nikotinamid"
 * group[=].element[=].target[+].code = #A11A
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (9 of 13)."
@@ -10271,7 +10271,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code. The DMED trade names carry N02AX52, which is not in WHO ATC 2026; N02AJ13 is used: tramadol and paracetamol."
 * group[=].element[+].code = #4706
-* group[=].element[=].display = "Tenofovir  , Efavirenz, Lamivudin"
+* group[=].element[=].display = "Tenofovir, Efavirenz, Lamivudin"
 * group[=].element[=].target[+].code = #J05AR11
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (1 of 2)."
@@ -10301,7 +10301,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4712
-* group[=].element[=].display = "Natriy xlorid, Kaliy xlorid, Kalsiy xlorid, Sorbitol  , Natriy laktat, Magniy xlorid deksagidrat"
+* group[=].element[=].display = "Natriy xlorid, Kaliy xlorid, Kalsiy xlorid, Sorbitol, Natriy laktat, Magniy xlorid deksagidrat"
 * group[=].element[=].target[+].code = #B05BB04
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (5 of 8)."
@@ -10366,22 +10366,22 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (2 of 3)."
 * group[=].element[+].code = #4726
-* group[=].element[=].display = "Sianokobalamin, Tiamin gidroxloridi, Piridoksin gidroxlorid  , Riboflafin natriy fosfat, Nikotinamid, D-pantenol"
+* group[=].element[=].display = "Sianokobalamin, Tiamin gidroxloridi, Piridoksin gidroxlorid, Riboflafin natriy fosfat, Nikotinamid, D-pantenol"
 * group[=].element[=].target[+].code = #A11A
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (2 of 3)."
 * group[=].element[+].code = #4727
-* group[=].element[=].display = "Glisin, L-arginin gidroxlorid  , Sorbitol  , L-Leysin, L-fenilalanin, L-lizin gidroxlorid, L-valin, L-izoleysin"
+* group[=].element[=].display = "Glisin, L-arginin gidroxlorid, Sorbitol, L-Leysin, L-fenilalanin, L-lizin gidroxlorid, L-valin, L-izoleysin"
 * group[=].element[=].target[+].code = #B05BA10
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (2 of 4)."
 * group[=].element[+].code = #4728
-* group[=].element[=].display = "Asetilsalitsil kislotasi, Atorvastatin  , Ramipril"
+* group[=].element[=].display = "Asetilsalitsil kislotasi, Atorvastatin, Ramipril"
 * group[=].element[=].target[+].code = #C10BX06
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4729
-* group[=].element[=].display = "Etinilestradiol  , Etonogestrel"
+* group[=].element[=].display = "Etinilestradiol, Etonogestrel"
 * group[=].element[=].target[+].code = #G02BB01
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -10396,7 +10396,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4732
-* group[=].element[=].display = "Glisin, Leysin, Fenilalanin  , Prolin, Argini gidroxlorid, Alanin"
+* group[=].element[=].display = "Glisin, Leysin, Fenilalanin, Prolin, Argini gidroxlorid, Alanin"
 * group[=].element[=].target[+].code = #B05BA01
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
@@ -10411,7 +10411,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (8 of 16)."
 * group[=].element[+].code = #4735
-* group[=].element[=].display = "Piridoksin gidroxlorid  , Doksilamin suksinat"
+* group[=].element[=].display = "Piridoksin gidroxlorid, Doksilamin suksinat"
 * group[=].element[=].target[+].code = #R06AA59
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
@@ -10421,7 +10421,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (2 of 3)."
 * group[=].element[+].code = #4737
-* group[=].element[=].display = "Glisin, Arginin, Asparigin kislota, Valin, Izoleysin, Leysin, Fenilalanin  , Prolin, Alanin, Lizin asetat, Metionin, Triptofan, Glutamin, Gistidin, Treonin, Asetiltirozin, Serin"
+* group[=].element[=].display = "Glisin, Arginin, Asparigin kislota, Valin, Izoleysin, Leysin, Fenilalanin, Prolin, Alanin, Lizin asetat, Metionin, Triptofan, Glutamin, Gistidin, Treonin, Asetiltirozin, Serin"
 * group[=].element[=].target[+].code = #B05BA10
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
@@ -10441,7 +10441,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (3 of 7)."
 * group[=].element[+].code = #4741
-* group[=].element[=].display = "Azitromisin  , Suvsiz kolloid kremniy dioksidi"
+* group[=].element[=].display = "Azitromisin, Suvsiz kolloid kremniy dioksidi"
 * group[=].element[=].target[+].code = #J01FA10
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -10461,7 +10461,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 3 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4745
-* group[=].element[=].display = "Sianokobalamin, Tiamin gidroxloridi, Piridoksin gidroxlorid  , Edetat natriy, Benzil spirti, Temir"
+* group[=].element[=].display = "Sianokobalamin, Tiamin gidroxloridi, Piridoksin gidroxlorid, Edetat natriy, Benzil spirti, Temir"
 * group[=].element[=].target[+].code = #A11EA
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (3 of 5)."
@@ -10471,7 +10471,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 3 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4747
-* group[=].element[=].display = "Etinilestradiol  , Diyenogest"
+* group[=].element[=].display = "Etinilestradiol, Diyenogest"
 * group[=].element[=].target[+].code = #G03AA07
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (2 of 6)."
@@ -10481,7 +10481,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (3 of 6)."
 * group[=].element[+].code = #4749
-* group[=].element[=].display = "Tiamin gidroxloridi, Piridoksin gidroxlorid  , Nikotinamid, Pantenol, Riboflavin"
+* group[=].element[=].display = "Tiamin gidroxloridi, Piridoksin gidroxlorid, Nikotinamid, Pantenol, Riboflavin"
 * group[=].element[=].target[+].code = #A11EA
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -10516,7 +10516,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (10 of 16)."
 * group[=].element[+].code = #4756
-* group[=].element[=].display = "Natriy xlorid, Kaliy xlorid, Kalsiy xlorid, Magniy xlorid  , Sorbitol"
+* group[=].element[=].display = "Natriy xlorid, Kaliy xlorid, Kalsiy xlorid, Magniy xlorid, Sorbitol"
 * group[=].element[=].target[+].code = #A06AD18
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (5 of 7)."
@@ -10531,7 +10531,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (7 of 11)."
 * group[=].element[+].code = #4759
-* group[=].element[=].display = "Glisin, L-arginin gidroxlorid  , L-Leysin, L-fenilalanin, L-lizin gidroxlorid, L-valin, L-izoleysin"
+* group[=].element[=].display = "Glisin, L-arginin gidroxlorid, L-Leysin, L-fenilalanin, L-lizin gidroxlorid, L-valin, L-izoleysin"
 * group[=].element[=].target[+].code = #B05BA01
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
@@ -10661,7 +10661,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (1 of 3)."
 * group[=].element[+].code = #4786
-* group[=].element[=].display = "Glisin, L-arginin gidroxlorid  , L-Leysin, L-fenilalanin, L-lizin gidroxlorid"
+* group[=].element[=].display = "Glisin, L-arginin gidroxlorid, L-Leysin, L-fenilalanin, L-lizin gidroxlorid"
 * group[=].element[=].target[+].code = #B05BA01
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 3 active DMED trade names carry this ATC code."
@@ -10676,12 +10676,12 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4789
-* group[=].element[=].display = "Glisin, L-arginin gidroxlorid  , L-Leysin, L-lizin gidroxlorid, L-valin, L-alanin"
+* group[=].element[=].display = "Glisin, L-arginin gidroxlorid, L-Leysin, L-lizin gidroxlorid, L-valin, L-alanin"
 * group[=].element[=].target[+].code = #B05BA10
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 3 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4790
-* group[=].element[=].display = "Natriy xlorid, Kaliy xlorid, Glisin, Arginin, Asparigin kislota, Magniy xlorid deksagidrat, Kalsiy digidrati xlorid, Valin, Izoleysin, Leysin, Natriy atsetat trigidrat, Natriy gidroksid, Glyutamin kislota, Fenilalanin  , Prolin, Alanin, Lizin asetat, L-serin, Metionin, Triptofan, Ornitin gidroxlorid, Gistidin, Asetilsistein  , Treonin, Olma kislotasi, Asetiltirozin"
+* group[=].element[=].display = "Natriy xlorid, Kaliy xlorid, Glisin, Arginin, Asparigin kislota, Magniy xlorid deksagidrat, Kalsiy digidrati xlorid, Valin, Izoleysin, Leysin, Natriy atsetat trigidrat, Natriy gidroksid, Glyutamin kislota, Fenilalanin, Prolin, Alanin, Lizin asetat, L-serin, Metionin, Triptofan, Ornitin gidroxlorid, Gistidin, Asetilsistein, Treonin, Olma kislotasi, Asetiltirozin"
 * group[=].element[=].target[+].code = #B05BA10
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -10706,7 +10706,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (1 of 2)."
 * group[=].element[+].code = #4795
-* group[=].element[=].display = "Etinilestradiol  , Dozogestreal"
+* group[=].element[=].display = "Etinilestradiol, Dozogestreal"
 * group[=].element[=].target[+].code = #G03AA09
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (7 of 8)."
@@ -10766,7 +10766,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4807
-* group[=].element[=].display = "L-arginin gidroxlorid  , L-Leysin, L-fenilalanin, L-izoleysin, L-Glisin, L-alanin"
+* group[=].element[=].display = "L-arginin gidroxlorid, L-Leysin, L-fenilalanin, L-izoleysin, L-Glisin, L-alanin"
 * group[=].element[=].target[+].code = #B05BA
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 3 active DMED trade names carry this ATC code."
@@ -10786,7 +10786,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 8 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4811
-* group[=].element[=].display = "Piridoksin gidroxlorid  , Nikotinamid, D-pantenol, Riboflavin, Tiamin xloridi"
+* group[=].element[=].display = "Piridoksin gidroxlorid, Nikotinamid, D-pantenol, Riboflavin, Tiamin xloridi"
 * group[=].element[=].target[+].code = #A11BA
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -10796,7 +10796,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (9 of 10)."
 * group[=].element[+].code = #4813
-* group[=].element[=].display = "Natriy xlorid, Kaliy xlorid, Magniy xlorid  , Asetat natriy, Kalsiy xlor  , Olma kislotasi"
+* group[=].element[=].display = "Natriy xlorid, Kaliy xlorid, Magniy xlorid, Asetat natriy, Kalsiy xlor, Olma kislotasi"
 * group[=].element[=].target[+].code = #B05BB01
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -10831,17 +10831,17 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4820
-* group[=].element[=].display = "Natriy xlorid, Kaliy xlorid, Sorbitol  , Natriy laktat, Magniy xlorid deksagidrat, Kalsiy xlorid geksagidrat"
+* group[=].element[=].display = "Natriy xlorid, Kaliy xlorid, Sorbitol, Natriy laktat, Magniy xlorid deksagidrat, Kalsiy xlorid geksagidrat"
 * group[=].element[=].target[+].code = #B05CB
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (1 of 2)."
 * group[=].element[+].code = #4821
-* group[=].element[=].display = "Askorbin kislotasi, Rux oksidi  , Kalsiy karbonat, Magniy oksid, Beta-karotin, Kolekalsiferol, Foliy kislotasi, Retinol, Temir fumarat"
+* group[=].element[=].display = "Askorbin kislotasi, Rux oksidi, Kalsiy karbonat, Magniy oksid, Beta-karotin, Kolekalsiferol, Foliy kislotasi, Retinol, Temir fumarat"
 * group[=].element[=].target[+].code = #A11AA03
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4822
-* group[=].element[=].display = "Kaliy xlorid, Magniy xlorid  , Sorbitol  , Kalsiy xlor  , Natriy laktat eritmasi"
+* group[=].element[=].display = "Kaliy xlorid, Magniy xlorid, Sorbitol, Kalsiy xlor, Natriy laktat eritmasi"
 * group[=].element[=].target[+].code = #B05CB
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
@@ -10851,12 +10851,12 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 5 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4824
-* group[=].element[=].display = "Magniy xlorid  , Qahrabo kislotasi, Natriy gidrokarbonat, Kaliy digidrogen ortofosfat suvsiz, Kalsiy xlor  , Natriy xlorid"
+* group[=].element[=].display = "Magniy xlorid, Qahrabo kislotasi, Natriy gidrokarbonat, Kaliy digidrogen ortofosfat suvsiz, Kalsiy xlor, Natriy xlorid"
 * group[=].element[=].target[+].code = #B05BB
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 4 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4826
-* group[=].element[=].display = "Tiamin gidroxloridi, Piridoksin gidroxlorid  , A-tokoferol asetat, Riboflavin, Vitamin A"
+* group[=].element[=].display = "Tiamin gidroxloridi, Piridoksin gidroxlorid, A-tokoferol asetat, Riboflavin, Vitamin A"
 * group[=].element[=].target[+].code = #A11AA
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
@@ -10871,7 +10871,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 4 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4829
-* group[=].element[=].display = "Askorbin kislotasi, Holekalsiferol, L-sistein gidroxlorid, Tiamin gidroxloridi, Piridoksin gidroxlorid  , Riboflafin natriy fosfat, Nikotinamid, A-tokoferol asetat, Retinol"
+* group[=].element[=].display = "Askorbin kislotasi, Holekalsiferol, L-sistein gidroxlorid, Tiamin gidroxloridi, Piridoksin gidroxlorid, Riboflafin natriy fosfat, Nikotinamid, A-tokoferol asetat, Retinol"
 * group[=].element[=].target[+].code = #A11J
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
@@ -10881,12 +10881,12 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (1 of 2)."
 * group[=].element[+].code = #4831
-* group[=].element[=].display = "Natriy geparin , Benzokain, Binzilnikotinat"
+* group[=].element[=].display = "Natriy geparin, Benzokain, Binzilnikotinat"
 * group[=].element[=].target[+].code = #C05BA53
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4832
-* group[=].element[=].display = "Flukonazol, Azitromisin  , Seknidazol"
+* group[=].element[=].display = "Flukonazol, Azitromisin, Seknidazol"
 * group[=].element[=].target[+].code = #J01RA
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (2 of 3)."
@@ -10896,7 +10896,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 5 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4834
-* group[=].element[=].display = "Piridoksin gidroxlorid  , Magniy laktat"
+* group[=].element[=].display = "Piridoksin gidroxlorid, Magniy laktat"
 * group[=].element[=].target[+].code = #A11JB
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 7 active DMED trade names carry this ATC code."
@@ -10906,7 +10906,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4836
-* group[=].element[=].display = "Natriy xlorid, Kaliy xlorid, Kalsiy xlorid, Magniy xlorid  , Sorbitol  , Natriy laktat"
+* group[=].element[=].display = "Natriy xlorid, Kaliy xlorid, Kalsiy xlorid, Magniy xlorid, Sorbitol, Natriy laktat"
 * group[=].element[=].target[+].code = #B05CB
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (2 of 3)."
@@ -10916,7 +10916,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (15 of 25)."
 * group[=].element[+].code = #4838
-* group[=].element[=].display = "Parasetamol, Fenilefrin, Kofein  , Feniramin"
+* group[=].element[=].display = "Parasetamol, Fenilefrin, Kofein, Feniramin"
 * group[=].element[=].target[+].code = #N02BE51
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (5 of 8)."
@@ -10936,12 +10936,12 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 14 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4842
-* group[=].element[=].display = "Glisin, Arginin, L-reonin, Valin, Izoleysin, Leysin, Fenilalanin  , Prolin, Alanin, L-serin, Metionin, Triptofan, Gistidin, Lizin, Asetilsistein"
+* group[=].element[=].display = "Glisin, Arginin, L-reonin, Valin, Izoleysin, Leysin, Fenilalanin, Prolin, Alanin, L-serin, Metionin, Triptofan, Gistidin, Lizin, Asetilsistein"
 * group[=].element[=].target[+].code = #B05BA01
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4843
-* group[=].element[=].display = "Arginin, Izoleysin, Leysin, Fenilalanin  , Prolin, Alanin"
+* group[=].element[=].display = "Arginin, Izoleysin, Leysin, Fenilalanin, Prolin, Alanin"
 * group[=].element[=].target[+].code = #B05BA10
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -10991,7 +10991,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (2 of 3)."
 * group[=].element[+].code = #4853
-* group[=].element[=].display = "Piridoksin gidroxlorid  , Magniy sitrat"
+* group[=].element[=].display = "Piridoksin gidroxlorid, Magniy sitrat"
 * group[=].element[=].target[+].code = #A11JB
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 3 active DMED trade names carry this ATC code."
@@ -11011,7 +11011,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4857
-* group[=].element[=].display = "Natriy xlorid, Kaliy xlorid, Kalsiy xlorid, Magniy xlorid  , Glyukoza"
+* group[=].element[=].display = "Natriy xlorid, Kaliy xlorid, Kalsiy xlorid, Magniy xlorid, Glyukoza"
 * group[=].element[=].target[+].code = #B05BB
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
@@ -11021,7 +11021,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4859
-* group[=].element[=].display = "Mentol, Bor kislotasi , Tibbiy vazelin"
+* group[=].element[=].display = "Mentol, Bor kislotasi, Tibbiy vazelin"
 * group[=].element[=].target[+].code = #D08AX
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 6 active DMED trade names carry this ATC code."
@@ -11036,7 +11036,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 11 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4862
-* group[=].element[=].display = "Levokarnitin  , L-arginin"
+* group[=].element[=].display = "Levokarnitin, L-arginin"
 * group[=].element[=].target[+].code = #B05XB
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (9 of 10)."
@@ -11066,7 +11066,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 17 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4869
-* group[=].element[=].display = "Etinilestradiol  , Gestoden"
+* group[=].element[=].display = "Etinilestradiol, Gestoden"
 * group[=].element[=].target[+].code = #G03AA10
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (2 of 3)."
@@ -11081,7 +11081,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 7 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4872
-* group[=].element[=].display = "Natriy xlorid, Kaliy xlorid, Natriy laktat, Ksilitol, Kalsiy xlor  , Gidroksietilkraxmal (130/0,4), 6-suvli magniy xlorid"
+* group[=].element[=].display = "Natriy xlorid, Kaliy xlorid, Natriy laktat, Ksilitol, Kalsiy xlor, Gidroksietilkraxmal (130/0,4), 6-suvli magniy xlorid"
 * group[=].element[=].target[+].code = #B05AA
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 4 active DMED trade names carry this ATC code."
@@ -11091,7 +11091,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4874
-* group[=].element[=].display = "Amikasin  , Amikasin sulfat"
+* group[=].element[=].display = "Amikasin, Amikasin sulfat"
 * group[=].element[=].target[+].code = #J01GB06
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -11156,12 +11156,12 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (24 of 29)."
 * group[=].element[+].code = #4887
-* group[=].element[=].display = "Amlodipin, Atorvastatin  , Rosuvastatin"
+* group[=].element[=].display = "Amlodipin, Atorvastatin, Rosuvastatin"
 * group[=].element[=].target[+].code = #C10AA05
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (7 of 9)."
 * group[=].element[+].code = #4888
-* group[=].element[=].display = "Sorbitol  , Trixolin sitrat"
+* group[=].element[=].display = "Sorbitol, Trixolin sitrat"
 * group[=].element[=].target[+].code = #A05BA
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -11191,7 +11191,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 3 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4895
-* group[=].element[=].display = "Askorbin kislotasi, Piridoksin gidroxlorid  , A-tokoferol asetat, Riboflavin, Tiamin Mononitrat"
+* group[=].element[=].display = "Askorbin kislotasi, Piridoksin gidroxlorid, A-tokoferol asetat, Riboflavin, Tiamin Mononitrat"
 * group[=].element[=].target[+].code = #A11A
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
@@ -11226,7 +11226,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4902
-* group[=].element[=].display = "Arginin, Glyukoza, Leysin, Alanin, O‘rta zanjirli triglitseridlar  , Soya yog'i"
+* group[=].element[=].display = "Arginin, Glyukoza, Leysin, Alanin, O‘rta zanjirli triglitseridlar, Soya yog'i"
 * group[=].element[=].target[+].code = #B05AA05
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -11276,7 +11276,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4912
-* group[=].element[=].display = "Montelukast  , Dezloratadin"
+* group[=].element[=].display = "Montelukast, Dezloratadin"
 * group[=].element[=].target[+].code = #R06AX
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -11316,12 +11316,12 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 3 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4922
-* group[=].element[=].display = "Sianokobalamin, Piridoksin gidroxlorid  , Nikotinamid, A-tokoferol asetat, Riboflavin, Soya lesitini, Soya dukkaklaridan fosfatidilxolin, Tiamin Mononitrat, Soya yog'i"
+* group[=].element[=].display = "Sianokobalamin, Piridoksin gidroxlorid, Nikotinamid, A-tokoferol asetat, Riboflavin, Soya lesitini, Soya dukkaklaridan fosfatidilxolin, Tiamin Mononitrat, Soya yog'i"
 * group[=].element[=].target[+].code = #A05C
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 5 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4923
-* group[=].element[=].display = "Glisin, Izoleysin, Fenilalanin  , Alanin, Metionin, D-sorbit"
+* group[=].element[=].display = "Glisin, Izoleysin, Fenilalanin, Alanin, Metionin, D-sorbit"
 * group[=].element[=].target[+].code = #B05BA01
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -11411,12 +11411,12 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 3 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4941
-* group[=].element[=].display = "Askorbin kislotasi, Sianokobalamin, Holekalsiferol, Tiamin gidroxloridi, Piridoksin gidroxlorid  , Riboflafin natriy fosfat, Nikotinamid, Kalsiy pantotenat , L-lizin gidroxlorid, L-reonin, A-tokoferol asetat, Valin, Izoleysin, Leysin, L-triptofan, Fenilalanin  , Foliy kislotasi, Metionin, Retinol"
+* group[=].element[=].display = "Askorbin kislotasi, Sianokobalamin, Holekalsiferol, Tiamin gidroxloridi, Piridoksin gidroxlorid, Riboflafin natriy fosfat, Nikotinamid, Kalsiy pantotenat, L-lizin gidroxlorid, L-reonin, A-tokoferol asetat, Valin, Izoleysin, Leysin, L-triptofan, Fenilalanin, Foliy kislotasi, Metionin, Retinol"
 * group[=].element[=].target[+].code = #A11J
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (2 of 4)."
 * group[=].element[+].code = #4942
-* group[=].element[=].display = "Rux oksidi  , Yod, Rezorsin"
+* group[=].element[=].display = "Rux oksidi, Yod, Rezorsin"
 * group[=].element[=].target[+].code = #C05AX02
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -11426,7 +11426,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 4 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4944
-* group[=].element[=].display = "Parasetamol, Metamizol natriy, Kofein  , Fenobarbital, Kodein"
+* group[=].element[=].display = "Parasetamol, Metamizol natriy, Kofein, Fenobarbital, Kodein"
 * group[=].element[=].target[+].code = #N02BB72
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -11476,7 +11476,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4955
-* group[=].element[=].display = "Levokarnitin  , Inyeksiya uchun suv"
+* group[=].element[=].display = "Levokarnitin, Inyeksiya uchun suv"
 * group[=].element[=].target[+].code = #A16AA01
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 3 active DMED trade names carry this ATC code."
@@ -11511,7 +11511,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4962
-* group[=].element[=].display = "Ketorolak, Kofein  , Dimedrol"
+* group[=].element[=].display = "Ketorolak, Kofein, Dimedrol"
 * group[=].element[=].target[+].code = #S01BC05
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 5 active DMED trade names carry this ATC code."
@@ -11536,7 +11536,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4967
-* group[=].element[=].display = "Sianokobalamin, Tiamin gidroxloridi, Piridoksin gidroxlorid  , Nikotinamid, Dekspantenol"
+* group[=].element[=].display = "Sianokobalamin, Tiamin gidroxloridi, Piridoksin gidroxlorid, Nikotinamid, Dekspantenol"
 * group[=].element[=].target[+].code = #A11EA
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -11556,17 +11556,17 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4972
-* group[=].element[=].display = "Tiamin gidroxloridi, Piridoksin gidroxlorid  , Riboflafin natriy fosfat, Kalsiy pantotenat , Nikotinamid (Vitamin B3)"
+* group[=].element[=].display = "Tiamin gidroxloridi, Piridoksin gidroxlorid, Riboflafin natriy fosfat, Kalsiy pantotenat, Nikotinamid (Vitamin B3)"
 * group[=].element[=].target[+].code = #A11DA01
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4973
-* group[=].element[=].display = "Askorbin kislotasi, Piridoksin gidroxlorid  , Riboflafin natriy fosfat, Nikotinamid, A-tokoferol asetat, Kokarboksilaza, Dekspantenol"
+* group[=].element[=].display = "Askorbin kislotasi, Piridoksin gidroxlorid, Riboflafin natriy fosfat, Nikotinamid, A-tokoferol asetat, Kokarboksilaza, Dekspantenol"
 * group[=].element[=].target[+].code = #A11AA04
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4974
-* group[=].element[=].display = "Sianokobalamin, Tiamin gidroxloridi, Piridoksin gidroxlorid  , Nikotinamid, Pantenol, Foliy kislotasi, Orotat kislota"
+* group[=].element[=].display = "Sianokobalamin, Tiamin gidroxloridi, Piridoksin gidroxlorid, Nikotinamid, Pantenol, Foliy kislotasi, Orotat kislota"
 * group[=].element[=].target[+].code = #A11AB
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -11586,7 +11586,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 3 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4979
-* group[=].element[=].display = "Sianokobalamin, Tiamin gidroxloridi, Piridoksin gidroxlorid  , Riboflafin natriy fosfat, Dekspantenol (vitamin B5), Nikotinamid (Vitamin B3)"
+* group[=].element[=].display = "Sianokobalamin, Tiamin gidroxloridi, Piridoksin gidroxlorid, Riboflafin natriy fosfat, Dekspantenol (vitamin B5), Nikotinamid (Vitamin B3)"
 * group[=].element[=].target[+].code = #A11DB
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code. The DMED trade names carry A11DB01, which is not in WHO ATC 2026; A11DB is used: its level-4 group."
@@ -11626,7 +11626,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4987
-* group[=].element[=].display = "Sorbitol  , Magniy oksid, Etil spirti 70%, Benzokain, Natriy saxarin, Alyuminiy gidroksid"
+* group[=].element[=].display = "Sorbitol, Magniy oksid, Etil spirti 70%, Benzokain, Natriy saxarin, Alyuminiy gidroksid"
 * group[=].element[=].target[+].code = #A02AX
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 9 active DMED trade names carry this ATC code."
@@ -11641,7 +11641,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4990
-* group[=].element[=].display = "Sianokobalamin, Piridoksin gidroxlorid  , Riboflavin, Karnitin orotat , Jigar ekstraktining antitoksik fraksiyasi, Adenin gidroxloridi, Bifenildimetildikarboksilat"
+* group[=].element[=].display = "Sianokobalamin, Piridoksin gidroxlorid, Riboflavin, Karnitin orotat, Jigar ekstraktining antitoksik fraksiyasi, Adenin gidroxloridi, Bifenildimetildikarboksilat"
 * group[=].element[=].target[+].code = #R05CA05
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -11656,12 +11656,12 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4993
-* group[=].element[=].display = "Askorbin kislotasi, Sianokobalamin, Holekalsiferol, Tiamin gidroxloridi, Piridoksin gidroxlorid  , Nikotinamid, Kalsiy pantotenat , A-tokoferol asetat, Riboflavin, Foliy kislotasi, Vitamin A, Biotin, Rux, Magniy, Fosfor, Temir, Kalsiy, Mis , Marganes"
+* group[=].element[=].display = "Askorbin kislotasi, Sianokobalamin, Holekalsiferol, Tiamin gidroxloridi, Piridoksin gidroxlorid, Nikotinamid, Kalsiy pantotenat, A-tokoferol asetat, Riboflavin, Foliy kislotasi, Vitamin A, Biotin, Rux, Magniy, Fosfor, Temir, Kalsiy, Mis, Marganes"
 * group[=].element[=].target[+].code = #A11AA03
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #4994
-* group[=].element[=].display = "Sianokobalamin, Piridoksin gidroxlorid  , Tiamin Mononitrat"
+* group[=].element[=].display = "Sianokobalamin, Piridoksin gidroxlorid, Tiamin Mononitrat"
 * group[=].element[=].target[+].code = #A11DB
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code. The DMED trade names carry A11DB01, which is not in WHO ATC 2026; A11DB is used: its level-4 group."
@@ -11696,7 +11696,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (3 of 4)."
 * group[=].element[+].code = #5001
-* group[=].element[=].display = "Piridoksin gidroxlorid  , Magniy glutamat gidribromid, γ-amino-β-oksimoy kislotasi, Aminomoyli kislota"
+* group[=].element[=].display = "Piridoksin gidroxlorid, Magniy glutamat gidribromid, γ-amino-β-oksimoy kislotasi, Aminomoyli kislota"
 * group[=].element[=].target[+].code = #N06BX
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -11706,7 +11706,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (5 of 11)."
 * group[=].element[+].code = #5003
-* group[=].element[=].display = "Glisin, Arginin, Sorbitol  , Leysin, Alanin, Lizin asetat"
+* group[=].element[=].display = "Glisin, Arginin, Sorbitol, Leysin, Alanin, Lizin asetat"
 * group[=].element[=].target[+].code = #B05BA01
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
@@ -11781,7 +11781,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5018
-* group[=].element[=].display = "Efavirenz, Lamivudin  , Tenofovir dizoproksil fumarat"
+* group[=].element[=].display = "Efavirenz, Lamivudin, Tenofovir dizoproksil fumarat"
 * group[=].element[=].target[+].code = #J05AR06
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (1 of 3)."
@@ -11796,7 +11796,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5021
-* group[=].element[=].display = "Askorbin kislotasi, Sianokobalamin, Rux oksidi  , Gidrotalsit, Holekalsiferol, Piridoksin gidroxlorid  , Magniy oksid, Tiamin, Nikotinamid, Kalsiy pantotenat , A-tokoferol asetat, Riboflavin, Vitamin A, Fosfat kalsiy, Temir sulfati, Marganes (II) sulfat, Kobalt sulfati, Mis sulfat, Natriy florid, Metilsellyuloza, Kroskarmelloza, makkajo‘xori popugi, Poliglikol kislota, Gidroksietilsellyuloza"
+* group[=].element[=].display = "Askorbin kislotasi, Sianokobalamin, Rux oksidi, Gidrotalsit, Holekalsiferol, Piridoksin gidroxlorid, Magniy oksid, Tiamin, Nikotinamid, Kalsiy pantotenat, A-tokoferol asetat, Riboflavin, Vitamin A, Fosfat kalsiy, Temir sulfati, Marganes (II) sulfat, Kobalt sulfati, Mis sulfat, Natriy florid, Metilsellyuloza, Kroskarmelloza, makkajo‘xori popugi, Poliglikol kislota, Gidroksietilsellyuloza"
 * group[=].element[=].target[+].code = #A11AA04
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 5 active DMED trade names carry this ATC code."
@@ -11831,7 +11831,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5028
-* group[=].element[=].display = "Askorbin kislotasi, Rux oksidi  , Kalsiy karbonat, Magniy oksid, Nikotinamid, Temir fumarat"
+* group[=].element[=].display = "Askorbin kislotasi, Rux oksidi, Kalsiy karbonat, Magniy oksid, Nikotinamid, Temir fumarat"
 * group[=].element[=].target[+].code = #A11AA04
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -11861,7 +11861,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5035
-* group[=].element[=].display = "Askorbin kislotasi, Sianokobalamin, Kalsiy karbonat, Piridoksin gidroxlorid  , Magniy oksid, Nikotinamid, Kaliy yodid, A-tokoferol asetat, Riboflavin, Kolekalsiferol, Tiamin Mononitrat, Foliy kislotasi, Vitamin A, Temir fumarat"
+* group[=].element[=].display = "Askorbin kislotasi, Sianokobalamin, Kalsiy karbonat, Piridoksin gidroxlorid, Magniy oksid, Nikotinamid, Kaliy yodid, A-tokoferol asetat, Riboflavin, Kolekalsiferol, Tiamin Mononitrat, Foliy kislotasi, Vitamin A, Temir fumarat"
 * group[=].element[=].target[+].code = #A11EX
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 3 active DMED trade names carry this ATC code."
@@ -11896,12 +11896,12 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 3 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5043
-* group[=].element[=].display = "Piridoksin gidroxlorid  , Rifamisin, Izoniazid"
+* group[=].element[=].display = "Piridoksin gidroxlorid, Rifamisin, Izoniazid"
 * group[=].element[=].target[+].code = #J04AM
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 10 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5044
-* group[=].element[=].display = "Glisin, L-arginin gidroxlorid  , L-Leysin, L-fenilalanin, L-triptofan"
+* group[=].element[=].display = "Glisin, L-arginin gidroxlorid, L-Leysin, L-fenilalanin, L-triptofan"
 * group[=].element[=].target[+].code = #B05BA01
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -11916,12 +11916,12 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5048
-* group[=].element[=].display = "Mometazon furoat  , Azelastin gidroxlorid"
+* group[=].element[=].display = "Mometazon furoat, Azelastin gidroxlorid"
 * group[=].element[=].target[+].code = #R01AD
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5050
-* group[=].element[=].display = "L-arginin gidroxlorid  , L-Leysin, L-fenilalanin, L-valin, L-izoleysin, L-reonin, L-gistidin, Glyutamin kislota, L-Glisin, L-prolin, Metionin, L-alanin"
+* group[=].element[=].display = "L-arginin gidroxlorid, L-Leysin, L-fenilalanin, L-valin, L-izoleysin, L-reonin, L-gistidin, Glyutamin kislota, L-Glisin, L-prolin, Metionin, L-alanin"
 * group[=].element[=].target[+].code = #B05BA01
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
@@ -11966,7 +11966,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5060
-* group[=].element[=].display = "Sianokobalamin, Piridoksin gidroxlorid  , Riboflafin natriy fosfat, Nikotinamid, D-pantenol, Tiamin xloridi"
+* group[=].element[=].display = "Sianokobalamin, Piridoksin gidroxlorid, Riboflafin natriy fosfat, Nikotinamid, D-pantenol, Tiamin xloridi"
 * group[=].element[=].target[+].code = #A11EA
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -12031,7 +12031,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5073
-* group[=].element[=].display = "Glisin, Arginin, Asparigin kislota, Valin, Izoleysin, Leysin, Glyutamin kislota, Fenilalanin  , Prolin, Alanin, L-serin, Metionin, Triptofan, Gistidin, Treonin, Tirozin"
+* group[=].element[=].display = "Glisin, Arginin, Asparigin kislota, Valin, Izoleysin, Leysin, Glyutamin kislota, Fenilalanin, Prolin, Alanin, L-serin, Metionin, Triptofan, Gistidin, Treonin, Tirozin"
 * group[=].element[=].target[+].code = #B05BA01
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -12051,7 +12051,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5078
-* group[=].element[=].display = "Rux oksidi  , Difengidramin, Gidrokortizon"
+* group[=].element[=].display = "Rux oksidi, Difengidramin, Gidrokortizon"
 * group[=].element[=].target[+].code = #D07XA01
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -12101,7 +12101,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5090
-* group[=].element[=].display = "Drospirenon, Etinilestradiol  , Kalsiy levomefolat"
+* group[=].element[=].display = "Drospirenon, Etinilestradiol, Kalsiy levomefolat"
 * group[=].element[=].target[+].code = #G03AA12
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
@@ -12126,7 +12126,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5095
-* group[=].element[=].display = "Askorbin kislotasi, Sianokobalamin, Holekalsiferol, Piridoksin gidroxlorid  , Nikotinamid, A-tokoferol asetat, Riboflavin, Foliy kislotasi, Retinol, Kalsiy pantotenat, Tiamin mononitrat"
+* group[=].element[=].display = "Askorbin kislotasi, Sianokobalamin, Holekalsiferol, Piridoksin gidroxlorid, Nikotinamid, A-tokoferol asetat, Riboflavin, Foliy kislotasi, Retinol, Kalsiy pantotenat, Tiamin mononitrat"
 * group[=].element[=].target[+].code = #A11AA04
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
@@ -12166,7 +12166,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5103
-* group[=].element[=].display = "Askorbin kislotasi, Rux oksidi  , Beta-karotin, A-tokoferol asetat"
+* group[=].element[=].display = "Askorbin kislotasi, Rux oksidi, Beta-karotin, A-tokoferol asetat"
 * group[=].element[=].target[+].code = #A11AA04
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 10 active DMED trade names carry this ATC code."
@@ -12181,7 +12181,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5106
-* group[=].element[=].display = "Askorbin kislotasi, Sianokobalamin, Holekalsiferol, Tiamin gidroxloridi, Piridoksin gidroxlorid  , Magniy oksid, Nikotinamid, Kalsiy pantotenat , Rux sulfat, A-tokoferol asetat, Riboflavin, Vitamin A, Temir sulfati, Kobalt sulfati, Mis sulfat, Natriy florid, Marganes sulfat, Natriy molibdat, Kalsiy gidrogen fosfat digidrat, Kaliy sulfat"
+* group[=].element[=].display = "Askorbin kislotasi, Sianokobalamin, Holekalsiferol, Tiamin gidroxloridi, Piridoksin gidroxlorid, Magniy oksid, Nikotinamid, Kalsiy pantotenat, Rux sulfat, A-tokoferol asetat, Riboflavin, Vitamin A, Temir sulfati, Kobalt sulfati, Mis sulfat, Natriy florid, Marganes sulfat, Natriy molibdat, Kalsiy gidrogen fosfat digidrat, Kaliy sulfat"
 * group[=].element[=].target[+].code = #A11AA03
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -12216,7 +12216,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5113
-* group[=].element[=].display = "Glisin, L-sistein gidroxlorid, L-arginin gidroxlorid  , L-Asparagin kislotasi, L-lizin gidroxlorid, L-reonin, Valin, Izoleysin, Leysin, Glyutamin kislota, Fenilalanin  , Prolin, Alanin, Ksilitol, L-Tirozin, L-gistidin gidroxlorid monogidrat, Metionin, Triptofan, Serin"
+* group[=].element[=].display = "Glisin, L-sistein gidroxlorid, L-arginin gidroxlorid, L-Asparagin kislotasi, L-lizin gidroxlorid, L-reonin, Valin, Izoleysin, Leysin, Glyutamin kislota, Fenilalanin, Prolin, Alanin, Ksilitol, L-Tirozin, L-gistidin gidroxlorid monogidrat, Metionin, Triptofan, Serin"
 * group[=].element[=].target[+].code = #B05BA01
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -12246,7 +12246,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5119
-* group[=].element[=].display = "Piridoksin gidroxlorid  , Nikotinamid, Kalsiy pantotenat , Vitamin B1, Riboflavin, Xolin gidrotartrat, Inozitol"
+* group[=].element[=].display = "Piridoksin gidroxlorid, Nikotinamid, Kalsiy pantotenat, Vitamin B1, Riboflavin, Xolin gidrotartrat, Inozitol"
 * group[=].element[=].target[+].code = #A11EX
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -12266,7 +12266,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5123
-* group[=].element[=].display = "Traneksam kislota  , Mefenam kislota"
+* group[=].element[=].display = "Traneksam kislota, Mefenam kislota"
 * group[=].element[=].target[+].code = #B02A
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
@@ -12276,7 +12276,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (1 of 2)."
 * group[=].element[+].code = #5125
-* group[=].element[=].display = "Askorbin kislotasi, Tiamin gidroxloridi, Nikotinamid, Kalsiy pantotenat , L-lizin gidroxlorid, Leysin"
+* group[=].element[=].display = "Askorbin kislotasi, Tiamin gidroxloridi, Nikotinamid, Kalsiy pantotenat, L-lizin gidroxlorid, Leysin"
 * group[=].element[=].target[+].code = #A16AA
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -12291,12 +12291,12 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5128
-* group[=].element[=].display = "Piridoksin gidroxlorid  , Tiamin, Nikotinamid, D-pantenol, Riboflavin"
+* group[=].element[=].display = "Piridoksin gidroxlorid, Tiamin, Nikotinamid, D-pantenol, Riboflavin"
 * group[=].element[=].target[+].code = #A11EA
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5129
-* group[=].element[=].display = "Natriy xlorid, Kaliy digidrogen ortofosfat suvsiz, Kalsiy xlor  , Natriy laktat"
+* group[=].element[=].display = "Natriy xlorid, Kaliy digidrogen ortofosfat suvsiz, Kalsiy xlor, Natriy laktat"
 * group[=].element[=].target[+].code = #B05BB01
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
@@ -12326,7 +12326,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5136
-* group[=].element[=].display = "Natriy xlorid, Kaliy xlorid, Kalsiy xlorid, Sorbitol  , Natriy laktat"
+* group[=].element[=].display = "Natriy xlorid, Kaliy xlorid, Kalsiy xlorid, Sorbitol, Natriy laktat"
 * group[=].element[=].target[+].code = #B05XA31
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
@@ -12341,7 +12341,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5139
-* group[=].element[=].display = "Kaliy xlorid, Kalsiy xlorid, Magniy xlorid  , Qahrabo kislotasi"
+* group[=].element[=].display = "Kaliy xlorid, Kalsiy xlorid, Magniy xlorid, Qahrabo kislotasi"
 * group[=].element[=].target[+].code = #B05CB
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
@@ -12351,12 +12351,12 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5141
-* group[=].element[=].display = "Sorbitol  , Aminokislota"
+* group[=].element[=].display = "Sorbitol, Aminokislota"
 * group[=].element[=].target[+].code = #B03BB01
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 3 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5142
-* group[=].element[=].display = "L-reonin, Valin, Izoleysin, Leysin, Fenilalanin  , Lizin asetat, Metionin, Triptofan, Gistidin"
+* group[=].element[=].display = "L-reonin, Valin, Izoleysin, Leysin, Fenilalanin, Lizin asetat, Metionin, Triptofan, Gistidin"
 * group[=].element[=].target[+].code = #B05BA01
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -12401,7 +12401,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5152
-* group[=].element[=].display = "Glisin, Arginin, Sorbitol  , Valin, Izoleysin, Leysin, Glyutamin kislota, Fenilalanin  , Prolin, Alanin, L-serin, Metionin, Triptofan, Gistidin, Lizin, Asetilsistein  , Treonin, Tirozin"
+* group[=].element[=].display = "Glisin, Arginin, Sorbitol, Valin, Izoleysin, Leysin, Glyutamin kislota, Fenilalanin, Prolin, Alanin, L-serin, Metionin, Triptofan, Gistidin, Lizin, Asetilsistein, Treonin, Tirozin"
 * group[=].element[=].target[+].code = #B05BA01
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
@@ -12411,12 +12411,12 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5154
-* group[=].element[=].display = "Sianokobalamin, Tiamin gidroxloridi, Piridoksin gidroxlorid  , Kalsiy pantotenat , Benzil spirti"
+* group[=].element[=].display = "Sianokobalamin, Tiamin gidroxloridi, Piridoksin gidroxlorid, Kalsiy pantotenat, Benzil spirti"
 * group[=].element[=].target[+].code = #A11DB
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (1 of 2)."
 * group[=].element[+].code = #5155
-* group[=].element[=].display = "Piridoksin gidroxlorid  , Tiamin, Nikotinamid, Kalsiy pantotenat , Riboflavin"
+* group[=].element[=].display = "Piridoksin gidroxlorid, Tiamin, Nikotinamid, Kalsiy pantotenat, Riboflavin"
 * group[=].element[=].target[+].code = #A11EA
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 3 active DMED trade names carry this ATC code."
@@ -12426,7 +12426,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5158
-* group[=].element[=].display = "Parasetamol, Kofein  , Fenilefrin gidroxlorid, Xlorfenamin maleat"
+* group[=].element[=].display = "Parasetamol, Kofein, Fenilefrin gidroxlorid, Xlorfenamin maleat"
 * group[=].element[=].target[+].code = #N02BE51
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -12476,12 +12476,12 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (2 of 3)."
 * group[=].element[+].code = #5172
-* group[=].element[=].display = "Sianokobalamin, Tiamin gidroxloridi, Piridoksin gidroxlorid  , Riboflafin natriy fosfat, Nikotinamid (Vitamin B3), Dekspantenol"
+* group[=].element[=].display = "Sianokobalamin, Tiamin gidroxloridi, Piridoksin gidroxlorid, Riboflafin natriy fosfat, Nikotinamid (Vitamin B3), Dekspantenol"
 * group[=].element[=].target[+].code = #A11BA
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5173
-* group[=].element[=].display = "Piridoksin gidroxlorid  , Riboflavin, Tiamin Mononitrat, Essensial fosfolipidlari"
+* group[=].element[=].display = "Piridoksin gidroxlorid, Riboflavin, Tiamin Mononitrat, Essensial fosfolipidlari"
 * group[=].element[=].target[+].code = #A05BA
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (2 of 3)."
@@ -12571,7 +12571,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5193
-* group[=].element[=].display = "Piridoksin gidroxlorid  , Rux sulfat, Foliy kislotasi, Vitamin B12, Niasinamid, Temir (III) sitrati ammoniysi"
+* group[=].element[=].display = "Piridoksin gidroxlorid, Rux sulfat, Foliy kislotasi, Vitamin B12, Niasinamid, Temir (III) sitrati ammoniysi"
 * group[=].element[=].target[+].code = #B03AD02
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -12581,12 +12581,12 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5195
-* group[=].element[=].display = "L-arginin gidroxlorid  , L-Leysin, L-fenilalanin, L-lizin gidroxlorid, L-valin, L-izoleysin, L-reonin, L-metionin, L-triptofan"
+* group[=].element[=].display = "L-arginin gidroxlorid, L-Leysin, L-fenilalanin, L-lizin gidroxlorid, L-valin, L-izoleysin, L-reonin, L-metionin, L-triptofan"
 * group[=].element[=].target[+].code = #B05BA01
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 3 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5196
-* group[=].element[=].display = "Lamivudin  , Abakavir sulfat"
+* group[=].element[=].display = "Lamivudin, Abakavir sulfat"
 * group[=].element[=].target[+].code = #J05AR02
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
@@ -12631,7 +12631,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code. The DMED trade names carry G04BX50, which is not in WHO ATC 2026; G04BX is used: its level-4 group."
 * group[=].element[+].code = #5205
-* group[=].element[=].display = "Lamivudin  , Zidovudin, Nevirapin"
+* group[=].element[=].display = "Lamivudin, Zidovudin, Nevirapin"
 * group[=].element[=].target[+].code = #J05AR05
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -12671,12 +12671,12 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5213
-* group[=].element[=].display = "Natriy geparin , Piyozning suyuq ekstrakti, Allantoin"
+* group[=].element[=].display = "Natriy geparin, Piyozning suyuq ekstrakti, Allantoin"
 * group[=].element[=].target[+].code = #D03AX
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5214
-* group[=].element[=].display = "Piridoksin gidroxlorid  , Riboflafin natriy fosfat, Vitamin B1, Pantenol"
+* group[=].element[=].display = "Piridoksin gidroxlorid, Riboflafin natriy fosfat, Vitamin B1, Pantenol"
 * group[=].element[=].target[+].code = #A11EA
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -12696,12 +12696,12 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5219
-* group[=].element[=].display = "O‘rta zanjirli triglitseridlar  , Soya yog'i, Zaytun moyi, Tozalangan baliq moyi"
+* group[=].element[=].display = "O‘rta zanjirli triglitseridlar, Soya yog'i, Zaytun moyi, Tozalangan baliq moyi"
 * group[=].element[=].target[+].code = #B05BA02
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5220
-* group[=].element[=].display = "Askorbin kislotasi, Piridoksin gidroxlorid  , Nikotinamid, Kalsiy pantotenat , A-tokoferol asetat, Vitamin A"
+* group[=].element[=].display = "Askorbin kislotasi, Piridoksin gidroxlorid, Nikotinamid, Kalsiy pantotenat, A-tokoferol asetat, Vitamin A"
 * group[=].element[=].target[+].code = #A11BA
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
@@ -12756,7 +12756,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 4 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5231
-* group[=].element[=].display = "Qichitqi o‘t barglari  , Quruq o‘t, Sarimsoq ekstrakti, Faollashtirilgan ko'mir"
+* group[=].element[=].display = "Qichitqi o‘t barglari, Quruq o‘t, Sarimsoq ekstrakti, Faollashtirilgan ko'mir"
 * group[=].element[=].target[+].code = #A05AX
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -12771,7 +12771,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5234
-* group[=].element[=].display = "Holekalsiferol, L-sistein gidroxlorid, Piridoksin gidroxlorid  , Kalsiy pantotenat , Riboflavin, Metionin, Biotin"
+* group[=].element[=].display = "Holekalsiferol, L-sistein gidroxlorid, Piridoksin gidroxlorid, Kalsiy pantotenat, Riboflavin, Metionin, Biotin"
 * group[=].element[=].target[+].code = #A11JC
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 5 active DMED trade names carry this ATC code."
@@ -12791,12 +12791,12 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 3 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5238
-* group[=].element[=].display = "Glisin, Arginin, Sorbitol  , Asparigin kislota, Valin, Izoleysin, Leysin, Fenilalanin  , Alanin, Metionin, Gistidin, Lizin, Treonin"
+* group[=].element[=].display = "Glisin, Arginin, Sorbitol, Asparigin kislota, Valin, Izoleysin, Leysin, Fenilalanin, Alanin, Metionin, Gistidin, Lizin, Treonin"
 * group[=].element[=].target[+].code = #B05BA01
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5239
-* group[=].element[=].display = "Etinilestradiol  , Xlormadinon"
+* group[=].element[=].display = "Etinilestradiol, Xlormadinon"
 * group[=].element[=].target[+].code = #G03AA15
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (2 of 3)."
@@ -12841,7 +12841,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5248
-* group[=].element[=].display = "Natriy geparin , Anestezin"
+* group[=].element[=].display = "Natriy geparin, Anestezin"
 * group[=].element[=].target[+].code = #C05BA53
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 3 active DMED trade names carry this ATC code."
@@ -12911,7 +12911,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5262
-* group[=].element[=].display = "Piridoksin gidroxlorid  , Tiamin, Nikotinamid, Riboflavin"
+* group[=].element[=].display = "Piridoksin gidroxlorid, Tiamin, Nikotinamid, Riboflavin"
 * group[=].element[=].target[+].code = #A11EX
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 3 active DMED trade names carry this ATC code."
@@ -12936,12 +12936,12 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5267
-* group[=].element[=].display = "Glisin, Sorbitol  , L-arginin, L-fenilalanin, L-Glyutamin kislota, L-alanin"
+* group[=].element[=].display = "Glisin, Sorbitol, L-arginin, L-fenilalanin, L-Glyutamin kislota, L-alanin"
 * group[=].element[=].target[+].code = #B05BA10
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 3 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5268
-* group[=].element[=].display = "Natriy geparin , Estsin, Trokserutin"
+* group[=].element[=].display = "Natriy geparin, Estsin, Trokserutin"
 * group[=].element[=].target[+].code = #C05
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -12951,7 +12951,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (2 of 3)."
 * group[=].element[+].code = #5270
-* group[=].element[=].display = "Rux oksidi  , Lidokain, Gidrokortizon, Subatsetat alyuminiy"
+* group[=].element[=].display = "Rux oksidi, Lidokain, Gidrokortizon, Subatsetat alyuminiy"
 * group[=].element[=].target[+].code = #C05AA01
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -12976,7 +12976,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (4 of 6)."
 * group[=].element[+].code = #5275
-* group[=].element[=].display = "Bor kislotasi , Aseton, Rezorsin, Fuksin, Toza fenol"
+* group[=].element[=].display = "Bor kislotasi, Aseton, Rezorsin, Fuksin, Toza fenol"
 * group[=].element[=].target[+].code = #D08A
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 8 active DMED trade names carry this ATC code."
@@ -13006,7 +13006,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 3 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5283
-* group[=].element[=].display = "Piridoksin gidroxlorid  , Magniy laktat digidrat"
+* group[=].element[=].display = "Piridoksin gidroxlorid, Magniy laktat digidrat"
 * group[=].element[=].target[+].code = #A11JB
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
@@ -13026,7 +13026,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5287
-* group[=].element[=].display = "Natriy xlorid, Kaliy xlorid, Kalsiy xlorid, Magniy xlorid  , Natriy laktat, Ksilitol"
+* group[=].element[=].display = "Natriy xlorid, Kaliy xlorid, Kalsiy xlorid, Magniy xlorid, Natriy laktat, Ksilitol"
 * group[=].element[=].target[+].code = #B05XA31
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
@@ -13061,7 +13061,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (2 of 3)."
 * group[=].element[+].code = #5294
-* group[=].element[=].display = "Sianokobalamin, Piridoksin gidroxlorid  , Tiamin"
+* group[=].element[=].display = "Sianokobalamin, Piridoksin gidroxlorid, Tiamin"
 * group[=].element[=].target[+].code = #A11DB
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -13081,7 +13081,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 3 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5298
-* group[=].element[=].display = "L-arginin gidroxlorid  , L-Karnitin"
+* group[=].element[=].display = "L-arginin gidroxlorid, L-Karnitin"
 * group[=].element[=].target[+].code = #B05XA
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (1 of 2)."
@@ -13111,7 +13111,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5305
-* group[=].element[=].display = "Benzatin benzilpenisillin, Benzilpenisillin natriy  , Benzilpenisillin prokain"
+* group[=].element[=].display = "Benzatin benzilpenisillin, Benzilpenisillin natriy, Benzilpenisillin prokain"
 * group[=].element[=].target[+].code = #J01CE30
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 3 active DMED trade names carry this ATC code."
@@ -13131,7 +13131,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 4 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5311
-* group[=].element[=].display = "Sianokobalamin, Piridoksin gidroxlorid  , Rux sulfat, Temir ammoniy sitrat, Foliy kislotasi"
+* group[=].element[=].display = "Sianokobalamin, Piridoksin gidroxlorid, Rux sulfat, Temir ammoniy sitrat, Foliy kislotasi"
 * group[=].element[=].target[+].code = #B03AE04
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -13166,7 +13166,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5320
-* group[=].element[=].display = "Glisin, Arginin, Izoleysin, Leysin, Fenilalanin  , Glutamin"
+* group[=].element[=].display = "Glisin, Arginin, Izoleysin, Leysin, Fenilalanin, Glutamin"
 * group[=].element[=].target[+].code = #B05BA01
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 3 active DMED trade names carry this ATC code."
@@ -13186,12 +13186,12 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 3 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5324
-* group[=].element[=].display = "Ergokalsiferol, Retinol palmitat, Fitomenadion  , Alfa-tokoferol"
+* group[=].element[=].display = "Ergokalsiferol, Retinol palmitat, Fitomenadion, Alfa-tokoferol"
 * group[=].element[=].target[+].code = #A11AB
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5325
-* group[=].element[=].display = "Sianokobalamin, Piridoksin gidroxlorid  , Riboflafin natriy fosfat, Nikotinamid, D-pantenol, Vitamin B1"
+* group[=].element[=].display = "Sianokobalamin, Piridoksin gidroxlorid, Riboflafin natriy fosfat, Nikotinamid, D-pantenol, Vitamin B1"
 * group[=].element[=].target[+].code = #A11AA
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -13241,7 +13241,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 3 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5335
-* group[=].element[=].display = "Sianokobalamin, Tiamin gidroxloridi, Piridoksin gidroxlorid  , Riboflafin natriy fosfat, Nikotinamid, Dekspantenol"
+* group[=].element[=].display = "Sianokobalamin, Tiamin gidroxloridi, Piridoksin gidroxlorid, Riboflafin natriy fosfat, Nikotinamid, Dekspantenol"
 * group[=].element[=].target[+].code = #A11EA
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (5 of 8)."
@@ -13271,7 +13271,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code. The DMED trade names carry R05CA50, which is not in WHO ATC 2026; R05CA is used: its level-4 group."
 * group[=].element[+].code = #5341
-* group[=].element[=].display = "Natriy xlorid, Kaliy xlorid, Kalsiy xlor  , Fruktoza"
+* group[=].element[=].display = "Natriy xlorid, Kaliy xlorid, Kalsiy xlor, Fruktoza"
 * group[=].element[=].target[+].code = #B05BB02
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
@@ -13361,7 +13361,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 6 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5359
-* group[=].element[=].display = "Askorbin kislotasi, Piridoksin gidroxlorid  , Nikotinamid, Retinol, Dekspantenol"
+* group[=].element[=].display = "Askorbin kislotasi, Piridoksin gidroxlorid, Nikotinamid, Retinol, Dekspantenol"
 * group[=].element[=].target[+].code = #A11BA
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -13391,7 +13391,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5365
-* group[=].element[=].display = "Sianokobalamin, Tiamin gidroxloridi, Piridoksin gidroxlorid  , Riboflavin"
+* group[=].element[=].display = "Sianokobalamin, Tiamin gidroxloridi, Piridoksin gidroxlorid, Riboflavin"
 * group[=].element[=].target[+].code = #A11EA
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 3 active DMED trade names carry this ATC code."
@@ -13411,7 +13411,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5372
-* group[=].element[=].display = "Holekalsiferol, Piridoksin gidroxlorid  , Nikotinamid, Kalsiy pantotenat , A-tokoferol asetat, Vitamin B1, Riboflavin, Foliy kislotasi, apilaktoza, Dimetiliaminoetanol bitartrati, Vitamin A, Paraaminobenzoy kislota, Vitamin B12, Biotin"
+* group[=].element[=].display = "Holekalsiferol, Piridoksin gidroxlorid, Nikotinamid, Kalsiy pantotenat, A-tokoferol asetat, Vitamin B1, Riboflavin, Foliy kislotasi, apilaktoza, Dimetiliaminoetanol bitartrati, Vitamin A, Paraaminobenzoy kislota, Vitamin B12, Biotin"
 * group[=].element[=].target[+].code = #A11AA
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -13436,12 +13436,12 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (1 of 2)."
 * group[=].element[+].code = #5377
-* group[=].element[=].display = "Askorbin kislotasi, Holekalsiferol, Nikotinamid, Kalsiy pantotenat , A-tokoferol asetat, Vitamin A"
+* group[=].element[=].display = "Askorbin kislotasi, Holekalsiferol, Nikotinamid, Kalsiy pantotenat, A-tokoferol asetat, Vitamin A"
 * group[=].element[=].target[+].code = #A11BA
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5378
-* group[=].element[=].display = "Piridoksin gidroxlorid  , Tiamin, Nikotinamid, Metilkobalamin, Pantenol"
+* group[=].element[=].display = "Piridoksin gidroxlorid, Tiamin, Nikotinamid, Metilkobalamin, Pantenol"
 * group[=].element[=].target[+].code = #A11J
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -13451,7 +13451,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5381
-* group[=].element[=].display = "Sianokobalamin, Piridoksin, Piridoksin gidroxlorid  , Lidokain gidroxlorid, Tiamin, Lidokain"
+* group[=].element[=].display = "Sianokobalamin, Piridoksin, Piridoksin gidroxlorid, Lidokain gidroxlorid, Tiamin, Lidokain"
 * group[=].element[=].target[+].code = #A11E
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -13466,7 +13466,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5384
-* group[=].element[=].display = "Piridoksin gidroxlorid  , Gamma-aminomoy kislota, Magniy glutamat gidribromid, γ-amino-β-oksimoy kislotasi"
+* group[=].element[=].display = "Piridoksin gidroxlorid, Gamma-aminomoy kislota, Magniy glutamat gidribromid, γ-amino-β-oksimoy kislotasi"
 * group[=].element[=].target[+].code = #N06BX
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -13491,7 +13491,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5389
-* group[=].element[=].display = "Tozalangan suv, Etinilestradiol  , Siproteron atsetat"
+* group[=].element[=].display = "Tozalangan suv, Etinilestradiol, Siproteron atsetat"
 * group[=].element[=].target[+].code = #G03HA01
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -13546,7 +13546,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5402
-* group[=].element[=].display = "Sorbitol  , Alyuminiy gidroksid, Magniy gidroksid"
+* group[=].element[=].display = "Sorbitol, Alyuminiy gidroksid, Magniy gidroksid"
 * group[=].element[=].target[+].code = #A02AX
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 4 active DMED trade names carry this ATC code."
@@ -13581,7 +13581,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5409
-* group[=].element[=].display = "Sianokobalamin, Tiamin gidroxloridi, Piridoksin gidroxlorid  , Nikotinamid, D-pantenol, Riboflavin"
+* group[=].element[=].display = "Sianokobalamin, Tiamin gidroxloridi, Piridoksin gidroxlorid, Nikotinamid, D-pantenol, Riboflavin"
 * group[=].element[=].target[+].code = #A11EA
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -13591,7 +13591,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5411
-* group[=].element[=].display = "Sorbitol  , Natriy laktat eritmasi (birikma)"
+* group[=].element[=].display = "Sorbitol, Natriy laktat eritmasi (birikma)"
 * group[=].element[=].target[+].code = #B05XA31
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 3 active DMED trade names carry this ATC code."
@@ -13611,7 +13611,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5415
-* group[=].element[=].display = "Kaliy xlorid, L-arginin gidroxlorid  , L-Leysin, L-fenilalanin, L-izoleysin, L-Glisin"
+* group[=].element[=].display = "Kaliy xlorid, L-arginin gidroxlorid, L-Leysin, L-fenilalanin, L-izoleysin, L-Glisin"
 * group[=].element[=].target[+].code = #B05BA10
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -13621,7 +13621,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5417
-* group[=].element[=].display = "Glisin, Arginin, Valin, Izoleysin, Leysin, Fenilalanin  , Alanin, Lizin"
+* group[=].element[=].display = "Glisin, Arginin, Valin, Izoleysin, Leysin, Fenilalanin, Alanin, Lizin"
 * group[=].element[=].target[+].code = #B05BA01
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -13661,7 +13661,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5428
-* group[=].element[=].display = "Natriy xlorid, Kalsiy xlorid, Sorbitol  , Natriy laktat, Magniy xlorid quruq modda hisobida, Quruq modda hisobida kalsiy xlorid"
+* group[=].element[=].display = "Natriy xlorid, Kalsiy xlorid, Sorbitol, Natriy laktat, Magniy xlorid quruq modda hisobida, Quruq modda hisobida kalsiy xlorid"
 * group[=].element[=].target[+].code = #B05XA31
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -13676,7 +13676,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 3 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5431
-* group[=].element[=].display = "Azitromisin  , Seknidazol"
+* group[=].element[=].display = "Azitromisin, Seknidazol"
 * group[=].element[=].target[+].code = #J01RA
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 5 active DMED trade names carry this ATC code."
@@ -13686,7 +13686,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5433
-* group[=].element[=].display = "Sianokobalamin, Tiamin gidroxloridi, Piridoksin gidroxlorid  , Riboflafin natriy fosfat"
+* group[=].element[=].display = "Sianokobalamin, Tiamin gidroxloridi, Piridoksin gidroxlorid, Riboflafin natriy fosfat"
 * group[=].element[=].target[+].code = #A11EA
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -13736,7 +13736,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 3 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5445
-* group[=].element[=].display = "O‘rta zanjirli triglitseridlar  , Kolekalsiferol"
+* group[=].element[=].display = "O‘rta zanjirli triglitseridlar, Kolekalsiferol"
 * group[=].element[=].target[+].code = #A11CC05
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -13756,7 +13756,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 3 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5449
-* group[=].element[=].display = "Levonorgestrel, Etinilestradiol  , Temir fumarat"
+* group[=].element[=].display = "Levonorgestrel, Etinilestradiol, Temir fumarat"
 * group[=].element[=].target[+].code = #G03AA07
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
@@ -13776,12 +13776,12 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5454
-* group[=].element[=].display = "Piridoksin, Tiamin, Nikotinamid, Kalsiy pantotenat , Riboflavin"
+* group[=].element[=].display = "Piridoksin, Tiamin, Nikotinamid, Kalsiy pantotenat, Riboflavin"
 * group[=].element[=].target[+].code = #A11EA
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5455
-* group[=].element[=].display = "L-arginin gidroxlorid  , Inyeksiya uchun suv"
+* group[=].element[=].display = "L-arginin gidroxlorid, Inyeksiya uchun suv"
 * group[=].element[=].target[+].code = #B05XB01
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
@@ -13821,7 +13821,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5463
-* group[=].element[=].display = "Arginin, L-lizin gidroxlorid, L-reonin, Valin, Izoleysin, Leysin, Fenilalanin  , Metionin, Gistidin"
+* group[=].element[=].display = "Arginin, L-lizin gidroxlorid, L-reonin, Valin, Izoleysin, Leysin, Fenilalanin, Metionin, Gistidin"
 * group[=].element[=].target[+].code = #B05BA01
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -13841,7 +13841,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5467
-* group[=].element[=].display = "Sianokobalamin, Piridoksin gidroxlorid  , Nikotinamid, A-tokoferol asetat, Riboflavin, Tiamin Mononitrat, Lesitin"
+* group[=].element[=].display = "Sianokobalamin, Piridoksin gidroxlorid, Nikotinamid, A-tokoferol asetat, Riboflavin, Tiamin Mononitrat, Lesitin"
 * group[=].element[=].target[+].code = #A05BA
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -13856,7 +13856,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5471
-* group[=].element[=].display = "Lamivudin  , Zidovudin, Krasavka barglari quruq ekstrakti"
+* group[=].element[=].display = "Lamivudin, Zidovudin, Krasavka barglari quruq ekstrakti"
 * group[=].element[=].target[+].code = #J05AR04
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -13866,7 +13866,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5473
-* group[=].element[=].display = "Sianokobalamin, Piridoksin gidroxlorid  , Vitamin B1"
+* group[=].element[=].display = "Sianokobalamin, Piridoksin gidroxlorid, Vitamin B1"
 * group[=].element[=].target[+].code = #A11DB
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -13881,7 +13881,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5477
-* group[=].element[=].display = "Piridoksin gidroxlorid  , Siprogeptadin gidroxlorid"
+* group[=].element[=].display = "Piridoksin gidroxlorid, Siprogeptadin gidroxlorid"
 * group[=].element[=].target[+].code = #A15
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -13991,17 +13991,17 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5505
-* group[=].element[=].display = "Prednizolon, Natriy geparin , Lauromakragol"
+* group[=].element[=].display = "Prednizolon, Natriy geparin, Lauromakragol"
 * group[=].element[=].target[+].code = #C05AX03
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5506
-* group[=].element[=].display = "Prokain  , Sulfokomfor kislotalar"
+* group[=].element[=].display = "Prokain, Sulfokomfor kislotalar"
 * group[=].element[=].target[+].code = #R07AB
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5507
-* group[=].element[=].display = "L-arginin gidroxlorid  , Sorbitol  , L-Asparagin kislotasi, L-Leysin, L-fenilalanin, L-lizin gidroxlorid, L-valin, Izoleysin, L-gistidin gidroxlorid monogidrat, L-alanin"
+* group[=].element[=].display = "L-arginin gidroxlorid, Sorbitol, L-Asparagin kislotasi, L-Leysin, L-fenilalanin, L-lizin gidroxlorid, L-valin, Izoleysin, L-gistidin gidroxlorid monogidrat, L-alanin"
 * group[=].element[=].target[+].code = #B05BA01
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -14016,7 +14016,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5510
-* group[=].element[=].display = "Sianokobalamin, Piridoksin gidroxlorid  , Tiamin xloridi"
+* group[=].element[=].display = "Sianokobalamin, Piridoksin gidroxlorid, Tiamin xloridi"
 * group[=].element[=].target[+].code = #A11DB
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 4 active DMED trade names carry this ATC code."
@@ -14026,7 +14026,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (1 of 2)."
 * group[=].element[+].code = #5512
-* group[=].element[=].display = "Glisin, Arginin, Asparigin kislota, L-lizin gidroxlorid, Valin, Izoleysin, Leysin, Glyutamin kislota, Fenilalanin  , Prolin, Alanin, Metionin, Triptofan, Gistidin, Treonin, Tirozin"
+* group[=].element[=].display = "Glisin, Arginin, Asparigin kislota, L-lizin gidroxlorid, Valin, Izoleysin, Leysin, Glyutamin kislota, Fenilalanin, Prolin, Alanin, Metionin, Triptofan, Gistidin, Treonin, Tirozin"
 * group[=].element[=].target[+].code = #B05BA01
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -14066,12 +14066,12 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5521
-* group[=].element[=].display = "Piridoksin gidroxlorid  , D-pantenol, Kaliy L-aspartat, Xlorfenamin maleat, Natriy xondroitin sulfat, Tetragidrozoilin sulfat"
+* group[=].element[=].display = "Piridoksin gidroxlorid, D-pantenol, Kaliy L-aspartat, Xlorfenamin maleat, Natriy xondroitin sulfat, Tetragidrozoilin sulfat"
 * group[=].element[=].target[+].code = #S01GA52
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5522
-* group[=].element[=].display = "Sianokobalamin, Tiamin gidroxloridi, Piridoksin gidroxlorid  , Nikotinamid, D-pantenol"
+* group[=].element[=].display = "Sianokobalamin, Tiamin gidroxloridi, Piridoksin gidroxlorid, Nikotinamid, D-pantenol"
 * group[=].element[=].target[+].code = #A11A
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -14136,12 +14136,12 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 3 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5538
-* group[=].element[=].display = "Sianokobalamin, Piridoksin gidroxlorid  , Nikotinamid, Riboflavin, Tiamin Mononitrat, Foliy kislotasi, Natriy askorbat, Biotin, Pantotenat natriy"
+* group[=].element[=].display = "Sianokobalamin, Piridoksin gidroxlorid, Nikotinamid, Riboflavin, Tiamin Mononitrat, Foliy kislotasi, Natriy askorbat, Biotin, Pantotenat natriy"
 * group[=].element[=].target[+].code = #A11BA
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5539
-* group[=].element[=].display = "Askorbin kislotasi, Rux oksidi  , Natriy askorbat"
+* group[=].element[=].display = "Askorbin kislotasi, Rux oksidi, Natriy askorbat"
 * group[=].element[=].target[+].code = #A11GB
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
@@ -14171,7 +14171,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5546
-* group[=].element[=].display = "Askorbin kislotasi, Kalsiy karbonat, Tiamin gidroxloridi, Piridoksin gidroxlorid  , Nikotinamid, Kalsiy pantotenat , Riboflavin, Kalsiy gliserofosfat"
+* group[=].element[=].display = "Askorbin kislotasi, Kalsiy karbonat, Tiamin gidroxloridi, Piridoksin gidroxlorid, Nikotinamid, Kalsiy pantotenat, Riboflavin, Kalsiy gliserofosfat"
 * group[=].element[=].target[+].code = #A11AA01
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -14186,12 +14186,12 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5549
-* group[=].element[=].display = "Asetilsistein  , Taurin"
+* group[=].element[=].display = "Asetilsistein, Taurin"
 * group[=].element[=].target[+].code = #A16AA
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5550
-* group[=].element[=].display = "Montelukast  , Levoseterizin digidroxlorid"
+* group[=].element[=].display = "Montelukast, Levoseterizin digidroxlorid"
 * group[=].element[=].target[+].code = #R03DC53
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -14221,12 +14221,12 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5558
-* group[=].element[=].display = "Glisin, L-arginin gidroxlorid  , Sorbitol  , L-Asparagin kislotasi, L-Leysin, L-fenilalanin, L-lizin gidroxlorid, L-valin, L-izoleysin, L-reonin, L-alanin, Gistidin gidroxlorid"
+* group[=].element[=].display = "Glisin, L-arginin gidroxlorid, Sorbitol, L-Asparagin kislotasi, L-Leysin, L-fenilalanin, L-lizin gidroxlorid, L-valin, L-izoleysin, L-reonin, L-alanin, Gistidin gidroxlorid"
 * group[=].element[=].target[+].code = #B05BA01
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5559
-* group[=].element[=].display = "Qirqbo‘g‘im o‘ti, Qichitqi o‘t barglari  , Moychechak gullari, Uch rangli binafsha o‘ti, oddiy qulmoq qubbalari, Qizilmiya ildizlari, Dorivor tirnoqgul gullari"
+* group[=].element[=].display = "Qirqbo‘g‘im o‘ti, Qichitqi o‘t barglari, Moychechak gullari, Uch rangli binafsha o‘ti, oddiy qulmoq qubbalari, Qizilmiya ildizlari, Dorivor tirnoqgul gullari"
 * group[=].element[=].target[+].code = #D10AX
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
@@ -14306,12 +14306,12 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5578
-* group[=].element[=].display = "Amlodipin, Atorvastatin  , Perindopril"
+* group[=].element[=].display = "Amlodipin, Atorvastatin, Perindopril"
 * group[=].element[=].target[+].code = #C10AA05
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5579
-* group[=].element[=].display = "Serebrolizin kontsentrati  , Natriy gidroksid"
+* group[=].element[=].display = "Serebrolizin kontsentrati, Natriy gidroksid"
 * group[=].element[=].target[+].code = #N06BX
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
@@ -14361,7 +14361,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5589
-* group[=].element[=].display = "Piridoksin gidroxlorid  , Magniy"
+* group[=].element[=].display = "Piridoksin gidroxlorid, Magniy"
 * group[=].element[=].target[+].code = #A12CC
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
@@ -14461,7 +14461,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5611
-* group[=].element[=].display = "Askorbin kislotasi, Tiamin gidroxloridi, Nikotinamid, Kalsiy pantotenat , Riboflavin, Vitamin A"
+* group[=].element[=].display = "Askorbin kislotasi, Tiamin gidroxloridi, Nikotinamid, Kalsiy pantotenat, Riboflavin, Vitamin A"
 * group[=].element[=].target[+].code = #A11AA03
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -14496,7 +14496,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5618
-* group[=].element[=].display = "Sianokobalamin, Piridoksin gidroxlorid  , Nikotinamid, Foliy kislotasi, Likopin"
+* group[=].element[=].display = "Sianokobalamin, Piridoksin gidroxlorid, Nikotinamid, Foliy kislotasi, Likopin"
 * group[=].element[=].target[+].code = #A11J
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -14526,7 +14526,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5627
-* group[=].element[=].display = "Sianokobalamin, Tiamin gidroxloridi, Piridoksin gidroxlorid  , Riboflafin natriy fosfat, D-pantenol, Niasinamid"
+* group[=].element[=].display = "Sianokobalamin, Tiamin gidroxloridi, Piridoksin gidroxlorid, Riboflafin natriy fosfat, D-pantenol, Niasinamid"
 * group[=].element[=].target[+].code = #A11EB
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -14536,7 +14536,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5631
-* group[=].element[=].display = "Parasetamol, Kofein  , Kodein"
+* group[=].element[=].display = "Parasetamol, Kofein, Kodein"
 * group[=].element[=].target[+].code = #N02BE51
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -14561,7 +14561,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5636
-* group[=].element[=].display = "Sorbitol  , Mannit"
+* group[=].element[=].display = "Sorbitol, Mannit"
 * group[=].element[=].target[+].code = #V07AB
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
@@ -14576,12 +14576,12 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5639
-* group[=].element[=].display = "Valin, Izoleysin, Leysin, Fenilalanin  , Metionin, Triptofan, Gistidin, Lizin, Treonin"
+* group[=].element[=].display = "Valin, Izoleysin, Leysin, Fenilalanin, Metionin, Triptofan, Gistidin, Lizin, Treonin"
 * group[=].element[=].target[+].code = #B05BA01
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5640
-* group[=].element[=].display = "Piridoksin gidroxlorid  , Lizosim gidroxlorid"
+* group[=].element[=].display = "Piridoksin gidroxlorid, Lizosim gidroxlorid"
 * group[=].element[=].target[+].code = #R02AA20
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -14651,7 +14651,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5658
-* group[=].element[=].display = "L-arginin gidroxlorid  , Leysin, L-Glyutamin kislota, Prolin, L-Glisin, L-alanin"
+* group[=].element[=].display = "L-arginin gidroxlorid, Leysin, L-Glyutamin kislota, Prolin, L-Glisin, L-alanin"
 * group[=].element[=].target[+].code = #B02AA
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -14666,12 +14666,12 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5662
-* group[=].element[=].display = "Alfa-lipoy kislotasi, Olachipor qushqo'nmas, Boshchali lespedesaning quruq ekstrakti, Ikkiuyli  gazandao't ildizining quruq ekstrakti, Mio-Inozitol"
+* group[=].element[=].display = "Alfa-lipoy kislotasi, Olachipor qushqo'nmas, Boshchali lespedesaning quruq ekstrakti, Ikkiuyli gazandao't ildizining quruq ekstrakti, Mio-Inozitol"
 * group[=].element[=].target[+].code = #G04BX
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5663
-* group[=].element[=].display = "Natriy xlorid, Kaliy xlorid, Kalsiy xlorid, Magniy xlorid  , Natriy laktat, Ksilitol, Gidroksietil kraxmal-130/042"
+* group[=].element[=].display = "Natriy xlorid, Kaliy xlorid, Kalsiy xlorid, Magniy xlorid, Natriy laktat, Ksilitol, Gidroksietil kraxmal-130/042"
 * group[=].element[=].target[+].code = #B05AA
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
@@ -14711,7 +14711,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5671
-* group[=].element[=].display = "Lamivudin  , Tenofovir dizoproksil fumarat, Dolutegravir"
+* group[=].element[=].display = "Lamivudin, Tenofovir dizoproksil fumarat, Dolutegravir"
 * group[=].element[=].target[+].code = #J05AR27
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -14726,12 +14726,12 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5675
-* group[=].element[=].display = "Atorvastatin  , Ezetimib"
+* group[=].element[=].display = "Atorvastatin, Ezetimib"
 * group[=].element[=].target[+].code = #C10BA05
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5676
-* group[=].element[=].display = "Sianokobalamin, Tiamin gidroxloridi, Piridoksin gidroxlorid  , Levokarnitin  , Nikotinamid, L-lizin gidroxlorid, Riboflavin, Siprogeptadin"
+* group[=].element[=].display = "Sianokobalamin, Tiamin gidroxloridi, Piridoksin gidroxlorid, Levokarnitin, Nikotinamid, L-lizin gidroxlorid, Riboflavin, Siprogeptadin"
 * group[=].element[=].target[+].code = #A11JC
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -14746,12 +14746,12 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5679
-* group[=].element[=].display = "Askorbin kislotasi, L-lizin gidroxlorid, L-reonin, Valin, Izoleysin, Leysin, Fenilalanin  , Metionin, Triptofan"
+* group[=].element[=].display = "Askorbin kislotasi, L-lizin gidroxlorid, L-reonin, Valin, Izoleysin, Leysin, Fenilalanin, Metionin, Triptofan"
 * group[=].element[=].target[+].code = #A11G
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5680
-* group[=].element[=].display = "Piridoksin, Riboflafin natriy fosfat, Nikotinamid, Kalsiy pantotenat , Vitamin B1"
+* group[=].element[=].display = "Piridoksin, Riboflafin natriy fosfat, Nikotinamid, Kalsiy pantotenat, Vitamin B1"
 * group[=].element[=].target[+].code = #A11EA
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -14761,7 +14761,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5682
-* group[=].element[=].display = "Glisin, L-arginin gidroxlorid  , L-Asparagin kislotasi, L-Leysin, L-fenilalanin, L-lizin gidroxlorid, L-valin, L-izoleysin, L-reonin, L-metionin, L-triptofan, Glyutamin kislota, L-prolin, L-serin, L-Tirozin, L-gistidin gidroxlorid monogidrat, L-sistin, L-alanin, Sorbit, Natriy disulfid"
+* group[=].element[=].display = "Glisin, L-arginin gidroxlorid, L-Asparagin kislotasi, L-Leysin, L-fenilalanin, L-lizin gidroxlorid, L-valin, L-izoleysin, L-reonin, L-metionin, L-triptofan, Glyutamin kislota, L-prolin, L-serin, L-Tirozin, L-gistidin gidroxlorid monogidrat, L-sistin, L-alanin, Sorbit, Natriy disulfid"
 * group[=].element[=].target[+].code = #B05BA01
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -14786,12 +14786,12 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5689
-* group[=].element[=].display = "Askorbin kislotasi, Sianokobalamin, Mekobalamin, Piridoksin, Kalsiy karbonat, Holekalsiferol, Tiamin, Kaliy yodid, Kalsiy pantotenat , Rux sulfat, Magniy sulfat, Riboflavin, Alfa-tokoferol, Foliy kislotasi, Vitamin A, Marganes (II) sulfat, Temir fumarat, Niasinamid, Sporogen laktobakteriyalar, Mis sulfat, Selen dioksid"
+* group[=].element[=].display = "Askorbin kislotasi, Sianokobalamin, Mekobalamin, Piridoksin, Kalsiy karbonat, Holekalsiferol, Tiamin, Kaliy yodid, Kalsiy pantotenat, Rux sulfat, Magniy sulfat, Riboflavin, Alfa-tokoferol, Foliy kislotasi, Vitamin A, Marganes (II) sulfat, Temir fumarat, Niasinamid, Sporogen laktobakteriyalar, Mis sulfat, Selen dioksid"
 * group[=].element[=].target[+].code = #A11AA03
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5690
-* group[=].element[=].display = "Glisin, Arginin, Sorbitol  , Leysin, Fenilalanin  , Soya yog'i"
+* group[=].element[=].display = "Glisin, Arginin, Sorbitol, Leysin, Fenilalanin, Soya yog'i"
 * group[=].element[=].target[+].code = #B05BA10
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -14816,7 +14816,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5696
-* group[=].element[=].display = "Piridoksin gidroxlorid  , Foliy kislotasi, Doksilamin suksinat"
+* group[=].element[=].display = "Piridoksin gidroxlorid, Foliy kislotasi, Doksilamin suksinat"
 * group[=].element[=].target[+].code = #A04AD
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -14846,7 +14846,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5702
-* group[=].element[=].display = "L-arginin gidroxlorid  , Sorbitol  , L-Leysin, L-fenilalanin, L-lizin gidroxlorid, Izoleysin"
+* group[=].element[=].display = "L-arginin gidroxlorid, Sorbitol, L-Leysin, L-fenilalanin, L-lizin gidroxlorid, Izoleysin"
 * group[=].element[=].target[+].code = #B05BA01
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -14891,7 +14891,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5711
-* group[=].element[=].display = "Oddiy sachratqi, Yurakbargli tinospora, eklipti oq o‘ti  quyuq ekstrakti"
+* group[=].element[=].display = "Oddiy sachratqi, Yurakbargli tinospora, eklipti oq o‘ti quyuq ekstrakti"
 * group[=].element[=].target[+].code = #A05BA
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -14911,7 +14911,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5716
-* group[=].element[=].display = "Etinilestradiol  , Siproteron"
+* group[=].element[=].display = "Etinilestradiol, Siproteron"
 * group[=].element[=].target[+].code = #G03HB01
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -14921,7 +14921,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5718
-* group[=].element[=].display = "L-arginin gidroxlorid  , L-Leysin, L-fenilalanin, L-izoleysin, L-gistidin, L-lizin gidroxlorid"
+* group[=].element[=].display = "L-arginin gidroxlorid, L-Leysin, L-fenilalanin, L-izoleysin, L-gistidin, L-lizin gidroxlorid"
 * group[=].element[=].target[+].code = #B05BB02
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -14981,12 +14981,12 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5736
-* group[=].element[=].display = "Laktuloza  , Isfagula po‘stlog‘i"
+* group[=].element[=].display = "Laktuloza, Isfagula po‘stlog‘i"
 * group[=].element[=].target[+].code = #A06AD11
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5737
-* group[=].element[=].display = "Askorbin kislotasi, Nikotinamid, Kalsiy pantotenat , A-tokoferol asetat, Karbonil temir, Rux oksid, Marganes (II) sulfat"
+* group[=].element[=].display = "Askorbin kislotasi, Nikotinamid, Kalsiy pantotenat, A-tokoferol asetat, Karbonil temir, Rux oksid, Marganes (II) sulfat"
 * group[=].element[=].target[+].code = #A11AB
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -15061,7 +15061,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5755
-* group[=].element[=].display = "Хлорфенамин, Декстрометорфан, Фенилэфрин, Кофеин  , Парацетамол"
+* group[=].element[=].display = "Хлорфенамин, Декстрометорфан, Фенилэфрин, Кофеин, Парацетамол"
 * group[=].element[=].target[+].code = #N02BE51
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -15081,7 +15081,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5761
-* group[=].element[=].display = "Амлодипин, Периндоприла  терт-бутиламина"
+* group[=].element[=].display = "Амлодипин, Периндоприла терт-бутиламина"
 * group[=].element[=].target[+].code = #C09BB04
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -15321,7 +15321,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5815
-* group[=].element[=].display = "Фенирамин, фенилэфрин , Кофеин  , Парацетамол"
+* group[=].element[=].display = "Фенирамин, фенилэфрин, Кофеин, Парацетамол"
 * group[=].element[=].target[+].code = #N02BE71
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 3 active DMED trade names carry this ATC code."
@@ -15506,7 +15506,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5856
-* group[=].element[=].display = "Селенистая кислота, Цинк, Сульфат марганца, Сульфат меди , Хром (III) хлорид"
+* group[=].element[=].display = "Селенистая кислота, Цинк, Сульфат марганца, Сульфат меди, Хром (III) хлорид"
 * group[=].element[=].target[+].code = #A11AA04
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (1 of 2)."
@@ -15546,7 +15546,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5867
-* group[=].element[=].display = "Ацетилсалициловая кислота, Кофеин  , Парацетамол"
+* group[=].element[=].display = "Ацетилсалициловая кислота, Кофеин, Парацетамол"
 * group[=].element[=].target[+].code = #N02BA71
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (11 of 13)."
@@ -15571,7 +15571,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this INN; all 3 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5873
-* group[=].element[=].display = "Эзетимиб,  Розувастатин"
+* group[=].element[=].display = "Эзетимиб, Розувастатин"
 * group[=].element[=].target[+].code = #C10BA06
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
@@ -15586,12 +15586,12 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (2 of 4)."
 * group[=].element[+].code = #5879
-* group[=].element[=].display = "Фенирамин, Фенилэфрин, Кофеин  , Парацетамол, Аскорбиновая кислота"
+* group[=].element[=].display = "Фенирамин, Фенилэфрин, Кофеин, Парацетамол, Аскорбиновая кислота"
 * group[=].element[=].target[+].code = #N02BE
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 3 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5880
-* group[=].element[=].display = "Пропифеназон, Кофеин  , Парацетамол"
+* group[=].element[=].display = "Пропифеназон, Кофеин, Парацетамол"
 * group[=].element[=].target[+].code = #N02BE51
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (2 of 3)."
@@ -15626,12 +15626,12 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5894
-* group[=].element[=].display = "Хлорфенамин, Фенилэфрин, Кофеин  , Парацетамол, Аскорбиновая кислота"
+* group[=].element[=].display = "Хлорфенамин, Фенилэфрин, Кофеин, Парацетамол, Аскорбиновая кислота"
 * group[=].element[=].target[+].code = #N02BE71
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5895
-* group[=].element[=].display = "Цинк, Борная кислота, витамин Д3, Сульфат марганца, Сульфат меди , Кальция карбонат"
+* group[=].element[=].display = "Цинк, Борная кислота, витамин Д3, Сульфат марганца, Сульфат меди, Кальция карбонат"
 * group[=].element[=].target[+].code = #A12AX
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -15731,7 +15731,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5917
-* group[=].element[=].display = "Кофеин  , Парацетамол"
+* group[=].element[=].display = "Кофеин, Парацетамол"
 * group[=].element[=].target[+].code = #N02BE51
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -15751,7 +15751,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5921
-* group[=].element[=].display = "Калия и натрия этидроната  дигидрат, Аскорбиновая кислота"
+* group[=].element[=].display = "Калия и натрия этидроната дигидрат, Аскорбиновая кислота"
 * group[=].element[=].target[+].code = #V09BA
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -15871,7 +15871,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #5947
-* group[=].element[=].display = "Аланин, Аспарагиновая кислота, L-фенилаланин, Дигидрата кальция хлорида, Валин, L-Лизина, Гистидин, Натрия гидроксид, Лейцин, L-триптофан, Аргинин, Глютаминовая кислота, L-орнитин L-аспартат, Натрия хлорид, L-пролин, Натрия ацетата тригидрата,  L-серин,  Изолейцин, Яблочная кислота, Глицин, L-Метионин, Ацетилтирозин, Магния хлорид, Ацетилцистеин, Калия хлорид, L-Треонин"
+* group[=].element[=].display = "Аланин, Аспарагиновая кислота, L-фенилаланин, Дигидрата кальция хлорида, Валин, L-Лизина, Гистидин, Натрия гидроксид, Лейцин, L-триптофан, Аргинин, Глютаминовая кислота, L-орнитин L-аспартат, Натрия хлорид, L-пролин, Натрия ацетата тригидрата, L-серин, Изолейцин, Яблочная кислота, Глицин, L-Метионин, Ацетилтирозин, Магния хлорид, Ацетилцистеин, Калия хлорид, L-Треонин"
 * group[=].element[=].target[+].code = #B05BA10
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -16141,7 +16141,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #6016
-* group[=].element[=].display = "Кофеин  , Парацетамол"
+* group[=].element[=].display = "Кофеин, Парацетамол"
 * group[=].element[=].target[+].code = #N02BE51
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -16171,12 +16171,12 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #6024
-* group[=].element[=].display = "Амлодипин, Лизиноприл,  Розувастатин"
+* group[=].element[=].display = "Амлодипин, Лизиноприл, Розувастатин"
 * group[=].element[=].target[+].code = #C10BX07
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #6025
-* group[=].element[=].display = "Нистатин, Метронидазол , Хлорамфеникол"
+* group[=].element[=].display = "Нистатин, Метронидазол, Хлорамфеникол"
 * group[=].element[=].target[+].code = #J01XB01
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 3 active DMED trade names carry this ATC code."
@@ -16431,7 +16431,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #6090
-* group[=].element[=].display = "Периндоприл, Амлодипин,  Розувастатин"
+* group[=].element[=].display = "Периндоприл, Амлодипин, Розувастатин"
 * group[=].element[=].target[+].code = #C10BX14
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
@@ -16511,7 +16511,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (1 of 2)."
 * group[=].element[+].code = #6108
-* group[=].element[=].display = "Натрия гидрокарбонат, Термопсиса ланцетного  трава"
+* group[=].element[=].display = "Натрия гидрокарбонат, Термопсиса ланцетного трава"
 * group[=].element[=].target[+].code = #R05CA10
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
@@ -16536,7 +16536,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #6114
-* group[=].element[=].display = "Хлорфенамин, Фенилэфрин, Кофеин  , Парацетамол"
+* group[=].element[=].display = "Хлорфенамин, Фенилэфрин, Кофеин, Парацетамол"
 * group[=].element[=].target[+].code = #N02BE71
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (5 of 8)."
@@ -16586,7 +16586,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #6124
-* group[=].element[=].display = "Дексхлорфенирамин, Фенилэфрин, Кофеин  , Парацетамол"
+* group[=].element[=].display = "Дексхлорфенирамин, Фенилэфрин, Кофеин, Парацетамол"
 * group[=].element[=].target[+].code = #N02BE71
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
@@ -16606,7 +16606,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #6130
-* group[=].element[=].display = "Тиамин , Лидокаин, Цианокобаламин, Пиридоксин"
+* group[=].element[=].display = "Тиамин, Лидокаин, Цианокобаламин, Пиридоксин"
 * group[=].element[=].target[+].code = #A11DB
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (1 of 2)."
@@ -16631,7 +16631,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #6136
-* group[=].element[=].display = "Циластатин , L-Лизина"
+* group[=].element[=].display = "Циластатин, L-Лизина"
 * group[=].element[=].target[+].code = #J01DH51
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -16661,7 +16661,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #6143
-* group[=].element[=].display = "Метилурацил , Хлорамфеникол"
+* group[=].element[=].display = "Метилурацил, Хлорамфеникол"
 * group[=].element[=].target[+].code = #D06AX02
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (1 of 2)."
@@ -17086,7 +17086,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #6242
-* group[=].element[=].display = "Напроксен, Никокодеин, Метамизол, Кофеин  , Фенобарбитал"
+* group[=].element[=].display = "Напроксен, Никокодеин, Метамизол, Кофеин, Фенобарбитал"
 * group[=].element[=].target[+].code = #N02BB72
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -17121,7 +17121,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (1 of 2)."
 * group[=].element[+].code = #6250
-* group[=].element[=].display = "Периндоприл, Амлодипин,  Розувастатин"
+* group[=].element[=].display = "Периндоприл, Амлодипин, Розувастатин"
 * group[=].element[=].target[+].code = #C10BX14
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -17356,7 +17356,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 3 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #6320
-* group[=].element[=].display = "Хлорфенамин, Фенилэфрин, Кофеин  , Парацетамол"
+* group[=].element[=].display = "Хлорфенамин, Фенилэфрин, Кофеин, Парацетамол"
 * group[=].element[=].target[+].code = #N02BE51
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -17421,12 +17421,12 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (2 of 3)."
 * group[=].element[+].code = #6333
-* group[=].element[=].display = "Кофеин  , Парацетамол, Аскорбиновая кислота"
+* group[=].element[=].display = "Кофеин, Парацетамол, Аскорбиновая кислота"
 * group[=].element[=].target[+].code = #N02BA51
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #6334
-* group[=].element[=].display = "Рибофлавин, Тиамин, Селенистая кислота, Цинк, L-Лизина, Калия йодид, Сульфат меди , Цианокобаламин, Пиридоксин"
+* group[=].element[=].display = "Рибофлавин, Тиамин, Селенистая кислота, Цинк, L-Лизина, Калия йодид, Сульфат меди, Цианокобаламин, Пиридоксин"
 * group[=].element[=].target[+].code = #A11AA03
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -17446,7 +17446,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #6338
-* group[=].element[=].display = "Карбонильное  железо , Оксид  цинка, Никотинамид, Сульфат марганца, А‑токоферола ацетат, Аскорбиновая кислота, Пантотенат кальция"
+* group[=].element[=].display = "Карбонильное железо, Оксид цинка, Никотинамид, Сульфат марганца, А‑токоферола ацетат, Аскорбиновая кислота, Пантотенат кальция"
 * group[=].element[=].target[+].code = #A11AB
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -17506,7 +17506,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (1 of 2)."
 * group[=].element[+].code = #6352
-* group[=].element[=].display = "Хлорфенамин, Фенилэфрин, Кофеин  , Парацетамол"
+* group[=].element[=].display = "Хлорфенамин, Фенилэфрин, Кофеин, Парацетамол"
 * group[=].element[=].target[+].code = #N02BE51
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; the most frequent ATC code among active DMED trade names (5 of 8)."
@@ -17696,7 +17696,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #6404
-* group[=].element[=].display = "Аргинин,  Левокарнитин"
+* group[=].element[=].display = "Аргинин, Левокарнитин"
 * group[=].element[=].target[+].code = #B05XB
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -17796,7 +17796,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #6426
-* group[=].element[=].display = "Пропифеназон, Кофеин  , Парацетамол"
+* group[=].element[=].display = "Пропифеназон, Кофеин, Парацетамол"
 * group[=].element[=].target[+].code = #N02BE51
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -17886,7 +17886,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #6451
-* group[=].element[=].display = "Фенирамин, Фенилэфрин, Кофеин  , Парацетамол"
+* group[=].element[=].display = "Фенирамин, Фенилэфрин, Кофеин, Парацетамол"
 * group[=].element[=].target[+].code = #N02BE51
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
@@ -18026,7 +18026,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #6487
-* group[=].element[=].display = "Рибофлавин, Тиамин, Столбики с рыльцами кукурузы, Цинк, Фосфат кальция, Гидроксиэтилцеллюлоза, Магния оксид, Никотинамид, Холекальциферол, Метилцеллюлоза, Фторид натрия, Сульфат марганца, Полигликолевая кислота, Сульфат меди , Цианокобаламин, Пиридоксин, А-токоферола ацетат, Железа сульфат, Гидроталцит, Аскорбиновая кислота, Сульфат кобальта, Витамин А, Кроскармеллоза, Пантотенат кальция"
+* group[=].element[=].display = "Рибофлавин, Тиамин, Столбики с рыльцами кукурузы, Цинк, Фосфат кальция, Гидроксиэтилцеллюлоза, Магния оксид, Никотинамид, Холекальциферол, Метилцеллюлоза, Фторид натрия, Сульфат марганца, Полигликолевая кислота, Сульфат меди, Цианокобаламин, Пиридоксин, А-токоферола ацетат, Железа сульфат, Гидроталцит, Аскорбиновая кислота, Сульфат кобальта, Витамин А, Кроскармеллоза, Пантотенат кальция"
 * group[=].element[=].target[+].code = #A11AA04
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
@@ -18071,7 +18071,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #6499
-* group[=].element[=].display = "Пропифеназон, Кофеин  , Парацетамол"
+* group[=].element[=].display = "Пропифеназон, Кофеин, Парацетамол"
 * group[=].element[=].target[+].code = #N02BE71
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 2 active DMED trade names carry this ATC code."
@@ -18116,7 +18116,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #6510
-* group[=].element[=].display = "Тиамин, Натрий гидрофосфат рибофлавин, Никотинамид, Экстракт плаценты, Кофеин  , пиридоксин"
+* group[=].element[=].display = "Тиамин, Натрий гидрофосфат рибофлавин, Никотинамид, Экстракт плаценты, Кофеин, пиридоксин"
 * group[=].element[=].target[+].code = #A13A
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -18521,7 +18521,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #6612
-* group[=].element[=].display = "Хвощ полевой , Опунция (кактус) инжирный, Железница узколистная, Болдо, Торичник красный"
+* group[=].element[=].display = "Хвощ полевой, Опунция (кактус) инжирный, Железница узколистная, Болдо, Торичник красный"
 * group[=].element[=].target[+].code = #G04BX
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -18561,7 +18561,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #6623
-* group[=].element[=].display = "Дротаверин, Фенирамин, Напроксен, Кофеин  , Парацетамол"
+* group[=].element[=].display = "Дротаверин, Фенирамин, Напроксен, Кофеин, Парацетамол"
 * group[=].element[=].target[+].code = #N02BB72
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
@@ -18841,7 +18841,7 @@ Description: "Maps DMED `inn_id` to the code of `Medication.code` and `Medicatio
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."
 * group[=].element[+].code = #6689
-* group[=].element[=].display = "Хлорфенамин, Кофеин  , Парацетамол, Аскорбиновая кислота"
+* group[=].element[=].display = "Хлорфенамин, Кофеин, Парацетамол, Аскорбиновая кислота"
 * group[=].element[=].target[+].code = #N02BE51
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[=].target[=].comment = "No UZ Core INN code for this combination; all 1 active DMED trade names carry this ATC code."

@@ -1,123 +1,109 @@
 CodeSystem: PrescriptionWorkflowActionCS
 Id: prescription-workflow-action-cs
-Title: "Prescription Workflow Action Codes"
+Title: "Prescription workflow action"
 Description: "Actions recorded in prescription Provenance. Provenance is sent only with a signature, when a prescription is signed at creation or signed again after editing; status changes are recorded in AuditEvent."
-* ^url = $prescription-workflow-action-cs
-* ^status = #active
-* ^experimental = false
-* ^caseSensitive = true
-* ^content = #complete
+* insert OriginalCodeSystemDraft(prescription-workflow-action-cs)
 * ^publisher = "Uzinfocom"
-* #sign "Sign prescription"
+* #sign "Retseptni imzolash"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Подписание рецепта"
-  * ^designation[+].language = #uz
-  * ^designation[=].value = "Retseptni imzolash"
+  * ^designation[+].language = #en
+  * ^designation[=].value = "Sign prescription"
 
 ValueSet: PrescriptionWorkflowActionVS
 Id: prescription-workflow-action-vs
-Title: "Prescription Workflow Actions"
+Title: "Prescription workflow action"
 Description: "Allowed actions in the DMED Prescription workflow."
-* ^url = "https://terminology.dhp.uz/fhir/integrations/ValueSet/prescription-workflow-action-vs"
-* ^status = #active
-* ^experimental = false
+* insert IntegrationsValueSet(prescription-workflow-action-vs)
+* ^status = #draft
+* ^experimental = true
 * include codes from system PrescriptionWorkflowActionCS
 
 CodeSystem: PrescriptionErrorCS
 Id: prescription-error-cs
-Title: "Prescription Integration Error Codes"
+Title: "Prescription integration error"
 Description: "Stable prescription-specific error codes used in OperationOutcome.issue.details.coding."
-* ^url = $prescription-error-cs
-* ^status = #active
-* ^experimental = false
-* ^caseSensitive = true
-* ^content = #complete
+* insert OriginalCodeSystemDraft(prescription-error-cs)
 * ^publisher = "Uzinfocom"
-* #terminology-crosswalk-not-found "Terminology crosswalk not found"
+* #terminology-crosswalk-not-found "Ma'lumotnomada kod moslashuvi topilmadi"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Не найдено соответствие кода в справочнике"
-  * ^designation[+].language = #uz
-  * ^designation[=].value = "Ma'lumotnomada kod moslashuvi topilmadi"
-* #reimbursement-eligibility-failed "Reimbursement eligibility failed"
+  * ^designation[+].language = #en
+  * ^designation[=].value = "Terminology crosswalk not found"
+* #reimbursement-eligibility-failed "Bemorda reimbursatsiya huquqi yo'q"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Пациент не имеет права на реимбурсацию"
-  * ^designation[+].language = #uz
-  * ^designation[=].value = "Bemorda reimbursatsiya huquqi yo'q"
-* #reimbursement-inn-limit-exceeded "Reimbursement INN limit exceeded"
+  * ^designation[+].language = #en
+  * ^designation[=].value = "Reimbursement eligibility failed"
+* #reimbursement-inn-limit-exceeded "XPN bo'yicha reimbursatsiya limiti oshib ketdi"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Превышен лимит реимбурсации по МНН"
-  * ^designation[+].language = #uz
-  * ^designation[=].value = "XPN bo'yicha reimbursatsiya limiti oshib ketdi"
-* #reimbursement-repeat-too-soon "Another reimbursement prescription for this INN exists in the previous 30 days"
+  * ^designation[+].language = #en
+  * ^designation[=].value = "Reimbursement INN limit exceeded"
+* #reimbursement-repeat-too-soon "So'nggi 30 kun ichida ushbu XPN bilan reimbursatsiya retsepti mavjud"
   * ^designation[0].language = #ru
   * ^designation[=].value = "За последние 30 дней уже есть реимбурсационный рецепт с этим МНН"
-  * ^designation[+].language = #uz
-  * ^designation[=].value = "So'nggi 30 kun ichida ushbu XPN bilan reimbursatsiya retsepti mavjud"
-* #reimbursement-partial-dispense-forbidden "Partial reimbursement dispense is forbidden"
+  * ^designation[+].language = #en
+  * ^designation[=].value = "Another reimbursement prescription for this INN exists in the previous 30 days"
+* #reimbursement-partial-dispense-forbidden "Reimbursatsiya retsepti bo'yicha qisman berish taqiqlangan"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Частичный отпуск по реимбурсационному рецепту запрещён"
-  * ^designation[+].language = #uz
-  * ^designation[=].value = "Reimbursatsiya retsepti bo'yicha qisman berish taqiqlangan"
-* #duration-exceeded "Prescription duration exceeds 90 days"
+  * ^designation[+].language = #en
+  * ^designation[=].value = "Partial reimbursement dispense is forbidden"
+* #duration-exceeded "Retsept muddati 90 kundan oshadi"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Длительность рецепта превышает 90 дней"
-  * ^designation[+].language = #uz
-  * ^designation[=].value = "Retsept muddati 90 kundan oshadi"
-* #review-required "Reviewer approval is required"
+  * ^designation[+].language = #en
+  * ^designation[=].value = "Prescription duration exceeds 90 days"
+* #review-required "Tekshiruvchining tasdig'i talab qilinadi"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Требуется подтверждение проверяющего"
-  * ^designation[+].language = #uz
-  * ^designation[=].value = "Tekshiruvchining tasdig'i talab qilinadi"
-* #quantity-exceeds-prescribed "Dispensed quantity exceeds the prescribed quantity"
+  * ^designation[+].language = #en
+  * ^designation[=].value = "Reviewer approval is required"
+* #quantity-exceeds-prescribed "Beriladigan miqdor buyurilgan miqdordan oshadi"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Выдаваемое количество превышает назначенное"
-  * ^designation[+].language = #uz
-  * ^designation[=].value = "Beriladigan miqdor buyurilgan miqdordan oshadi"
-* #version-conflict "Resource version conflict"
+  * ^designation[+].language = #en
+  * ^designation[=].value = "Dispensed quantity exceeds the prescribed quantity"
+* #version-conflict "Resurs versiyalari ziddiyati"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Конфликт версий ресурса"
-  * ^designation[+].language = #uz
-  * ^designation[=].value = "Resurs versiyalari ziddiyati"
+  * ^designation[+].language = #en
+  * ^designation[=].value = "Resource version conflict"
 
 ValueSet: PrescriptionErrorVS
 Id: prescription-error-vs
-Title: "Prescription Integration Errors"
+Title: "Prescription integration error"
 Description: "Allowed prescription-specific error codes."
-* ^url = "https://terminology.dhp.uz/fhir/integrations/ValueSet/prescription-error-vs"
-* ^status = #active
-* ^experimental = false
+* insert IntegrationsValueSet(prescription-error-vs)
+* ^status = #draft
+* ^experimental = true
 * include codes from system PrescriptionErrorCS
 
 CodeSystem: DMEDPrescriptionTypeCS
 Id: dmed-prescription-type-cs
-Title: "DMED Prescription API Type Codes"
+Title: "DMED prescription type"
 Description: "Source codes used by the DMED prescriptions API."
-* ^url = $dmed-prescription-type-cs
-* ^status = #active
-* ^experimental = false
-* ^caseSensitive = true
-* ^content = #complete
+* insert OriginalCodeSystemDraft(dmed-prescription-type-cs)
+* ^language = #en
 * #simple "Ordinary"
 * #reimbursement "Reimbursement"
 
 ValueSet: DMEDPrescriptionTypeVS
 Id: dmed-prescription-type-vs
-Title: "DMED Prescription API Types"
+Title: "DMED prescription type"
 Description: "Source prescription types used by DMED."
-* ^url = "https://terminology.dhp.uz/fhir/integrations/ValueSet/dmed-prescription-type-vs"
-* ^status = #active
-* ^experimental = false
+* insert IntegrationsValueSet(dmed-prescription-type-vs)
+* ^status = #draft
+* ^experimental = true
 * include codes from system DMEDPrescriptionTypeCS
 
 CodeSystem: DMEDPrescriptionStatusCS
 Id: dmed-prescription-status-cs
-Title: "DMED Prescription Status Codes"
+Title: "DMED prescription status"
 Description: "Source business statuses observed in GET /api/prescriptions/v1/prescriptions on 2026-09-17. Codes reproduce the DMED API query and payload values exactly."
-* ^url = $dmed-prescription-status-cs
-* ^status = #active
-* ^experimental = false
-* ^caseSensitive = true
-* ^content = #complete
+* insert OriginalCodeSystemDraft(dmed-prescription-status-cs)
+* ^language = #en
 * ^publisher = "Uzinfocom"
 * #approve "Approved"
   * ^designation.language = #ru
@@ -149,22 +135,18 @@ Description: "Source business statuses observed in GET /api/prescriptions/v1/pre
 
 ValueSet: DMEDPrescriptionStatusVS
 Id: dmed-prescription-status-vs
-Title: "DMED Prescription Statuses"
+Title: "DMED prescription status"
 Description: "Source statuses used by the DMED Prescription workflow."
-* ^url = "https://terminology.dhp.uz/fhir/integrations/ValueSet/dmed-prescription-status-vs"
-* ^status = #active
-* ^experimental = false
+* insert IntegrationsValueSet(dmed-prescription-status-vs)
+* ^status = #draft
+* ^experimental = true
 * include codes from system DMEDPrescriptionStatusCS
 
 CodeSystem: DMEDPrescriptionRouteCS
 Id: dmed-prescription-route-cs
-Title: "DMED Prescription Route Identifiers"
+Title: "DMED prescription route"
 Description: "Route of administration identifiers of the DMED prescriptions API (`drug_administration_route_id`, dictionary `GET /api/prescriptions/v1/drug-administration-routes`), with their Russian names as DMED shows them. Exported from the DMED test environment on 2026-11-03."
-* ^url = $dmed-prescription-route-cs
-* ^status = #active
-* ^experimental = false
-* ^caseSensitive = true
-* ^content = #complete
+* insert OriginalCodeSystemDraft(dmed-prescription-route-cs)
 * ^language = #ru
 * ^publisher = "Uzinfocom"
 * #1 "Пероральный"
@@ -226,22 +208,18 @@ Description: "Route of administration identifiers of the DMED prescriptions API 
 
 ValueSet: DMEDPrescriptionRouteVS
 Id: dmed-prescription-route-vs
-Title: "DMED Prescription Routes"
+Title: "DMED prescription route"
 Description: "All route of administration identifiers of the DMED prescriptions API."
-* ^url = "https://terminology.dhp.uz/fhir/integrations/ValueSet/dmed-prescription-route-vs"
-* ^status = #active
-* ^experimental = false
+* insert IntegrationsValueSet(dmed-prescription-route-vs)
+* ^status = #draft
+* ^experimental = true
 * include codes from system DMEDPrescriptionRouteCS
 
 CodeSystem: DMEDAdministrationMethodCS
 Id: dmed-administration-method-cs
-Title: "DMED Administration Method"
+Title: "DMED administration method"
 Description: "Administration methods of a DMED treatment course item (`administration_method`). DMED keeps them as a fixed list in its frontend, shared with the anesthesia induction methods of the surgery module; the codes are DMED's own and the displays are its Russian labels. The label of `parenteral` is shown in DMED with a typo (Пареневрально) and is corrected here. Taken from the DMED test environment on 2026-11-04."
-* ^url = $dmed-administration-method-cs
-* ^status = #active
-* ^experimental = false
-* ^caseSensitive = true
-* ^content = #complete
+* insert OriginalCodeSystemDraft(dmed-administration-method-cs)
 * ^language = #ru
 * ^publisher = "Uzinfocom"
 * #caudal "Каудально"
@@ -268,9 +246,9 @@ Description: "Administration methods of a DMED treatment course item (`administr
 
 ValueSet: DMEDAdministrationMethodVS
 Id: dmed-administration-method-vs
-Title: "DMED Administration Methods"
+Title: "DMED administration method"
 Description: "All administration methods of a DMED treatment course item."
-* ^url = "https://terminology.dhp.uz/fhir/integrations/ValueSet/dmed-administration-method-vs"
-* ^status = #active
-* ^experimental = false
+* insert IntegrationsValueSet(dmed-administration-method-vs)
+* ^status = #draft
+* ^experimental = true
 * include codes from system DMEDAdministrationMethodCS

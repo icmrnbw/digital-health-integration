@@ -8,7 +8,7 @@
 
 [Farmatsevtika qo'mitasi reyestri faol moddalar xaritasi](ConceptMap-pharmcom-registry-substance-to-inn-cm.html) INN kodlari bor preparatlardagi 1 802 ta [reyestr faol moddasidan](CodeSystem-pharmcom-registry-substance-cs.html) 1 426 tasini, tuzlar va gidratlar bilan birga, `Medication.ingredient` uchun UZ Core INN kodlari bilan bog'laydi.
 
-[Prescription MedicationDispense](StructureDefinition-prescription-medication-dispense.html) GTIN va Asl Belgisi kodlarini alohida identifikatorlarda uzatadi; berish hodisasining kaliti faqat DMED identifikatoridir. Berishdan bosh tortish `declined` holati va sabab bilan uzatiladi; DMED da u retseptni ham bekor qiladi.
+[Prescription MedicationDispense](StructureDefinition-prescription-medicationdispense.html) GTIN va Asl Belgisi kodlarini alohida identifikatorlarda uzatadi; berish hodisasining kaliti faqat DMED identifikatoridir. Berishdan bosh tortish `declined` holati va sabab bilan uzatiladi; DMED da u retseptni ham bekor qiladi.
 
 [Prescription Provenance](StructureDefinition-prescription-provenance.html) UZ Core DeviceRequest’ga ham havola qila oladi — bachadon ichi tizimiga retsept uchun.
 

@@ -2,7 +2,7 @@
 
 #### Добавлено
 
-[Prescription MedicationDispense](StructureDefinition-prescription-medication-dispense.html) передаёт GTIN и коды Асл белгиси отдельными идентификаторами; ключ выдачи — только ID DMED. Отказ в отпуске передаётся со статусом `declined` и причиной; в DMED он также отменяет рецепт.
+[Prescription MedicationDispense](StructureDefinition-prescription-medicationdispense.html) передаёт GTIN и коды Асл белгиси отдельными идентификаторами; ключ выдачи — только ID DMED. Отказ в отпуске передаётся со статусом `declined` и причиной; в DMED он также отменяет рецепт.
 
 [Prescription Provenance](StructureDefinition-prescription-provenance.html) может ссылаться и на UZ Core DeviceRequest — для рецепта на внутриматочную систему.
 

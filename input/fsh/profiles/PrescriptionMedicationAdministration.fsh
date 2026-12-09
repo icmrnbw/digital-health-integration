@@ -1,11 +1,10 @@
 Profile: PrescriptionMedicationAdministration
 Parent: UZCoreMedicationAdministration
-Id: prescription-medication-administration
-Title: "Prescription Medication Administration"
+Id: prescription-medicationadministration
+Title: "Prescription MedicationAdministration"
 Description: "Medication administration performed by healthcare personnel in a DMED treatment course. Self-administration at home is outside this profile."
-* ^status = #active
+* ^status = #draft
 * ^experimental = true
-* ^publisher = "Uzinfocom"
 * insert PrescriptionMetaSource
 
 * identifier 1..* MS
@@ -34,7 +33,7 @@ Description: "Medication administration performed by healthcare personnel in a D
 * basedOn 0..1 MS
 * basedOn only Reference(UZCoreCarePlan)
 * basedOn ^comment = "The DMED treatment course, when DHP has its CarePlan. DMED sends CarePlan only for courses created at an outpatient appointment; the course and course order ids are always sent in identifier."
-* encounter 0..1 MS
+* encounter MS
 * encounter ^comment = "The appointment Encounter the treatment course was created in, found by its DMED identifier `<appointment id>-appointment`. Not sent for courses without an appointment."
 * occurence[x] only dateTime
 * occurenceDateTime 1..1 MS

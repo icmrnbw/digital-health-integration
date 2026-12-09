@@ -27,11 +27,11 @@ Self-administration by a patient at home is not recorded as a `MedicationAdminis
 | Resource | Integration profile | Purpose |
 |---|---|---|
 | Medication | [PrescriptionMedication](StructureDefinition-prescription-medication.html) | Medication selected from the DMED medication dictionary. |
-| MedicationRequest | [PrescriptionMedicationRequest](StructureDefinition-prescription-medication-request.html) | The electronic prescription and dosage instructions. |
-| MedicationDispense | [PrescriptionMedicationDispense](StructureDefinition-prescription-medication-dispense.html) | Medication actually handed over by the pharmacy. |
-| MedicationAdministration | [PrescriptionMedicationAdministration](StructureDefinition-prescription-medication-administration.html) | Medication administered by healthcare personnel. |
+| MedicationRequest | [PrescriptionMedicationRequest](StructureDefinition-prescription-medicationrequest.html) | The electronic prescription and dosage instructions. |
+| MedicationDispense | [PrescriptionMedicationDispense](StructureDefinition-prescription-medicationdispense.html) | Medication actually handed over by the pharmacy. |
+| MedicationAdministration | [PrescriptionMedicationAdministration](StructureDefinition-prescription-medicationadministration.html) | Medication administered by healthcare personnel. |
 | Provenance | [PrescriptionProvenance](StructureDefinition-prescription-provenance.html) | Signature and authorship. |
-| MeasureReport | [PrescriptionMeasureReport](StructureDefinition-prescription-measure-report.html) | Prescription activity, fulfilment and quality reporting. |
+| MeasureReport | [PrescriptionMeasureReport](StructureDefinition-prescription-measurereport.html) | Prescription activity, fulfilment and quality reporting. |
 | AuditEvent | UZ Core AuditEvent | Access, search, update, cancellation and dispense audit. |
 
 Patient, Encounter, Practitioner, PractitionerRole, Organization, Location, Condition and RelatedPerson use the applicable UZ Core profiles. The Core `trustee` extension is reused; this IG does not define a duplicate extension.

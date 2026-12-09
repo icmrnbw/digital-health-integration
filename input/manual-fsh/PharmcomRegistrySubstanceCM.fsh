@@ -1344,7 +1344,7 @@ Description: "Maps Pharmaceutical Committee drug registry active substances (`su
 * group[=].element[=].display = "Натрия глицирризинат"
 * group[=].element[=].noMap = true
 * group[=].element[+].code = #12462
-* group[=].element[=].display = "Полиоксидоний®  (Азоксимера бромид)"
+* group[=].element[=].display = "Полиоксидоний® (Азоксимера бромид)"
 * group[=].element[=].target[+].code = #000140
 * group[=].element[=].target[=].display = "azoksimer bromid"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
@@ -1552,7 +1552,7 @@ Description: "Maps Pharmaceutical Committee drug registry active substances (`su
 * group[=].element[=].target[=].display = "sitagliptin"
 * group[=].element[=].target[=].relationship = #equivalent
 * group[=].element[+].code = #13021
-* group[=].element[=].display = "Дифенгидрамина  гидрохлорид"
+* group[=].element[=].display = "Дифенгидрамина гидрохлорид"
 * group[=].element[=].target[+].code = #002334
 * group[=].element[=].target[=].display = "difengidramin"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
@@ -2317,7 +2317,7 @@ Description: "Maps Pharmaceutical Committee drug registry active substances (`su
 * group[=].element[=].target[=].display = "teykoplanin"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #16066
-* group[=].element[=].display = "разагилина  месилата"
+* group[=].element[=].display = "разагилина месилата"
 * group[=].element[=].target[+].code = #006023
 * group[=].element[=].target[=].display = "razagilin"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
@@ -2614,7 +2614,7 @@ Description: "Maps Pharmaceutical Committee drug registry active substances (`su
 * group[=].element[=].display = "Цефоперазон натрия/Сульбактам натрия (1:1)"
 * group[=].element[=].noMap = true
 * group[=].element[+].code = #16764
-* group[=].element[=].display = "Кальций  гопантенат"
+* group[=].element[=].display = "Кальций гопантенат"
 * group[=].element[=].target[+].code = #001811
 * group[=].element[=].target[=].display = "gopanten kislotasi"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
@@ -7769,7 +7769,7 @@ Description: "Maps Pharmaceutical Committee drug registry active substances (`su
 * group[=].element[=].target[=].display = "atseklofenak"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #53047
-* group[=].element[=].display = "Рабепразол 20 мг + домперидон 30  мг пеллеты"
+* group[=].element[=].display = "Рабепразол 20 мг + домперидон 30 мг пеллеты"
 * group[=].element[=].noMap = true
 * group[=].element[+].code = #53050
 * group[=].element[=].display = "Цефазолин натрия"

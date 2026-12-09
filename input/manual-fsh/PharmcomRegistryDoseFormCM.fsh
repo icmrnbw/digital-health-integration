@@ -1494,7 +1494,7 @@ Description: "Maps Pharmaceutical Committee drug registry dose forms (`medicine_
 * group[=].element[=].target[=].display = "vena ichiga yuborish uchun eritma tayyorlash uchun kukun"
 * group[=].element[=].target[=].relationship = #equivalent
 * group[=].element[+].code = #2231
-* group[=].element[=].display = "порошок для приготовления  раствора для внутривенного введения"
+* group[=].element[=].display = "порошок для приготовления раствора для внутривенного введения"
 * group[=].element[=].target[+].code = #POW148
 * group[=].element[=].target[=].display = "vena ichiga yuborish uchun eritma tayyorlash uchun kukun"
 * group[=].element[=].target[=].relationship = #equivalent
@@ -1614,7 +1614,7 @@ Description: "Maps Pharmaceutical Committee drug registry dose forms (`medicine_
 * group[=].element[=].target[=].display = "dorivor qalamchalar"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #2266
-* group[=].element[=].display = "Таблетки замедленного  высвобождения"
+* group[=].element[=].display = "Таблетки замедленного высвобождения"
 * group[=].element[=].target[+].code = #TAB121
 * group[=].element[=].target[=].display = "taʼsiri uzaytirilgan tabletkalar"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
@@ -1634,7 +1634,7 @@ Description: "Maps Pharmaceutical Committee drug registry dose forms (`medicine_
 * group[=].element[=].target[=].display = "eritma"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #2271
-* group[=].element[=].display = "Таблетки пролонгированного действия, покрытые  оболочкой"
+* group[=].element[=].display = "Таблетки пролонгированного действия, покрытые оболочкой"
 * group[=].element[=].target[+].code = #TAB121
 * group[=].element[=].target[=].display = "taʼsiri uzaytirilgan tabletkalar"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
@@ -1799,7 +1799,7 @@ Description: "Maps Pharmaceutical Committee drug registry dose forms (`medicine_
 * group[=].element[=].target[=].display = "liofilizat"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #2344
-* group[=].element[=].display = "Порошок  для наружного применения"
+* group[=].element[=].display = "Порошок для наружного применения"
 * group[=].element[=].target[+].code = #POW104
 * group[=].element[=].target[=].display = "sirtga qo'llash uchun kukun"
 * group[=].element[=].target[=].relationship = #equivalent
@@ -2119,7 +2119,7 @@ Description: "Maps Pharmaceutical Committee drug registry dose forms (`medicine_
 * group[=].element[=].target[=].display = "dorivor bog'lam"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #2481
-* group[=].element[=].display = "Раствор для инъекций  для внутривенного введения"
+* group[=].element[=].display = "Раствор для инъекций для внутривенного введения"
 * group[=].element[=].target[+].code = #SOL106
 * group[=].element[=].target[=].display = "vena ichiga yuborish uchun eritma"
 * group[=].element[=].target[=].relationship = #equivalent
@@ -2244,7 +2244,7 @@ Description: "Maps Pharmaceutical Committee drug registry dose forms (`medicine_
 * group[=].element[=].target[=].display = "vishillovchi tabletkalar"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #2682
-* group[=].element[=].display = "Стерильный порошок  для приготовления раствора для внутримышечных и внутривенных инъекций"
+* group[=].element[=].display = "Стерильный порошок для приготовления раствора для внутримышечных и внутривенных инъекций"
 * group[=].element[=].target[+].code = #POW165
 * group[=].element[=].target[=].display = "inyeksiya uchun eritma tayyorlash uchun kukun"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
@@ -2354,7 +2354,7 @@ Description: "Maps Pharmaceutical Committee drug registry dose forms (`medicine_
 * group[=].element[=].target[=].display = "ichga qabul qilish uchun suspenziya"
 * group[=].element[=].target[=].relationship = #equivalent
 * group[=].element[+].code = #2860
-* group[=].element[=].display = "Гель  офтальмологический стерильный"
+* group[=].element[=].display = "Гель офтальмологический стерильный"
 * group[=].element[=].target[+].code = #GEL103
 * group[=].element[=].target[=].display = "ko'z geli"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
@@ -2364,7 +2364,7 @@ Description: "Maps Pharmaceutical Committee drug registry dose forms (`medicine_
 * group[=].element[=].target[=].display = "endotraxeal yuborish uchun suspenziya tayyorlash uchun liofilizat"
 * group[=].element[=].target[=].relationship = #equivalent
 * group[=].element[+].code = #2960
-* group[=].element[=].display = "Эмульсия для внутривенной  инъекции и инфузий"
+* group[=].element[=].display = "Эмульсия для внутривенной инъекции и инфузий"
 * group[=].element[=].target[+].code = #EMU101
 * group[=].element[=].target[=].display = "emulsiya"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
@@ -2474,7 +2474,7 @@ Description: "Maps Pharmaceutical Committee drug registry dose forms (`medicine_
 * group[=].element[=].target[=].display = "ko'z surtmasi"
 * group[=].element[=].target[=].relationship = #equivalent
 * group[=].element[+].code = #3265
-* group[=].element[=].display = "Таблетки, покрытые  пленочной оболочкой  с пролонгированным высвобождением"
+* group[=].element[=].display = "Таблетки, покрытые пленочной оболочкой с пролонгированным высвобождением"
 * group[=].element[=].target[+].code = #TAB121
 * group[=].element[=].target[=].display = "taʼsiri uzaytirilgan tabletkalar"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
@@ -2919,7 +2919,7 @@ Description: "Maps Pharmaceutical Committee drug registry dose forms (`medicine_
 * group[=].element[=].target[=].display = "erituvchi"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #5220
-* group[=].element[=].display = "Гранулы натуральные  со вкусом лимона"
+* group[=].element[=].display = "Гранулы натуральные со вкусом лимона"
 * group[=].element[=].target[+].code = #GRA101
 * group[=].element[=].target[=].display = "granulalar"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
@@ -3259,5 +3259,5 @@ Description: "Maps Pharmaceutical Committee drug registry dose forms (`medicine_
 * group[=].element[=].target[=].display = "infuziya uchun eritma tayyorlash uchun liofilizat"
 * group[=].element[=].target[=].relationship = #equivalent
 * group[=].element[+].code = #6380
-* group[=].element[=].display = "в комплекте с  канюля для переливания жидкости"
+* group[=].element[=].display = "в комплекте с канюля для переливания жидкости"
 * group[=].element[=].noMap = true

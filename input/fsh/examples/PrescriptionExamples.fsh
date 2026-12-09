@@ -1,14 +1,14 @@
 Instance: example-prescription-organization
 InstanceOf: UZCoreOrganization
 Usage: #example
-Title: "Prescription Organization Example"
+Title: "Example UZ Core Organization - Prescribing Clinic"
 Description: "Example outpatient organization used by the prescription workflow examples."
 * name = "Example family polyclinic"
 
 Instance: example-prescription-patient
 InstanceOf: UZCorePatient
 Usage: #example
-Title: "Prescription Patient Example"
+Title: "Example UZ Core Patient - Prescription Patient"
 Description: "Example patient used by the prescription workflow examples."
 * identifier[nationalId]
   * system = "https://dhp.uz/fhir/core/sid/pid/uz/ni"
@@ -25,7 +25,8 @@ Description: "Example patient used by the prescription workflow examples."
 Instance: example-prescriber
 InstanceOf: UZCorePractitioner
 Usage: #example
-Title: "Prescription Prescriber Example"
+Title: "Example UZ Core Practitioner - Prescriber"
+Description: "Doctor who writes and signs the prescriptions."
 * active = true
 * name
   * use = #official
@@ -35,7 +36,8 @@ Title: "Prescription Prescriber Example"
 Instance: example-prescription-reviewer
 InstanceOf: UZCorePractitioner
 Usage: #example
-Title: "Prescription Reviewer Example"
+Title: "Example UZ Core Practitioner - Prescription Reviewer"
+Description: "Practitioner who approves reimbursement prescriptions before they can be dispensed."
 * active = true
 * name
   * use = #official
@@ -45,7 +47,8 @@ Title: "Prescription Reviewer Example"
 Instance: example-prescription-pharmacist
 InstanceOf: UZCorePractitioner
 Usage: #example
-Title: "Prescription Pharmacist Example"
+Title: "Example UZ Core Practitioner - Pharmacist"
+Description: "Pharmacist who dispenses medicines against the prescriptions."
 * active = true
 * name
   * use = #official
@@ -55,7 +58,8 @@ Title: "Prescription Pharmacist Example"
 Instance: example-prescription-nurse
 InstanceOf: UZCorePractitioner
 Usage: #example
-Title: "Prescription Nurse Example"
+Title: "Example UZ Core Practitioner - Nurse"
+Description: "Nurse who administers medicines in a treatment course."
 * active = true
 * name
   * use = #official
@@ -65,7 +69,8 @@ Title: "Prescription Nurse Example"
 Instance: example-prescriber-role
 InstanceOf: UZCorePractitionerRole
 Usage: #example
-Title: "Prescription Prescriber Role Example"
+Title: "Example UZ Core PractitionerRole - Prescriber"
+Description: "Role of the prescribing doctor at the clinic."
 * active = true
 * practitioner = Reference(example-prescriber)
 * organization = Reference(example-prescription-organization)
@@ -74,7 +79,8 @@ Title: "Prescription Prescriber Role Example"
 Instance: example-prescription-reviewer-role
 InstanceOf: UZCorePractitionerRole
 Usage: #example
-Title: "Prescription Reviewer Role Example"
+Title: "Example UZ Core PractitionerRole - Prescription Reviewer"
+Description: "Role of the practitioner who approves reimbursement prescriptions."
 * active = true
 * practitioner = Reference(example-prescription-reviewer)
 * organization = Reference(example-prescription-organization)
@@ -83,7 +89,8 @@ Title: "Prescription Reviewer Role Example"
 Instance: example-pharmacist-role
 InstanceOf: UZCorePractitionerRole
 Usage: #example
-Title: "Prescription Pharmacist Role Example"
+Title: "Example UZ Core PractitionerRole - Pharmacist"
+Description: "Role of the pharmacist at the dispensing pharmacy."
 * active = true
 * practitioner = Reference(example-prescription-pharmacist)
 * organization = Reference(example-prescription-organization)
@@ -92,7 +99,8 @@ Title: "Prescription Pharmacist Role Example"
 Instance: example-nurse-role
 InstanceOf: UZCorePractitionerRole
 Usage: #example
-Title: "Prescription Nurse Role Example"
+Title: "Example UZ Core PractitionerRole - Nurse"
+Description: "Role of the nurse who administers medicines in a treatment course."
 * active = true
 * practitioner = Reference(example-prescription-nurse)
 * organization = Reference(example-prescription-organization)
@@ -101,7 +109,8 @@ Title: "Prescription Nurse Role Example"
 Instance: example-prescription-condition
 InstanceOf: UZCoreCondition
 Usage: #example
-Title: "Prescription Clinical Indication Example"
+Title: "Example UZ Core Condition - Prescription Indication"
+Description: "Condition the ordinary prescription is written for."
 * clinicalStatus = $condition-clinical#active "Active"
 * verificationStatus = $condition-ver-status#confirmed "Confirmed"
 * code = $icd-10#J06.9 "Acute upper respiratory infection, unspecified"
@@ -112,7 +121,8 @@ Title: "Prescription Clinical Indication Example"
 Instance: example-reimbursement-condition
 InstanceOf: UZCoreCondition
 Usage: #example
-Title: "Prescription Reimbursement Diagnosis Example"
+Title: "Example UZ Core Condition - Reimbursement Diagnosis"
+Description: "Diagnosis that makes the patient eligible for a reimbursement prescription."
 * clinicalStatus = $condition-clinical#active "Active"
 * verificationStatus = $condition-ver-status#confirmed "Confirmed"
 * code = $icd-10#E11.9 "Type 2 diabetes mellitus : Without complications"
@@ -123,7 +133,7 @@ Title: "Prescription Reimbursement Diagnosis Example"
 Instance: example-prescription-medication
 InstanceOf: PrescriptionMedication
 Usage: #example
-Title: "Prescription Medication Example"
+Title: "Example Prescription Medication - Registry Product"
 Description: "Paracetamol tablets: a DMED trade name with its Pharmaceutical Committee registry identifier."
 * meta.source = $dmed-prescription-source
 * language = #en
@@ -136,7 +146,7 @@ Description: "Paracetamol tablets: a DMED trade name with its Pharmaceutical Com
 Instance: example-prescription-course-medication
 InstanceOf: PrescriptionMedication
 Usage: #example
-Title: "Prescription Treatment Course Medication Example"
+Title: "Example Prescription Medication - Treatment Course Medicine"
 Description: "A DMED ward stock item of paracetamol tablets, one batch, administered in a treatment course."
 * meta.source = $dmed-prescription-source
 * language = #en
@@ -153,7 +163,7 @@ Description: "A DMED ward stock item of paracetamol tablets, one batch, administ
 Instance: example-prescription-medication-batch
 InstanceOf: PrescriptionMedication
 Usage: #example
-Title: "Prescription Dispensed Batch Example"
+Title: "Example Prescription Medication - Dispensed Batch"
 Description: "The batch of paracetamol tablets actually dispensed, shared by all dispenses of this batch."
 * meta.source = $dmed-prescription-source
 * language = #en
@@ -169,7 +179,7 @@ Description: "The batch of paracetamol tablets actually dispensed, shared by all
 Instance: example-ordinary-prescription
 InstanceOf: PrescriptionMedicationRequest
 Usage: #example
-Title: "Ordinary Prescription Example"
+Title: "Example Prescription MedicationRequest - Ordinary Prescription"
 Description: "An ordinary prescription for one tablet three times a day for 30 days, matching the calculation example in the Prescription source document."
 * meta.source = $dmed-prescription-source
 * identifier[dmedPrescription].value = "A00012076"
@@ -220,7 +230,7 @@ Description: "An ordinary prescription for one tablet three times a day for 30 d
 Instance: example-reimbursement-prescription
 InstanceOf: PrescriptionMedicationRequest
 Usage: #example
-Title: "Reimbursement Prescription Example"
+Title: "Example Prescription MedicationRequest - Reimbursement Prescription"
 Description: "A 30-day reimbursement prescription awaiting reviewer confirmation."
 * meta.source = $dmed-prescription-source
 * identifier[dmedPrescription].value = "R00012077"
@@ -270,7 +280,7 @@ Description: "A 30-day reimbursement prescription awaiting reviewer confirmation
 Instance: example-prescription-dispense
 InstanceOf: PrescriptionMedicationDispense
 Usage: #example
-Title: "Prescription Dispense Example"
+Title: "Example Prescription MedicationDispense - Completed Dispense"
 Description: "An allowed partial dispense of 80 tablets from one batch against an ordinary prescription for 90 tablets."
 * meta.source = $dmed-prescription-source
 * identifier[dmedDispense].value = "DISP-A00012076-01"
@@ -296,7 +306,7 @@ Description: "An allowed partial dispense of 80 tablets from one batch against a
 Instance: example-prescription-dispense-declined
 InstanceOf: PrescriptionMedicationDispense
 Usage: #example
-Title: "Prescription Declined Dispense Example"
+Title: "Example Prescription MedicationDispense - Declined Dispense"
 Description: "A pharmacy refusal to dispense because the product is unavailable; DMED cancels the prescription at the same time."
 * meta.source = $dmed-prescription-source
 * identifier[dmedDispense].value = "DISP-A00012076-02"
@@ -312,7 +322,7 @@ Description: "A pharmacy refusal to dispense because the product is unavailable;
 Instance: example-prescription-administration
 InstanceOf: PrescriptionMedicationAdministration
 Usage: #example
-Title: "Prescription Medication Administration Example"
+Title: "Example Prescription MedicationAdministration - Administration in a Treatment Course"
 Description: "A medication dose from a DMED treatment course administered by healthcare personnel."
 * meta.source = $dmed-prescription-source
 * identifier[dmedAdministration].value = "ADM-A00012076-01"
@@ -339,7 +349,7 @@ Description: "A medication dose from a DMED treatment course administered by hea
 Instance: example-prescription-signature
 InstanceOf: PrescriptionProvenance
 Usage: #example
-Title: "Prescription Signature Provenance Example"
+Title: "Example Prescription Provenance - Prescription Signature"
 Description: "Digital signature of a specific prescription version."
 * meta.source = $dmed-prescription-source
 * target = Reference(example-ordinary-prescription)
@@ -399,7 +409,7 @@ RuleSet: PrescriptionExampleOrdinaryBody
 Instance: example-prescription-on-hold
 InstanceOf: PrescriptionMedicationRequest
 Usage: #example
-Title: "Prescription Returned for Revision Example"
+Title: "Example Prescription MedicationRequest - Returned for Revision"
 Description: "A reimbursement prescription the clinic reviewer returned to the doctor for revision."
 * meta.source = $dmed-prescription-source
 * identifier[dmedPrescription].value = "R00012078"
@@ -449,7 +459,7 @@ Description: "A reimbursement prescription the clinic reviewer returned to the d
 Instance: example-prescription-cancelled
 InstanceOf: PrescriptionMedicationRequest
 Usage: #example
-Title: "Cancelled Prescription Example"
+Title: "Example Prescription MedicationRequest - Cancelled Prescription"
 Description: "An ordinary prescription cancelled by the doctor because of a medical contraindication."
 * insert PrescriptionExampleOrdinaryBody
 * identifier[dmedPrescription].value = "A00012079"
@@ -467,7 +477,7 @@ Description: "An ordinary prescription cancelled by the doctor because of a medi
 Instance: example-prescription-renewed
 InstanceOf: PrescriptionMedicationRequest
 Usage: #example
-Title: "Renewed Prescription Example"
+Title: "Example Prescription MedicationRequest - Renewed Prescription"
 Description: "A renewal: a new prescription with a new DMED number. DMED does not keep a link to the earlier prescription, so priorPrescription is not filled."
 * insert PrescriptionExampleOrdinaryBody
 * identifier[dmedPrescription].value = "A00012190"
@@ -482,7 +492,7 @@ Description: "A renewal: a new prescription with a new DMED number. DMED does no
 Instance: example-prescription-administration-not-done
 InstanceOf: PrescriptionMedicationAdministration
 Usage: #example
-Title: "Prescription Administration Not Done Example"
+Title: "Example Prescription MedicationAdministration - Administration Not Done"
 Description: "A scheduled dose from a DMED treatment course that was not given."
 * meta.source = $dmed-prescription-source
 * identifier[dmedAdministration].value = "ADM-A00012076-02"
@@ -508,7 +518,7 @@ Description: "A scheduled dose from a DMED treatment course that was not given."
 Instance: example-prescription-operation-outcome
 InstanceOf: OperationOutcome
 Usage: #example
-Title: "Prescription Business Rule Error Example"
+Title: "Example OperationOutcome - Prescription Business Rule Error"
 Description: "OperationOutcome returned when a DMED terminology value has no approved crosswalk."
 * issue.severity = #error
 * issue.code = #business-rule
@@ -519,7 +529,7 @@ Description: "OperationOutcome returned when a DMED terminology value has no app
 Instance: example-prescription-transaction
 InstanceOf: Bundle
 Usage: #example
-Title: "Prescription Transaction Example"
+Title: "Example Bundle - Prescription Transaction"
 Description: "Atomic creation of a medication, an ordinary prescription and its signature provenance."
 * type = #transaction
 * timestamp = "2026-09-17T09:01:05+05:00"
@@ -547,7 +557,7 @@ Description: "Atomic creation of a medication, an ordinary prescription and its 
 Instance: example-prescription-dispense-transaction
 InstanceOf: Bundle
 Usage: #example
-Title: "Prescription Dispense Transaction Example"
+Title: "Example Bundle - Dispense Transaction"
 Description: "A dispense from one batch: the batch Medication is found or created by box group ID and lot number, then the dispense and its charge are created."
 * type = #transaction
 * timestamp = "2026-09-18T10:40:05+05:00"
@@ -564,19 +574,19 @@ Description: "A dispense from one batch: the batch Medication is found or create
   * request
     * method = #POST
     * url = "MedicationDispense"
-    * ifNoneExist = "identifier=https://dhp.uz/fhir/core/sid/dispense/uz/dmed|DISP-A00012076-01"
+    * ifNoneExist = "identifier=https://dhp.uz/fhir/core/sid/doc/uz/dmed-dispense|DISP-A00012076-01"
 * entry[+]
   * fullUrl = "https://example.org/fhir/ChargeItem/example-prescription-dispense-charge"
   * resource = example-prescription-dispense-charge
   * request
     * method = #POST
     * url = "ChargeItem"
-    * ifNoneExist = "identifier=https://dhp.uz/fhir/core/sid/dispense/uz/dmed|DISP-A00012076-01"
+    * ifNoneExist = "identifier=https://dhp.uz/fhir/core/sid/doc/uz/dmed-dispense|DISP-A00012076-01"
 
 Instance: example-prescription-transaction-response
 InstanceOf: Bundle
 Usage: #example
-Title: "Prescription Transaction Response Example"
+Title: "Example Bundle - Prescription Transaction Response"
 Description: "DHP response to the prescription transaction: the medication already existed, the prescription and its provenance were created."
 * type = #transaction-response
 * timestamp = "2026-09-17T09:01:06+05:00"
@@ -595,7 +605,7 @@ Description: "DHP response to the prescription transaction: the medication alrea
 Instance: example-prescription-dispense-charge
 InstanceOf: UZCoreChargeItem
 Usage: #example
-Title: "Prescription Dispense Charge Example"
+Title: "Example UZ Core ChargeItem - Dispense Charge"
 Description: "Total sale amount of one DMED dispense line, separate from any reimbursement benefit."
 * identifier
   * system = $dmed-dispense-id

@@ -977,7 +977,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Pyridoxine hydrochloride"
 * #1919 "Difengidramin gidroxlorid"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Дифенгидрамина  гидрохлорид"
+  * ^designation[=].value = "Дифенгидрамина гидрохлорид"
   * ^designation[+].language = #en
   * ^designation[=].value = "Diphenhydramine hydrochloride"
 * #1920 "Edavron"
@@ -2362,7 +2362,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Rose hips"
 * #2197 "Afsonak o'ti"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Термопсиса ланцетного  трава"
+  * ^designation[=].value = "Термопсиса ланцетного трава"
   * ^designation[+].language = #en
   * ^designation[=].value = "Thermopsis lanceolata grass"
 * #2198 "saxaroza"
@@ -3602,7 +3602,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Carbidopa"
 * #2445 "Perindopril tert-butilamin"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Периндоприла  терт-бутиламина"
+  * ^designation[=].value = "Периндоприла терт-бутиламина"
   * ^designation[+].language = #en
   * ^designation[=].value = "Perindopril tert-butylamine"
 * #2446 "Metilsalisilat"
@@ -5262,7 +5262,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Carbonyl iron"
 * #2777 "Rux oksid"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Оксид  цинка"
+  * ^designation[=].value = "Оксид цинка"
   * ^designation[+].language = #en
   * ^designation[=].value = "Zinc oxide"
 * #2778 "Marganes (II) sulfat"
@@ -5462,22 +5462,22 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Sulfur precipitated"
 * #2817 "Odam papilloma virusi L1 oqsilining 6-turi"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Тип 6 L1 белка вирус папилломы  человека"
+  * ^designation[=].value = "Тип 6 L1 белка вирус папилломы человека"
   * ^designation[+].language = #en
   * ^designation[=].value = "Human papillomavirus type 6 L1 protein"
 * #2818 "Odam papilloma virusi L1 oqsilining 11-turi"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Тип 11 L1 белка вирус папилломы  человека"
+  * ^designation[=].value = "Тип 11 L1 белка вирус папилломы человека"
   * ^designation[+].language = #en
   * ^designation[=].value = "Human papillomavirus type 11 L1 protein"
 * #2819 "Odam papilloma virusi L1 oqsilining 16-turi"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Тип 16 L1 белка вирус папилломы  человека"
+  * ^designation[=].value = "Тип 16 L1 белка вирус папилломы человека"
   * ^designation[+].language = #en
   * ^designation[=].value = "Human papillomavirus type 16 L1 protein"
 * #2820 "Odam papilloma virusi L1 oqsilining 18-turi"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Тип 18 L1 белка  вирус папилломы  человека"
+  * ^designation[=].value = "Тип 18 L1 белка вирус папилломы человека"
   * ^designation[+].language = #en
   * ^designation[=].value = "Human papillomavirus type 18 L1 protein"
 * #2821 "Asetilsistein"
@@ -5527,7 +5527,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Kanamycin"
 * #2830 "Kalsiy gopantenat"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Кальций  гопантенат"
+  * ^designation[=].value = "Кальций гопантенат"
   * ^designation[+].language = #en
   * ^designation[=].value = "Calcium hopantenate"
 * #2831 "Donepezilla gidroxlorid monogidrat"
@@ -7537,7 +7537,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Human albumin"
 * #3232 "Bosh miya po‘stlog‘i fosfolipidlari"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "фосфолипиды коры  головного мозга"
+  * ^designation[=].value = "фосфолипиды коры головного мозга"
   * ^designation[+].language = #en
   * ^designation[=].value = "Phospholipids of the cerebral cortex"
 * #3233 "Sitron ekstarkti"
@@ -8012,7 +8012,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Iron (II) sulfate, dried"
 * #3327 "A (H1N1) turdagi gripp virusining gemagglyutinin tarkibli antigeni"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Антиген вируса гриппа типа А (H1N1)  с содержанием гемагглютинина"
+  * ^designation[=].value = "Антиген вируса гриппа типа А (H1N1) с содержанием гемагглютинина"
   * ^designation[+].language = #en
   * ^designation[=].value = "Influenza virus type A (H1N1) antigen containing hemagglutinin"
 * #3328 "A (H3N2) turdagi gripp virusining gemagglyutinin tarkibli antigeni"
@@ -8032,7 +8032,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Influenza virus type B antigen (Victoria line) with hemagglutinin content"
 * #3331 "Polioksidoniy® (Azoksimera bromid)"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Полиоксидоний®  (Азоксимера бромид)"
+  * ^designation[=].value = "Полиоксидоний® (Азоксимера бромид)"
   * ^designation[+].language = #en
   * ^designation[=].value = "Polyoxidonium® (Azoximer bromide)"
 * #3332 "Uch bo‘lakli qoraqat"
@@ -8087,7 +8087,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Iron(III) Hydroxide Polymaltose"
 * #3342 "Kaliy va natriy etidronat digidrat"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Калия и натрия этидроната  дигидрат"
+  * ^designation[=].value = "Калия и натрия этидроната дигидрат"
   * ^designation[+].language = #en
   * ^designation[=].value = "Potassium and sodium etidronate dihydrate"
 * #3343 "Mikronizirlangan progesteron"
@@ -8245,7 +8245,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Сухой экстракт Леспедецы головчатой"
   * ^designation[+].language = #en
   * ^designation[=].value = "Dry extract of Lespedeza capitate"
-* #3374 "Ikkiuyli  gazandao't ildizining quruq ekstrakti"
+* #3374 "Ikkiuyli gazandao't ildizining quruq ekstrakti"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Сухой экстракт корней крапивы двудомной"
   * ^designation[+].language = #en
@@ -9462,7 +9462,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Magnesium carbonate"
 * #3617 "Razagilin mesilat"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "разагилина  месилата"
+  * ^designation[=].value = "разагилина месилата"
   * ^designation[+].language = #en
   * ^designation[=].value = "Rasagiline mesilate"
 * #3618 "L-alanil-l-glutamin"
@@ -10920,7 +10920,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Опадрай серый 04F575000"
   * ^designation[+].language = #en
   * ^designation[=].value = "Opadry gray 04F575000"
-* #3909 "Eklipti oq o‘ti  quyuq ekstrakti"
+* #3909 "Eklipti oq o‘ti quyuq ekstrakti"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Эклипты белой травы экстракт густой"
   * ^designation[+].language = #en
@@ -12507,7 +12507,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "N-acetylcysteine"
 * #4226 "Gipotalamus fosfolipidlari"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Фосфолипиды  гипоталамуса"
+  * ^designation[=].value = "Фосфолипиды гипоталамуса"
   * ^designation[+].language = #en
   * ^designation[=].value = "Phospholipids of the hypothalamus"
 * #4227 "Tenofovir alafenamid gemifumarat"
@@ -12970,7 +12970,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Клотримазол, Метронидазол, Хлоргексидин"
   * ^designation[+].language = #en
   * ^designation[=].value = "Клотримазол, Метронидазол, Хлоргексидин"
-* #4319 "Piridoksin gidroxlorid  , Tiamin, L-lizin gidroxlorid, Povidon, Karnitin, Siprogeptadin"
+* #4319 "Piridoksin gidroxlorid, Tiamin, L-lizin gidroxlorid, Povidon, Karnitin, Siprogeptadin"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Пиридоксина гидрохлорид, Тиамин, L-Лизина гидрохлорид, Повидон, Карнитин, Ципрогептадин"
   * ^designation[+].language = #en
@@ -13000,12 +13000,12 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Сульфаметоксазол, Триметоприм"
   * ^designation[+].language = #en
   * ^designation[=].value = "Sulfamethoxazole, Trimethoprim"
-* #4325 "Kaliy xlorid, Glisin, Sorbitol  , L-Asparagin kislotasi, Magniy xlorid deksagidrat, L-arginin, L-Leysin, L-fenilalanin, L-lizin gidroxlorid, L-valin, L-izoleysin, L-Glyutamin kislota, L-gistidin, L-metionin, L-triptofan, Natriy atsetat trigidrat, Natriy gidroksid, L-alanin"
+* #4325 "Kaliy xlorid, Glisin, Sorbitol, L-Asparagin kislotasi, Magniy xlorid deksagidrat, L-arginin, L-Leysin, L-fenilalanin, L-lizin gidroxlorid, L-valin, L-izoleysin, L-Glyutamin kislota, L-gistidin, L-metionin, L-triptofan, Natriy atsetat trigidrat, Natriy gidroksid, L-alanin"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Калия хлорид, Глицин, Сорбитол, L-Аспарагиновая кислота, Магния хлорид гексагидрат, L-аргинин, L-лейцин, L-фенилаланин, L-Лизина гидрохлорид, L-валин, L-изолейцин, L- глютаминовая кислота, L-гистидин, L-метионин, L-триптофан, Натрия ацетата тригидрата, Натрия гидроксид, L-аланин"
   * ^designation[+].language = #en
   * ^designation[=].value = "Potassium chloride, Glycine, Sorbitol, L-Aspartic acid, Magnesium chloride hexahydrate, L-arginine, L-leucine, L-phenylalanine, L-Lysine hydrochloride, L-valine, L-isoleucine, L-glutamic acid, L-histidine, L-methionine, L-tryptophan, Sodium acetate trihydrate, Sodium hydroxide, L-alanine"
-* #4326 "L-arginin gidroxlorid  , L-Leysin, L-fenilalanin, L-valin, L-izoleysin, L-reonin, L-metionin, L-triptofan, L-lizin asetat"
+* #4326 "L-arginin gidroxlorid, L-Leysin, L-fenilalanin, L-valin, L-izoleysin, L-reonin, L-metionin, L-triptofan, L-lizin asetat"
   * ^designation[0].language = #ru
   * ^designation[=].value = "L-аргинина гидрохлорид, L-лейцин, L-фенилаланин, L-валин, L-изолейцин, L-Треонин, L-метионин, L-триптофан, L-лизина ацетат"
   * ^designation[+].language = #en
@@ -13025,7 +13025,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Гидрохлоротиазид, Лозартан"
   * ^designation[+].language = #en
   * ^designation[=].value = "Гидрохлоротиазид, Лозартан"
-* #4330 "Piridoksin gidroxlorid  , Pirasin"
+* #4330 "Piridoksin gidroxlorid, Pirasin"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Пиридоксина гидрохлорид, Пирацин"
   * ^designation[+].language = #en
@@ -13055,7 +13055,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Цитиколин, Амантадин"
   * ^designation[+].language = #en
   * ^designation[=].value = "Citicoline, Amantadine"
-* #4336 "Glisin, L-arginin gidroxlorid  , L-Asparagin kislotasi, L-Leysin, L-lizin gidroxlorid"
+* #4336 "Glisin, L-arginin gidroxlorid, L-Asparagin kislotasi, L-Leysin, L-lizin gidroxlorid"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Глицин, L-аргинина гидрохлорид, L-Аспарагиновая кислота, L-лейцин, L-Лизина гидрохлорид"
   * ^designation[+].language = #en
@@ -13085,12 +13085,12 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Цианокобаламин, Тиамина гидрохлорид, Пиридоксина гидрохлорид"
   * ^designation[+].language = #en
   * ^designation[=].value = "Cyanocobalamin, Thiamine hydrochloride, Pyridoxine hydrochloride"
-* #4342 "L-arginin gidroxlorid  , L-fenilalanin, L-Glyutamin kislota, Ksilitol, L-Glisin, L-alanin"
+* #4342 "L-arginin gidroxlorid, L-fenilalanin, L-Glyutamin kislota, Ksilitol, L-Glisin, L-alanin"
   * ^designation[0].language = #ru
   * ^designation[=].value = "L-аргинина гидрохлорид, L-фенилаланин, L- глютаминовая кислота, ксилитол, L-Глицин, L-аланин"
   * ^designation[+].language = #en
   * ^designation[=].value = "L-arginine hydrochloride, L-phenylalanine, L-glutamic acid, Xylitol, L-Glycine, L-alanine"
-* #4343 "Natriy xlorid, Kaliy xlorid, Kalsiy xlorid, Magniy xlorid  , Glyukoza, Asetat natriy, Ksilitol"
+* #4343 "Natriy xlorid, Kaliy xlorid, Kalsiy xlorid, Magniy xlorid, Glyukoza, Asetat natriy, Ksilitol"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Натрия хлорид, Калия хлорид, Кальция хлорид, Магния хлорид, Глюкоза, Ацетат натрия, ксилитол"
   * ^designation[+].language = #en
@@ -13100,7 +13100,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "L-Лизина гидрохлорид, Эсцин натрия"
   * ^designation[+].language = #en
   * ^designation[=].value = "L-Lysine hydrochloride, Escin sodium"
-* #4345 "L-arginin gidroxlorid  , Levokarnitin"
+* #4345 "L-arginin gidroxlorid, Levokarnitin"
   * ^designation[0].language = #ru
   * ^designation[=].value = "L-аргинина гидрохлорид, Левокарнитин"
   * ^designation[+].language = #en
@@ -13110,9 +13110,9 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Симетикон, Альверина цитрат"
   * ^designation[+].language = #en
   * ^designation[=].value = "Simethicone, Alverine citrate"
-* #4347 "Parasetamol, Kofein  , Propifenazon"
+* #4347 "Parasetamol, Kofein, Propifenazon"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Парацетамол, Кофеин  , пропифеназон"
+  * ^designation[=].value = "Парацетамол, Кофеин, пропифеназон"
   * ^designation[+].language = #en
   * ^designation[=].value = "Paracetamol, Caffeine, Propyphenazone"
 * #4348 "Natriy xlorid, Gidroksietil kraxmal-130/042"
@@ -13125,12 +13125,12 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "натрий цитрат, калия цитрат, Лимонная кислота"
   * ^designation[+].language = #en
   * ^designation[=].value = "Sodium citrate, Potassium citrate, Citric acid"
-* #4350 "Kofein  , Natriy benzoat (Emprove ® Exp)"
+* #4350 "Kofein, Natriy benzoat (Emprove ® Exp)"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Кофеин  , Натрия бензоат (Emprove ® Exp)"
+  * ^designation[=].value = "Кофеин, Натрия бензоат (Emprove ® Exp)"
   * ^designation[+].language = #en
   * ^designation[=].value = "Caffeine, Sodium Benzoate (Emprove ® Exp)"
-* #4351 "Natriy xlorid, Kaliy xlorid, Sorbitol  , Natriy laktat, Magniy xlorid deksagidrat, Kalsiy digidrati xlorid"
+* #4351 "Natriy xlorid, Kaliy xlorid, Sorbitol, Natriy laktat, Magniy xlorid deksagidrat, Kalsiy digidrati xlorid"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Натрия хлорид, Калия хлорид, Сорбитол, натрий лактат, Магния хлорид гексагидрат, Дигидрата кальция хлорида"
   * ^designation[+].language = #en
@@ -13140,7 +13140,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Цефтриаксон, Сульбактам натрия"
   * ^designation[+].language = #en
   * ^designation[=].value = "Ceftriaxone, Sulbactam"
-* #4353 "Piridoksin gidroxlorid  , Magniy laktat  , Magniy pidolat"
+* #4353 "Piridoksin gidroxlorid, Magniy laktat, Magniy pidolat"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Пиридоксина гидрохлорид, Магния лактат, Магния пидолат"
   * ^designation[+].language = #en
@@ -13190,7 +13190,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Дифтерийный анатоксин, Столбнячный антитоксин"
   * ^designation[+].language = #en
   * ^designation[=].value = "Diphtheria toxoid, Tetanus antitoxin"
-* #4363 "Natriy xlorid, Kaliy xlorid, Magniy xlorid  , Sorbitol  , Natriy laktat, Kalsiy xlor"
+* #4363 "Natriy xlorid, Kaliy xlorid, Magniy xlorid, Sorbitol, Natriy laktat, Kalsiy xlor"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Натрия хлорид, Калия хлорид, Магния хлорид, Сорбитол, натрий лактат, Кальций хлор"
   * ^designation[+].language = #en
@@ -13250,7 +13250,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "новокаин, СУЛЬФОКАМФОКАИН"
   * ^designation[+].language = #en
   * ^designation[=].value = "Novocaine, SULPHOCAMPHOCAINE"
-* #4375 "Natriy xlorid, Kaliy xlorid, Kalsiy xlorid, Magniy xlorid  , Sorbitol  , Natriy laktat"
+* #4375 "Natriy xlorid, Kaliy xlorid, Kalsiy xlorid, Magniy xlorid, Sorbitol, Natriy laktat"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Натрия хлорид, Калия хлорид, Кальция хлорид, Магния хлорид, Сорбитол, натрий лактат"
   * ^designation[+].language = #en
@@ -13305,7 +13305,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Амлодипин, Розувастатин, Периндоприл"
   * ^designation[+].language = #en
   * ^designation[=].value = "Amlodipine, Rosuvastatin, Rosuvastatin"
-* #4386 "Natriy xlorid, Kaliy xlorid, Kalsiy xlorid, Magniy xlorid  , Qahrabo kislotasi"
+* #4386 "Natriy xlorid, Kaliy xlorid, Kalsiy xlorid, Magniy xlorid, Qahrabo kislotasi"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Натрия хлорид, Калия хлорид, Кальция хлорид, Магния хлорид, Янтарная кислота"
   * ^designation[+].language = #en
@@ -13330,17 +13330,17 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Гидрохлоротиазид, кандесартана"
   * ^designation[+].language = #en
   * ^designation[=].value = "Hydrochlorothiazide, Candesartana"
-* #4391 "Glisin, Sorbitol  , L-arginin, L-Leysin, L-fenilalanin, L-valin, L-izoleysin, L-lizin"
+* #4391 "Glisin, Sorbitol, L-arginin, L-Leysin, L-fenilalanin, L-valin, L-izoleysin, L-lizin"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Глицин, Сорбитол, L-аргинин, L-лейцин, L-фенилаланин, L-валин, L-изолейцин, L-Лизин"
   * ^designation[+].language = #en
   * ^designation[=].value = "Glycine, Sorbitol, L-arginine, L-leucine, L-phenylalanine, L-valine, L-isoleucine, L-Lysine"
 * #4392 "Natriy gidroksid, Gliserin, Inson insulin, M-krezol, Fenol, Natriy digidrofosfat digidrat"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Натрия гидроксид, глицерин, Инсулин человеческий , М-крезол, Фенол, Натрия дигидрофосфат дигидрат"
+  * ^designation[=].value = "Натрия гидроксид, глицерин, Инсулин человеческий, М-крезол, Фенол, Натрия дигидрофосфат дигидрат"
   * ^designation[+].language = #en
   * ^designation[=].value = "Sodium hydroxide, glycerol, Human insulin, M-cresol, Phenol, Sodium dihydrogen phosphate dihydrate"
-* #4393 "Prokain  , Sulfokamfor kislota"
+* #4393 "Prokain, Sulfokamfor kislota"
   * ^designation[0].language = #ru
   * ^designation[=].value = "прокаин, сульфокамфорная кислота"
   * ^designation[+].language = #en
@@ -13370,7 +13370,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Глицин, Аргинин, L-лейцин, Глютаминовая кислота, фенилаланин"
   * ^designation[+].language = #en
   * ^designation[=].value = "Glycine, Arginine, L-leucine, Glutamic acid, Phenylalanine"
-* #4399 "Piridoksin gidroxlorid  , Doksilamin"
+* #4399 "Piridoksin gidroxlorid, Doksilamin"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Пиридоксина гидрохлорид, доксиламин"
   * ^designation[+].language = #en
@@ -13390,7 +13390,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Натрия хлорид, Калия хлорид, Кальция хлорид"
   * ^designation[+].language = #en
   * ^designation[=].value = "Sodium chloride, Potassium chloride, Calcium chloride"
-* #4403 "Natriy xlorid, Kaliy xlorid, Kalsiy xlorid, Magniy xlorid  , Qahrabo kislotasi, Natriy gidrokarbonat"
+* #4403 "Natriy xlorid, Kaliy xlorid, Kalsiy xlorid, Magniy xlorid, Qahrabo kislotasi, Natriy gidrokarbonat"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Натрия хлорид, Калия хлорид, Кальция хлорид, Магния хлорид, Янтарная кислота, натрия гидрокарбонат"
   * ^designation[+].language = #en
@@ -13405,7 +13405,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Фолиевая кислота, Железа сульфат"
   * ^designation[+].language = #en
   * ^designation[=].value = "Фолиевая кислота, Железа сульфат"
-* #4406 "Natriy xlorid, Kaliy xlorid, Magniy xlorid  , Asetat natriy, Kalsiy xlor"
+* #4406 "Natriy xlorid, Kaliy xlorid, Magniy xlorid, Asetat natriy, Kalsiy xlor"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Натрия хлорид, Калия хлорид, Магния хлорид, Ацетат натрия, Кальций хлор"
   * ^designation[+].language = #en
@@ -13415,7 +13415,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "сальбутамол, Гвайфенезин, Амброксол"
   * ^designation[+].language = #en
   * ^designation[=].value = "Salbutamol, Guaifenesin, Ambroxol"
-* #4408 "Sorbitol  , Kaliy asparaginat, Magniy asparaginat"
+* #4408 "Sorbitol, Kaliy asparaginat, Magniy asparaginat"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Сорбитол, калия аспарагинат, магния аспарагинат"
   * ^designation[+].language = #en
@@ -13430,7 +13430,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Гвайфенезин, Гидробромид декстрометорфана"
   * ^designation[+].language = #en
   * ^designation[=].value = "Guaifenesin, Dextromethorphan hydrobromide"
-* #4411 "Natriy xlorid, Kaliy xlorid, Sorbitol  , Magniy xlorid deksagidrat, Kalsiy digidrati xlorid, Natriy laktat"
+* #4411 "Natriy xlorid, Kaliy xlorid, Sorbitol, Magniy xlorid deksagidrat, Kalsiy digidrati xlorid, Natriy laktat"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Натрия хлорид, Калия хлорид, Сорбитол, Магния хлорид гексагидрат, Дигидрата кальция хлорида, Натрия лактат"
   * ^designation[+].language = #en
@@ -13485,7 +13485,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "L-Тирозин, мио-Инозитол, Липосомальный Витамин В9, Липосомальный D-Хиро-Инозитол, Липосомальный Селен"
   * ^designation[+].language = #en
   * ^designation[=].value = "L-Tyrosine, Myo-Inositol, Liposomal Vitamin B9, Liposomal D-Chiro-Inositol, Liposomal Selenium"
-* #4422 "Natriy xlorid, Kaliy xlorid, Kalsiy xlorid, Magniy xlorid  , Asetat natriy, Ksilitol"
+* #4422 "Natriy xlorid, Kaliy xlorid, Kalsiy xlorid, Magniy xlorid, Asetat natriy, Ksilitol"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Натрия хлорид, Калия хлорид, Кальция хлорид, Магния хлорид, Ацетат натрия, ксилитол"
   * ^designation[+].language = #en
@@ -13515,7 +13515,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Сульбактам натрия, Ампициллин"
   * ^designation[+].language = #en
   * ^designation[=].value = "Sulbactam, Ampicillin"
-* #4428 "Glisin, Arginin, Glyukoza, Valin, Leysin, Fenilalanin  , Alanin, Metionin, Lizin"
+* #4428 "Glisin, Arginin, Glyukoza, Valin, Leysin, Fenilalanin, Alanin, Metionin, Lizin"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Глицин, Аргинин, Глюкоза, валин, Лейцин, фенилаланин, аланин, Метионин, лизин"
   * ^designation[+].language = #en
@@ -13550,7 +13550,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "ЭСЦИН, Аргинина гидрохлорид"
   * ^designation[+].language = #en
   * ^designation[=].value = "ESSIN, Arginine hydrochloride"
-* #4435 "Natriy xlorid, Kaliy xlorid, Magniy xlorid  , Asetat natriy, Natriy glyukonat"
+* #4435 "Natriy xlorid, Kaliy xlorid, Magniy xlorid, Asetat natriy, Natriy glyukonat"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Натрия хлорид, Калия хлорид, Магния хлорид, Ацетат натрия, натрия глюконат"
   * ^designation[+].language = #en
@@ -13560,7 +13560,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Солодка голая, Зопник регеля, Пустырник сердечный"
   * ^designation[+].language = #en
   * ^designation[=].value = "Licorice naked, Regel's zopnik, Motherwort cordial"
-* #4437 "L-arginin gidroxlorid  , Natriy sitikolin, Levokarnitin"
+* #4437 "L-arginin gidroxlorid, Natriy sitikolin, Levokarnitin"
   * ^designation[0].language = #ru
   * ^designation[=].value = "L-аргинина гидрохлорид, Цитиколина натрия, Левокарнитин"
   * ^designation[+].language = #en
@@ -13615,7 +13615,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Мята перечная, Фенхель обыкновенный, Роза дамасская, Укроп аптечный"
   * ^designation[+].language = #en
   * ^designation[=].value = "Peppermint, Common fennel, Damask rose, dill"
-* #4448 "Askorbin kislotasi, Nikotinamid, Kalsiy pantotenat , A-tokoferol asetat, Rutin"
+* #4448 "Askorbin kislotasi, Nikotinamid, Kalsiy pantotenat, A-tokoferol asetat, Rutin"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Аскорбиновая кислота, Никотинамид, пантотенат кальция, α-токоферола ацетат, Рутин"
   * ^designation[+].language = #en
@@ -13632,7 +13632,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Cetylpyridine chloride, Gramicidin C dihydrochloride"
 * #4451 "Rozuvastatin, Rosuvastatin, Indapamid"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Розувастатин, Периндоприл , Индапамид"
+  * ^designation[=].value = "Розувастатин, Периндоприл, Индапамид"
   * ^designation[+].language = #en
   * ^designation[=].value = "Rosuvastatin, Rosuvastatin, Indapamide"
 * #4452 "Kaliy xlorid, Sitikolin"
@@ -13640,12 +13640,12 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Калия хлорид, Цитиколин"
   * ^designation[+].language = #en
   * ^designation[=].value = "Potassium chloride, Citicoline"
-* #4453 "Kofein  , Ketorolak trometanin, Dimedrol"
+* #4453 "Kofein, Ketorolak trometanin, Dimedrol"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Кофеин  , Кеторолака трометамин, Димедрол"
+  * ^designation[=].value = "Кофеин, Кеторолака трометамин, Димедрол"
   * ^designation[+].language = #en
   * ^designation[=].value = "Caffeine, Ketorolac tromethamine, Diphenhydramine"
-* #4454 "Natriy xlorid, Kaliy xlorid, Sorbitol  , Natriy laktat, Magniy xlorid quruq modda hisobida, Quruq modda hisobida kalsiy xlorid"
+* #4454 "Natriy xlorid, Kaliy xlorid, Sorbitol, Natriy laktat, Magniy xlorid quruq modda hisobida, Quruq modda hisobida kalsiy xlorid"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Натрия хлорид, Калия хлорид, Сорбитол, натрий лактат, магния хлорид в пересчета на сухое вещество, кальция хлорид в пересчета на сухое вещество"
   * ^designation[+].language = #en
@@ -13655,7 +13655,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Ацетилсалициловая кислота, Парацетамол, Кофеин"
   * ^designation[+].language = #en
   * ^designation[=].value = "Acetylsalicylic acid, Paracetamol, Caffeine"
-* #4456 "Glisin, Arginin, Valin, Izoleysin, Leysin, Fenilalanin  , Alanin, Metionin, Triptofan, Glutamin kislotasi"
+* #4456 "Glisin, Arginin, Valin, Izoleysin, Leysin, Fenilalanin, Alanin, Metionin, Triptofan, Glutamin kislotasi"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Глицин, Аргинин, валин, Изолейцин, Лейцин, фенилаланин, аланин, Метионин, триптофан, Глутаминовая кислота"
   * ^designation[+].language = #en
@@ -13665,7 +13665,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Натрия хлорид, Калия хлорид, натрия гидрокарбонат"
   * ^designation[+].language = #en
   * ^designation[=].value = "Sodium chloride, Potassium chloride, Sodium bicarbonate"
-* #4458 "Glisin, L-sistein gidroxlorid, Arginin, Asparigin kislota, L-lizin gidroxlorid, Valin, Izoleysin, Leysin, Fenilalanin  , Prolin, Alanin, L-serin, L-Tirozin, Metionin, Triptofan, Gistidin gidroxlorid, Treonin"
+* #4458 "Glisin, L-sistein gidroxlorid, Arginin, Asparigin kislota, L-lizin gidroxlorid, Valin, Izoleysin, Leysin, Fenilalanin, Prolin, Alanin, L-serin, L-Tirozin, Metionin, Triptofan, Gistidin gidroxlorid, Treonin"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Глицин, L-цистеин гидрохлорид, Аргинин, Аспарагиновая кислота, L-Лизина гидрохлорид, валин, Изолейцин, Лейцин, фенилаланин, Пролин, аланин, L-серин, L-Тирозин, Метионин, триптофан, Гистидин гидрохлорид, треонин"
   * ^designation[+].language = #en
@@ -13775,7 +13775,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Индапамид, Амлодипина бесилата, Периндоприла эрбумин, Микрокристаллическая целлюлоза (pH102)"
   * ^designation[+].language = #en
   * ^designation[=].value = "Indapamide, Amlodipine besilate, Perindopril erbumine, Microcrystalline cellulose (pH102)"
-* #4480 "Natriy xlorid, Kaliy xlorid, Magniy xlorid  , Kalsiy xlor  , Natriy laktat eritmasi (birikma)"
+* #4480 "Natriy xlorid, Kaliy xlorid, Magniy xlorid, Kalsiy xlor, Natriy laktat eritmasi (birikma)"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Натрия хлорид, Калия хлорид, Магния хлорид, Кальций хлор, Раствор лактата натрия (соединение)"
   * ^designation[+].language = #en
@@ -13795,7 +13795,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Глицин, Моноаммонийная соль глицирризиновой кислоты, L-цистеин гидрохлорид моногидрат"
   * ^designation[+].language = #en
   * ^designation[=].value = "Glycine, Monoammonium salt of glycyrrhizic acid, L-cysteine ​​hydrochloride monohydrate"
-* #4484 "Natriy xlorid, Kaliy xlorid, Kalsiy xlorid, Magniy xlorid  , Natriy laktat, Ksilitol, Gidroksietilkraxmal, Inyeksiya uchun suv"
+* #4484 "Natriy xlorid, Kaliy xlorid, Kalsiy xlorid, Magniy xlorid, Natriy laktat, Ksilitol, Gidroksietilkraxmal, Inyeksiya uchun suv"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Натрия хлорид, Калия хлорид, Кальция хлорид, Магния хлорид, натрий лактат, ксилитол, Гидроксиэтилкрахмал, Вода для инъекций"
   * ^designation[+].language = #en
@@ -13815,7 +13815,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "эзетимиб, Розувастатин кальция"
   * ^designation[+].language = #en
   * ^designation[=].value = "Ezetimibe, Rosuvastatin calcium"
-* #4488 "Glisin, Arginin, Sorbitol  , L-lizin gidroxlorid, Valin, Izoleysin, Leysin, Fenilalanin  , Alanin, Metionin, Treonin"
+* #4488 "Glisin, Arginin, Sorbitol, L-lizin gidroxlorid, Valin, Izoleysin, Leysin, Fenilalanin, Alanin, Metionin, Treonin"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Глицин, Аргинин, Сорбитол, L-Лизина гидрохлорид, валин, Изолейцин, Лейцин, фенилаланин, аланин, Метионин, треонин"
   * ^designation[+].language = #en
@@ -13830,7 +13830,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Лидокаин, Толперизон"
   * ^designation[+].language = #en
   * ^designation[=].value = "Лидокаин, Толперизон"
-* #4491 "Glisin, Sorbitol  , L-arginin, L-Leysin, L-fenilalanin, L-lizin gidroxlorid, L-izoleysin, L-Glyutamin kislota, L-metionin, L-alanin"
+* #4491 "Glisin, Sorbitol, L-arginin, L-Leysin, L-fenilalanin, L-lizin gidroxlorid, L-izoleysin, L-Glyutamin kislota, L-metionin, L-alanin"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Глицин, Сорбитол, L-аргинин, L-лейцин, L-фенилаланин, L-Лизина гидрохлорид, L-изолейцин, L- глютаминовая кислота, L-метионин, L-аланин"
   * ^designation[+].language = #en
@@ -13857,7 +13857,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "L-Lysine hydrochloride, β-Aescin"
 * #4496 "Askorbin kislotasi, Kaliy va natriy etidronat digidrat"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Аскорбиновая кислота, Калия и натрия этидроната  дигидрат"
+  * ^designation[=].value = "Аскорбиновая кислота, Калия и натрия этидроната дигидрат"
   * ^designation[+].language = #en
   * ^designation[=].value = "Ascorbic acid, Potassium and sodium etidronate dihydrate"
 * #4497 "Nistatin, Neomisin sulfat, Polimiksin B sulfatI"
@@ -13870,7 +13870,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Кальция карбонат, Магний карбонаат"
   * ^designation[+].language = #en
   * ^designation[=].value = "Calcium carbonate, Magnesium carbonate"
-* #4499 "Tiamin gidroxloridi, Piridoksin gidroxlorid  , Nikotinamid, Temir ammoniy sitrat, Foliy kislotasi"
+* #4499 "Tiamin gidroxloridi, Piridoksin gidroxlorid, Nikotinamid, Temir ammoniy sitrat, Foliy kislotasi"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Тиамина гидрохлорид, Пиридоксина гидрохлорид, Никотинамид, Железа аммоний цитрат, Фолиевая кислота"
   * ^designation[+].language = #en
@@ -13887,7 +13887,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Paracetamol, Ascorbic acid, Chlorphenamine, Caffeine"
 * #4502 "Odam papilloma virusi L1 oqsilining 6-turi, Odam papilloma virusi L1 oqsilining 11-turi, Odam papilloma virusi L1 oqsilining 16-turi, Odam papilloma virusi L1 oqsilining 18-turi"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Тип 6 L1 белка вирус папилломы  человека, Тип 11 L1 белка вирус папилломы  человека, Тип 16 L1 белка вирус папилломы  человека, Тип 18 L1 белка  вирус папилломы  человека"
+  * ^designation[=].value = "Тип 6 L1 белка вирус папилломы человека, Тип 11 L1 белка вирус папилломы человека, Тип 16 L1 белка вирус папилломы человека, Тип 18 L1 белка вирус папилломы человека"
   * ^designation[+].language = #en
   * ^designation[=].value = "Human papillomavirus type 6 L1 protein, Human papillomavirus type 11 L1 protein, Human papillomavirus type 16 L1 protein, Human papillomavirus type 18 L1 protein"
 * #4503 "Амлодипин, Валсартан"
@@ -13895,7 +13895,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Амлодипин, Валсартан"
   * ^designation[+].language = #en
   * ^designation[=].value = "Амлодипин, Валсартан"
-* #4504 "Natriy xlorid, Kaliy xlorid, Kalsiy xlorid, Magniy xlorid  , L-gistidin gidroxlorid monogidrat, Triptofan, Gistidin gidroxlorid, A-ketoglutar kislota"
+* #4504 "Natriy xlorid, Kaliy xlorid, Kalsiy xlorid, Magniy xlorid, L-gistidin gidroxlorid monogidrat, Triptofan, Gistidin gidroxlorid, A-ketoglutar kislota"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Натрия хлорид, Калия хлорид, Кальция хлорид, Магния хлорид, L-гистидин гидрохлорид моногидрат, триптофан, Гистидин гидрохлорид, а-кетоглутаровая кислота"
   * ^designation[+].language = #en
@@ -13975,7 +13975,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Липосомальный гесперидин, Липосомальный силимарин, Липосомальный L-цистеин, Липосомальный экстракт астрагала, Экстракт одуванчика"
   * ^designation[+].language = #en
   * ^designation[=].value = "Liposomal hesperidin, Liposomal silymarin, Liposomal L-Cysteine, Liposomal Astragalus Extract, Dandelion extract"
-* #4520 "Siprofloksasin, Deksametazon, Natriy xlorid, Bor kislotasi , Etil spirti 70%"
+* #4520 "Siprofloksasin, Deksametazon, Natriy xlorid, Bor kislotasi, Etil spirti 70%"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Ципрофлоксацин, Дексаметазон, Натрия хлорид, Борная кислота, Этиловый спирт 70%"
   * ^designation[+].language = #en
@@ -13995,7 +13995,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Тяжелая фракция хвойного эфирного масла, Силбиол"
   * ^designation[+].language = #en
   * ^designation[=].value = "Heavy fraction of pine essential oil, Silbiol"
-* #4524 "Natriy xlorid, Kaliy xlorid, Magniy xlorid  , Asetat natriy, Gidroksietilkraxmal, Kalsiy xlor"
+* #4524 "Natriy xlorid, Kaliy xlorid, Magniy xlorid, Asetat natriy, Gidroksietilkraxmal, Kalsiy xlor"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Натрия хлорид, Калия хлорид, Магния хлорид, Ацетат натрия, Гидроксиэтилкрахмал, Кальций хлор"
   * ^designation[+].language = #en
@@ -14025,7 +14025,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Дексаметазон, Тобрамицин"
   * ^designation[+].language = #en
   * ^designation[=].value = "Дексаметазон, Тобрамицин"
-* #4530 "Sianokobalamin, Piridoksin gidroxlorid  , Lidokain gidroxlorid, Tiamin"
+* #4530 "Sianokobalamin, Piridoksin gidroxlorid, Lidokain gidroxlorid, Tiamin"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Цианокобаламин, Пиридоксина гидрохлорид, Лидокаина гидрохлорид, Тиамин"
   * ^designation[+].language = #en
@@ -14035,7 +14035,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "L-Лизина гидрохлорид, L-валин, L-Треонин, L-гистидин гидрохлорид моногидрат"
   * ^designation[+].language = #en
   * ^designation[=].value = "L-Lysine hydrochloride, L-valine, L-Threonine, L-histidine hydrochloride monohydrate"
-* #4532 "Montelukast  , Levosetirizin gidroxlorid"
+* #4532 "Montelukast, Levosetirizin gidroxlorid"
   * ^designation[0].language = #ru
   * ^designation[=].value = "монтелукаст, левоцетиризина гидрохлорид"
   * ^designation[+].language = #en
@@ -14065,7 +14065,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Клотримазол, Метронидазол"
   * ^designation[+].language = #en
   * ^designation[=].value = "Clotrimazole, Metronidazole"
-* #4538 "Rux oksidi  , Salisil kislotasi"
+* #4538 "Rux oksidi, Salisil kislotasi"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Цинка оксид, Салициловая кислота"
   * ^designation[+].language = #en
@@ -14080,9 +14080,9 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Натрия хлорид"
   * ^designation[+].language = #en
   * ^designation[=].value = "Sodium chloride"
-* #4541 "Parasetamol, Naproksen, Kofein  , Drotaverin, Feniramin"
+* #4541 "Parasetamol, Naproksen, Kofein, Drotaverin, Feniramin"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Парацетамол, напроксен, Кофеин  , Дротаверин, Фенирамин"
+  * ^designation[=].value = "Парацетамол, напроксен, Кофеин, Дротаверин, Фенирамин"
   * ^designation[+].language = #en
   * ^designation[=].value = "Paracetamol, Naproxen, Caffeine, Drotaverine, Pheniramine"
 * #4542 "Dorivor gulxayri ekstrakti, Oddiy tog'jambil"
@@ -14090,7 +14090,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Алтея лекарственного эксракт, Тимьяна ползучего травы"
   * ^designation[+].language = #en
   * ^designation[=].value = "Althea officinalis extract, Creeping thyme herb"
-* #4543 "Sorbitol  , Natriy laktat"
+* #4543 "Sorbitol, Natriy laktat"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Сорбитол, натрий лактат"
   * ^designation[+].language = #en
@@ -14125,7 +14125,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Валсартан, Гидрохлоротиазид"
   * ^designation[+].language = #en
   * ^designation[=].value = "Valsartan, Hydrochlorothiazide"
-* #4550 "Drospirenon, Etinilestradiol  , Suvsiz laktoza"
+* #4550 "Drospirenon, Etinilestradiol, Suvsiz laktoza"
   * ^designation[0].language = #ru
   * ^designation[=].value = "дроспиренон, Этинилэстрадиол, Безводная лактоза"
   * ^designation[+].language = #en
@@ -14140,12 +14140,12 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "гидрокортизон, окситетрациклин"
   * ^designation[+].language = #en
   * ^designation[=].value = "Hydrocortisone, Oxytetracycline"
-* #4553 "Natriy xlorid, Kaliy xlorid, Kalsiy xlorid, Magniy xlorid  , Sorbitol  , Natriy laktat eritmasi"
+* #4553 "Natriy xlorid, Kaliy xlorid, Kalsiy xlorid, Magniy xlorid, Sorbitol, Natriy laktat eritmasi"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Натрия хлорид, Калия хлорид, Кальция хлорид, Магния хлорид, Сорбитол, Раствор лактата натрия"
   * ^designation[+].language = #en
   * ^designation[=].value = "Sodium chloride, Potassium chloride, Calcium chloride, Magnesium chloride, Sorbitol, Sodium lactate solution"
-* #4554 "Sorbitol  , Magniy aspartat , Kaliy L-aspartat"
+* #4554 "Sorbitol, Magniy aspartat, Kaliy L-aspartat"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Сорбитол, Аспартат магния, Калия L-Аспартат"
   * ^designation[+].language = #en
@@ -14160,7 +14160,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "L-Лизина гидрохлорид, ЭСЦИН"
   * ^designation[+].language = #en
   * ^designation[=].value = "L-Lysine hydrochloride, ESSIN"
-* #4557 "Levosetirizin gidroxlorid , Montelukast natriy"
+* #4557 "Levosetirizin gidroxlorid, Montelukast natriy"
   * ^designation[0].language = #ru
   * ^designation[=].value = "левоцетиризина гидрохлорид, Монтелукаст Натрия"
   * ^designation[+].language = #en
@@ -14175,7 +14175,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Экстракт из растения Филлантуса эмблика, Экстракт из растения Ивы водяной, Экстракт из растения Эвкалипта белого"
   * ^designation[+].language = #en
   * ^designation[=].value = "Phyllanthus emblica plant extract, Water willow plant extract, Extract from the Eucalyptus alba plant"
-* #4560 "Glisin, Arginin, Asparigin kislota, Valin, Izoleysin, Leysin, Fenilalanin  , Metionin, Gistidin, Lizin"
+* #4560 "Glisin, Arginin, Asparigin kislota, Valin, Izoleysin, Leysin, Fenilalanin, Metionin, Gistidin, Lizin"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Глицин, Аргинин, Аспарагиновая кислота, валин, Изолейцин, Лейцин, фенилаланин, Метионин, гистидин, лизин"
   * ^designation[+].language = #en
@@ -14200,7 +14200,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Бензокаин, Цетилпиридин хлорид"
   * ^designation[+].language = #en
   * ^designation[=].value = "Benzocaine, Cetylpyridine chloride"
-* #4565 "Rux oksidi  , Gidrotalsit, Kartoshka kraxmali"
+* #4565 "Rux oksidi, Gidrotalsit, Kartoshka kraxmali"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Цинка оксид, Гидроталцит, Крахмал картофельный"
   * ^designation[+].language = #en
@@ -14235,7 +14235,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Тамсулозина гидрохлорид, Дутастерид"
   * ^designation[+].language = #en
   * ^designation[=].value = "Тамсулозина гидрохлорид, Дутастерид"
-* #4572 "Siprofloksasin, Deksametazon, Natriy xlorid, Bor kislotasi , Asetat natriy, Polisorbat, Edetat natriy, Etil spirti 70%, Benzalkoniy xlorid"
+* #4572 "Siprofloksasin, Deksametazon, Natriy xlorid, Bor kislotasi, Asetat natriy, Polisorbat, Edetat natriy, Etil spirti 70%, Benzalkoniy xlorid"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Ципрофлоксацин, Дексаметазон, Натрия хлорид, Борная кислота, Ацетат натрия, полисорбат, Эдетат натрия, Этиловый спирт 70%, бензалкония хлорид"
   * ^designation[+].language = #en
@@ -14257,7 +14257,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Calcium gluconate, CALCIUM D-SUGARATE, Calcium levulinate dihydrate"
 * #4576 "Amlodipin, Atorvastatin kalsiy trigidrat, Perindopril arginin"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Амлодипин, Аторвастатина кальция тригидрат , Периндоприла аргинин"
+  * ^designation[=].value = "Амлодипин, Аторвастатина кальция тригидрат, Периндоприла аргинин"
   * ^designation[+].language = #en
   * ^designation[=].value = "Amlodipine, Atorvastatin calcium trihydrate, Perindopril arginine"
 * #4577 "Леводопы, Карбидопа"
@@ -14280,7 +14280,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Меглюмин, Акридонуксусная кислота"
   * ^designation[+].language = #en
   * ^designation[=].value = "Меглюмин, Акридонуксусная кислота"
-* #4581 "Glisin, L-arginin gidroxlorid  , L-Asparagin kislotasi, L-Leysin, L-fenilalanin, L-lizin gidroxlorid, L-valin, L-izoleysin, L-reonin, L-gistidin, Glyutamin kislota, Alanin, Metionin"
+* #4581 "Glisin, L-arginin gidroxlorid, L-Asparagin kislotasi, L-Leysin, L-fenilalanin, L-lizin gidroxlorid, L-valin, L-izoleysin, L-reonin, L-gistidin, Glyutamin kislota, Alanin, Metionin"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Глицин, L-аргинина гидрохлорид, L-Аспарагиновая кислота, L-лейцин, L-фенилаланин, L-Лизина гидрохлорид, L-валин, L-изолейцин, L-Треонин, L-гистидин, Глютаминовая кислота, аланин, Метионин"
   * ^designation[+].language = #en
@@ -14295,9 +14295,9 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Тмин черный семена, Мумиё очищенное, Цинка сульфат моногидрат"
   * ^designation[+].language = #en
   * ^designation[=].value = "Cumin black seeds, Mumiyo purified, Zinc sulfate monohydrate"
-* #4584 "Parasetamol, Fenilefrin, Kofein  , Deksxlorfeniramin"
+* #4584 "Parasetamol, Fenilefrin, Kofein, Deksxlorfeniramin"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Парацетамол, Фенилэфрин, Кофеин  , Дексхлорфенирамин"
+  * ^designation[=].value = "Парацетамол, Фенилэфрин, Кофеин, Дексхлорфенирамин"
   * ^designation[+].language = #en
   * ^designation[=].value = "Paracetamol, Phenylephrine, Caffeine, Dexchlorpheniramine"
 * #4585 "Klotrimazol, Gentamisin, Betametazon"
@@ -14305,11 +14305,11 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Клотримазол, гентамицин, Бетаметазон"
   * ^designation[+].language = #en
   * ^designation[=].value = "Clotrimazole, Gentamicin, Betamethasone"
-* #4586 "Амброксол , Цетиризин"
+* #4586 "Амброксол, Цетиризин"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Амброксол , Цетиризин"
+  * ^designation[=].value = "Амброксол, Цетиризин"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Амброксол , Цетиризин"
+  * ^designation[=].value = "Амброксол, Цетиризин"
 * #4587 "Beklometazon, Klotrimazol, Gentamisin"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Беклометазон, Клотримазол, гентамицин"
@@ -14325,7 +14325,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Аскорбиновая кислота, АЛЛТРОМБОСЕПИН, Куркуцинк"
   * ^designation[+].language = #en
   * ^designation[=].value = "Ascorbic acid, Alltrombosepin, Human Factor IX"
-* #4590 "Natriy xlorid, Kaliy xlorid, Sorbitol  , Natriy tsitrat"
+* #4590 "Natriy xlorid, Kaliy xlorid, Sorbitol, Natriy tsitrat"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Натрия хлорид, Калия хлорид, Сорбитол, натрий цитрат"
   * ^designation[+].language = #en
@@ -14335,17 +14335,17 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "рабепразол, левосульпирид"
   * ^designation[+].language = #en
   * ^designation[=].value = "Rabeprazole, Levosulpiride"
-* #4592 "Natriy xlorid, Kaliy xlorid, Kalsiy xlorid, Magniy xlorid  , Asetat natriy"
+* #4592 "Natriy xlorid, Kaliy xlorid, Kalsiy xlorid, Magniy xlorid, Asetat natriy"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Натрия хлорид, Калия хлорид, Кальция хлорид, Магния хлорид, Ацетат натрия"
   * ^designation[+].language = #en
   * ^designation[=].value = "Sodium chloride, Potassium chloride, Calcium chloride, Magnesium chloride, Sodium acetate"
-* #4593 "Tiamin gidroxloridi, Piridoksin gidroxlorid  , Riboflafin natriy fosfat, Nikotinamid, Kalsiy pantotenat"
+* #4593 "Tiamin gidroxloridi, Piridoksin gidroxlorid, Riboflafin natriy fosfat, Nikotinamid, Kalsiy pantotenat"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Тиамина гидрохлорид, Пиридоксина гидрохлорид, Рибофлавина натрия фосфат, Никотинамид, пантотенат кальция"
   * ^designation[+].language = #en
   * ^designation[=].value = "Thiamine hydrochloride, Pyridoxine hydrochloride, Riboflavin sodium phosphate, Nicotinamide, Calcium pantothenate"
-* #4594 "Askorbin kislotasi, Tiamin gidroxloridi, Piridoksin gidroxlorid  , Nikotinamid, Rux sulfat, Riboflavin, Foliy kislotasi, Temir sulfati"
+* #4594 "Askorbin kislotasi, Tiamin gidroxloridi, Piridoksin gidroxlorid, Nikotinamid, Rux sulfat, Riboflavin, Foliy kislotasi, Temir sulfati"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Аскорбиновая кислота, Тиамина гидрохлорид, Пиридоксина гидрохлорид, Никотинамид, Цинка сульфат, рибофлавин, Фолиевая кислота, железа сульфат безводный"
   * ^designation[+].language = #en
@@ -14385,22 +14385,22 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Глицин, L-аргинин, L-лейцин, L-фенилаланин, L-изолейцин, L-Треонин, L-Лизин, L-пролин"
   * ^designation[+].language = #en
   * ^designation[=].value = "Glycine, L-arginine, L-leucine, L-phenylalanine, L-isoleucine, L-Threonine, L-Lysine, L-proline"
-* #4602 "Parasetamol, Askorbin kislotasi, Fenilefrin, Kofein  , Terpingidrat"
+* #4602 "Parasetamol, Askorbin kislotasi, Fenilefrin, Kofein, Terpingidrat"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Парацетамол, Аскорбиновая кислота, Фенилэфрин, Кофеин  , Терпингидрат"
+  * ^designation[=].value = "Парацетамол, Аскорбиновая кислота, Фенилэфрин, Кофеин, Терпингидрат"
   * ^designation[+].language = #en
   * ^designation[=].value = "Paracetamol, Ascorbic acid, Phenylephrine, Caffeine, Terpinhydrate"
-* #4603 "Askorbin kislotasi, Piridoksin gidroxlorid  , Nikotinamid, Rux sulfat, Foliy kislotasi, Temir sulfati"
+* #4603 "Askorbin kislotasi, Piridoksin gidroxlorid, Nikotinamid, Rux sulfat, Foliy kislotasi, Temir sulfati"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Аскорбиновая кислота, Пиридоксина гидрохлорид, Никотинамид, Цинка сульфат, Фолиевая кислота, железа сульфат безводный"
   * ^designation[+].language = #en
   * ^designation[=].value = "Ascorbic acid, Pyridoxine hydrochloride, Nicotinamide, Zinc sulfate, Folic acid, Ferrous sulfate"
 * #4604 "Rosuvastatin, Indapamid"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Периндоприл , Индапамид"
+  * ^designation[=].value = "Периндоприл, Индапамид"
   * ^designation[+].language = #en
   * ^designation[=].value = "Rosuvastatin, Indapamide"
-* #4605 "Glisin, Sorbitol  , L-arginin, L-Leysin, L-fenilalanin, L-lizin gidroxlorid, L-valin, L-izoleysin"
+* #4605 "Glisin, Sorbitol, L-arginin, L-Leysin, L-fenilalanin, L-lizin gidroxlorid, L-valin, L-izoleysin"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Глицин, Сорбитол, L-аргинин, L-лейцин, L-фенилаланин, L-Лизина гидрохлорид, L-валин, L-изолейцин"
   * ^designation[+].language = #en
@@ -14430,7 +14430,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Солодка голая, Вербезина белая, Расторопша пятнистая, Цикорий обыкновенный, Барбарис остистый, Берхавия раскидистая (Пунарнава), Гребенщик французкий (Тамарикс гребенщик), Пикрориза курроа, Редька посевная, Паслен черный, Сферантус индийский"
   * ^designation[+].language = #en
   * ^designation[=].value = "Licorice naked, Verbesina white, Milk thistle, Common chicory, Barberry spinous, Berhavia spreading (Punarnava), French comber (Tamarix comber), Picrorrhiza curroa, Radish, Nightshade black, Spheranthus indica"
-* #4611 "Natriy xlorid, Kaliy xlorid, Magniy xlorid  , Sorbitol  , Kalsiy xlor  , Natriy laktat eritmasi (birikma)"
+* #4611 "Natriy xlorid, Kaliy xlorid, Magniy xlorid, Sorbitol, Kalsiy xlor, Natriy laktat eritmasi (birikma)"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Натрия хлорид, Калия хлорид, Магния хлорид, Сорбитол, Кальций хлор, Раствор лактата натрия (соединение)"
   * ^designation[+].language = #en
@@ -14450,7 +14450,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "орнидазол, Ципрофлоксацин"
   * ^designation[+].language = #en
   * ^designation[=].value = "Ornidazole, Ciprofloxacin"
-* #4615 "Sorbitol  , Benzokain, Alyuminiy gidroksid, Magniy gidroksid"
+* #4615 "Sorbitol, Benzokain, Alyuminiy gidroksid, Magniy gidroksid"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Сорбитол, Бензокаин, алюминия гидроксид, Магния гидроксид"
   * ^designation[+].language = #en
@@ -14500,12 +14500,12 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "альфа-Токоферол, Этиловый эфир омега-3 кислоты"
   * ^designation[+].language = #en
   * ^designation[=].value = "Alpha Tocopherol, Omega-3 acid ethyl ester"
-* #4625 "Askorbin kislotasi, Tiamin gidroxloridi, Piridoksin gidroxlorid  , Riboflafin natriy fosfat, Nikotinamid, Alfa-lipoy kislotasi, Pikrin kislota, Soxta kashtan, Ammoniy xlorid, Metall kumush, Oddiy zirk, Kalsiy fosforikum, Cho‘chqa tog‘ayi, Panjasimon simisifuga, Tukli xin daraxti, Kolosint, Koenzim A, Mis asetat, Cho‘chqa orqa umurtqa diski, Cho‘chqa kindigi, Buyrakusti bezi, Qizil simob oksidi, Kaliy karbonat, Botqoq bagulnik, Suyak iligi, Nadid, To‘mtoq bargli psevdognafalium, Dasht lolaqizg‘aldoq (Pulsatilla pratensis), Boychechak, javdar shoxchalari, Dorivor sepiya, Oltingugurt, Metallsimon rux, Silikat kislota, Dietiloksal sirka kislotali natriy"
+* #4625 "Askorbin kislotasi, Tiamin gidroxloridi, Piridoksin gidroxlorid, Riboflafin natriy fosfat, Nikotinamid, Alfa-lipoy kislotasi, Pikrin kislota, Soxta kashtan, Ammoniy xlorid, Metall kumush, Oddiy zirk, Kalsiy fosforikum, Cho‘chqa tog‘ayi, Panjasimon simisifuga, Tukli xin daraxti, Kolosint, Koenzim A, Mis asetat, Cho‘chqa orqa umurtqa diski, Cho‘chqa kindigi, Buyrakusti bezi, Qizil simob oksidi, Kaliy karbonat, Botqoq bagulnik, Suyak iligi, Nadid, To‘mtoq bargli psevdognafalium, Dasht lolaqizg‘aldoq (Pulsatilla pratensis), Boychechak, javdar shoxchalari, Dorivor sepiya, Oltingugurt, Metallsimon rux, Silikat kislota, Dietiloksal sirka kislotali natriy"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Аскорбиновая кислота, Тиамина гидрохлорид, Пиридоксина гидрохлорид, Рибофлавина натрия фосфат, Никотинамид, Альфа-липоевая кислота, Пикриновая кислота, Конский каштан, хлористый аммоний, Серебро металлическое, Барбарис обыкновенный, кальций фосфорикум, Хрящ свиной, Цимицифуга кистевидная, Хинное дерево пушистое, Колоцинт, Коэнзим А, Медь уксуснокислая, Межпозвоночный диск свиной, Пуповина свиная, Надпочечники надпочечников, красный оксид ртути, Калий карбоникум, Багульник болотный , его костный мозг, Надид, Псевдогнафалий туполистный, Прострел луговой, Лютик луковичный, Маточные ржаные рожки, Сепия лекарственная, Сера, Цинк металлический, Кремниевая кислота, Диэтилоксалуксуснокислый натрий"
+  * ^designation[=].value = "Аскорбиновая кислота, Тиамина гидрохлорид, Пиридоксина гидрохлорид, Рибофлавина натрия фосфат, Никотинамид, Альфа-липоевая кислота, Пикриновая кислота, Конский каштан, хлористый аммоний, Серебро металлическое, Барбарис обыкновенный, кальций фосфорикум, Хрящ свиной, Цимицифуга кистевидная, Хинное дерево пушистое, Колоцинт, Коэнзим А, Медь уксуснокислая, Межпозвоночный диск свиной, Пуповина свиная, Надпочечники надпочечников, красный оксид ртути, Калий карбоникум, Багульник болотный, его костный мозг, Надид, Псевдогнафалий туполистный, Прострел луговой, Лютик луковичный, Маточные ржаные рожки, Сепия лекарственная, Сера, Цинк металлический, Кремниевая кислота, Диэтилоксалуксуснокислый натрий"
   * ^designation[+].language = #en
   * ^designation[=].value = "Ascorbic acid, Thiamine hydrochloride, Pyridoxine hydrochloride, Riboflavin sodium phosphate, Nicotinamide, Alpha lipoic acid, Picric acid, horse chestnut, Ammonium chloride, Metallic silver, Common barberry, calcium phosphoricum, Porcine cartilage, Cosimifuga racemosus, Cinchona with hairs (hairy bark cinchona), Colocynth, Coenzyme A, Copper(II) acetate, Porcine intervertebral disc, Porcine umbilical cord, Adrenal glands, red mercury oxide, Potassium carbonate, Marsh wild rosemary, his bone marrow, Nadid, Pseudognaphaly obtufolia, Meadow pasqueflower (Pulsatilla pratensis), Buttercup bulbous, Rye ergot, Sepia officinalis, Sulphur, Zinc metal, Silicic acid, Sodium diethyloxalacetate"
-* #4626 "L-arginin gidroxlorid  , Sorbitol  , L-Leysin, L-fenilalanin, L-lizin gidroxlorid, L-valin, L-izoleysin"
+* #4626 "L-arginin gidroxlorid, Sorbitol, L-Leysin, L-fenilalanin, L-lizin gidroxlorid, L-valin, L-izoleysin"
   * ^designation[0].language = #ru
   * ^designation[=].value = "L-аргинина гидрохлорид, Сорбитол, L-лейцин, L-фенилаланин, L-Лизина гидрохлорид, L-валин, L-изолейцин"
   * ^designation[+].language = #en
@@ -14535,7 +14535,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Неомицин, Миконазол, Метронидазол, Центелла азиатская, Полимиксин Б"
   * ^designation[+].language = #en
   * ^designation[=].value = "Neomycin, Miconazole, Metronidazole, Centella asiatica, Polymyxin B"
-* #4632 "Levokarnitin  , Argini gidroxlorid"
+* #4632 "Levokarnitin, Argini gidroxlorid"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Левокарнитин, Аргинина гидрохлорид"
   * ^designation[+].language = #en
@@ -14545,7 +14545,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "бензатина бензилпенициллин, бензилпенициллина новокаиновой соли"
   * ^designation[+].language = #en
   * ^designation[=].value = "Benzathine benzylpenicillin, Benzylpenicillin novocaine salt"
-* #4634 "Natriy xlorid, Kaliy xlorid, Magniy xlorid  , Asetat natriy, Ksilitol"
+* #4634 "Natriy xlorid, Kaliy xlorid, Magniy xlorid, Asetat natriy, Ksilitol"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Натрия хлорид, Калия хлорид, Магния хлорид, Ацетат натрия, ксилитол"
   * ^designation[+].language = #en
@@ -14585,7 +14585,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Аскорбиновая кислота, бета-каротин, α-токоферола ацетат"
   * ^designation[+].language = #en
   * ^designation[=].value = "Ascorbic acid, Beta carotene, A-tocopherol acetate"
-* #4642 "Natriy xlorid, Kaliy xlorid, Magniy xlorid  , Asetat natriy, Gidroksietilkraxmal"
+* #4642 "Natriy xlorid, Kaliy xlorid, Magniy xlorid, Asetat natriy, Gidroksietilkraxmal"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Натрия хлорид, Калия хлорид, Магния хлорид, Ацетат натрия, Гидроксиэтилкрахмал"
   * ^designation[+].language = #en
@@ -14615,7 +14615,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "сибутрамин, Микрокристаллическая целлюлоза"
   * ^designation[+].language = #en
   * ^designation[=].value = "Sibutramine, Microcrystalline cellulose"
-* #4648 "Lamivudin  , Dolutegravir, Krasavka barglari quruq ekstrakti"
+* #4648 "Lamivudin, Dolutegravir, Krasavka barglari quruq ekstrakti"
   * ^designation[0].language = #ru
   * ^designation[=].value = "ламивудин, Долутегравир, Красавки листьев экстракт сухой"
   * ^designation[+].language = #en
@@ -14625,7 +14625,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "апиксабан, полиэтиленгликоль"
   * ^designation[+].language = #en
   * ^designation[=].value = "Apixaban, Polyethylene glycol"
-* #4650 "Natriy xlorid, Kaliy xlorid, Kalsiy xlor  , Natriy laktat eritmasi"
+* #4650 "Natriy xlorid, Kaliy xlorid, Kalsiy xlor, Natriy laktat eritmasi"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Натрия хлорид, Калия хлорид, Кальций хлор, Раствор лактата натрия"
   * ^designation[+].language = #en
@@ -14640,7 +14640,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "этамбутол, Целлюлоза микрокристаллическая"
   * ^designation[+].language = #en
   * ^designation[=].value = "Ethambutol, Microcrystalline cellulose"
-* #4653 "Natriy xlorid, Kaliy xlorid, Magniy xlorid  , Sorbitol  , Natriy laktat, Kalsiy glukonat"
+* #4653 "Natriy xlorid, Kaliy xlorid, Magniy xlorid, Sorbitol, Natriy laktat, Kalsiy glukonat"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Натрия хлорид, Калия хлорид, Магния хлорид, Сорбитол, натрий лактат, Кальция глюконат"
   * ^designation[+].language = #en
@@ -14670,7 +14670,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Аскорбиновая кислота, Рутозид"
   * ^designation[+].language = #en
   * ^designation[=].value = "Ascorbic acid, Rutoside"
-* #4659 "Tiamin gidroxloridi, Piridoksin gidroxlorid  , Kalsiy glukonat, Riboflavin, Niasinamid, Temir glyukonat, L-lizin monogidrat"
+* #4659 "Tiamin gidroxloridi, Piridoksin gidroxlorid, Kalsiy glukonat, Riboflavin, Niasinamid, Temir glyukonat, L-lizin monogidrat"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Тиамина гидрохлорид, Пиридоксина гидрохлорид, Кальция глюконат, рибофлавин, ниацинамид, Железа глюконат, L-лизина моногидрат"
   * ^designation[+].language = #en
@@ -14680,7 +14680,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "тазобактам, Цефоперазон"
   * ^designation[+].language = #en
   * ^designation[=].value = "Tazobactam, Cefoperazone"
-* #4661 "Sorbitol  , Etilmetilgidrokshipiridin suksinat"
+* #4661 "Sorbitol, Etilmetilgidrokshipiridin suksinat"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Сорбитол, Этилметилгидроксипиридина сукцинат"
   * ^designation[+].language = #en
@@ -14720,9 +14720,9 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Цефоперазон, цефоперазон натриевой соли"
   * ^designation[+].language = #en
   * ^designation[=].value = "Cefoperazone, Cefoperazone sodium salt"
-* #4669 "Parasetamol, Askorbin kislotasi, Fenilefrin, Kofein  , Feniramin"
+* #4669 "Parasetamol, Askorbin kislotasi, Fenilefrin, Kofein, Feniramin"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Парацетамол, Аскорбиновая кислота, Фенилэфрин, Кофеин  , Фенирамин"
+  * ^designation[=].value = "Парацетамол, Аскорбиновая кислота, Фенилэфрин, Кофеин, Фенирамин"
   * ^designation[+].language = #en
   * ^designation[=].value = "Paracetamol, Ascorbic acid, Phenylephrine, Caffeine, Pheniramine"
 * #4670 "Xloramfenikol, Deksametazon, Metronidazol, Nistatin"
@@ -14740,7 +14740,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Неомицин, Натамицин, гидрокортизон"
   * ^designation[+].language = #en
   * ^designation[=].value = "Neomycin, Natamycin, Hydrocortisone"
-* #4673 "Serebrolizin kontsentrati  , Natriy gidroksid, Inyeksiya uchun suv"
+* #4673 "Serebrolizin kontsentrati, Natriy gidroksid, Inyeksiya uchun suv"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Церебролизин концентрат, Натрия гидроксид, Вода для инъекций"
   * ^designation[+].language = #en
@@ -14780,11 +14780,11 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "холекальциферол, Молочный кальций"
   * ^designation[+].language = #en
   * ^designation[=].value = "Cholecalciferol, Milk calcium"
-* #4681 "Циластатин , Имипенем"
+* #4681 "Циластатин, Имипенем"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Циластатин , Имипенем"
+  * ^designation[=].value = "Циластатин, Имипенем"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Циластатин , Имипенем"
+  * ^designation[=].value = "Циластатин, Имипенем"
 * #4682 "Salmeterol, Flutikazon furoat"
   * ^designation[0].language = #ru
   * ^designation[=].value = "салметерол, флутиказон фуроат"
@@ -14820,7 +14820,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Цветки пижмы ложнотысячалистниковой, ромашки цветки, Тысячелистник обыкновенный"
   * ^designation[+].language = #en
   * ^designation[=].value = "Tansy flowers, Chamomile flowers, Yarrow"
-* #4689 "Sianokobalamin, Piridoksin gidroxlorid  , Foliy kislotasi, Feredetat natriy"
+* #4689 "Sianokobalamin, Piridoksin gidroxlorid, Foliy kislotasi, Feredetat natriy"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Цианокобаламин, Пиридоксина гидрохлорид, Фолиевая кислота, Фередетат натрия"
   * ^designation[+].language = #en
@@ -14830,7 +14830,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Гидрохлоротиазид, Олмесартан медоксомил"
   * ^designation[+].language = #en
   * ^designation[=].value = "Гидрохлоротиазид, Олмесартан медоксомил"
-* #4691 "Sorbitol  , Mannitol"
+* #4691 "Sorbitol, Mannitol"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Сорбитол, маннитол"
   * ^designation[+].language = #en
@@ -14890,12 +14890,12 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Гидрохлоротиазид, лозартан калия"
   * ^designation[+].language = #en
   * ^designation[=].value = "Hydrochlorothiazide, Losartan potassium"
-* #4703 "Tiamin gidroxloridi, Piridoksin gidroxlorid  , Riboflafin natriy fosfat, Nikotinamid, Dekspantenol"
+* #4703 "Tiamin gidroxloridi, Piridoksin gidroxlorid, Riboflafin natriy fosfat, Nikotinamid, Dekspantenol"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Тиамина гидрохлорид, Пиридоксина гидрохлорид, Рибофлавина натрия фосфат, Никотинамид, декспантенол"
   * ^designation[+].language = #en
   * ^designation[=].value = "Thiamine hydrochloride, Pyridoxine hydrochloride, Riboflavin sodium phosphate, Nicotinamide, Dexpanthenol"
-* #4704 "Tiamin gidroxloridi, Piridoksin gidroxlorid  , Riboflafin natriy fosfat, Nikotinamid"
+* #4704 "Tiamin gidroxloridi, Piridoksin gidroxlorid, Riboflafin natriy fosfat, Nikotinamid"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Тиамина гидрохлорид, Пиридоксина гидрохлорид, Рибофлавина натрия фосфат, Никотинамид"
   * ^designation[+].language = #en
@@ -14905,7 +14905,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Парацетамол, трамадол"
   * ^designation[+].language = #en
   * ^designation[=].value = "Paracetamol, Tramadol"
-* #4706 "Tenofovir  , Efavirenz, Lamivudin"
+* #4706 "Tenofovir, Efavirenz, Lamivudin"
   * ^designation[0].language = #ru
   * ^designation[=].value = "тенофовир, эфавиренз, ламивудин"
   * ^designation[+].language = #en
@@ -14935,7 +14935,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Диклофенак"
   * ^designation[+].language = #en
   * ^designation[=].value = "Diclofenac"
-* #4712 "Natriy xlorid, Kaliy xlorid, Kalsiy xlorid, Sorbitol  , Natriy laktat, Magniy xlorid deksagidrat"
+* #4712 "Natriy xlorid, Kaliy xlorid, Kalsiy xlorid, Sorbitol, Natriy laktat, Magniy xlorid deksagidrat"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Натрия хлорид, Калия хлорид, Кальция хлорид, Сорбитол, натрий лактат, Магния хлорид гексагидрат"
   * ^designation[+].language = #en
@@ -14992,7 +14992,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Sodium chloride, Potassium chloride, Sodium lactate solution (compound)"
 * #4723 "Amlodipin, Rosuvastatin, Indapamid"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Амлодипин, Периндоприл , Индапамид"
+  * ^designation[=].value = "Амлодипин, Периндоприл, Индапамид"
   * ^designation[+].language = #en
   * ^designation[=].value = "Amlodipine, Rosuvastatin, Indapamide"
 * #4724 "Piridoksin, Sentrofenoksin"
@@ -15005,22 +15005,22 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Домперидон, Симетикон"
   * ^designation[+].language = #en
   * ^designation[=].value = "Домперидон, Симетикон"
-* #4726 "Sianokobalamin, Tiamin gidroxloridi, Piridoksin gidroxlorid  , Riboflafin natriy fosfat, Nikotinamid, D-pantenol"
+* #4726 "Sianokobalamin, Tiamin gidroxloridi, Piridoksin gidroxlorid, Riboflafin natriy fosfat, Nikotinamid, D-pantenol"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Цианокобаламин, Тиамина гидрохлорид, Пиридоксина гидрохлорид, Рибофлавина натрия фосфат, Никотинамид, D-пантенол"
   * ^designation[+].language = #en
   * ^designation[=].value = "Cyanocobalamin, Thiamine hydrochloride, Pyridoxine hydrochloride, Riboflavin sodium phosphate, Nicotinamide, D-panthenol"
-* #4727 "Glisin, L-arginin gidroxlorid  , Sorbitol  , L-Leysin, L-fenilalanin, L-lizin gidroxlorid, L-valin, L-izoleysin"
+* #4727 "Glisin, L-arginin gidroxlorid, Sorbitol, L-Leysin, L-fenilalanin, L-lizin gidroxlorid, L-valin, L-izoleysin"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Глицин, L-аргинина гидрохлорид, Сорбитол, L-лейцин, L-фенилаланин, L-Лизина гидрохлорид, L-валин, L-изолейцин"
   * ^designation[+].language = #en
   * ^designation[=].value = "Glycine, L-arginine hydrochloride, Sorbitol, L-leucine, L-phenylalanine, L-Lysine hydrochloride, L-valine, L-isoleucine"
-* #4728 "Asetilsalitsil kislotasi, Atorvastatin  , Ramipril"
+* #4728 "Asetilsalitsil kislotasi, Atorvastatin, Ramipril"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Ацетилсалициловая кислота, Аторвастатин, рамиприл"
   * ^designation[+].language = #en
   * ^designation[=].value = "Acetylsalicylic acid, Atorvastatin, Ramipril"
-* #4729 "Etinilestradiol  , Etonogestrel"
+* #4729 "Etinilestradiol, Etonogestrel"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Этинилэстрадиол, этоногестрел"
   * ^designation[+].language = #en
@@ -15035,7 +15035,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Рыбий жир очищенный, Масло из проростков пшеницы"
   * ^designation[+].language = #en
   * ^designation[=].value = "Purified fish oil, Wheat germ oil"
-* #4732 "Glisin, Leysin, Fenilalanin  , Prolin, Argini gidroxlorid, Alanin"
+* #4732 "Glisin, Leysin, Fenilalanin, Prolin, Argini gidroxlorid, Alanin"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Глицин, Лейцин, фенилаланин, Пролин, Аргинина гидрохлорид, Алланин"
   * ^designation[+].language = #en
@@ -15050,7 +15050,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Натрия хлорид, Ацетат натрия"
   * ^designation[+].language = #en
   * ^designation[=].value = "Sodium chloride, Sodium acetate"
-* #4735 "Piridoksin gidroxlorid  , Doksilamin suksinat"
+* #4735 "Piridoksin gidroxlorid, Doksilamin suksinat"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Пиридоксина гидрохлорид, Доксиламина сукцинат"
   * ^designation[+].language = #en
@@ -15060,7 +15060,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Хондроитина сульфат, Глюкозамина сульфат"
   * ^designation[+].language = #en
   * ^designation[=].value = "Chondroitin sulfate, Glucosamine sulfate"
-* #4737 "Glisin, Arginin, Asparigin kislota, Valin, Izoleysin, Leysin, Fenilalanin  , Prolin, Alanin, Lizin asetat, Metionin, Triptofan, Glutamin, Gistidin, Treonin, Asetiltirozin, Serin"
+* #4737 "Glisin, Arginin, Asparigin kislota, Valin, Izoleysin, Leysin, Fenilalanin, Prolin, Alanin, Lizin asetat, Metionin, Triptofan, Glutamin, Gistidin, Treonin, Asetiltirozin, Serin"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Глицин, Аргинин, Аспарагиновая кислота, валин, Изолейцин, Лейцин, фенилаланин, Пролин, аланин, Лизина ацетат, Метионин, триптофан, глутамин, гистидин, треонин, Ацетилтирозин, серин"
   * ^designation[+].language = #en
@@ -15080,7 +15080,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Натрия хлорид, Калия хлорид, Янтарная кислота"
   * ^designation[+].language = #en
   * ^designation[=].value = "Sodium chloride, Potassium chloride, Succinic acid"
-* #4741 "Azitromisin  , Suvsiz kolloid kremniy dioksidi"
+* #4741 "Azitromisin, Suvsiz kolloid kremniy dioksidi"
   * ^designation[0].language = #ru
   * ^designation[=].value = "азитромицин, Кремний коллоидный диоксид безводный"
   * ^designation[+].language = #en
@@ -15100,7 +15100,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Антитела к эндотелиальной NO- синтазе, Антитела к С-концевому фрагменту бета-субъединицы рецептора инсулина аффинно очищенные"
   * ^designation[+].language = #en
   * ^designation[=].value = "Antibodies to endothelial NO synthase, Antibodies to the C-terminal fragment of the beta subunit of the insulin receptor, affinity purified"
-* #4745 "Sianokobalamin, Tiamin gidroxloridi, Piridoksin gidroxlorid  , Edetat natriy, Benzil spirti, Temir"
+* #4745 "Sianokobalamin, Tiamin gidroxloridi, Piridoksin gidroxlorid, Edetat natriy, Benzil spirti, Temir"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Цианокобаламин, Тиамина гидрохлорид, Пиридоксина гидрохлорид, Эдетат натрия, бензиловый спирт, Железо"
   * ^designation[+].language = #en
@@ -15110,7 +15110,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Неомицин, Нистатин, Полимиксин Б"
   * ^designation[+].language = #en
   * ^designation[=].value = "Neomycin, Nystatin, Polymyxin B"
-* #4747 "Etinilestradiol  , Diyenogest"
+* #4747 "Etinilestradiol, Diyenogest"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Этинилэстрадиол, диеногест"
   * ^designation[+].language = #en
@@ -15120,7 +15120,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Диклофенак, гидроксокобаламин, Бетаметазон"
   * ^designation[+].language = #en
   * ^designation[=].value = "Diclofenac, Hydroxocobalamin, Betamethasone"
-* #4749 "Tiamin gidroxloridi, Piridoksin gidroxlorid  , Nikotinamid, Pantenol, Riboflavin"
+* #4749 "Tiamin gidroxloridi, Piridoksin gidroxlorid, Nikotinamid, Pantenol, Riboflavin"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Тиамина гидрохлорид, Пиридоксина гидрохлорид, Никотинамид, пантенол, рибофлавин"
   * ^designation[+].language = #en
@@ -15155,7 +15155,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Фолиевая кислота, железа фурамат"
   * ^designation[+].language = #en
   * ^designation[=].value = "Folic acid, Iron furamate"
-* #4756 "Natriy xlorid, Kaliy xlorid, Kalsiy xlorid, Magniy xlorid  , Sorbitol"
+* #4756 "Natriy xlorid, Kaliy xlorid, Kalsiy xlorid, Magniy xlorid, Sorbitol"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Натрия хлорид, Калия хлорид, Кальция хлорид, Магния хлорид, Сорбитол"
   * ^designation[+].language = #en
@@ -15170,7 +15170,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "L-Аспарагиновая кислота, L-аргинин, L-лейцин, L-фенилаланин, L-Лизина гидрохлорид, L-валин, L-изолейцин, L-Треонин"
   * ^designation[+].language = #en
   * ^designation[=].value = "L-Aspartic acid, L-arginine, L-leucine, L-phenylalanine, L-Lysine hydrochloride, L-valine, L-isoleucine, L-Threonine"
-* #4759 "Glisin, L-arginin gidroxlorid  , L-Leysin, L-fenilalanin, L-lizin gidroxlorid, L-valin, L-izoleysin"
+* #4759 "Glisin, L-arginin gidroxlorid, L-Leysin, L-fenilalanin, L-lizin gidroxlorid, L-valin, L-izoleysin"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Глицин, L-аргинина гидрохлорид, L-лейцин, L-фенилаланин, L-Лизина гидрохлорид, L-валин, L-изолейцин"
   * ^designation[+].language = #en
@@ -15272,7 +15272,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Ambroxol hydrochloride, Licorice root, Thyme liquid extract"
 * #4779 "Metronidazol, Tetratsiklin gidroxloridi, Vismut subsitratining kaliyli tuzi"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Метронидазол, Тетрациклина гидрохлорид,  Калиевая соль висмута субцитрата"
+  * ^designation[=].value = "Метронидазол, Тетрациклина гидрохлорид, Калиевая соль висмута субцитрата"
   * ^designation[+].language = #en
   * ^designation[=].value = "Metronidazole, Tetracycline hydrochloride, Potassium salt bismuth subcitrate"
 * #4780 "Natriy xlorid, Kaliy xlorid, Natriy laktat, Sitikolin, Kalsiy digidrati xlorid"
@@ -15305,7 +15305,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Ритонавир, Атазанавир"
   * ^designation[+].language = #en
   * ^designation[=].value = "Ритонавир, Атазанавир"
-* #4786 "Glisin, L-arginin gidroxlorid  , L-Leysin, L-fenilalanin, L-lizin gidroxlorid"
+* #4786 "Glisin, L-arginin gidroxlorid, L-Leysin, L-fenilalanin, L-lizin gidroxlorid"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Глицин, L-аргинина гидрохлорид, L-лейцин, L-фенилаланин, L-Лизина гидрохлорид"
   * ^designation[+].language = #en
@@ -15320,12 +15320,12 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Фактор свертывания VII, Фактор свертывания IX, Фактор свертывания II, Фактор свертывания X"
   * ^designation[+].language = #en
   * ^designation[=].value = "Coagulation factor VII, Clotting factor IX, Coagulation factor II, Clotting factor X"
-* #4789 "Glisin, L-arginin gidroxlorid  , L-Leysin, L-lizin gidroxlorid, L-valin, L-alanin"
+* #4789 "Glisin, L-arginin gidroxlorid, L-Leysin, L-lizin gidroxlorid, L-valin, L-alanin"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Глицин, L-аргинина гидрохлорид, L-лейцин, L-Лизина гидрохлорид, L-валин, L-аланин"
   * ^designation[+].language = #en
   * ^designation[=].value = "Glycine, L-arginine hydrochloride, L-leucine, L-Lysine hydrochloride, L-valine, L-alanine"
-* #4790 "Natriy xlorid, Kaliy xlorid, Glisin, Arginin, Asparigin kislota, Magniy xlorid deksagidrat, Kalsiy digidrati xlorid, Valin, Izoleysin, Leysin, Natriy atsetat trigidrat, Natriy gidroksid, Glyutamin kislota, Fenilalanin  , Prolin, Alanin, Lizin asetat, L-serin, Metionin, Triptofan, Ornitin gidroxlorid, Gistidin, Asetilsistein  , Treonin, Olma kislotasi, Asetiltirozin"
+* #4790 "Natriy xlorid, Kaliy xlorid, Glisin, Arginin, Asparigin kislota, Magniy xlorid deksagidrat, Kalsiy digidrati xlorid, Valin, Izoleysin, Leysin, Natriy atsetat trigidrat, Natriy gidroksid, Glyutamin kislota, Fenilalanin, Prolin, Alanin, Lizin asetat, L-serin, Metionin, Triptofan, Ornitin gidroxlorid, Gistidin, Asetilsistein, Treonin, Olma kislotasi, Asetiltirozin"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Натрия хлорид, Калия хлорид, Глицин, Аргинин, Аспарагиновая кислота, Магния хлорид гексагидрат, Дигидрата кальция хлорида, валин, Изолейцин, Лейцин, Натрия ацетата тригидрата, Натрия гидроксид, Глютаминовая кислота, фенилаланин, Пролин, аланин, Лизина ацетат, L-серин, Метионин, триптофан, Орнитина гидрохлорида, гистидин, Ацетилцистеин, треонин, яблочная кислота, Ацетилтирозин"
   * ^designation[+].language = #en
@@ -15350,7 +15350,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "анестезин, Бензилникотинат, Гепарин"
   * ^designation[+].language = #en
   * ^designation[=].value = "Anestezin, Benzyl nicotinate, Heparin"
-* #4795 "Etinilestradiol  , Dozogestreal"
+* #4795 "Etinilestradiol, Dozogestreal"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Этинилэстрадиол, Дезогестрел"
   * ^designation[+].language = #en
@@ -15382,7 +15382,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Sildenafil, Dapoxetine"
 * #4801 "Malva, Qizilmiya ildizi, Katta zubturum, Na’matak mevasi, Afsonak o'ti, saxaroza, Etanol 96%, Benzoat natriy, tozalangan suv"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Штокроза розовая, Корней солодки, Подорожник большой , Плоды шиповника, Термопсиса ланцетного  трава, Сахароза, Спирт этиловый 96%, Бензоат натрия, Вода высокоочищенная"
+  * ^designation[=].value = "Штокроза розовая, Корней солодки, Подорожник большой, Плоды шиповника, Термопсиса ланцетного трава, Сахароза, Спирт этиловый 96%, Бензоат натрия, Вода высокоочищенная"
   * ^designation[+].language = #en
   * ^designation[=].value = "Hollyhock, Licorice roots, Large plantain, Rose hips, Thermopsis lanceolata grass, Sucrose, Ethyl alcohol 96%, Sodium benzoate, Highly purified water"
 * #4802 "Klotrimazol, Betametazon, Gentamitsin sulfat"
@@ -15410,7 +15410,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Стрептокиназа, Стрептодорназа"
   * ^designation[+].language = #en
   * ^designation[=].value = "Streptokinase, Streptodornase"
-* #4807 "L-arginin gidroxlorid  , L-Leysin, L-fenilalanin, L-izoleysin, L-Glisin, L-alanin"
+* #4807 "L-arginin gidroxlorid, L-Leysin, L-fenilalanin, L-izoleysin, L-Glisin, L-alanin"
   * ^designation[0].language = #ru
   * ^designation[=].value = "L-аргинина гидрохлорид, L-лейцин, L-фенилаланин, L-изолейцин, L-Глицин, L-аланин"
   * ^designation[+].language = #en
@@ -15430,7 +15430,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Аскорбиновая кислота, Глюкоза моногидрат"
   * ^designation[+].language = #en
   * ^designation[=].value = "Ascorbic acid, Glucose monohydrate"
-* #4811 "Piridoksin gidroxlorid  , Nikotinamid, D-pantenol, Riboflavin, Tiamin xloridi"
+* #4811 "Piridoksin gidroxlorid, Nikotinamid, D-pantenol, Riboflavin, Tiamin xloridi"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Пиридоксина гидрохлорид, Никотинамид, D-пантенол, рибофлавин, Тиамина хлорид"
   * ^designation[+].language = #en
@@ -15440,7 +15440,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Дорзоламид, Тимолол"
   * ^designation[+].language = #en
   * ^designation[=].value = "Дорзоламид, Тимолол"
-* #4813 "Natriy xlorid, Kaliy xlorid, Magniy xlorid  , Asetat natriy, Kalsiy xlor  , Olma kislotasi"
+* #4813 "Natriy xlorid, Kaliy xlorid, Magniy xlorid, Asetat natriy, Kalsiy xlor, Olma kislotasi"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Натрия хлорид, Калия хлорид, Магния хлорид, Ацетат натрия, Кальций хлор, яблочная кислота"
   * ^designation[+].language = #en
@@ -15475,17 +15475,17 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Аспарагиновая кислота, Изолейцин, Лейцин, Пролин, Алланин, тирозин"
   * ^designation[+].language = #en
   * ^designation[=].value = "Aspartic acid, Isoleucine, Leucine, Proline, Allanine, Tyrosine"
-* #4820 "Natriy xlorid, Kaliy xlorid, Sorbitol  , Natriy laktat, Magniy xlorid deksagidrat, Kalsiy xlorid geksagidrat"
+* #4820 "Natriy xlorid, Kaliy xlorid, Sorbitol, Natriy laktat, Magniy xlorid deksagidrat, Kalsiy xlorid geksagidrat"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Натрия хлорид, Калия хлорид, Сорбитол, натрий лактат, Магния хлорид гексагидрат, кальция хлорид гексагидрат"
   * ^designation[+].language = #en
   * ^designation[=].value = "Sodium chloride, Potassium chloride, Sorbitol, Sodium lactate, Magnesium chloride hexahydrate, Calcium chloride hexahydrate"
-* #4821 "Askorbin kislotasi, Rux oksidi  , Kalsiy karbonat, Magniy oksid, Beta-karotin, Kolekalsiferol, Foliy kislotasi, Retinol, Temir fumarat"
+* #4821 "Askorbin kislotasi, Rux oksidi, Kalsiy karbonat, Magniy oksid, Beta-karotin, Kolekalsiferol, Foliy kislotasi, Retinol, Temir fumarat"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Аскорбиновая кислота, Цинка оксид, Кальция карбонат, Магния оксид, бета-каротин, колекальциферол, Фолиевая кислота, ретинол, железа фурамат"
   * ^designation[+].language = #en
   * ^designation[=].value = "Ascorbic acid, Zinc oxide, Calcium carbonate, Magnesium oxide, Beta carotene, Colecalciferol, Folic acid, Retinol, Iron furamate"
-* #4822 "Kaliy xlorid, Magniy xlorid  , Sorbitol  , Kalsiy xlor  , Natriy laktat eritmasi"
+* #4822 "Kaliy xlorid, Magniy xlorid, Sorbitol, Kalsiy xlor, Natriy laktat eritmasi"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Калия хлорид, Магния хлорид, Сорбитол, Кальций хлор, Раствор лактата натрия"
   * ^designation[+].language = #en
@@ -15495,7 +15495,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Кальция хлорид, Цитиколин"
   * ^designation[+].language = #en
   * ^designation[=].value = "Calcium chloride, Citicoline"
-* #4824 "Magniy xlorid  , Qahrabo kislotasi, Natriy gidrokarbonat, Kaliy digidrogen ortofosfat suvsiz, Kalsiy xlor  , Natriy xlorid"
+* #4824 "Magniy xlorid, Qahrabo kislotasi, Natriy gidrokarbonat, Kaliy digidrogen ortofosfat suvsiz, Kalsiy xlor, Natriy xlorid"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Магния хлорид, Янтарная кислота, натрия гидрокарбонат, Калий дигидроген ортофосфат безводный, Кальций хлор, хлорид натрия"
   * ^designation[+].language = #en
@@ -15505,7 +15505,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "артикаина гидрохлорид, Адреналин"
   * ^designation[+].language = #en
   * ^designation[=].value = "Articaine hydrochloride, Adrenalin"
-* #4826 "Tiamin gidroxloridi, Piridoksin gidroxlorid  , A-tokoferol asetat, Riboflavin, Vitamin A"
+* #4826 "Tiamin gidroxloridi, Piridoksin gidroxlorid, A-tokoferol asetat, Riboflavin, Vitamin A"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Тиамина гидрохлорид, Пиридоксина гидрохлорид, α-токоферола ацетат, рибофлавин, витамин А"
   * ^designation[+].language = #en
@@ -15520,7 +15520,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Бетаметазона дипропионат (микронизированный), Бетаметазона натрия фосфат"
   * ^designation[+].language = #en
   * ^designation[=].value = "Betamethasone dipropionate (micronized), Betamethasone sodium phosphate"
-* #4829 "Askorbin kislotasi, Holekalsiferol, L-sistein gidroxlorid, Tiamin gidroxloridi, Piridoksin gidroxlorid  , Riboflafin natriy fosfat, Nikotinamid, A-tokoferol asetat, Retinol"
+* #4829 "Askorbin kislotasi, Holekalsiferol, L-sistein gidroxlorid, Tiamin gidroxloridi, Piridoksin gidroxlorid, Riboflafin natriy fosfat, Nikotinamid, A-tokoferol asetat, Retinol"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Аскорбиновая кислота, холекальциферол, L-цистеин гидрохлорид, Тиамина гидрохлорид, Пиридоксина гидрохлорид, Рибофлавина натрия фосфат, Никотинамид, α-токоферола ацетат, ретинол"
   * ^designation[+].language = #en
@@ -15530,12 +15530,12 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Ципрофлоксацин, тинидазол"
   * ^designation[+].language = #en
   * ^designation[=].value = "Ciprofloxacin, Tinidazole"
-* #4831 "Natriy geparin , Benzokain, Binzilnikotinat"
+* #4831 "Natriy geparin, Benzokain, Binzilnikotinat"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Гепарин натрия, Бензокаин, Бензилникотинат"
   * ^designation[+].language = #en
   * ^designation[=].value = "Heparin sodium, Benzocaine, Benzyl nicotinate"
-* #4832 "Flukonazol, Azitromisin  , Seknidazol"
+* #4832 "Flukonazol, Azitromisin, Seknidazol"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Флуконазол, азитромицин, Секнидазол"
   * ^designation[+].language = #en
@@ -15545,7 +15545,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Натрия хлорид, Калия хлорид, Янтарная кислота, натрия гидрокарбонат, кальция хлорид гексагидрат, Магния хлорида гептагидрата"
   * ^designation[+].language = #en
   * ^designation[=].value = "Sodium chloride, Potassium chloride, Succinic acid, Sodium bicarbonate, Calcium chloride hexahydrate, Magnesium chloride heptahydrate"
-* #4834 "Piridoksin gidroxlorid  , Magniy laktat"
+* #4834 "Piridoksin gidroxlorid, Magniy laktat"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Пиридоксина гидрохлорид, Магния лактат"
   * ^designation[+].language = #en
@@ -15555,7 +15555,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Дексаметазона натрия фосфат, Моксифлоксацин гидрохлорид"
   * ^designation[+].language = #en
   * ^designation[=].value = "Dexamethasone sodium phosphate, Moxifloxacin hydrochloride"
-* #4836 "Natriy xlorid, Kaliy xlorid, Kalsiy xlorid, Magniy xlorid  , Sorbitol  , Natriy laktat"
+* #4836 "Natriy xlorid, Kaliy xlorid, Kalsiy xlorid, Magniy xlorid, Sorbitol, Natriy laktat"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Натрия хлорид, Калия хлорид, Кальция хлорид, Магния хлорид, Сорбитол, Натрия лактат"
   * ^designation[+].language = #en
@@ -15565,9 +15565,9 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Левоцетиризин, Монтелукаст"
   * ^designation[+].language = #en
   * ^designation[=].value = "Левоцетиризин, Монтелукаст"
-* #4838 "Parasetamol, Fenilefrin, Kofein  , Feniramin"
+* #4838 "Parasetamol, Fenilefrin, Kofein, Feniramin"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Парацетамол, Фенилэфрин, Кофеин  , Фенирамин"
+  * ^designation[=].value = "Парацетамол, Фенилэфрин, Кофеин, Фенирамин"
   * ^designation[+].language = #en
   * ^designation[=].value = "Paracetamol, Phenylephrine, Caffeine, Pheniramine"
 * #4839 "Glisin, Arginin, Valin, Izoleysin, Leysin, Alanin"
@@ -15585,12 +15585,12 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Валсартан, Сакубитрил"
   * ^designation[+].language = #en
   * ^designation[=].value = "Valsartan, Sacubitril"
-* #4842 "Glisin, Arginin, L-reonin, Valin, Izoleysin, Leysin, Fenilalanin  , Prolin, Alanin, L-serin, Metionin, Triptofan, Gistidin, Lizin, Asetilsistein"
+* #4842 "Glisin, Arginin, L-reonin, Valin, Izoleysin, Leysin, Fenilalanin, Prolin, Alanin, L-serin, Metionin, Triptofan, Gistidin, Lizin, Asetilsistein"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Глицин, Аргинин, L-Треонин, валин, Изолейцин, Лейцин, фенилаланин, Пролин, аланин, L-серин, Метионин, триптофан, гистидин, лизин, Ацетилцистеин"
   * ^designation[+].language = #en
   * ^designation[=].value = "Glycine, Arginine, L-Threonine, Valin, Isoleucine, Leucine, Phenylalanine, Proline, Alanin, L-serine, Methionine, Tryptophan, Histidine, Lysine, Acetylcysteine"
-* #4843 "Arginin, Izoleysin, Leysin, Fenilalanin  , Prolin, Alanin"
+* #4843 "Arginin, Izoleysin, Leysin, Fenilalanin, Prolin, Alanin"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Аргинин, Изолейцин, Лейцин, фенилаланин, Пролин, Алланин"
   * ^designation[+].language = #en
@@ -15640,7 +15640,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Артикаин, эпинефрин"
   * ^designation[+].language = #en
   * ^designation[=].value = "Artikain, Epinephrine"
-* #4853 "Piridoksin gidroxlorid  , Magniy sitrat"
+* #4853 "Piridoksin gidroxlorid, Magniy sitrat"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Пиридоксина гидрохлорид, Магния цитрат"
   * ^designation[+].language = #en
@@ -15660,7 +15660,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Бетаметазон, лоратадин"
   * ^designation[+].language = #en
   * ^designation[=].value = "Betamethasone, Loratadine"
-* #4857 "Natriy xlorid, Kaliy xlorid, Kalsiy xlorid, Magniy xlorid  , Glyukoza"
+* #4857 "Natriy xlorid, Kaliy xlorid, Kalsiy xlorid, Magniy xlorid, Glyukoza"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Натрия хлорид, Калия хлорид, Кальция хлорид, Магния хлорид, Глюкоза"
   * ^designation[+].language = #en
@@ -15670,7 +15670,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Глицин, L-аргинин, L-лейцин, L-фенилаланин, L-Лизина гидрохлорид, L-изолейцин, L-Треонин, L- глютаминовая кислота, L-метионин, L-триптофан, L-аланин"
   * ^designation[+].language = #en
   * ^designation[=].value = "Glycine, L-arginine, L-leucine, L-phenylalanine, L-Lysine hydrochloride, L-isoleucine, L-Threonine, L-glutamic acid, L-methionine, L-tryptophan, L-alanine"
-* #4859 "Mentol, Bor kislotasi , Tibbiy vazelin"
+* #4859 "Mentol, Bor kislotasi, Tibbiy vazelin"
   * ^designation[0].language = #ru
   * ^designation[=].value = "ментол, Борная кислота, Вазелин медицинский"
   * ^designation[+].language = #en
@@ -15685,7 +15685,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Ампициллин, оксациллин"
   * ^designation[+].language = #en
   * ^designation[=].value = "Ampicillin, Oxacillin"
-* #4862 "Levokarnitin  , L-arginin"
+* #4862 "Levokarnitin, L-arginin"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Левокарнитин, L-аргинин"
   * ^designation[+].language = #en
@@ -15720,7 +15720,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Парацетамол, Аскорбиновая кислота, Кальция глюконат, лоратадин, Римантадин, Рутозид"
   * ^designation[+].language = #en
   * ^designation[=].value = "Paracetamol, Ascorbic acid, Calcium gluconate, Loratadine, Rimantadine, Rutoside"
-* #4869 "Etinilestradiol  , Gestoden"
+* #4869 "Etinilestradiol, Gestoden"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Этинилэстрадиол, гестоден"
   * ^designation[+].language = #en
@@ -15735,7 +15735,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Солодки корни, Крахмал картофельный, Микрокристаллическая целлюлоза, Стеарат магния"
   * ^designation[+].language = #en
   * ^designation[=].value = "Licorice Roots, Potato starch, Microcrystalline cellulose, Magnesium stearate"
-* #4872 "Natriy xlorid, Kaliy xlorid, Natriy laktat, Ksilitol, Kalsiy xlor  , Gidroksietilkraxmal (130/0,4), 6-suvli magniy xlorid"
+* #4872 "Natriy xlorid, Kaliy xlorid, Natriy laktat, Ksilitol, Kalsiy xlor, Gidroksietilkraxmal (130/0,4), 6-suvli magniy xlorid"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Натрия хлорид, Калия хлорид, натрий лактат, ксилитол, Кальций хлор, Гидроксиэтилкрахмал (130/0,4), Магния хлорид 6-водный"
   * ^designation[+].language = #en
@@ -15745,7 +15745,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Цефепим, тазобактам, Сульбактам натрия"
   * ^designation[+].language = #en
   * ^designation[=].value = "Cefepime, Tazobactam, Sulbactam"
-* #4874 "Amikasin  , Amikasin sulfat"
+* #4874 "Amikasin, Amikasin sulfat"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Амикацин, Амикацина сульфат"
   * ^designation[+].language = #en
@@ -15792,7 +15792,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Glycine, L-cysteine ​​hydrochloride, Glycyrrhizic acid"
 * #4883 "Difengidramin gidroxlorid, Asefillin piperazin"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Дифенгидрамина  гидрохлорид, ацефиллина пиперазин"
+  * ^designation[=].value = "Дифенгидрамина гидрохлорид, ацефиллина пиперазин"
   * ^designation[+].language = #en
   * ^designation[=].value = "Diphenhydramine hydrochloride, Acephylline piperazine"
 * #4884 "Neomitsin, Benzalkoniy xlorid, Benzokain, Tirotritsin"
@@ -15810,12 +15810,12 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Л-лизин гидрохлорид, Натрий эсцинат"
   * ^designation[+].language = #en
   * ^designation[=].value = "L-lysine hydrochloride, Sodium escinate"
-* #4887 "Amlodipin, Atorvastatin  , Rosuvastatin"
+* #4887 "Amlodipin, Atorvastatin, Rosuvastatin"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Амлодипин, Аторвастатин, Периндоприл"
   * ^designation[+].language = #en
   * ^designation[=].value = "Amlodipine, Atorvastatin, Rosuvastatin"
-* #4888 "Sorbitol  , Trixolin sitrat"
+* #4888 "Sorbitol, Trixolin sitrat"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Сорбитол, Трихолина цитрат"
   * ^designation[+].language = #en
@@ -15850,7 +15850,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Дифтерийный анатоксин, Столбнячный антитоксин, вакцина против гепатита В, Коклюшный анатоксин, коньюгат H.influenzae типа в (RPT-TT), полиметилат тип 1, полиметилат тип 2, полиметилат тип 3"
   * ^designation[+].language = #en
   * ^designation[=].value = "Diphtheria toxoid, Tetanus antitoxin, Hepatitis B vaccine, Pertussis toxoid, H. influenzae type B conjugate (RPT-TT), Polymethylate type 1, Polymethylate type 2, Polymethylate type 3"
-* #4895 "Askorbin kislotasi, Piridoksin gidroxlorid  , A-tokoferol asetat, Riboflavin, Tiamin Mononitrat"
+* #4895 "Askorbin kislotasi, Piridoksin gidroxlorid, A-tokoferol asetat, Riboflavin, Tiamin Mononitrat"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Аскорбиновая кислота, Пиридоксина гидрохлорид, α-токоферола ацетат, рибофлавин, Тиамина Мононитрат"
   * ^designation[+].language = #en
@@ -15885,7 +15885,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "цефподоксим, Проксетил"
   * ^designation[+].language = #en
   * ^designation[=].value = "Cefpodoxime, Proxetil"
-* #4902 "Arginin, Glyukoza, Leysin, Alanin, O‘rta zanjirli triglitseridlar  , Soya yog'i"
+* #4902 "Arginin, Glyukoza, Leysin, Alanin, O‘rta zanjirli triglitseridlar, Soya yog'i"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Аргинин, Глюкоза, Лейцин, аланин, триглицериды средней цепи, Соевое масло"
   * ^designation[+].language = #en
@@ -15935,7 +15935,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Дутастерид, тамсулозин"
   * ^designation[+].language = #en
   * ^designation[=].value = "Dutasteride, Tamsulosin"
-* #4912 "Montelukast  , Dezloratadin"
+* #4912 "Montelukast, Dezloratadin"
   * ^designation[0].language = #ru
   * ^designation[=].value = "монтелукаст, дезлоратадин"
   * ^designation[+].language = #en
@@ -15985,12 +15985,12 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Артикаин, адреналон"
   * ^designation[+].language = #en
   * ^designation[=].value = "Artikain, Adrenalone"
-* #4922 "Sianokobalamin, Piridoksin gidroxlorid  , Nikotinamid, A-tokoferol asetat, Riboflavin, Soya lesitini, Soya dukkaklaridan fosfatidilxolin, Tiamin Mononitrat, Soya yog'i"
+* #4922 "Sianokobalamin, Piridoksin gidroxlorid, Nikotinamid, A-tokoferol asetat, Riboflavin, Soya lesitini, Soya dukkaklaridan fosfatidilxolin, Tiamin Mononitrat, Soya yog'i"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Цианокобаламин, Пиридоксина гидрохлорид, Никотинамид, α-токоферола ацетат, рибофлавин, Лецитин соевый, фосфатидилхолина из соевых бобов, Тиамина Мононитрат, Соевое масло"
   * ^designation[+].language = #en
   * ^designation[=].value = "Cyanocobalamin, Pyridoxine hydrochloride, Nicotinamide, A-tocopherol acetate, Riboflavin, Soy lecithin, Phosphatidylcholine from soybeans, Thiamine Mononitrate, Soybean oil"
-* #4923 "Glisin, Izoleysin, Fenilalanin  , Alanin, Metionin, D-sorbit"
+* #4923 "Glisin, Izoleysin, Fenilalanin, Alanin, Metionin, D-sorbit"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Глицин, Изолейцин, фенилаланин, аланин, Метионин, D-Сорбит"
   * ^designation[+].language = #en
@@ -16080,12 +16080,12 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "сибутрамин, метилцеллюлоза"
   * ^designation[+].language = #en
   * ^designation[=].value = "Sibutramine, Methylcellulose"
-* #4941 "Askorbin kislotasi, Sianokobalamin, Holekalsiferol, Tiamin gidroxloridi, Piridoksin gidroxlorid  , Riboflafin natriy fosfat, Nikotinamid, Kalsiy pantotenat , L-lizin gidroxlorid, L-reonin, A-tokoferol asetat, Valin, Izoleysin, Leysin, L-triptofan, Fenilalanin  , Foliy kislotasi, Metionin, Retinol"
+* #4941 "Askorbin kislotasi, Sianokobalamin, Holekalsiferol, Tiamin gidroxloridi, Piridoksin gidroxlorid, Riboflafin natriy fosfat, Nikotinamid, Kalsiy pantotenat, L-lizin gidroxlorid, L-reonin, A-tokoferol asetat, Valin, Izoleysin, Leysin, L-triptofan, Fenilalanin, Foliy kislotasi, Metionin, Retinol"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Аскорбиновая кислота, Цианокобаламин, холекальциферол, Тиамина гидрохлорид, Пиридоксина гидрохлорид, Рибофлавина натрия фосфат, Никотинамид, пантотенат кальция, L-Лизина гидрохлорид, L-Треонин, α-токоферола ацетат, валин, Изолейцин, Лейцин, L-триптофан, фенилаланин, Фолиевая кислота, Метионин, ретинол"
   * ^designation[+].language = #en
   * ^designation[=].value = "Ascorbic acid, Cyanocobalamin, Cholecalciferol, Thiamine hydrochloride, Pyridoxine hydrochloride, Riboflavin sodium phosphate, Nicotinamide, Calcium pantothenate, L-Lysine hydrochloride, L-Threonine, A-tocopherol acetate, Valin, Isoleucine, Leucine, L-tryptophan, Phenylalanine, Folic acid, Methionine, Retinol"
-* #4942 "Rux oksidi  , Yod, Rezorsin"
+* #4942 "Rux oksidi, Yod, Rezorsin"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Цинка оксид, йод, Резорцина"
   * ^designation[+].language = #en
@@ -16095,9 +16095,9 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Индапамид, Периндоприла аргинин, Амлодипина бесилата"
   * ^designation[+].language = #en
   * ^designation[=].value = "Indapamide, Perindopril arginine, Amlodipine besilate"
-* #4944 "Parasetamol, Metamizol natriy, Kofein  , Fenobarbital, Kodein"
+* #4944 "Parasetamol, Metamizol natriy, Kofein, Fenobarbital, Kodein"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Парацетамол, Метамизол натрия моногидрат, Кофеин  , фенобарбитал, кодеин"
+  * ^designation[=].value = "Парацетамол, Метамизол натрия моногидрат, Кофеин, фенобарбитал, кодеин"
   * ^designation[+].language = #en
   * ^designation[=].value = "Paracetamol, Metamizole sodium, Caffeine, Phenobarbital, Codeine"
 * #4945 "Arginin, Valin, Leysin, Alanin, Gistidin"
@@ -16137,7 +16137,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Magnesium oxide, L-Aspartic acid, Potassium bicarbonate"
 * #4952 "A (H1N1) turdagi gripp virusining gemagglyutinin tarkibli antigeni, A (H3N2) turdagi gripp virusining gemagglyutinin tarkibli antigeni, Gemagglyutinin saqlovchi B tipidagi gripp virusi antigeni (Yamagata liniyasi), Gemagglyutinin saqlovchi B tipidagi gripp virusi antigeni (Viktoriya liniyasi), Polioksidoniy® (Azoksimera bromid)"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Антиген вируса гриппа типа А (H1N1)  с содержанием гемагглютинина, Антиген вируса гриппа типа А (H3N2) содержанием гемагглютинина, Антиген вируса гриппа типа В (линия Yamagata) содержанием гемагглютинина, Антиген вируса гриппа типа В (линия Victoria) содержанием гемагглютинина, Полиоксидоний®  (Азоксимера бромид)"
+  * ^designation[=].value = "Антиген вируса гриппа типа А (H1N1) с содержанием гемагглютинина, Антиген вируса гриппа типа А (H3N2) содержанием гемагглютинина, Антиген вируса гриппа типа В (линия Yamagata) содержанием гемагглютинина, Антиген вируса гриппа типа В (линия Victoria) содержанием гемагглютинина, Полиоксидоний® (Азоксимера бромид)"
   * ^designation[+].language = #en
   * ^designation[=].value = "Influenza virus type A (H1N1) antigen containing hemagglutinin, Influenza virus type A (H3N2) antigen with hemagglutinin content, Influenza virus type B antigen (Yamagata line) with hemagglutinin content, Influenza virus type B antigen (Victoria line) with hemagglutinin content, Polyoxidonium® (Azoximer bromide)"
 * #4953 "Parasetamol, Setirizin, Fenilefrin"
@@ -16150,7 +16150,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Сера, Арника горная, Окопник, Сумах ядовитый, Сангвинария, Паслён сладко-горький"
   * ^designation[+].language = #en
   * ^designation[=].value = "Sulphur, Mountain arnica, Comfrey (Symphytum), Poisonous sumac, Sanguinaria, Bittersweet nightshade"
-* #4955 "Levokarnitin  , Inyeksiya uchun suv"
+* #4955 "Levokarnitin, Inyeksiya uchun suv"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Левокарнитин, Вода для инъекций"
   * ^designation[+].language = #en
@@ -16185,9 +16185,9 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Аскорбиновая кислота, Цианокобаламин, Фолиевая кислота, железа фурамат"
   * ^designation[+].language = #en
   * ^designation[=].value = "Ascorbic acid, Cyanocobalamin, Folic acid, Iron furamate"
-* #4962 "Ketorolak, Kofein  , Dimedrol"
+* #4962 "Ketorolak, Kofein, Dimedrol"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "кеторолак, Кофеин  , Димедрол"
+  * ^designation[=].value = "кеторолак, Кофеин, Димедрол"
   * ^designation[+].language = #en
   * ^designation[=].value = "Ketorolac, Caffeine, Diphenhydramine"
 * #4963 "Tozalangan difteriya anatoksini, Tozalangan qoqshol anatoksini"
@@ -16210,7 +16210,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Омепразол, Диклофенак"
   * ^designation[+].language = #en
   * ^designation[=].value = "Омепразол, Диклофенак"
-* #4967 "Sianokobalamin, Tiamin gidroxloridi, Piridoksin gidroxlorid  , Nikotinamid, Dekspantenol"
+* #4967 "Sianokobalamin, Tiamin gidroxloridi, Piridoksin gidroxlorid, Nikotinamid, Dekspantenol"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Цианокобаламин, Тиамина гидрохлорид, Пиридоксина гидрохлорид, Никотинамид, декспантенол"
   * ^designation[+].language = #en
@@ -16235,17 +16235,17 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "спиронолактон, Гидрохлоротиазид"
   * ^designation[+].language = #en
   * ^designation[=].value = "Spironolactone, Hydrochlorothiazide"
-* #4972 "Tiamin gidroxloridi, Piridoksin gidroxlorid  , Riboflafin natriy fosfat, Kalsiy pantotenat , Nikotinamid (Vitamin B3)"
+* #4972 "Tiamin gidroxloridi, Piridoksin gidroxlorid, Riboflafin natriy fosfat, Kalsiy pantotenat, Nikotinamid (Vitamin B3)"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Тиамина гидрохлорид, Пиридоксина гидрохлорид, Рибофлавина натрия фосфат, пантотенат кальция, Никотинамид (витамин В3)"
   * ^designation[+].language = #en
   * ^designation[=].value = "Thiamine hydrochloride, Pyridoxine hydrochloride, Riboflavin sodium phosphate, Calcium pantothenate, Nicotinamide (vitamin B3)"
-* #4973 "Askorbin kislotasi, Piridoksin gidroxlorid  , Riboflafin natriy fosfat, Nikotinamid, A-tokoferol asetat, Kokarboksilaza, Dekspantenol"
+* #4973 "Askorbin kislotasi, Piridoksin gidroxlorid, Riboflafin natriy fosfat, Nikotinamid, A-tokoferol asetat, Kokarboksilaza, Dekspantenol"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Аскорбиновая кислота, Пиридоксина гидрохлорид, Рибофлавина натрия фосфат, Никотинамид, α-токоферола ацетат, кокарбоксилаза, декспантенол"
   * ^designation[+].language = #en
   * ^designation[=].value = "Ascorbic acid, Pyridoxine hydrochloride, Riboflavin sodium phosphate, Nicotinamide, A-tocopherol acetate, Cocarboxylase, Dexpanthenol"
-* #4974 "Sianokobalamin, Tiamin gidroxloridi, Piridoksin gidroxlorid  , Nikotinamid, Pantenol, Foliy kislotasi, Orotat kislota"
+* #4974 "Sianokobalamin, Tiamin gidroxloridi, Piridoksin gidroxlorid, Nikotinamid, Pantenol, Foliy kislotasi, Orotat kislota"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Цианокобаламин, Тиамина гидрохлорид, Пиридоксина гидрохлорид, Никотинамид, пантенол, Фолиевая кислота, оротовая кислота"
   * ^designation[+].language = #en
@@ -16270,7 +16270,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Депротеинизированный гемодериват крови КРС, Полидоканол"
   * ^designation[+].language = #en
   * ^designation[=].value = "Deproteinized hemoderivative of cattle blood, Polidocanol"
-* #4979 "Sianokobalamin, Tiamin gidroxloridi, Piridoksin gidroxlorid  , Riboflafin natriy fosfat, Dekspantenol (vitamin B5), Nikotinamid (Vitamin B3)"
+* #4979 "Sianokobalamin, Tiamin gidroxloridi, Piridoksin gidroxlorid, Riboflafin natriy fosfat, Dekspantenol (vitamin B5), Nikotinamid (Vitamin B3)"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Цианокобаламин, Тиамина гидрохлорид, Пиридоксина гидрохлорид, Рибофлавина натрия фосфат, Декспантенол (витамин В5), Никотинамид (витамин В3)"
   * ^designation[+].language = #en
@@ -16310,7 +16310,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Глицин, Аргинин, Изолейцин, Лейцин, аланин, Метионин"
   * ^designation[+].language = #en
   * ^designation[=].value = "Glycine, Arginine, Isoleucine, Leucine, Alanin, Methionine"
-* #4987 "Sorbitol  , Magniy oksid, Etil spirti 70%, Benzokain, Natriy saxarin, Alyuminiy gidroksid"
+* #4987 "Sorbitol, Magniy oksid, Etil spirti 70%, Benzokain, Natriy saxarin, Alyuminiy gidroksid"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Сорбитол, Магния оксид, Этиловый спирт 70%, Бензокаин, Натрий сахарин, алюминия гидроксид"
   * ^designation[+].language = #en
@@ -16325,7 +16325,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "преднизолон, Неомицин"
   * ^designation[+].language = #en
   * ^designation[=].value = "Prednisolone, Neomycin"
-* #4990 "Sianokobalamin, Piridoksin gidroxlorid  , Riboflavin, Karnitin orotat , Jigar ekstraktining antitoksik fraksiyasi, Adenin gidroxloridi, Bifenildimetildikarboksilat"
+* #4990 "Sianokobalamin, Piridoksin gidroxlorid, Riboflavin, Karnitin orotat, Jigar ekstraktining antitoksik fraksiyasi, Adenin gidroxloridi, Bifenildimetildikarboksilat"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Цианокобаламин, Пиридоксина гидрохлорид, рибофлавин, карнитина оротата, Антитоксической фракции экстракта печени, аденина гидрохлорида, бифенилдиметилдикарбоксилат"
   * ^designation[+].language = #en
@@ -16340,12 +16340,12 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Ацетилсалициловая кислота, Аскорбиновая кислота"
   * ^designation[+].language = #en
   * ^designation[=].value = "Acetylsalicylic acid, Ascorbic acid"
-* #4993 "Askorbin kislotasi, Sianokobalamin, Holekalsiferol, Tiamin gidroxloridi, Piridoksin gidroxlorid  , Nikotinamid, Kalsiy pantotenat , A-tokoferol asetat, Riboflavin, Foliy kislotasi, Vitamin A, Biotin, Rux, Magniy, Fosfor, Temir, Kalsiy, Mis , Marganes"
+* #4993 "Askorbin kislotasi, Sianokobalamin, Holekalsiferol, Tiamin gidroxloridi, Piridoksin gidroxlorid, Nikotinamid, Kalsiy pantotenat, A-tokoferol asetat, Riboflavin, Foliy kislotasi, Vitamin A, Biotin, Rux, Magniy, Fosfor, Temir, Kalsiy, Mis, Marganes"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Аскорбиновая кислота, Цианокобаламин, холекальциферол, Тиамина гидрохлорид, Пиридоксина гидрохлорид, Никотинамид, пантотенат кальция, α-токоферола ацетат, рибофлавин, Фолиевая кислота, витамин А, биотин, Цинк, Магний, Фосфор, Железо, Кальций, Медь, Марганец"
   * ^designation[+].language = #en
   * ^designation[=].value = "Ascorbic acid, Cyanocobalamin, Cholecalciferol, Thiamine hydrochloride, Pyridoxine hydrochloride, Nicotinamide, Calcium pantothenate, A-tocopherol acetate, Riboflavin, Folic acid, Vitamin A, Biotin, Zinc, Magnesium, Phosphorus, Iron, Calcium, Copper, Manganese"
-* #4994 "Sianokobalamin, Piridoksin gidroxlorid  , Tiamin Mononitrat"
+* #4994 "Sianokobalamin, Piridoksin gidroxlorid, Tiamin Mononitrat"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Цианокобаламин, Пиридоксина гидрохлорид, Тиамина Мононитрат"
   * ^designation[+].language = #en
@@ -16380,7 +16380,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "домперидон, Пантопразол"
   * ^designation[+].language = #en
   * ^designation[=].value = "Domperidone, Pantoprazole"
-* #5001 "Piridoksin gidroxlorid  , Magniy glutamat gidribromid, γ-amino-β-oksimoy kislotasi, Aminomoyli kislota"
+* #5001 "Piridoksin gidroxlorid, Magniy glutamat gidribromid, γ-amino-β-oksimoy kislotasi, Aminomoyli kislota"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Пиридоксина гидрохлорид, магния глутамата гидробромида, γ-амино-β-оксимасляной кислоты, аминомасляной кислоты"
   * ^designation[+].language = #en
@@ -16390,7 +16390,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Омепразол, Домперидон"
   * ^designation[+].language = #en
   * ^designation[=].value = "Омепразол, Домперидон"
-* #5003 "Glisin, Arginin, Sorbitol  , Leysin, Alanin, Lizin asetat"
+* #5003 "Glisin, Arginin, Sorbitol, Leysin, Alanin, Lizin asetat"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Глицин, Аргинин, Сорбитол, Лейцин, аланин, Лизина ацетат"
   * ^designation[+].language = #en
@@ -16465,7 +16465,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "эналаприл, Лерканидипин"
   * ^designation[+].language = #en
   * ^designation[=].value = "Enalapril, Lercanidipine"
-* #5018 "Efavirenz, Lamivudin  , Tenofovir dizoproksil fumarat"
+* #5018 "Efavirenz, Lamivudin, Tenofovir dizoproksil fumarat"
   * ^designation[0].language = #ru
   * ^designation[=].value = "эфавиренз, ламивудин, тенофовира дизопроксил фумарат"
   * ^designation[+].language = #en
@@ -16480,9 +16480,9 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Лидокаин, Ромашковое Масло"
   * ^designation[+].language = #en
   * ^designation[=].value = "Лидокаин, Ромашковое Масло"
-* #5021 "Askorbin kislotasi, Sianokobalamin, Rux oksidi  , Gidrotalsit, Holekalsiferol, Piridoksin gidroxlorid  , Magniy oksid, Tiamin, Nikotinamid, Kalsiy pantotenat , A-tokoferol asetat, Riboflavin, Vitamin A, Fosfat kalsiy, Temir sulfati, Marganes (II) sulfat, Kobalt sulfati, Mis sulfat, Natriy florid, Metilsellyuloza, Kroskarmelloza, makkajo‘xori popugi, Poliglikol kislota, Gidroksietilsellyuloza"
+* #5021 "Askorbin kislotasi, Sianokobalamin, Rux oksidi, Gidrotalsit, Holekalsiferol, Piridoksin gidroxlorid, Magniy oksid, Tiamin, Nikotinamid, Kalsiy pantotenat, A-tokoferol asetat, Riboflavin, Vitamin A, Fosfat kalsiy, Temir sulfati, Marganes (II) sulfat, Kobalt sulfati, Mis sulfat, Natriy florid, Metilsellyuloza, Kroskarmelloza, makkajo‘xori popugi, Poliglikol kislota, Gidroksietilsellyuloza"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Аскорбиновая кислота, Цианокобаламин, Цинка оксид, Гидроталцит, холекальциферол, Пиридоксина гидрохлорид, Магния оксид, Тиамин, Никотинамид, пантотенат кальция, α-токоферола ацетат, рибофлавин, витамин А, фосфат кальция, железа сульфат безводный, Сульфат марганца (II), Сульфат кобальта, Сульфат меди , Фторид натрия, метилцеллюлоза, кроскармеллоза, столбики с рыльцами кукурузы, полигликолевая кислота, Гидроксиэтилцеллюлоза"
+  * ^designation[=].value = "Аскорбиновая кислота, Цианокобаламин, Цинка оксид, Гидроталцит, холекальциферол, Пиридоксина гидрохлорид, Магния оксид, Тиамин, Никотинамид, пантотенат кальция, α-токоферола ацетат, рибофлавин, витамин А, фосфат кальция, железа сульфат безводный, Сульфат марганца (II), Сульфат кобальта, Сульфат меди, Фторид натрия, метилцеллюлоза, кроскармеллоза, столбики с рыльцами кукурузы, полигликолевая кислота, Гидроксиэтилцеллюлоза"
   * ^designation[+].language = #en
   * ^designation[=].value = "Ascorbic acid, Cyanocobalamin, Zinc oxide, Hydrotalcite, Cholecalciferol, Pyridoxine hydrochloride, Magnesium oxide, Thiamine, Nicotinamide, Calcium pantothenate, A-tocopherol acetate, Riboflavin, Vitamin A, Calcium phosphate, Ferrous sulfate, Manganese(II) sulfate, Cobalt sulfate, Copper sulfate, Sodium fluoride, Methylcellulose, Croscarmellose, Columns with corn silks, Polyglycolic acid, Hydroxyethylcellulose"
 * #5022 "Dekstroza, Elektrolitli aminokislotalar, O‘rta zanjirli va uzun zanjirli trigliseridlar bilan yog‘li emulsiya"
@@ -16515,12 +16515,12 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Дексаметазона натрия фосфат, Тобрамицин"
   * ^designation[+].language = #en
   * ^designation[=].value = "Dexamethasone sodium phosphate, Tobramycin"
-* #5028 "Askorbin kislotasi, Rux oksidi  , Kalsiy karbonat, Magniy oksid, Nikotinamid, Temir fumarat"
+* #5028 "Askorbin kislotasi, Rux oksidi, Kalsiy karbonat, Magniy oksid, Nikotinamid, Temir fumarat"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Аскорбиновая кислота, Цинка оксид, Кальция карбонат, Магния оксид, Никотинамид, железа фурамат"
   * ^designation[+].language = #en
   * ^designation[=].value = "Ascorbic acid, Zinc oxide, Calcium carbonate, Magnesium oxide, Nicotinamide, Iron furamate"
-* #5029 "Azitromisin  , Azitromitsin digidrat"
+* #5029 "Azitromisin, Azitromitsin digidrat"
   * ^designation[0].language = #ru
   * ^designation[=].value = "азитромицин, Азитромицина дигидрата"
   * ^designation[+].language = #en
@@ -16550,7 +16550,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "декспантенол, Поливиниловый спирт"
   * ^designation[+].language = #en
   * ^designation[=].value = "Dexpanthenol, Polyvinyl alcohol"
-* #5035 "Askorbin kislotasi, Sianokobalamin, Kalsiy karbonat, Piridoksin gidroxlorid  , Magniy oksid, Nikotinamid, Kaliy yodid, A-tokoferol asetat, Riboflavin, Kolekalsiferol, Tiamin Mononitrat, Foliy kislotasi, Vitamin A, Temir fumarat"
+* #5035 "Askorbin kislotasi, Sianokobalamin, Kalsiy karbonat, Piridoksin gidroxlorid, Magniy oksid, Nikotinamid, Kaliy yodid, A-tokoferol asetat, Riboflavin, Kolekalsiferol, Tiamin Mononitrat, Foliy kislotasi, Vitamin A, Temir fumarat"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Аскорбиновая кислота, Цианокобаламин, Кальция карбонат, Пиридоксина гидрохлорид, Магния оксид, Никотинамид, калия йодида, α-токоферола ацетат, рибофлавин, колекальциферол, Тиамина Мононитрат, Фолиевая кислота, витамин А, железа фурамат"
   * ^designation[+].language = #en
@@ -16590,12 +16590,12 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Ривароксабан"
   * ^designation[+].language = #en
   * ^designation[=].value = "Rivaroxaban"
-* #5043 "Piridoksin gidroxlorid  , Rifamisin, Izoniazid"
+* #5043 "Piridoksin gidroxlorid, Rifamisin, Izoniazid"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Пиридоксина гидрохлорид, Рифамицина, Изониазид"
   * ^designation[+].language = #en
   * ^designation[=].value = "Pyridoxine hydrochloride, Rifamycin, Isoniazid"
-* #5044 "Glisin, L-arginin gidroxlorid  , L-Leysin, L-fenilalanin, L-triptofan"
+* #5044 "Glisin, L-arginin gidroxlorid, L-Leysin, L-fenilalanin, L-triptofan"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Глицин, L-аргинина гидрохлорид, L-лейцин, L-фенилаланин, L-триптофан"
   * ^designation[+].language = #en
@@ -16615,7 +16615,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Лактозы моногидрат, Цимицифуга кистевидная, Диоксид кремния, метилцеллюлоза"
   * ^designation[+].language = #en
   * ^designation[=].value = "Lactose monohydrate, Cosimifuga racemosus, Silicon dioxide, Methylcellulose"
-* #5048 "Mometazon furoat  , Azelastin gidroxlorid"
+* #5048 "Mometazon furoat, Azelastin gidroxlorid"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Мометазона фуроат, Азеластина гидрохлорид"
   * ^designation[+].language = #en
@@ -16625,7 +16625,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Декскетопрофен, кетопрофен"
   * ^designation[+].language = #en
   * ^designation[=].value = "Dexketoprofen, Ketoprofen"
-* #5050 "L-arginin gidroxlorid  , L-Leysin, L-fenilalanin, L-valin, L-izoleysin, L-reonin, L-gistidin, Glyutamin kislota, L-Glisin, L-prolin, Metionin, L-alanin"
+* #5050 "L-arginin gidroxlorid, L-Leysin, L-fenilalanin, L-valin, L-izoleysin, L-reonin, L-gistidin, Glyutamin kislota, L-Glisin, L-prolin, Metionin, L-alanin"
   * ^designation[0].language = #ru
   * ^designation[=].value = "L-аргинина гидрохлорид, L-лейцин, L-фенилаланин, L-валин, L-изолейцин, L-Треонин, L-гистидин, Глютаминовая кислота, L-Глицин, L-пролин, Метионин, L-аланин"
   * ^designation[+].language = #en
@@ -16675,7 +16675,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Лидокаин, гидрокортизон, Эноксолон, Деквалиния хлорид, Тиротрицин"
   * ^designation[+].language = #en
   * ^designation[=].value = "Lidocaine, Hydrocortisone, Enoxolone, Dequalinium chloride, Tyrothricin"
-* #5060 "Sianokobalamin, Piridoksin gidroxlorid  , Riboflafin natriy fosfat, Nikotinamid, D-pantenol, Tiamin xloridi"
+* #5060 "Sianokobalamin, Piridoksin gidroxlorid, Riboflafin natriy fosfat, Nikotinamid, D-pantenol, Tiamin xloridi"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Цианокобаламин, Пиридоксина гидрохлорид, Рибофлавина натрия фосфат, Никотинамид, D-пантенол, Тиамина хлорид"
   * ^designation[+].language = #en
@@ -16740,7 +16740,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Натрия хлорид, Калия хлорид, натрий лактат, Глюкоза"
   * ^designation[+].language = #en
   * ^designation[=].value = "Sodium chloride, Potassium chloride, Sodium lactate, Glucose"
-* #5073 "Glisin, Arginin, Asparigin kislota, Valin, Izoleysin, Leysin, Glyutamin kislota, Fenilalanin  , Prolin, Alanin, L-serin, Metionin, Triptofan, Gistidin, Treonin, Tirozin"
+* #5073 "Glisin, Arginin, Asparigin kislota, Valin, Izoleysin, Leysin, Glyutamin kislota, Fenilalanin, Prolin, Alanin, L-serin, Metionin, Triptofan, Gistidin, Treonin, Tirozin"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Глицин, Аргинин, Аспарагиновая кислота, валин, Изолейцин, Лейцин, Глютаминовая кислота, фенилаланин, Пролин, аланин, L-серин, Метионин, триптофан, гистидин, треонин, тирозин"
   * ^designation[+].language = #en
@@ -16750,7 +16750,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Перец черный, Бензоат натрия, Фенхель обыкновенный, Цикорий обыкновенный, Тулси, Корня акирантеса, Калмегх, Торичник красный, Бермудская трава (пальчатник), Сорбат калия"
   * ^designation[+].language = #en
   * ^designation[=].value = "Black pepper, Sodium benzoate, Common fennel, Common chicory, Tulsi, Akyranthes root, Kalmegh, Torichnik red, Bermuda grass (fingergrass), Potassium sorbate"
-* #5075 "Sianokobalamin, Tiamin gidroxloridi, Piridoksin gidroxlorid  , Nikotinamid, Riboflavin, Dekspantenol"
+* #5075 "Sianokobalamin, Tiamin gidroxloridi, Piridoksin gidroxlorid, Nikotinamid, Riboflavin, Dekspantenol"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Цианокобаламин, Тиамина гидрохлорид, Пиридоксина гидрохлорид, Никотинамид, рибофлавин, декспантенол"
   * ^designation[+].language = #en
@@ -16765,7 +16765,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "тимолол, биматопрост"
   * ^designation[+].language = #en
   * ^designation[=].value = "Timolol, Bimatoprost"
-* #5078 "Rux oksidi  , Difengidramin, Gidrokortizon"
+* #5078 "Rux oksidi, Difengidramin, Gidrokortizon"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Цинка оксид, дифенгидрамин, гидрокортизон"
   * ^designation[+].language = #en
@@ -16825,7 +16825,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "кеторолак, моксифлоксацин"
   * ^designation[+].language = #en
   * ^designation[=].value = "Ketorolac, Moxifloxacin"
-* #5090 "Drospirenon, Etinilestradiol  , Kalsiy levomefolat"
+* #5090 "Drospirenon, Etinilestradiol, Kalsiy levomefolat"
   * ^designation[0].language = #ru
   * ^designation[=].value = "дроспиренон, Этинилэстрадиол, Кальция левомефолат"
   * ^designation[+].language = #en
@@ -16850,7 +16850,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Натрия хлорид, Натрия ацетат безводный"
   * ^designation[+].language = #en
   * ^designation[=].value = "Sodium chloride, Sodium acetate anhydrous"
-* #5095 "Askorbin kislotasi, Sianokobalamin, Holekalsiferol, Piridoksin gidroxlorid  , Nikotinamid, A-tokoferol asetat, Riboflavin, Foliy kislotasi, Retinol, Kalsiy pantotenat, Tiamin mononitrat"
+* #5095 "Askorbin kislotasi, Sianokobalamin, Holekalsiferol, Piridoksin gidroxlorid, Nikotinamid, A-tokoferol asetat, Riboflavin, Foliy kislotasi, Retinol, Kalsiy pantotenat, Tiamin mononitrat"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Аскорбиновая кислота, Цианокобаламин, холекальциферол, Пиридоксина гидрохлорид, Никотинамид, α-токоферола ацетат, рибофлавин, Фолиевая кислота, ретинол, Кальция пантотенат, Тиамина моннитрат"
   * ^designation[+].language = #en
@@ -16890,7 +16890,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "L-лейцин, L-изолейцин, L-пролин, L-аланин"
   * ^designation[+].language = #en
   * ^designation[=].value = "L-leucine, L-isoleucine, L-proline, L-alanine"
-* #5103 "Askorbin kislotasi, Rux oksidi  , Beta-karotin, A-tokoferol asetat"
+* #5103 "Askorbin kislotasi, Rux oksidi, Beta-karotin, A-tokoferol asetat"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Аскорбиновая кислота, Цинка оксид, бета-каротин, α-токоферола ацетат"
   * ^designation[+].language = #en
@@ -16905,9 +16905,9 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Аскорбиновая кислота, Никотинамид, L-Лизина гидрохлорид, Витамин B1, Экстракт травы ячменного солода"
   * ^designation[+].language = #en
   * ^designation[=].value = "Ascorbic acid, Nicotinamide, L-Lysine hydrochloride, Vitamin B1, Barley malt grass extract"
-* #5106 "Askorbin kislotasi, Sianokobalamin, Holekalsiferol, Tiamin gidroxloridi, Piridoksin gidroxlorid  , Magniy oksid, Nikotinamid, Kalsiy pantotenat , Rux sulfat, A-tokoferol asetat, Riboflavin, Vitamin A, Temir sulfati, Kobalt sulfati, Mis sulfat, Natriy florid, Marganes sulfat, Natriy molibdat, Kalsiy gidrogen fosfat digidrat, Kaliy sulfat"
+* #5106 "Askorbin kislotasi, Sianokobalamin, Holekalsiferol, Tiamin gidroxloridi, Piridoksin gidroxlorid, Magniy oksid, Nikotinamid, Kalsiy pantotenat, Rux sulfat, A-tokoferol asetat, Riboflavin, Vitamin A, Temir sulfati, Kobalt sulfati, Mis sulfat, Natriy florid, Marganes sulfat, Natriy molibdat, Kalsiy gidrogen fosfat digidrat, Kaliy sulfat"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Аскорбиновая кислота, Цианокобаламин, холекальциферол, Тиамина гидрохлорид, Пиридоксина гидрохлорид, Магния оксид, Никотинамид, пантотенат кальция, Цинка сульфат, α-токоферола ацетат, рибофлавин, витамин А, железа сульфат безводный, Сульфат кобальта, Сульфат меди , Фторид натрия, Сульфат марганца, Молибдат натрия, Кальция гидроген фосфат дигидрат, Калия сульфат"
+  * ^designation[=].value = "Аскорбиновая кислота, Цианокобаламин, холекальциферол, Тиамина гидрохлорид, Пиридоксина гидрохлорид, Магния оксид, Никотинамид, пантотенат кальция, Цинка сульфат, α-токоферола ацетат, рибофлавин, витамин А, железа сульфат безводный, Сульфат кобальта, Сульфат меди, Фторид натрия, Сульфат марганца, Молибдат натрия, Кальция гидроген фосфат дигидрат, Калия сульфат"
   * ^designation[+].language = #en
   * ^designation[=].value = "Ascorbic acid, Cyanocobalamin, Cholecalciferol, Thiamine hydrochloride, Pyridoxine hydrochloride, Magnesium oxide, Nicotinamide, Calcium pantothenate, Zinc sulfate, A-tocopherol acetate, Riboflavin, Vitamin A, Ferrous sulfate, Cobalt sulfate, Copper sulfate, Sodium fluoride, Manganese sulfate, Sodium molybdate, Calcium hydrogen phosphate dihydrate, Potassium sulfate"
 * #5107 "Timolol, Brinzolamid"
@@ -16940,7 +16940,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "полисорбат, доцетаксел"
   * ^designation[+].language = #en
   * ^designation[=].value = "Polysorbate, Docetaxel"
-* #5113 "Glisin, L-sistein gidroxlorid, L-arginin gidroxlorid  , L-Asparagin kislotasi, L-lizin gidroxlorid, L-reonin, Valin, Izoleysin, Leysin, Glyutamin kislota, Fenilalanin  , Prolin, Alanin, Ksilitol, L-Tirozin, L-gistidin gidroxlorid monogidrat, Metionin, Triptofan, Serin"
+* #5113 "Glisin, L-sistein gidroxlorid, L-arginin gidroxlorid, L-Asparagin kislotasi, L-lizin gidroxlorid, L-reonin, Valin, Izoleysin, Leysin, Glyutamin kislota, Fenilalanin, Prolin, Alanin, Ksilitol, L-Tirozin, L-gistidin gidroxlorid monogidrat, Metionin, Triptofan, Serin"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Глицин, L-цистеин гидрохлорид, L-аргинина гидрохлорид, L-Аспарагиновая кислота, L-Лизина гидрохлорид, L-Треонин, валин, Изолейцин, Лейцин, Глютаминовая кислота, фенилаланин, Пролин, аланин, ксилитол, L-Тирозин, L-гистидин гидрохлорид моногидрат, Метионин, триптофан, серин"
   * ^designation[+].language = #en
@@ -16970,7 +16970,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Урсодеоксихолевая кислота, Натрия глицирризинат"
   * ^designation[+].language = #en
   * ^designation[=].value = "Ursodeoxycholic acid, Sodium glycyrrhizinate"
-* #5119 "Piridoksin gidroxlorid  , Nikotinamid, Kalsiy pantotenat , Vitamin B1, Riboflavin, Xolin gidrotartrat, Inozitol"
+* #5119 "Piridoksin gidroxlorid, Nikotinamid, Kalsiy pantotenat, Vitamin B1, Riboflavin, Xolin gidrotartrat, Inozitol"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Пиридоксина гидрохлорид, Никотинамид, пантотенат кальция, Витамин B1, рибофлавин, Холина гидротартрат, инозитол"
   * ^designation[+].language = #en
@@ -16990,7 +16990,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "алюминия гидроксид, Магния гидроксид, Симетикон, Карбонат магния"
   * ^designation[+].language = #en
   * ^designation[=].value = "Aluminum hydroxide, Magnesium hydroxide, Simethicone, Magnesium carbonate"
-* #5123 "Traneksam kislota  , Mefenam kislota"
+* #5123 "Traneksam kislota, Mefenam kislota"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Транексамовая кислота, мефенамовая кислота"
   * ^designation[+].language = #en
@@ -17000,7 +17000,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Гидрофосфат натрия, Дигидрофосфат натрия"
   * ^designation[+].language = #en
   * ^designation[=].value = "Sodium hydrogen phosphate, Sodium dihydrogen phosphate"
-* #5125 "Askorbin kislotasi, Tiamin gidroxloridi, Nikotinamid, Kalsiy pantotenat , L-lizin gidroxlorid, Leysin"
+* #5125 "Askorbin kislotasi, Tiamin gidroxloridi, Nikotinamid, Kalsiy pantotenat, L-lizin gidroxlorid, Leysin"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Аскорбиновая кислота, Тиамина гидрохлорид, Никотинамид, пантотенат кальция, L-Лизина гидрохлорид, Лейцин"
   * ^designation[+].language = #en
@@ -17015,12 +17015,12 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Хлорамфеникол, Дексаметазона натрия фосфат"
   * ^designation[+].language = #en
   * ^designation[=].value = "Chloramphenicol, Dexamethasone sodium phosphate"
-* #5128 "Piridoksin gidroxlorid  , Tiamin, Nikotinamid, D-pantenol, Riboflavin"
+* #5128 "Piridoksin gidroxlorid, Tiamin, Nikotinamid, D-pantenol, Riboflavin"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Пиридоксина гидрохлорид, Тиамин, Никотинамид, D-пантенол, рибофлавин"
   * ^designation[+].language = #en
   * ^designation[=].value = "Pyridoxine hydrochloride, Thiamine, Nicotinamide, D-panthenol, Riboflavin"
-* #5129 "Natriy xlorid, Kaliy digidrogen ortofosfat suvsiz, Kalsiy xlor  , Natriy laktat"
+* #5129 "Natriy xlorid, Kaliy digidrogen ortofosfat suvsiz, Kalsiy xlor, Natriy laktat"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Натрия хлорид, Калий дигидроген ортофосфат безводный, Кальций хлор, Натрия лактат"
   * ^designation[+].language = #en
@@ -17055,7 +17055,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "алюминия гидроксид, Магния гидроксид, оксетакаин"
   * ^designation[+].language = #en
   * ^designation[=].value = "Aluminum hydroxide, Magnesium hydroxide, Oxetakaine"
-* #5136 "Natriy xlorid, Kaliy xlorid, Kalsiy xlorid, Sorbitol  , Natriy laktat"
+* #5136 "Natriy xlorid, Kaliy xlorid, Kalsiy xlorid, Sorbitol, Natriy laktat"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Натрия хлорид, Калия хлорид, Кальция хлорид, Сорбитол, натрий лактат"
   * ^designation[+].language = #en
@@ -17070,7 +17070,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Дифтерийный анатоксин, Столбнячный антитоксин, вакцина против гепатита В, Объемный конъюгат Haemophilus influenzae типа b, Вакцина против коклюша"
   * ^designation[+].language = #en
   * ^designation[=].value = "Diphtheria toxoid, Tetanus antitoxin, Hepatitis B vaccine, Haemophilus influenzae type b bulk conjugate, Whooping cough vaccine"
-* #5139 "Kaliy xlorid, Kalsiy xlorid, Magniy xlorid  , Qahrabo kislotasi"
+* #5139 "Kaliy xlorid, Kalsiy xlorid, Magniy xlorid, Qahrabo kislotasi"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Калия хлорид, Кальция хлорид, Магния хлорид, Янтарная кислота"
   * ^designation[+].language = #en
@@ -17080,12 +17080,12 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "якорцы стелющиеся, Долихос двуцветковый, тиноспора сердцелистная, Корней камнеломки язычковой, кратева большая"
   * ^designation[+].language = #en
   * ^designation[=].value = "Tribulus creeping, Dolichos biflora, Tinospora cordifolia, Saxifraga roots, large krateva"
-* #5141 "Sorbitol  , Aminokislota"
+* #5141 "Sorbitol, Aminokislota"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Сорбитол, Аминокислота"
   * ^designation[+].language = #en
   * ^designation[=].value = "Sorbitol, Amino acid"
-* #5142 "L-reonin, Valin, Izoleysin, Leysin, Fenilalanin  , Lizin asetat, Metionin, Triptofan, Gistidin"
+* #5142 "L-reonin, Valin, Izoleysin, Leysin, Fenilalanin, Lizin asetat, Metionin, Triptofan, Gistidin"
   * ^designation[0].language = #ru
   * ^designation[=].value = "L-Треонин, валин, Изолейцин, Лейцин, фенилаланин, Лизина ацетат, Метионин, триптофан, гистидин"
   * ^designation[+].language = #en
@@ -17135,7 +17135,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Укропное масло, Эфирное масло мяты перечной, Анисовое масло"
   * ^designation[+].language = #en
   * ^designation[=].value = "Dill oil, Peppermint essential oil, Anise oil"
-* #5152 "Glisin, Arginin, Sorbitol  , Valin, Izoleysin, Leysin, Glyutamin kislota, Fenilalanin  , Prolin, Alanin, L-serin, Metionin, Triptofan, Gistidin, Lizin, Asetilsistein  , Treonin, Tirozin"
+* #5152 "Glisin, Arginin, Sorbitol, Valin, Izoleysin, Leysin, Glyutamin kislota, Fenilalanin, Prolin, Alanin, L-serin, Metionin, Triptofan, Gistidin, Lizin, Asetilsistein, Treonin, Tirozin"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Глицин, Аргинин, Сорбитол, валин, Изолейцин, Лейцин, Глютаминовая кислота, фенилаланин, Пролин, аланин, L-серин, Метионин, триптофан, гистидин, лизин, Ацетилцистеин, треонин, тирозин"
   * ^designation[+].language = #en
@@ -17145,12 +17145,12 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Лидокаин, Бензоксоний"
   * ^designation[+].language = #en
   * ^designation[=].value = "Lidocaine, Benzoxonium"
-* #5154 "Sianokobalamin, Tiamin gidroxloridi, Piridoksin gidroxlorid  , Kalsiy pantotenat , Benzil spirti"
+* #5154 "Sianokobalamin, Tiamin gidroxloridi, Piridoksin gidroxlorid, Kalsiy pantotenat, Benzil spirti"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Цианокобаламин, Тиамина гидрохлорид, Пиридоксина гидрохлорид, пантотенат кальция, бензиловый спирт"
   * ^designation[+].language = #en
   * ^designation[=].value = "Cyanocobalamin, Thiamine hydrochloride, Pyridoxine hydrochloride, Calcium pantothenate, Benzyl alcohol"
-* #5155 "Piridoksin gidroxlorid  , Tiamin, Nikotinamid, Kalsiy pantotenat , Riboflavin"
+* #5155 "Piridoksin gidroxlorid, Tiamin, Nikotinamid, Kalsiy pantotenat, Riboflavin"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Пиридоксина гидрохлорид, Тиамин, Никотинамид, пантотенат кальция, рибофлавин"
   * ^designation[+].language = #en
@@ -17165,9 +17165,9 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "сальбутамол, Гвайфенезин, Амброксола гидрохлорид"
   * ^designation[+].language = #en
   * ^designation[=].value = "Salbutamol, Guaifenesin, Ambroxol hydrochloride"
-* #5158 "Parasetamol, Kofein  , Fenilefrin gidroxlorid, Xlorfenamin maleat"
+* #5158 "Parasetamol, Kofein, Fenilefrin gidroxlorid, Xlorfenamin maleat"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Парацетамол, Кофеин  , Фенилэфрин гидрохлорид, Хлорфенамина малеат"
+  * ^designation[=].value = "Парацетамол, Кофеин, Фенилэфрин гидрохлорид, Хлорфенамина малеат"
   * ^designation[+].language = #en
   * ^designation[=].value = "Paracetamol, Caffeine, Phenylephrine hydrochloride, Chlorphenamine maleate"
 * #5159 "Artikain, Epinefrin"
@@ -17225,7 +17225,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "бисопролол, Гидрохлоротиазид"
   * ^designation[+].language = #en
   * ^designation[=].value = "Bisoprolol, Hydrochlorothiazide"
-* #5170 "Pankreatin  , L-ornitin L-aspartat"
+* #5170 "Pankreatin, L-ornitin L-aspartat"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Панкреатин, L-орнитин L-аспартат"
   * ^designation[+].language = #en
@@ -17235,12 +17235,12 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Парацетамол, Аскорбиновая кислота, Кофеин"
   * ^designation[+].language = #en
   * ^designation[=].value = "Paracetamol, Ascorbic acid, Caffeine"
-* #5172 "Sianokobalamin, Tiamin gidroxloridi, Piridoksin gidroxlorid  , Riboflafin natriy fosfat, Nikotinamid (Vitamin B3), Dekspantenol"
+* #5172 "Sianokobalamin, Tiamin gidroxloridi, Piridoksin gidroxlorid, Riboflafin natriy fosfat, Nikotinamid (Vitamin B3), Dekspantenol"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Цианокобаламин, Тиамина гидрохлорид, Пиридоксина гидрохлорид, Рибофлавина натрия фосфат, Никотинамид (витамин В3), декспантенол"
   * ^designation[+].language = #en
   * ^designation[=].value = "Cyanocobalamin, Thiamine hydrochloride, Pyridoxine hydrochloride, Riboflavin sodium phosphate, Nicotinamide (vitamin B3), Dexpanthenol"
-* #5173 "Piridoksin gidroxlorid  , Riboflavin, Tiamin Mononitrat, Essensial fosfolipidlari"
+* #5173 "Piridoksin gidroxlorid, Riboflavin, Tiamin Mononitrat, Essensial fosfolipidlari"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Пиридоксина гидрохлорид, рибофлавин, Тиамина Мононитрат, Эссенциальные фосфолипиды"
   * ^designation[+].language = #en
@@ -17340,7 +17340,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "сальбутамол, Гвайфенезин, Бромгексин гидрохлорид"
   * ^designation[+].language = #en
   * ^designation[=].value = "Salbutamol, Guaifenesin, Bromhexine hydrochloride"
-* #5193 "Piridoksin gidroxlorid  , Rux sulfat, Foliy kislotasi, Vitamin B12, Niasinamid, Temir (III) sitrati ammoniysi"
+* #5193 "Piridoksin gidroxlorid, Rux sulfat, Foliy kislotasi, Vitamin B12, Niasinamid, Temir (III) sitrati ammoniysi"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Пиридоксина гидрохлорид, Цинка сульфат, Фолиевая кислота, Витамин B12, ниацинамид, Цитрат железа(III)-аммония"
   * ^designation[+].language = #en
@@ -17350,12 +17350,12 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "прегабалин, Метилкобаламин, Альфа-липоевая кислота"
   * ^designation[+].language = #en
   * ^designation[=].value = "Pregabalin, Methylcobalamin, Alpha lipoic acid"
-* #5195 "L-arginin gidroxlorid  , L-Leysin, L-fenilalanin, L-lizin gidroxlorid, L-valin, L-izoleysin, L-reonin, L-metionin, L-triptofan"
+* #5195 "L-arginin gidroxlorid, L-Leysin, L-fenilalanin, L-lizin gidroxlorid, L-valin, L-izoleysin, L-reonin, L-metionin, L-triptofan"
   * ^designation[0].language = #ru
   * ^designation[=].value = "L-аргинина гидрохлорид, L-лейцин, L-фенилаланин, L-Лизина гидрохлорид, L-валин, L-изолейцин, L-Треонин, L-метионин, L-триптофан"
   * ^designation[+].language = #en
   * ^designation[=].value = "L-arginine hydrochloride, L-leucine, L-phenylalanine, L-Lysine hydrochloride, L-valine, L-isoleucine, L-Threonine, L-methionine, L-tryptophan"
-* #5196 "Lamivudin  , Abakavir sulfat"
+* #5196 "Lamivudin, Abakavir sulfat"
   * ^designation[0].language = #ru
   * ^designation[=].value = "ламивудин, АБАКАВИР СУЛЬФАТ"
   * ^designation[+].language = #en
@@ -17400,7 +17400,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Можжевельник обыкновенный, Трава хвоща полевого, Листья ясеня обыкновенного, Сухой экстракт листьев толокнянки, Сухой экстракт плодов клюквы крупноплодной, D-манноза"
   * ^designation[+].language = #en
   * ^designation[=].value = "Common juniper, Horsetail grass, Common ash leaves, Dry extract of bearberry leaves, Dry extract of cranberry fruits, D-mannose"
-* #5205 "Lamivudin  , Zidovudin, Nevirapin"
+* #5205 "Lamivudin, Zidovudin, Nevirapin"
   * ^designation[0].language = #ru
   * ^designation[=].value = "ламивудин, зидовудин, невирапин"
   * ^designation[+].language = #en
@@ -17432,7 +17432,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Ginger officinalis (Sunthi), Coriander sativum, Ashwagandha, Terminalia arjuna seeds, Calamus common, Tripala"
 * #5211 "Protamin sulfat, Gliserin, Inson insulin, M-krezol, Fenol, Natriy digidrofosfat digidrat"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "протамина сульфат, глицерин, Инсулин человеческий , М-крезол, Фенол, Натрия дигидрофосфат дигидрат"
+  * ^designation[=].value = "протамина сульфат, глицерин, Инсулин человеческий, М-крезол, Фенол, Натрия дигидрофосфат дигидрат"
   * ^designation[+].language = #en
   * ^designation[=].value = "Protamine sulfate, glycerol, Human insulin, M-cresol, Phenol, Sodium dihydrogen phosphate dihydrate"
 * #5212 "Chirqanoq moyi, KUNGABOQAR MOYI"
@@ -17440,12 +17440,12 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "ОБЛЕПИХОВОЕ МАСЛО, МАСЛО ПОДСОЛНЕЧНОЕ"
   * ^designation[+].language = #en
   * ^designation[=].value = "SEA BUCKTHORN OIL, SUNFLOWER OIL"
-* #5213 "Natriy geparin , Piyozning suyuq ekstrakti, Allantoin"
+* #5213 "Natriy geparin, Piyozning suyuq ekstrakti, Allantoin"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Гепарин натрия, Экстракт лука жидкий, Аллантоин"
   * ^designation[+].language = #en
   * ^designation[=].value = "Heparin sodium, Onion extract liquid, Allantoin"
-* #5214 "Piridoksin gidroxlorid  , Riboflafin natriy fosfat, Vitamin B1, Pantenol"
+* #5214 "Piridoksin gidroxlorid, Riboflafin natriy fosfat, Vitamin B1, Pantenol"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Пиридоксина гидрохлорид, Рибофлавина натрия фосфат, Витамин B1, пантенол"
   * ^designation[+].language = #en
@@ -17470,12 +17470,12 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Офлоксацин, Лидокаин"
   * ^designation[+].language = #en
   * ^designation[=].value = "Ofloxacin, Lidocaine"
-* #5219 "O‘rta zanjirli triglitseridlar  , Soya yog'i, Zaytun moyi, Tozalangan baliq moyi"
+* #5219 "O‘rta zanjirli triglitseridlar, Soya yog'i, Zaytun moyi, Tozalangan baliq moyi"
   * ^designation[0].language = #ru
   * ^designation[=].value = "триглицериды средней цепи, Соевое масло, оливковое масло, Рыбий жир очищенный"
   * ^designation[+].language = #en
   * ^designation[=].value = "Medium chain triglycerides, Soybean oil, Olive oil, Purified fish oil"
-* #5220 "Askorbin kislotasi, Piridoksin gidroxlorid  , Nikotinamid, Kalsiy pantotenat , A-tokoferol asetat, Vitamin A"
+* #5220 "Askorbin kislotasi, Piridoksin gidroxlorid, Nikotinamid, Kalsiy pantotenat, A-tokoferol asetat, Vitamin A"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Аскорбиновая кислота, Пиридоксина гидрохлорид, Никотинамид, пантотенат кальция, α-токоферола ацетат, витамин А"
   * ^designation[+].language = #en
@@ -17530,7 +17530,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Парацетамол, Хлорфенамин, Фенилэфрин, Оксоламин"
   * ^designation[+].language = #en
   * ^designation[=].value = "Paracetamol, Chlorphenamine, Phenylephrine, Oxolamine"
-* #5231 "Qichitqi o‘t barglari  , Quruq o‘t, Sarimsoq ekstrakti, Faollashtirilgan ko'mir"
+* #5231 "Qichitqi o‘t barglari, Quruq o‘t, Sarimsoq ekstrakti, Faollashtirilgan ko'mir"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Листья крапивы, Желчь сухая, Экстракт чеснока, УГОЛЬ АКТИВИРОВАННЫЙ"
   * ^designation[+].language = #en
@@ -17545,7 +17545,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "тадалафил, дапоксетин"
   * ^designation[+].language = #en
   * ^designation[=].value = "Tadalafil, Dapoxetine"
-* #5234 "Holekalsiferol, L-sistein gidroxlorid, Piridoksin gidroxlorid  , Kalsiy pantotenat , Riboflavin, Metionin, Biotin"
+* #5234 "Holekalsiferol, L-sistein gidroxlorid, Piridoksin gidroxlorid, Kalsiy pantotenat, Riboflavin, Metionin, Biotin"
   * ^designation[0].language = #ru
   * ^designation[=].value = "холекальциферол, L-цистеин гидрохлорид, Пиридоксина гидрохлорид, пантотенат кальция, рибофлавин, Метионин, биотин"
   * ^designation[+].language = #en
@@ -17565,12 +17565,12 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "диосмин, гесперидин"
   * ^designation[+].language = #en
   * ^designation[=].value = "Diosmin, Hesperidin"
-* #5238 "Glisin, Arginin, Sorbitol  , Asparigin kislota, Valin, Izoleysin, Leysin, Fenilalanin  , Alanin, Metionin, Gistidin, Lizin, Treonin"
+* #5238 "Glisin, Arginin, Sorbitol, Asparigin kislota, Valin, Izoleysin, Leysin, Fenilalanin, Alanin, Metionin, Gistidin, Lizin, Treonin"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Глицин, Аргинин, Сорбитол, Аспарагиновая кислота, валин, Изолейцин, Лейцин, фенилаланин, аланин, Метионин, гистидин, лизин, треонин"
   * ^designation[+].language = #en
   * ^designation[=].value = "Glycine, Arginine, Sorbitol, Aspartic acid, Valin, Isoleucine, Leucine, Phenylalanine, Alanin, Methionine, Histidine, Lysine, Threonine"
-* #5239 "Etinilestradiol  , Xlormadinon"
+* #5239 "Etinilestradiol, Xlormadinon"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Этинилэстрадиол, Хлормадинон"
   * ^designation[+].language = #en
@@ -17592,7 +17592,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Sodium chloride, Potassium chloride, Calcium chloride, Sodium lactate, Xylitol, Hydroxyethyl starch (130/0.4), Magnesium chloride 6-water"
 * #5243 "Atorvastatin kalsiy trigidrat, Ezetimib"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Аторвастатина кальция тригидрат , эзетимиб"
+  * ^designation[=].value = "Аторвастатина кальция тригидрат, эзетимиб"
   * ^designation[+].language = #en
   * ^designation[=].value = "Atorvastatin calcium trihydrate, Ezetimibe"
 * #5244 "Amlodipin, Rozuvastatin, Lizinopril"
@@ -17615,7 +17615,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Сухой концентрат цветков липы, Сухой концентрат мелиссы лекарственной, Высушенный концентрат экстракта цветков ромашки маракуйи, Экстракт хмеля, Сушеный экстракт плодов китайских цитрусовых, Экстракт лаванды"
   * ^designation[+].language = #en
   * ^designation[=].value = "Dry linden flower concentrate, Dry lemon balm concentrate, Dried Passion Fruit Chamomile Flower Extract Concentrate, Hops extract, Dried Chinese Citrus Fruit Extract, Lavender extract"
-* #5248 "Natriy geparin , Anestezin"
+* #5248 "Natriy geparin, Anestezin"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Гепарин натрия, анестезин"
   * ^designation[+].language = #en
@@ -17685,7 +17685,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Аспарагиновая кислота, L-лейцин, L-изолейцин, L-пролин, L-серин, L-аланин"
   * ^designation[+].language = #en
   * ^designation[=].value = "Aspartic acid, L-leucine, L-isoleucine, L-proline, L-serine, L-alanine"
-* #5262 "Piridoksin gidroxlorid  , Tiamin, Nikotinamid, Riboflavin"
+* #5262 "Piridoksin gidroxlorid, Tiamin, Nikotinamid, Riboflavin"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Пиридоксина гидрохлорид, Тиамин, Никотинамид, рибофлавин"
   * ^designation[+].language = #en
@@ -17710,12 +17710,12 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Натрия хлорид, Калия хлорид, натрий лактат, Глюкоза безводная"
   * ^designation[+].language = #en
   * ^designation[=].value = "Sodium chloride, Potassium chloride, Sodium lactate, Glucose anhydrous"
-* #5267 "Glisin, Sorbitol  , L-arginin, L-fenilalanin, L-Glyutamin kislota, L-alanin"
+* #5267 "Glisin, Sorbitol, L-arginin, L-fenilalanin, L-Glyutamin kislota, L-alanin"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Глицин, Сорбитол, L-аргинин, L-фенилаланин, L- глютаминовая кислота, L-аланин"
   * ^designation[+].language = #en
   * ^designation[=].value = "Glycine, Sorbitol, L-arginine, L-phenylalanine, L-glutamic acid, L-alanine"
-* #5268 "Natriy geparin , Estsin, Trokserutin"
+* #5268 "Natriy geparin, Estsin, Trokserutin"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Гепарин натрия, ЭСЦИН, троксерутин"
   * ^designation[+].language = #en
@@ -17725,7 +17725,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "спиронолактон, фуросемид"
   * ^designation[+].language = #en
   * ^designation[=].value = "Spironolactone, Furosemide"
-* #5270 "Rux oksidi  , Lidokain, Gidrokortizon, Subatsetat alyuminiy"
+* #5270 "Rux oksidi, Lidokain, Gidrokortizon, Subatsetat alyuminiy"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Цинка оксид, Лидокаин, гидрокортизон, субацетат алюминия"
   * ^designation[+].language = #en
@@ -17750,7 +17750,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Лидокаин, Дихлорбензиловый спирт, Бензидамин"
   * ^designation[+].language = #en
   * ^designation[=].value = "Lidocaine, Dichlorobenzyl alcohol, Benzydamine"
-* #5275 "Bor kislotasi , Aseton, Rezorsin, Fuksin, Toza fenol"
+* #5275 "Bor kislotasi, Aseton, Rezorsin, Fuksin, Toza fenol"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Борная кислота, Ацетон, Резорцина, Фуксин, Фенола чистого"
   * ^designation[+].language = #en
@@ -17790,7 +17790,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Дексаметазон, Цианокобаламин, салициламид, фенилбутазон"
   * ^designation[+].language = #en
   * ^designation[=].value = "Dexamethasone, Cyanocobalamin, Salicylamide, Phenylbutazone"
-* #5283 "Piridoksin gidroxlorid  , Magniy laktat digidrat"
+* #5283 "Piridoksin gidroxlorid, Magniy laktat digidrat"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Пиридоксина гидрохлорид, Магния лактат дигидрат"
   * ^designation[+].language = #en
@@ -17810,7 +17810,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Фолиевая кислота, Полимальтоза железа"
   * ^designation[+].language = #en
   * ^designation[=].value = "Folic acid, Iron polymaltose"
-* #5287 "Natriy xlorid, Kaliy xlorid, Kalsiy xlorid, Magniy xlorid  , Natriy laktat, Ksilitol"
+* #5287 "Natriy xlorid, Kaliy xlorid, Kalsiy xlorid, Magniy xlorid, Natriy laktat, Ksilitol"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Натрия хлорид, Калия хлорид, Кальция хлорид, Магния хлорид, натрий лактат, ксилитол"
   * ^designation[+].language = #en
@@ -17845,7 +17845,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Метформин, Гликлазид"
   * ^designation[+].language = #en
   * ^designation[=].value = "Метформин, Гликлазид"
-* #5294 "Sianokobalamin, Piridoksin gidroxlorid  , Tiamin"
+* #5294 "Sianokobalamin, Piridoksin gidroxlorid, Tiamin"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Цианокобаламин, Пиридоксина гидрохлорид, Тиамин"
   * ^designation[+].language = #en
@@ -17865,7 +17865,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "клавулановая кислота, Ампициллин"
   * ^designation[+].language = #en
   * ^designation[=].value = "Clavulanic acid, Ampicillin"
-* #5298 "L-arginin gidroxlorid  , L-Karnitin"
+* #5298 "L-arginin gidroxlorid, L-Karnitin"
   * ^designation[0].language = #ru
   * ^designation[=].value = "L-аргинина гидрохлорид, L-Карнитин"
   * ^designation[+].language = #en
@@ -17900,7 +17900,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Глюкозамина сульфат, Таурин, Метилсульфонилметан, Рацеметионин"
   * ^designation[+].language = #en
   * ^designation[=].value = "Glucosamine sulfate, Taurine, Methylsulfonylmethane, racemethionine"
-* #5305 "Benzatin benzilpenisillin, Benzilpenisillin natriy  , Benzilpenisillin prokain"
+* #5305 "Benzatin benzilpenisillin, Benzilpenisillin natriy, Benzilpenisillin prokain"
   * ^designation[0].language = #ru
   * ^designation[=].value = "бензатина бензилпенициллин, Бензилпенициллин натрия, Прокаина пенициллин"
   * ^designation[+].language = #en
@@ -17925,12 +17925,12 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Неомицин, Бацитрацин"
   * ^designation[+].language = #en
   * ^designation[=].value = "Неомицин, Бацитрацин"
-* #5310 "Natriy geparin , Benzokain"
+* #5310 "Natriy geparin, Benzokain"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Гепарин натрия, Бензокаин"
   * ^designation[+].language = #en
   * ^designation[=].value = "Heparin sodium, Benzocaine"
-* #5311 "Sianokobalamin, Piridoksin gidroxlorid  , Rux sulfat, Temir ammoniy sitrat, Foliy kislotasi"
+* #5311 "Sianokobalamin, Piridoksin gidroxlorid, Rux sulfat, Temir ammoniy sitrat, Foliy kislotasi"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Цианокобаламин, Пиридоксина гидрохлорид, Цинка сульфат, Железа аммоний цитрат, Фолиевая кислота"
   * ^designation[+].language = #en
@@ -17955,7 +17955,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Бензоат натрия, аминофеназоном, Эфедрина гидрохлорид, Натрия бромид"
   * ^designation[+].language = #en
   * ^designation[=].value = "Sodium benzoate, Aminophenazone, Ephedrine hydrochloride, Sodium bromide"
-* #5316 "Sianokobalamin, Tiamin gidroxloridi, Piridoksin gidroxlorid  , Riboflafin natriy fosfat, Nikotinamid, Ergokalsiferol, Retinol, Dekspantenol, DL-alfa tokoferol asetat"
+* #5316 "Sianokobalamin, Tiamin gidroxloridi, Piridoksin gidroxlorid, Riboflafin natriy fosfat, Nikotinamid, Ergokalsiferol, Retinol, Dekspantenol, DL-alfa tokoferol asetat"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Цианокобаламин, Тиамина гидрохлорид, Пиридоксина гидрохлорид, Рибофлавина натрия фосфат, Никотинамид, эргокальциферол, ретинол, декспантенол, DL-альфа токоферола ацетат"
   * ^designation[+].language = #en
@@ -17975,7 +17975,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Аргинин, L-Аспарагиновая кислота, Глюкоза, Глютаминовая кислота, аланин"
   * ^designation[+].language = #en
   * ^designation[=].value = "Arginine, L-Aspartic acid, Glucose, Glutamic acid, Alanin"
-* #5320 "Glisin, Arginin, Izoleysin, Leysin, Fenilalanin  , Glutamin"
+* #5320 "Glisin, Arginin, Izoleysin, Leysin, Fenilalanin, Glutamin"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Глицин, Аргинин, Изолейцин, Лейцин, фенилаланин, глутамин"
   * ^designation[+].language = #en
@@ -17995,12 +17995,12 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Цитиколин, Фруктоза-1,6-дифосфата тринатриевой соли тригидрата, метабисульфит натрия"
   * ^designation[+].language = #en
   * ^designation[=].value = "Citicoline, Fructose 1,6-bisphosphate trisodium salt trihydrate, Sodium metabisulfite"
-* #5324 "Ergokalsiferol, Retinol palmitat, Fitomenadion  , Alfa-tokoferol"
+* #5324 "Ergokalsiferol, Retinol palmitat, Fitomenadion, Alfa-tokoferol"
   * ^designation[0].language = #ru
   * ^designation[=].value = "эргокальциферол, Ретинола пальмитат, фитоменадион, альфа-Токоферол"
   * ^designation[+].language = #en
   * ^designation[=].value = "Ergocalciferol, Retinol palmitate, Phytomenadione, Alpha Tocopherol"
-* #5325 "Sianokobalamin, Piridoksin gidroxlorid  , Riboflafin natriy fosfat, Nikotinamid, D-pantenol, Vitamin B1"
+* #5325 "Sianokobalamin, Piridoksin gidroxlorid, Riboflafin natriy fosfat, Nikotinamid, D-pantenol, Vitamin B1"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Цианокобаламин, Пиридоксина гидрохлорид, Рибофлавина натрия фосфат, Никотинамид, D-пантенол, Витамин B1"
   * ^designation[+].language = #en
@@ -18027,7 +18027,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Ascorbic acid, Cholecalciferol, Retinol palmitate"
 * #5330 "Amplodipin besilat, Perindopril tert-butilamin"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Амлодипина бесилата, Периндоприла  терт-бутиламина"
+  * ^designation[=].value = "Амлодипина бесилата, Периндоприла терт-бутиламина"
   * ^designation[+].language = #en
   * ^designation[=].value = "Amlodipine besilate, Perindopril tert-butylamine"
 * #5331 "Diklofenak, Betametazon"
@@ -18050,7 +18050,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Парацетамол, Никетамид"
   * ^designation[+].language = #en
   * ^designation[=].value = "Парацетамол, Никетамид"
-* #5335 "Sianokobalamin, Tiamin gidroxloridi, Piridoksin gidroxlorid  , Riboflafin natriy fosfat, Nikotinamid, Dekspantenol"
+* #5335 "Sianokobalamin, Tiamin gidroxloridi, Piridoksin gidroxlorid, Riboflafin natriy fosfat, Nikotinamid, Dekspantenol"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Цианокобаламин, Тиамина гидрохлорид, Пиридоксина гидрохлорид, Рибофлавина натрия фосфат, Никотинамид, декспантенол"
   * ^designation[+].language = #en
@@ -18080,7 +18080,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Гвайфенезин, Амброксол, ментол, Хлорфенамин, Тербуталин"
   * ^designation[+].language = #en
   * ^designation[=].value = "Guaifenesin, Ambroxol, Menthol, Chlorphenamine, Terbutaline"
-* #5341 "Natriy xlorid, Kaliy xlorid, Kalsiy xlor  , Fruktoza"
+* #5341 "Natriy xlorid, Kaliy xlorid, Kalsiy xlor, Fruktoza"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Натрия хлорид, Калия хлорид, Кальций хлор, Фруктоза"
   * ^designation[+].language = #en
@@ -18107,7 +18107,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Paracetamol, Ascorbic acid"
 * #5346 "Rux sulfat, Marganes (II) sulfat, Selen kislotasi, Mis sulfat, Xrom (III) xlorid"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Цинка сульфат, Сульфат марганца (II), Селенистая кислота, Сульфат меди , Хром (III) хлорид"
+  * ^designation[=].value = "Цинка сульфат, Сульфат марганца (II), Селенистая кислота, Сульфат меди, Хром (III) хлорид"
   * ^designation[+].language = #en
   * ^designation[=].value = "Zinc sulfate, Manganese(II) sulfate, Selenous acid, Copper sulfate, Chromium(III) chloride"
 * #5347 "Meglumin diatrizoat, Natriy diatrizoat (verografin)"
@@ -18137,7 +18137,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Paracetamol, Chlorphenamine, Phenylephrine"
 * #5352 "Sianokobalamin, Bosh miya po‘stlog‘i fosfolipidlari"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Цианокобаламин, фосфолипиды коры  головного мозга"
+  * ^designation[=].value = "Цианокобаламин, фосфолипиды коры головного мозга"
   * ^designation[+].language = #en
   * ^designation[=].value = "Cyanocobalamin, Phospholipids of the cerebral cortex"
 * #5353 "Nikotinamid, Sitochrom C., Kulrang opadray 04F575000"
@@ -18170,7 +18170,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Албендазол, ивермектин"
   * ^designation[+].language = #en
   * ^designation[=].value = "Albendazole, Ivermectin"
-* #5359 "Askorbin kislotasi, Piridoksin gidroxlorid  , Nikotinamid, Retinol, Dekspantenol"
+* #5359 "Askorbin kislotasi, Piridoksin gidroxlorid, Nikotinamid, Retinol, Dekspantenol"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Аскорбиновая кислота, Пиридоксина гидрохлорид, Никотинамид, ретинол, декспантенол"
   * ^designation[+].language = #en
@@ -18200,12 +18200,12 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Альбендазол, мебендазол"
   * ^designation[+].language = #en
   * ^designation[=].value = "Albendazole, Mebendazole"
-* #5365 "Sianokobalamin, Tiamin gidroxloridi, Piridoksin gidroxlorid  , Riboflavin"
+* #5365 "Sianokobalamin, Tiamin gidroxloridi, Piridoksin gidroxlorid, Riboflavin"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Цианокобаламин, Тиамина гидрохлорид, Пиридоксина гидрохлорид, рибофлавин"
   * ^designation[+].language = #en
   * ^designation[=].value = "Cyanocobalamin, Thiamine hydrochloride, Pyridoxine hydrochloride, Riboflavin"
-* #5366 "Valin, Izoleysin, Leysin, Fenilalanin  , Lizin asetat, Metionin, Triptofan, Gistidin, Treonin"
+* #5366 "Valin, Izoleysin, Leysin, Fenilalanin, Lizin asetat, Metionin, Triptofan, Gistidin, Treonin"
   * ^designation[0].language = #ru
   * ^designation[=].value = "валин, Изолейцин, Лейцин, фенилаланин, Лизина ацетат, Метионин, триптофан, гистидин, треонин"
   * ^designation[+].language = #en
@@ -18220,7 +18220,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Бетаметазона натрия фосфат, Бетаметазона дипропионат"
   * ^designation[+].language = #en
   * ^designation[=].value = "Betamethasone sodium phosphate, Betamethasone dipropionate"
-* #5369 "Kalsiy karbonat, Holekalsiferol, Piridoksin gidroxlorid  , Rux sulfat, L-lizin gidroxlorid, Magniy sulfat"
+* #5369 "Kalsiy karbonat, Holekalsiferol, Piridoksin gidroxlorid, Rux sulfat, L-lizin gidroxlorid, Magniy sulfat"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Кальция карбонат, холекальциферол, Пиридоксина гидрохлорид, Цинка сульфат, L-Лизина гидрохлорид, Магния сульфат"
   * ^designation[+].language = #en
@@ -18235,7 +18235,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Лизиноприл дигидрат, Розувастатин кальция, Амлодипин бесилат"
   * ^designation[+].language = #en
   * ^designation[=].value = "Lisinopril, Rosuvastatin calcium, Amlodipine besilate"
-* #5372 "Holekalsiferol, Piridoksin gidroxlorid  , Nikotinamid, Kalsiy pantotenat , A-tokoferol asetat, Vitamin B1, Riboflavin, Foliy kislotasi, apilaktoza, Dimetiliaminoetanol bitartrati, Vitamin A, Paraaminobenzoy kislota, Vitamin B12, Biotin"
+* #5372 "Holekalsiferol, Piridoksin gidroxlorid, Nikotinamid, Kalsiy pantotenat, A-tokoferol asetat, Vitamin B1, Riboflavin, Foliy kislotasi, apilaktoza, Dimetiliaminoetanol bitartrati, Vitamin A, Paraaminobenzoy kislota, Vitamin B12, Biotin"
   * ^designation[0].language = #ru
   * ^designation[=].value = "холекальциферол, Пиридоксина гидрохлорид, Никотинамид, пантотенат кальция, α-токоферола ацетат, Витамин B1, рибофлавин, Фолиевая кислота, Маточное молочко, Диметиламиноэтанола битартрат, витамин А, Парааминобензойная кислота, Витамин B12, биотин"
   * ^designation[+].language = #en
@@ -18260,12 +18260,12 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Пиридоксин, Тиамин, Никотинамид, пантенол, рибофлавин"
   * ^designation[+].language = #en
   * ^designation[=].value = "Pyridoxine, Thiamine, Nicotinamide, Panthenol, Riboflavin"
-* #5377 "Askorbin kislotasi, Holekalsiferol, Nikotinamid, Kalsiy pantotenat , A-tokoferol asetat, Vitamin A"
+* #5377 "Askorbin kislotasi, Holekalsiferol, Nikotinamid, Kalsiy pantotenat, A-tokoferol asetat, Vitamin A"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Аскорбиновая кислота, холекальциферол, Никотинамид, пантотенат кальция, α-токоферола ацетат, витамин А"
   * ^designation[+].language = #en
   * ^designation[=].value = "Ascorbic acid, Cholecalciferol, Nicotinamide, Calcium pantothenate, A-tocopherol acetate, Vitamin A"
-* #5378 "Piridoksin gidroxlorid  , Tiamin, Nikotinamid, Metilkobalamin, Pantenol"
+* #5378 "Piridoksin gidroxlorid, Tiamin, Nikotinamid, Metilkobalamin, Pantenol"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Пиридоксина гидрохлорид, Тиамин, Никотинамид, Метилкобаламин, пантенол"
   * ^designation[+].language = #en
@@ -18275,12 +18275,12 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Неомицин, Дексаметазона натрия фосфат, Фенилэфрин гидрохлорид, Полимиксин Б"
   * ^designation[+].language = #en
   * ^designation[=].value = "Neomycin, Dexamethasone sodium phosphate, Phenylephrine hydrochloride, Polymyxin B"
-* #5380 "Piridoksin gidroxlorid  , Pirasin  , Inyeksiya uchun suv"
+* #5380 "Piridoksin gidroxlorid, Pirasin, Inyeksiya uchun suv"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Пиридоксина гидрохлорид, Пирацин, Вода для инъекций"
   * ^designation[+].language = #en
   * ^designation[=].value = "Pyridoxine hydrochloride, Piracin, Water for injections"
-* #5381 "Sianokobalamin, Piridoksin, Piridoksin gidroxlorid  , Lidokain gidroxlorid, Tiamin, Lidokain"
+* #5381 "Sianokobalamin, Piridoksin, Piridoksin gidroxlorid, Lidokain gidroxlorid, Tiamin, Lidokain"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Цианокобаламин, Пиридоксин, Пиридоксина гидрохлорид, Лидокаина гидрохлорид, Тиамин, Лидокаин"
   * ^designation[+].language = #en
@@ -18295,7 +18295,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Натрия хлорид, Калия хлорид, натрий лактат"
   * ^designation[+].language = #en
   * ^designation[=].value = "Sodium chloride, Potassium chloride, Sodium lactate"
-* #5384 "Piridoksin gidroxlorid  , Gamma-aminomoy kislota, Magniy glutamat gidribromid, γ-amino-β-oksimoy kislotasi"
+* #5384 "Piridoksin gidroxlorid, Gamma-aminomoy kislota, Magniy glutamat gidribromid, γ-amino-β-oksimoy kislotasi"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Пиридоксина гидрохлорид, Гамма-аминомасляная кислота, магния глутамата гидробромида, γ-амино-β-оксимасляной кислоты"
   * ^designation[+].language = #en
@@ -18320,7 +18320,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "грамицидин, Цетилпиридин хлорид, Оксибупрокаин"
   * ^designation[+].language = #en
   * ^designation[=].value = "Gramicidin, Cetylpyridine chloride, Oxybuprocaine"
-* #5389 "Tozalangan suv, Etinilestradiol  , Siproteron atsetat"
+* #5389 "Tozalangan suv, Etinilestradiol, Siproteron atsetat"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Вода очищенная, Этинилэстрадиол, Ципротерона ацетат"
   * ^designation[+].language = #en
@@ -18385,7 +18385,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Лизина ацетат, DL-2-гидрокси-4-метилтио-масляная кислота (α-гидрокси-аналог метионина), соль кальция, кальций-3-метил-2-оксо-бутират, Кальций 4-метил-2-оксо-валериат, кальций-3-метил-2-оксо-валериат, 2-оксо-3-фенил-пропионовая кислота (соль кальция)"
   * ^designation[+].language = #en
   * ^designation[=].value = "Lysine acetate, DL-2-hydroxy-4-methylthiobutyric acid (α-hydroxy analogue of methionine), calcium salt, calcium 3-methyl-2-oxo-butyrate, Calcium 4-methyl-2-oxovalerate, calcium-3-methyl-2-oxo-valeriat, 2-oxo-3-phenylpropionic acid (calcium salt)"
-* #5402 "Sorbitol  , Alyuminiy gidroksid, Magniy gidroksid"
+* #5402 "Sorbitol, Alyuminiy gidroksid, Magniy gidroksid"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Сорбитол, алюминия гидроксид, Магния гидроксид"
   * ^designation[+].language = #en
@@ -18420,7 +18420,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Цимицифуга кистевидная, Сепия лекарственная, Сангвинария хлорид, Пилокарпин, Лахезис мутус"
   * ^designation[+].language = #en
   * ^designation[=].value = "Cosimifuga racemosus, Sepia officinalis, Sanguinaria chloride, Pilocarpine, Lachesis mutus"
-* #5409 "Sianokobalamin, Tiamin gidroxloridi, Piridoksin gidroxlorid  , Nikotinamid, D-pantenol, Riboflavin"
+* #5409 "Sianokobalamin, Tiamin gidroxloridi, Piridoksin gidroxlorid, Nikotinamid, D-pantenol, Riboflavin"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Цианокобаламин, Тиамина гидрохлорид, Пиридоксина гидрохлорид, Никотинамид, D-пантенол, рибофлавин"
   * ^designation[+].language = #en
@@ -18430,7 +18430,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Хлоргексидин, Бензидамин"
   * ^designation[+].language = #en
   * ^designation[=].value = "Chlorhexidine, Benzydamine"
-* #5411 "Sorbitol  , Natriy laktat eritmasi (birikma)"
+* #5411 "Sorbitol, Natriy laktat eritmasi (birikma)"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Сорбитол, Раствор лактата натрия (соединение)"
   * ^designation[+].language = #en
@@ -18450,7 +18450,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "эмтрицитабин, тенофовира алафенамида"
   * ^designation[+].language = #en
   * ^designation[=].value = "Emtricitabine, Tenofovir alafenamide"
-* #5415 "Kaliy xlorid, L-arginin gidroxlorid  , L-Leysin, L-fenilalanin, L-izoleysin, L-Glisin"
+* #5415 "Kaliy xlorid, L-arginin gidroxlorid, L-Leysin, L-fenilalanin, L-izoleysin, L-Glisin"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Калия хлорид, L-аргинина гидрохлорид, L-лейцин, L-фенилаланин, L-изолейцин, L-Глицин"
   * ^designation[+].language = #en
@@ -18460,7 +18460,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Парацетамол, Фенилэфрин гидрохлорид, Гидробромид декстрометорфана, Хлорфенамин малает"
   * ^designation[+].language = #en
   * ^designation[=].value = "Paracetamol, Phenylephrine hydrochloride, Dextromethorphan hydrobromide, Chlorpheniramine maleate"
-* #5417 "Glisin, Arginin, Valin, Izoleysin, Leysin, Fenilalanin  , Alanin, Lizin"
+* #5417 "Glisin, Arginin, Valin, Izoleysin, Leysin, Fenilalanin, Alanin, Lizin"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Глицин, Аргинин, валин, Изолейцин, Лейцин, фенилаланин, аланин, лизин"
   * ^designation[+].language = #en
@@ -18495,9 +18495,9 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Гвайфенезин, тербуталина сульфат"
   * ^designation[+].language = #en
   * ^designation[=].value = "Guaifenesin, Terbutaline sulfate"
-* #5424 "Parasetamol, Metamizol natriy, Kofein  , Fenobarbital, Kodein fosfati gemigidrat"
+* #5424 "Parasetamol, Metamizol natriy, Kofein, Fenobarbital, Kodein fosfati gemigidrat"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Парацетамол, Метамизол натрия моногидрат, Кофеин  , фенобарбитал, Гемигидрат Фосфата Кодеина"
+  * ^designation[=].value = "Парацетамол, Метамизол натрия моногидрат, Кофеин, фенобарбитал, Гемигидрат Фосфата Кодеина"
   * ^designation[+].language = #en
   * ^designation[=].value = "Paracetamol, Metamizole sodium, Caffeine, Phenobarbital, Codeine Phosphate Hemihydrate"
 * #5425 "Interferon alfa-2b, Taurin"
@@ -18512,10 +18512,10 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Cyanocobalamin, Folic acid, Ferrous sulfate"
 * #5427 "Magniy sulfat, Foliy kislotasi, Vitamin B12, Mis sulfat, Temir (III) sitrati ammoniysi"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Магния сульфат, Фолиевая кислота, Витамин B12, Сульфат меди , Цитрат железа(III)-аммония"
+  * ^designation[=].value = "Магния сульфат, Фолиевая кислота, Витамин B12, Сульфат меди, Цитрат железа(III)-аммония"
   * ^designation[+].language = #en
   * ^designation[=].value = "Magnesium sulfate, Folic acid, Vitamin B12, Copper sulfate, Iron(III)-ammonium citrate"
-* #5428 "Natriy xlorid, Kalsiy xlorid, Sorbitol  , Natriy laktat, Magniy xlorid quruq modda hisobida, Quruq modda hisobida kalsiy xlorid"
+* #5428 "Natriy xlorid, Kalsiy xlorid, Sorbitol, Natriy laktat, Magniy xlorid quruq modda hisobida, Quruq modda hisobida kalsiy xlorid"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Натрия хлорид, Кальция хлорид, Сорбитол, натрий лактат, магния хлорид в пересчета на сухое вещество, кальция хлорид в пересчета на сухое вещество"
   * ^designation[+].language = #en
@@ -18530,7 +18530,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Солодки корни, Мята перечная, Трава мелиссы, Жидкий экстракт из корней дягиля, Ромашка аптечная, Плоды тмина, Сухой экстракт плодов расторопши пятнистой"
   * ^designation[+].language = #en
   * ^designation[=].value = "Licorice Roots, Peppermint, Melissa herb, Liquid extract from angelica roots, Chamomile, Cumin fruits, Dry milk thistle fruit extract"
-* #5431 "Azitromisin  , Seknidazol"
+* #5431 "Azitromisin, Seknidazol"
   * ^designation[0].language = #ru
   * ^designation[=].value = "азитромицин, Секнидазол"
   * ^designation[+].language = #en
@@ -18540,7 +18540,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "α-токоферола ацетат, Окопник лекарственный"
   * ^designation[+].language = #en
   * ^designation[=].value = "A-tocopherol acetate, Comfrey officinalis"
-* #5433 "Sianokobalamin, Tiamin gidroxloridi, Piridoksin gidroxlorid  , Riboflafin natriy fosfat"
+* #5433 "Sianokobalamin, Tiamin gidroxloridi, Piridoksin gidroxlorid, Riboflafin natriy fosfat"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Цианокобаламин, Тиамина гидрохлорид, Пиридоксина гидрохлорид, Рибофлавина натрия фосфат"
   * ^designation[+].language = #en
@@ -18600,7 +18600,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Центелла азиатская, тиноспора сердцелистная, Ашвагандха, Сухой экстракт из растения Бакопа Монье, Сухой экстракт из коры Баухинии пестрого, Коммифора мукул, Нард индийский, Трикату, Льна обыкновенного, Древогубец метельчатый"
   * ^designation[+].language = #en
   * ^designation[=].value = "Centella asiatica, Tinospora cordifolia, Ashwagandha, Dry extract from the Bacopa monnieri plant, Dry extract from the bark of Bauhinia variegated, Commiphora mukul, Indian backgammon, trikatu, Flax, Paniculata wood pliers"
-* #5445 "O‘rta zanjirli triglitseridlar  , Kolekalsiferol"
+* #5445 "O‘rta zanjirli triglitseridlar, Kolekalsiferol"
   * ^designation[0].language = #ru
   * ^designation[=].value = "триглицериды средней цепи, колекальциферол"
   * ^designation[+].language = #en
@@ -18620,7 +18620,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Деквалиния хлорид, Цинхокаин"
   * ^designation[+].language = #en
   * ^designation[=].value = "Dequalinium chloride, Cinchocaine"
-* #5449 "Levonorgestrel, Etinilestradiol  , Temir fumarat"
+* #5449 "Levonorgestrel, Etinilestradiol, Temir fumarat"
   * ^designation[0].language = #ru
   * ^designation[=].value = "левоноргестрел, Этинилэстрадиол, железа фурамат"
   * ^designation[+].language = #en
@@ -18645,12 +18645,12 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Омепразол, бикарбонат натрия"
   * ^designation[+].language = #en
   * ^designation[=].value = "Omeprazole, Sodium bicarbonate"
-* #5454 "Piridoksin, Tiamin, Nikotinamid, Kalsiy pantotenat , Riboflavin"
+* #5454 "Piridoksin, Tiamin, Nikotinamid, Kalsiy pantotenat, Riboflavin"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Пиридоксин, Тиамин, Никотинамид, пантотенат кальция, рибофлавин"
   * ^designation[+].language = #en
   * ^designation[=].value = "Pyridoxine, Thiamine, Nicotinamide, Calcium pantothenate, Riboflavin"
-* #5455 "L-arginin gidroxlorid  , Inyeksiya uchun suv"
+* #5455 "L-arginin gidroxlorid, Inyeksiya uchun suv"
   * ^designation[0].language = #ru
   * ^designation[=].value = "L-аргинина гидрохлорид, Вода для инъекций"
   * ^designation[+].language = #en
@@ -18690,7 +18690,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "ромашки цветки, Тимьяна ползучего травы, Листьев мать-и-мачехи, Листья шалфея лекарственного, масло мяты перечной, Аллантоин, Цветки ноготков, Дуб красильный, Ромашковое Масло"
   * ^designation[+].language = #en
   * ^designation[=].value = "Chamomile flowers, Creeping thyme herb, Leaf coltsfoot, Salvia officinalis leaves, Peppermint oil, Allantoin, marigold flowers, Dying oak, Chamomile Oil"
-* #5463 "Arginin, L-lizin gidroxlorid, L-reonin, Valin, Izoleysin, Leysin, Fenilalanin  , Metionin, Gistidin"
+* #5463 "Arginin, L-lizin gidroxlorid, L-reonin, Valin, Izoleysin, Leysin, Fenilalanin, Metionin, Gistidin"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Аргинин, L-Лизина гидрохлорид, L-Треонин, валин, Изолейцин, Лейцин, фенилаланин, Метионин, гистидин"
   * ^designation[+].language = #en
@@ -18710,7 +18710,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Нимесулид, ментол, Метилсалицилат"
   * ^designation[+].language = #en
   * ^designation[=].value = "Nimesulide, Menthol, Methyl salicylate"
-* #5467 "Sianokobalamin, Piridoksin gidroxlorid  , Nikotinamid, A-tokoferol asetat, Riboflavin, Tiamin Mononitrat, Lesitin"
+* #5467 "Sianokobalamin, Piridoksin gidroxlorid, Nikotinamid, A-tokoferol asetat, Riboflavin, Tiamin Mononitrat, Lesitin"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Цианокобаламин, Пиридоксина гидрохлорид, Никотинамид, α-токоферола ацетат, рибофлавин, Тиамина Мононитрат, лецитин"
   * ^designation[+].language = #en
@@ -18730,7 +18730,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "холекальциферол, Кальций"
   * ^designation[+].language = #en
   * ^designation[=].value = "Cholecalciferol, Calcium"
-* #5471 "Lamivudin  , Zidovudin, Krasavka barglari quruq ekstrakti"
+* #5471 "Lamivudin, Zidovudin, Krasavka barglari quruq ekstrakti"
   * ^designation[0].language = #ru
   * ^designation[=].value = "ламивудин, зидовудин, Красавки листьев экстракт сухой"
   * ^designation[+].language = #en
@@ -18740,7 +18740,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Глицин, L-аргинин, L-лейцин, L-фенилаланин, L-изолейцин, L-лизин моногидрохлорид"
   * ^designation[+].language = #en
   * ^designation[=].value = "Glycine, L-arginine, L-leucine, L-phenylalanine, L-isoleucine, L-lysine monohydrochloride"
-* #5473 "Sianokobalamin, Piridoksin gidroxlorid  , Vitamin B1"
+* #5473 "Sianokobalamin, Piridoksin gidroxlorid, Vitamin B1"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Цианокобаламин, Пиридоксина гидрохлорид, Витамин B1"
   * ^designation[+].language = #en
@@ -18760,7 +18760,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Центелла азиатская, Корней марены сердцелистной, Экстракт Алоэ сухой, Базилик душистый, Азадирахта ибдика"
   * ^designation[+].language = #en
   * ^designation[=].value = "Centella asiatica, Madder root, Aloe extract dry, Basil, Azadirakhta ibdika"
-* #5477 "Piridoksin gidroxlorid  , Siprogeptadin gidroxlorid"
+* #5477 "Piridoksin gidroxlorid, Siprogeptadin gidroxlorid"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Пиридоксина гидрохлорид, Ципрогептадин гидрохлорид"
   * ^designation[+].language = #en
@@ -18830,7 +18830,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "ментол, α(альфа)-пинен, β(бета)-пинен, камфен, цинеол, левоменол, борнеол"
   * ^designation[+].language = #en
   * ^designation[=].value = "Menthol, α(alpha)-pinene, β(beta)-pinene, Camphene, Cineole, Levomenol, Borneol"
-* #5491 "Sorbitol  , L-ornitin L-aspartat"
+* #5491 "Sorbitol, L-ornitin L-aspartat"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Сорбитол, L-орнитин L-аспартат"
   * ^designation[+].language = #en
@@ -18900,17 +18900,17 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "бисопролол, Телмисартан, Гидрохлоротиазид"
   * ^designation[+].language = #en
   * ^designation[=].value = "Bisoprolol, Telmisartan, Hydrochlorothiazide"
-* #5505 "Prednizolon, Natriy geparin , Lauromakragol"
+* #5505 "Prednizolon, Natriy geparin, Lauromakragol"
   * ^designation[0].language = #ru
   * ^designation[=].value = "преднизолон, Гепарин натрия, Лауромакрагол"
   * ^designation[+].language = #en
   * ^designation[=].value = "Prednisolone, Heparin sodium, Lauromacragol"
-* #5506 "Prokain  , Sulfokomfor kislotalar"
+* #5506 "Prokain, Sulfokomfor kislotalar"
   * ^designation[0].language = #ru
   * ^designation[=].value = "прокаин, Кислоты сульфокомфорной"
   * ^designation[+].language = #en
   * ^designation[=].value = "Procaine, Sulfocomphoric acid"
-* #5507 "L-arginin gidroxlorid  , Sorbitol  , L-Asparagin kislotasi, L-Leysin, L-fenilalanin, L-lizin gidroxlorid, L-valin, Izoleysin, L-gistidin gidroxlorid monogidrat, L-alanin"
+* #5507 "L-arginin gidroxlorid, Sorbitol, L-Asparagin kislotasi, L-Leysin, L-fenilalanin, L-lizin gidroxlorid, L-valin, Izoleysin, L-gistidin gidroxlorid monogidrat, L-alanin"
   * ^designation[0].language = #ru
   * ^designation[=].value = "L-аргинина гидрохлорид, Сорбитол, L-Аспарагиновая кислота, L-лейцин, L-фенилаланин, L-Лизина гидрохлорид, L-валин, Изолейцин, L-гистидин гидрохлорид моногидрат, L-аланин"
   * ^designation[+].language = #en
@@ -18925,7 +18925,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Глицин, L-аргинин, L-лейцин, L-фенилаланин, L-валин, L-изолейцин, L-Треонин, L-гистидин, L-аланин"
   * ^designation[+].language = #en
   * ^designation[=].value = "Glycine, L-arginine, L-leucine, L-phenylalanine, L-valine, L-isoleucine, L-Threonine, L-histidine, L-alanine"
-* #5510 "Sianokobalamin, Piridoksin gidroxlorid  , Tiamin xloridi"
+* #5510 "Sianokobalamin, Piridoksin gidroxlorid, Tiamin xloridi"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Цианокобаламин, Пиридоксина гидрохлорид, Тиамина хлорид"
   * ^designation[+].language = #en
@@ -18935,7 +18935,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "фосфолипиды, Глицирризиновая кислота"
   * ^designation[+].language = #en
   * ^designation[=].value = "Phospholipids, Glycyrrhizic acid"
-* #5512 "Glisin, Arginin, Asparigin kislota, L-lizin gidroxlorid, Valin, Izoleysin, Leysin, Glyutamin kislota, Fenilalanin  , Prolin, Alanin, Metionin, Triptofan, Gistidin, Treonin, Tirozin"
+* #5512 "Glisin, Arginin, Asparigin kislota, L-lizin gidroxlorid, Valin, Izoleysin, Leysin, Glyutamin kislota, Fenilalanin, Prolin, Alanin, Metionin, Triptofan, Gistidin, Treonin, Tirozin"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Глицин, Аргинин, Аспарагиновая кислота, L-Лизина гидрохлорид, валин, Изолейцин, Лейцин, Глютаминовая кислота, фенилаланин, Пролин, аланин, Метионин, триптофан, гистидин, треонин, тирозин"
   * ^designation[+].language = #en
@@ -18980,12 +18980,12 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Самария-153, Натрия оксабифор, Самария оксабифор"
   * ^designation[+].language = #en
   * ^designation[=].value = "Самария-153, Натрия оксабифор, Самария оксабифор"
-* #5521 "Piridoksin gidroxlorid  , D-pantenol, Kaliy L-aspartat, Xlorfenamin maleat, Natriy xondroitin sulfat, Tetragidrozoilin sulfat"
+* #5521 "Piridoksin gidroxlorid, D-pantenol, Kaliy L-aspartat, Xlorfenamin maleat, Natriy xondroitin sulfat, Tetragidrozoilin sulfat"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Пиридоксина гидрохлорид, D-пантенол, Калия L-Аспартат, Хлорфенамина малеат, Натрия хондроитин сульфат, Тетрагидрозолин сульфат"
   * ^designation[+].language = #en
   * ^designation[=].value = "Pyridoxine hydrochloride, D-panthenol, Potassium L-Aspartate, Chlorphenamine maleate, Sodium chondroitin sulfate, Tetrahydrozoline sulfate"
-* #5522 "Sianokobalamin, Tiamin gidroxloridi, Piridoksin gidroxlorid  , Nikotinamid, D-pantenol"
+* #5522 "Sianokobalamin, Tiamin gidroxloridi, Piridoksin gidroxlorid, Nikotinamid, D-pantenol"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Цианокобаламин, Тиамина гидрохлорид, Пиридоксина гидрохлорид, Никотинамид, D-пантенол"
   * ^designation[+].language = #en
@@ -19065,12 +19065,12 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Кальция карбонат, колекальциферол"
   * ^designation[+].language = #en
   * ^designation[=].value = "Calcium carbonate, Colecalciferol"
-* #5538 "Sianokobalamin, Piridoksin gidroxlorid  , Nikotinamid, Riboflavin, Tiamin Mononitrat, Foliy kislotasi, Natriy askorbat, Biotin, Pantotenat natriy"
+* #5538 "Sianokobalamin, Piridoksin gidroxlorid, Nikotinamid, Riboflavin, Tiamin Mononitrat, Foliy kislotasi, Natriy askorbat, Biotin, Pantotenat natriy"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Цианокобаламин, Пиридоксина гидрохлорид, Никотинамид, рибофлавин, Тиамина Мононитрат, Фолиевая кислота, аскорбат натрия, биотин, пантотенат натрия"
   * ^designation[+].language = #en
   * ^designation[=].value = "Cyanocobalamin, Pyridoxine hydrochloride, Nicotinamide, Riboflavin, Thiamine Mononitrate, Folic acid, Sodium ascorbate, Biotin, Sodium pantothenate"
-* #5539 "Askorbin kislotasi, Rux oksidi  , Natriy askorbat"
+* #5539 "Askorbin kislotasi, Rux oksidi, Natriy askorbat"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Аскорбиновая кислота, Цинка оксид, аскорбат натрия"
   * ^designation[+].language = #en
@@ -19105,7 +19105,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "якорцы стелющиеся, Гемидесмус индийский, кратева большая, сыть круглая, ветиверия цицаниевидной"
   * ^designation[+].language = #en
   * ^designation[=].value = "Tribulus creeping, Indian hemidesmus (Hemidesmus indicus), large krateva, full round, Vetiveria tsitsaniiformes"
-* #5546 "Askorbin kislotasi, Kalsiy karbonat, Tiamin gidroxloridi, Piridoksin gidroxlorid  , Nikotinamid, Kalsiy pantotenat , Riboflavin, Kalsiy gliserofosfat"
+* #5546 "Askorbin kislotasi, Kalsiy karbonat, Tiamin gidroxloridi, Piridoksin gidroxlorid, Nikotinamid, Kalsiy pantotenat, Riboflavin, Kalsiy gliserofosfat"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Аскорбиновая кислота, Кальция карбонат, Тиамина гидрохлорид, Пиридоксина гидрохлорид, Никотинамид, пантотенат кальция, рибофлавин, Кальция глицерофосфат"
   * ^designation[+].language = #en
@@ -19120,12 +19120,12 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "DL-Сульфокамфорная кислота, Новокаина основание"
   * ^designation[+].language = #en
   * ^designation[=].value = "DL-Sulfocamphoric acid, Novocaine base"
-* #5549 "Asetilsistein  , Taurin"
+* #5549 "Asetilsistein, Taurin"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Ацетилцистеин, Таурин"
   * ^designation[+].language = #en
   * ^designation[=].value = "Acetylcysteine, Taurine"
-* #5550 "Montelukast  , Levoseterizin digidroxlorid"
+* #5550 "Montelukast, Levoseterizin digidroxlorid"
   * ^designation[0].language = #ru
   * ^designation[=].value = "монтелукаст, Левоцетиризина дигидрохлорид"
   * ^designation[+].language = #en
@@ -19165,12 +19165,12 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "якорцы стелющиеся, Долихос двуцветковый, Сухой экстракт из коры Варун, Корней камнеломки язычковой, Экстракт из стеблей Тиноспоры сердцелистной"
   * ^designation[+].language = #en
   * ^designation[=].value = "Tribulus creeping, Dolichos biflora, Dry extract of Varun bark, Saxifraga roots, extract from the stems of Tinospora cordifolia"
-* #5558 "Glisin, L-arginin gidroxlorid  , Sorbitol  , L-Asparagin kislotasi, L-Leysin, L-fenilalanin, L-lizin gidroxlorid, L-valin, L-izoleysin, L-reonin, L-alanin, Gistidin gidroxlorid"
+* #5558 "Glisin, L-arginin gidroxlorid, Sorbitol, L-Asparagin kislotasi, L-Leysin, L-fenilalanin, L-lizin gidroxlorid, L-valin, L-izoleysin, L-reonin, L-alanin, Gistidin gidroxlorid"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Глицин, L-аргинина гидрохлорид, Сорбитол, L-Аспарагиновая кислота, L-лейцин, L-фенилаланин, L-Лизина гидрохлорид, L-валин, L-изолейцин, L-Треонин, L-аланин, Гистидин гидрохлорид"
   * ^designation[+].language = #en
   * ^designation[=].value = "Glycine, L-arginine hydrochloride, Sorbitol, L-Aspartic acid, L-leucine, L-phenylalanine, L-Lysine hydrochloride, L-valine, L-isoleucine, L-Threonine, L-alanine, Histidine hydrochloride"
-* #5559 "Qirqbo‘g‘im o‘ti, Qichitqi o‘t barglari  , Moychechak gullari, Uch rangli binafsha o‘ti, oddiy qulmoq qubbalari, Qizilmiya ildizlari, Dorivor tirnoqgul gullari"
+* #5559 "Qirqbo‘g‘im o‘ti, Qichitqi o‘t barglari, Moychechak gullari, Uch rangli binafsha o‘ti, oddiy qulmoq qubbalari, Qizilmiya ildizlari, Dorivor tirnoqgul gullari"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Трава хвоща, Листья крапивы, Цветки ромашки, Трава фиалки трехцветной, Шишки хмеля обыкновенного, Корни солодки голой, Цветки календулы лекарственной"
   * ^designation[+].language = #en
@@ -19220,7 +19220,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Парацетамол, Фенилэфрин"
   * ^designation[+].language = #en
   * ^designation[=].value = "Paracetamol, Phenylephrine"
-* #5569 "Piridoksin gidroxlorid  , Ko‘k choyning liposomal ekstrakti, Liposomal kversetin, Liposomal resveratrol, Baykal shlemnikining ekstrakti"
+* #5569 "Piridoksin gidroxlorid, Ko‘k choyning liposomal ekstrakti, Liposomal kversetin, Liposomal resveratrol, Baykal shlemnikining ekstrakti"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Пиридоксина гидрохлорид, Липосомальный экстракт зеленого чая, Липосомальный кверцетин, Липосомальный ресвератрол, Экстракт шлемник байкальской"
   * ^designation[+].language = #en
@@ -19265,12 +19265,12 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "L-Лизина гидрохлорид, Витамин B1, Витамин C, Витамин B12, Витамин B6"
   * ^designation[+].language = #en
   * ^designation[=].value = "L-Lysine hydrochloride, Vitamin B1, Vitamin C, Vitamin B12, Vitamin B6"
-* #5578 "Amlodipin, Atorvastatin  , Perindopril"
+* #5578 "Amlodipin, Atorvastatin, Perindopril"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Амлодипин, Аторвастатин, Периндоприл"
   * ^designation[+].language = #en
   * ^designation[=].value = "Amlodipine, Atorvastatin, Perindopril"
-* #5579 "Serebrolizin kontsentrati  , Natriy gidroksid"
+* #5579 "Serebrolizin kontsentrati, Natriy gidroksid"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Церебролизин концентрат, Натрия гидроксид"
   * ^designation[+].language = #en
@@ -19320,7 +19320,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Горец щетинистый, травы вербены, Семена бусенника, Корневище фрагмита, Лепидиум, Миндаль горький, Кожура памело"
   * ^designation[+].language = #en
   * ^designation[=].value = "Bristly knotweed, Verbena herbs, Beadweed seeds, Phragmite rhizome, Lepidium, Bitter almonds, Pamelo peel"
-* #5589 "Piridoksin gidroxlorid  , Magniy"
+* #5589 "Piridoksin gidroxlorid, Magniy"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Пиридоксина гидрохлорид, Магний"
   * ^designation[+].language = #en
@@ -19430,7 +19430,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Аргинин, Сорбитол"
   * ^designation[+].language = #en
   * ^designation[=].value = "Arginine, Sorbitol"
-* #5611 "Askorbin kislotasi, Tiamin gidroxloridi, Nikotinamid, Kalsiy pantotenat , Riboflavin, Vitamin A"
+* #5611 "Askorbin kislotasi, Tiamin gidroxloridi, Nikotinamid, Kalsiy pantotenat, Riboflavin, Vitamin A"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Аскорбиновая кислота, Тиамина гидрохлорид, Никотинамид, пантотенат кальция, рибофлавин, витамин А"
   * ^designation[+].language = #en
@@ -19465,7 +19465,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Парацетамол, Серратиопептидаза, Эфирное масло мяты перечной"
   * ^designation[+].language = #en
   * ^designation[=].value = "Paracetamol, Serratiopeptidase, Peppermint essential oil"
-* #5618 "Sianokobalamin, Piridoksin gidroxlorid  , Nikotinamid, Foliy kislotasi, Likopin"
+* #5618 "Sianokobalamin, Piridoksin gidroxlorid, Nikotinamid, Foliy kislotasi, Likopin"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Цианокобаламин, Пиридоксина гидрохлорид, Никотинамид, Фолиевая кислота, Ликопин"
   * ^designation[+].language = #en
@@ -19505,17 +19505,17 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Гвайфенезин, Амброксол, Левосальбутамол"
   * ^designation[+].language = #en
   * ^designation[=].value = "Guaifenesin, Ambroxol, Levosalbutamol"
-* #5626 "Sianokobalamin, Piridoksin gidroxlorid  , Riboflavin, Tiamin Mononitrat, Foliy kislotasi"
+* #5626 "Sianokobalamin, Piridoksin gidroxlorid, Riboflavin, Tiamin Mononitrat, Foliy kislotasi"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Цианокобаламин, Пиридоксина гидрохлорид, рибофлавин, Тиамина Мононитрат, Фолиевая кислота"
   * ^designation[+].language = #en
   * ^designation[=].value = "Cyanocobalamin, Pyridoxine hydrochloride, Riboflavin, Thiamine Mononitrate, Folic acid"
-* #5627 "Sianokobalamin, Tiamin gidroxloridi, Piridoksin gidroxlorid  , Riboflafin natriy fosfat, D-pantenol, Niasinamid"
+* #5627 "Sianokobalamin, Tiamin gidroxloridi, Piridoksin gidroxlorid, Riboflafin natriy fosfat, D-pantenol, Niasinamid"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Цианокобаламин, Тиамина гидрохлорид, Пиридоксина гидрохлорид, Рибофлавина натрия фосфат, D-пантенол, ниацинамид"
   * ^designation[+].language = #en
   * ^designation[=].value = "Cyanocobalamin, Thiamine hydrochloride, Pyridoxine hydrochloride, Riboflavin sodium phosphate, D-panthenol, Niacinamide"
-* #5628 "Liposomal kversetin, Magniy sitrat, Ashvaganda ekstrakti, Koreya jenshen ekstrakti, Liposomal epigallokatexin, Sibir jensheni ekstrakti, Ginkgo Bilobaning liposomal ekstrakti, Liposomal gesperidin, Liposomal multivitamin kompleksi, Rux sitrat  , Bakopа liposomal ekstrakti, Liposomal GAMK, Qora qalampir ekstrakti"
+* #5628 "Liposomal kversetin, Magniy sitrat, Ashvaganda ekstrakti, Koreya jenshen ekstrakti, Liposomal epigallokatexin, Sibir jensheni ekstrakti, Ginkgo Bilobaning liposomal ekstrakti, Liposomal gesperidin, Liposomal multivitamin kompleksi, Rux sitrat, Bakopа liposomal ekstrakti, Liposomal GAMK, Qora qalampir ekstrakti"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Липосомальный кверцетин, Магния цитрат, Ашваганда экстракт, Экстракт Корейского женьшеня, Липосомальный эпигаллокатехин, Экстракт сибирского женьшеня, Липосомальный экстракт Гинкго Билобы, Липосомальный гесперидин, Липосомальный мультивитаминный комлекс, Цинка цитрат, Липосомальный экстракт бакопа, Липосомальный ГАМК, Экстракт черного перца"
   * ^designation[+].language = #en
@@ -19530,9 +19530,9 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "дифлукортолона валерат, Изоконазола нитрат"
   * ^designation[+].language = #en
   * ^designation[=].value = "Diflucortolone valerate, Isoconazole nitrate"
-* #5631 "Parasetamol, Kofein  , Kodein"
+* #5631 "Parasetamol, Kofein, Kodein"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Парацетамол, Кофеин  , кодеин"
+  * ^designation[=].value = "Парацетамол, Кофеин, кодеин"
   * ^designation[+].language = #en
   * ^designation[=].value = "Paracetamol, Caffeine, Codeine"
 * #5632 "Enoksolon, Lizosim gidroxlorid, Biklotimol"
@@ -19555,7 +19555,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Калия бромид, Адонис весенний"
   * ^designation[+].language = #en
   * ^designation[=].value = "Potassium bromide, Adonis spring"
-* #5636 "Sorbitol  , Mannit"
+* #5636 "Sorbitol, Mannit"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Сорбитол, маннит"
   * ^designation[+].language = #en
@@ -19570,12 +19570,12 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "α-токоферола ацетат, Эссенциальные фосфолипиды"
   * ^designation[+].language = #en
   * ^designation[=].value = "A-tocopherol acetate, Essential phospholipids"
-* #5639 "Valin, Izoleysin, Leysin, Fenilalanin  , Metionin, Triptofan, Gistidin, Lizin, Treonin"
+* #5639 "Valin, Izoleysin, Leysin, Fenilalanin, Metionin, Triptofan, Gistidin, Lizin, Treonin"
   * ^designation[0].language = #ru
   * ^designation[=].value = "валин, Изолейцин, Лейцин, фенилаланин, Метионин, триптофан, гистидин, лизин, треонин"
   * ^designation[+].language = #en
   * ^designation[=].value = "Valin, Isoleucine, Leucine, Phenylalanine, Methionine, Tryptophan, Histidine, Lysine, Threonine"
-* #5640 "Piridoksin gidroxlorid  , Lizosim gidroxlorid"
+* #5640 "Piridoksin gidroxlorid, Lizosim gidroxlorid"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Пиридоксина гидрохлорид, Лизоцима гидрохлорид"
   * ^designation[+].language = #en
@@ -19640,7 +19640,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Гидрат флороглюцина, Триметилфлороглюцин"
   * ^designation[+].language = #en
   * ^designation[=].value = "Phloroglucinol hydrate, Trimethylphloroglucinol"
-* #5653 "Rux oksidi  , Lidokain, Gidrokortizon asetat, Алюминий субасетат"
+* #5653 "Rux oksidi, Lidokain, Gidrokortizon asetat, Алюминий субасетат"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Цинка оксид, Лидокаин, Гидрокортизона ацетат, Алюминия субацетат"
   * ^designation[+].language = #en
@@ -19665,7 +19665,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Кетоконазол, Клиндамицина фосфат"
   * ^designation[+].language = #en
   * ^designation[=].value = "Ketoconazole, Clindamycin phosphate"
-* #5658 "L-arginin gidroxlorid  , Leysin, L-Glyutamin kislota, Prolin, L-Glisin, L-alanin"
+* #5658 "L-arginin gidroxlorid, Leysin, L-Glyutamin kislota, Prolin, L-Glisin, L-alanin"
   * ^designation[0].language = #ru
   * ^designation[=].value = "L-аргинина гидрохлорид, Лейцин, L- глютаминовая кислота, Пролин, L-Глицин, L-аланин"
   * ^designation[+].language = #en
@@ -19685,12 +19685,12 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Неомицин, Миконазол, Метронидазол, Полимиксин Б"
   * ^designation[+].language = #en
   * ^designation[=].value = "Neomycin, Miconazole, Metronidazole, Polymyxin B"
-* #5662 "Alfa-lipoy kislotasi, Olachipor qushqo'nmas, Boshchali lespedesaning quruq ekstrakti, Ikkiuyli  gazandao't ildizining quruq ekstrakti, Mio-Inozitol"
+* #5662 "Alfa-lipoy kislotasi, Olachipor qushqo'nmas, Boshchali lespedesaning quruq ekstrakti, Ikkiuyli gazandao't ildizining quruq ekstrakti, Mio-Inozitol"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Альфа-липоевая кислота, Расторопша пятнистая, Сухой экстракт Леспедецы головчатой, Сухой экстракт корней крапивы двудомной, мио-Инозитол"
   * ^designation[+].language = #en
   * ^designation[=].value = "Alpha lipoic acid, Milk thistle, Dry extract of Lespedeza capitate, Dry extract of nettle roots, Myo-Inositol"
-* #5663 "Natriy xlorid, Kaliy xlorid, Kalsiy xlorid, Magniy xlorid  , Natriy laktat, Ksilitol, Gidroksietil kraxmal-130/042"
+* #5663 "Natriy xlorid, Kaliy xlorid, Kalsiy xlorid, Magniy xlorid, Natriy laktat, Ksilitol, Gidroksietil kraxmal-130/042"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Натрия хлорид, Калия хлорид, Кальция хлорид, Магния хлорид, натрий лактат, ксилитол, Гидроксиэтил крахмал-130/042"
   * ^designation[+].language = #en
@@ -19702,7 +19702,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Clopidogrel, Atorvastatin calcium trihydrate"
 * #5665 "Qizilmiya Ildizi, Natriy gidrokarbonat, Afsonak o'ti, Kodein"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Солодки корни, натрия гидрокарбонат, Термопсиса ланцетного  трава, кодеин"
+  * ^designation[=].value = "Солодки корни, натрия гидрокарбонат, Термопсиса ланцетного трава, кодеин"
   * ^designation[+].language = #en
   * ^designation[=].value = "Licorice Roots, Sodium bicarbonate, Thermopsis lanceolata grass, Codeine"
 * #5666 "Xlorgeksidin, Dekspantenol"
@@ -19730,7 +19730,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Девясила корневища, Перец длинный, Адхатода сосудистая, Солодка голая, Имбирь лекарственный (Сунтхи), Мята перечная, Тулси, Альбиция леббек, Куркума длинная"
   * ^designation[+].language = #en
   * ^designation[=].value = "Elecampane rhizomes, Long pepper, Adhatoda vascularis, Licorice naked, Ginger officinalis (Sunthi), Peppermint, Tulsi, Albizia Lebbeck, Turmeric long"
-* #5671 "Lamivudin  , Tenofovir dizoproksil fumarat, Dolutegravir"
+* #5671 "Lamivudin, Tenofovir dizoproksil fumarat, Dolutegravir"
   * ^designation[0].language = #ru
   * ^designation[=].value = "ламивудин, тенофовира дизопроксил фумарат, Долутегравир"
   * ^designation[+].language = #en
@@ -19750,12 +19750,12 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "ментол, дифенгидрамин, натрий цитрат, Хлорид аммония"
   * ^designation[+].language = #en
   * ^designation[=].value = "Menthol, Diphenhydramine, Sodium citrate, Ammonium chloride"
-* #5675 "Atorvastatin  , Ezetimib"
+* #5675 "Atorvastatin, Ezetimib"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Аторвастатин, эзетимиб"
   * ^designation[+].language = #en
   * ^designation[=].value = "Atorvastatin, Ezetimibe"
-* #5676 "Sianokobalamin, Tiamin gidroxloridi, Piridoksin gidroxlorid  , Levokarnitin  , Nikotinamid, L-lizin gidroxlorid, Riboflavin, Siprogeptadin"
+* #5676 "Sianokobalamin, Tiamin gidroxloridi, Piridoksin gidroxlorid, Levokarnitin, Nikotinamid, L-lizin gidroxlorid, Riboflavin, Siprogeptadin"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Цианокобаламин, Тиамина гидрохлорид, Пиридоксина гидрохлорид, Левокарнитин, Никотинамид, L-Лизина гидрохлорид, рибофлавин, Ципрогептадин"
   * ^designation[+].language = #en
@@ -19770,12 +19770,12 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Полынь скальная, Василистник красильный, Вайда красильная"
   * ^designation[+].language = #en
   * ^designation[=].value = "Wormwood, Basil plant, Woad dyeing"
-* #5679 "Askorbin kislotasi, L-lizin gidroxlorid, L-reonin, Valin, Izoleysin, Leysin, Fenilalanin  , Metionin, Triptofan"
+* #5679 "Askorbin kislotasi, L-lizin gidroxlorid, L-reonin, Valin, Izoleysin, Leysin, Fenilalanin, Metionin, Triptofan"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Аскорбиновая кислота, L-Лизина гидрохлорид, L-Треонин, валин, Изолейцин, Лейцин, фенилаланин, Метионин, триптофан"
   * ^designation[+].language = #en
   * ^designation[=].value = "Ascorbic acid, L-Lysine hydrochloride, L-Threonine, Valin, Isoleucine, Leucine, Phenylalanine, Methionine, Tryptophan"
-* #5680 "Piridoksin, Riboflafin natriy fosfat, Nikotinamid, Kalsiy pantotenat , Vitamin B1"
+* #5680 "Piridoksin, Riboflafin natriy fosfat, Nikotinamid, Kalsiy pantotenat, Vitamin B1"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Пиридоксин, Рибофлавина натрия фосфат, Никотинамид, пантотенат кальция, Витамин B1"
   * ^designation[+].language = #en
@@ -19785,7 +19785,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "орнидазол, преднизолон, Неомицин, эконазол"
   * ^designation[+].language = #en
   * ^designation[=].value = "Ornidazole, Prednisolone, Neomycin, Econazole"
-* #5682 "Glisin, L-arginin gidroxlorid  , L-Asparagin kislotasi, L-Leysin, L-fenilalanin, L-lizin gidroxlorid, L-valin, L-izoleysin, L-reonin, L-metionin, L-triptofan, Glyutamin kislota, L-prolin, L-serin, L-Tirozin, L-gistidin gidroxlorid monogidrat, L-sistin, L-alanin, Sorbit, Natriy disulfid"
+* #5682 "Glisin, L-arginin gidroxlorid, L-Asparagin kislotasi, L-Leysin, L-fenilalanin, L-lizin gidroxlorid, L-valin, L-izoleysin, L-reonin, L-metionin, L-triptofan, Glyutamin kislota, L-prolin, L-serin, L-Tirozin, L-gistidin gidroxlorid monogidrat, L-sistin, L-alanin, Sorbit, Natriy disulfid"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Глицин, L-аргинина гидрохлорид, L-Аспарагиновая кислота, L-лейцин, L-фенилаланин, L-Лизина гидрохлорид, L-валин, L-изолейцин, L-Треонин, L-метионин, L-триптофан, Глютаминовая кислота, L-пролин, L-серин, L-Тирозин, L-гистидин гидрохлорид моногидрат, L-Цистин, L-аланин, сорбит, натрия дисульфит"
   * ^designation[+].language = #en
@@ -19800,7 +19800,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Цефтриаксон, Цианокобаламин, Никотинамид, Лидокаин, Кокарбоксилазы гидрохлорид, Динатрия аденозинтрифосфата тригидрат"
   * ^designation[+].language = #en
   * ^designation[=].value = "Ceftriaxone, Cyanocobalamin, Nicotinamide, Lidocaine, Cocarboxylase hydrochloride, Disodium adenosine triphosphate trihydrate"
-* #5685 "Temir (III) gidroksid saxaroza kompleksi  , Temir (III) gidroksid"
+* #5685 "Temir (III) gidroksid saxaroza kompleksi, Temir (III) gidroksid"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Железа (III) Гидроксид сахарозный комплекс, Железо (III) гидроксид"
   * ^designation[+].language = #en
@@ -19820,12 +19820,12 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "ранитидин, калия цитрат, Сукральфат"
   * ^designation[+].language = #en
   * ^designation[=].value = "Ranitidine, Potassium citrate, Sucralfate"
-* #5689 "Askorbin kislotasi, Sianokobalamin, Mekobalamin, Piridoksin, Kalsiy karbonat, Holekalsiferol, Tiamin, Kaliy yodid, Kalsiy pantotenat , Rux sulfat, Magniy sulfat, Riboflavin, Alfa-tokoferol, Foliy kislotasi, Vitamin A, Marganes (II) sulfat, Temir fumarat, Niasinamid, Sporogen laktobakteriyalar, Mis sulfat, Selen dioksid"
+* #5689 "Askorbin kislotasi, Sianokobalamin, Mekobalamin, Piridoksin, Kalsiy karbonat, Holekalsiferol, Tiamin, Kaliy yodid, Kalsiy pantotenat, Rux sulfat, Magniy sulfat, Riboflavin, Alfa-tokoferol, Foliy kislotasi, Vitamin A, Marganes (II) sulfat, Temir fumarat, Niasinamid, Sporogen laktobakteriyalar, Mis sulfat, Selen dioksid"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Аскорбиновая кислота, Цианокобаламин, мекобаламин, Пиридоксин, Кальция карбонат, холекальциферол, Тиамин, калия йодида, пантотенат кальция, Цинка сульфат, Магния сульфат, рибофлавин, альфа-Токоферол, Фолиевая кислота, витамин А, Сульфат марганца (II), железа фурамат, ниацинамид, лактобактерии спорогены, Сульфат меди (II), Селена диоксид"
   * ^designation[+].language = #en
   * ^designation[=].value = "Ascorbic acid, Cyanocobalamin, Mecobalamin, Pyridoxine, Calcium carbonate, Cholecalciferol, Thiamine, Potassium iodide, Calcium pantothenate, Zinc sulfate, Magnesium sulfate, Riboflavin, Alpha Tocopherol, Folic acid, Vitamin A, Manganese(II) sulfate, Iron furamate, Niacinamide, Lactobacillus sporogenes, Copper(II) sulfate, Selenium dioxide"
-* #5690 "Glisin, Arginin, Sorbitol  , Leysin, Fenilalanin  , Soya yog'i"
+* #5690 "Glisin, Arginin, Sorbitol, Leysin, Fenilalanin, Soya yog'i"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Глицин, Аргинин, Сорбитол, Лейцин, фенилаланин, Соевое масло"
   * ^designation[+].language = #en
@@ -19855,7 +19855,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Дротаверин гидрохлорид, мефенамовая кислота"
   * ^designation[+].language = #en
   * ^designation[=].value = "Drotaverine hydrochloride, Mefenamic acid"
-* #5696 "Piridoksin gidroxlorid  , Foliy kislotasi, Doksilamin suksinat"
+* #5696 "Piridoksin gidroxlorid, Foliy kislotasi, Doksilamin suksinat"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Пиридоксина гидрохлорид, Фолиевая кислота, Доксиламина сукцинат"
   * ^designation[+].language = #en
@@ -19885,7 +19885,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "дифенгидрамин, нафазолин"
   * ^designation[+].language = #en
   * ^designation[=].value = "Diphenhydramine, Naphazoline"
-* #5702 "L-arginin gidroxlorid  , Sorbitol  , L-Leysin, L-fenilalanin, L-lizin gidroxlorid, Izoleysin"
+* #5702 "L-arginin gidroxlorid, Sorbitol, L-Leysin, L-fenilalanin, L-lizin gidroxlorid, Izoleysin"
   * ^designation[0].language = #ru
   * ^designation[=].value = "L-аргинина гидрохлорид, Сорбитол, L-лейцин, L-фенилаланин, L-Лизина гидрохлорид, Изолейцин"
   * ^designation[+].language = #en
@@ -19930,7 +19930,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Хлорфенамин, нафазолин"
   * ^designation[+].language = #en
   * ^designation[=].value = "Chlorphenamine, Naphazoline"
-* #5711 "Oddiy sachratqi, Yurakbargli tinospora, eklipti oq o‘ti  quyuq ekstrakti"
+* #5711 "Oddiy sachratqi, Yurakbargli tinospora, eklipti oq o‘ti quyuq ekstrakti"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Цикорий обыкновенный, тиноспора сердцелистная, Эклипты белой травы экстракт густой"
   * ^designation[+].language = #en
@@ -19950,12 +19950,12 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Липосомальный кверцетин, Экстракт Корейского женьшеня, Липосомальный гесперидин, Липосомальный астрагал, Липосомальный глутатион, Липосомальный силимарин, Лиопосомальный поливитаминный комплекс, Экстракт Ашваганди"
   * ^designation[+].language = #en
   * ^designation[=].value = "Liposomal Quercetin, Korean Ginseng Extract, Liposomal hesperidin, Liposomal Astragalus, Liposomal glutathione, Liposomal silymarin, Lioposomal multivitamin complex, Ashwagandhi extract"
-* #5715 "L-arginin gidroxlorid  , L-Leysin, L-fenilalanin, L-lizin gidroxlorid, L-valin"
+* #5715 "L-arginin gidroxlorid, L-Leysin, L-fenilalanin, L-lizin gidroxlorid, L-valin"
   * ^designation[0].language = #ru
   * ^designation[=].value = "L-аргинина гидрохлорид, L-лейцин, L-фенилаланин, L-Лизина гидрохлорид, L-валин"
   * ^designation[+].language = #en
   * ^designation[=].value = "L-arginine hydrochloride, L-leucine, L-phenylalanine, L-Lysine hydrochloride, L-valine"
-* #5716 "Etinilestradiol  , Siproteron"
+* #5716 "Etinilestradiol, Siproteron"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Этинилэстрадиол, ципротерон"
   * ^designation[+].language = #en
@@ -19965,7 +19965,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Дексаметазон, Цианокобаламин, фенилбутазон, уксуснокислый салициламид натрия, Лидокаина гидрохлорида моногидрат"
   * ^designation[+].language = #en
   * ^designation[=].value = "Dexamethasone, Cyanocobalamin, Phenylbutazone, Sodium acetate salicylamide, Lidocaine hydrochloride monohydrate"
-* #5718 "L-arginin gidroxlorid  , L-Leysin, L-fenilalanin, L-izoleysin, L-gistidin, L-lizin gidroxlorid"
+* #5718 "L-arginin gidroxlorid, L-Leysin, L-fenilalanin, L-izoleysin, L-gistidin, L-lizin gidroxlorid"
   * ^designation[0].language = #ru
   * ^designation[=].value = "L-аргинина гидрохлорид, L-лейцин, L-фенилаланин, L-изолейцин, L-гистидин, L-Лизин гидрохлорид"
   * ^designation[+].language = #en
@@ -20030,7 +20030,7 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Тиоколхикозид, этодолак"
   * ^designation[+].language = #en
   * ^designation[=].value = "Thiocolchicoside, Etodolac"
-* #5731 "Natriy xlorid, Kaliy xlorid, Magniy xlorid  , Glyukoza, Kalsiy xlor  , Natriy laktat eritmasi (birikma)"
+* #5731 "Natriy xlorid, Kaliy xlorid, Magniy xlorid, Glyukoza, Kalsiy xlor, Natriy laktat eritmasi (birikma)"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Натрия хлорид, Калия хлорид, Магния хлорид, Глюкоза, Кальций хлор, Раствор лактата натрия (соединение)"
   * ^designation[+].language = #en
@@ -20055,14 +20055,14 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Диклофенак, гидроксокобаламин, Бетаметазона натрия фосфат"
   * ^designation[+].language = #en
   * ^designation[=].value = "Diclofenac, Hydroxocobalamin, Betamethasone sodium phosphate"
-* #5736 "Laktuloza  , Isfagula po‘stlog‘i"
+* #5736 "Laktuloza, Isfagula po‘stlog‘i"
   * ^designation[0].language = #ru
   * ^designation[=].value = "лактулоза, Шелуха Исфагула"
   * ^designation[+].language = #en
   * ^designation[=].value = "Lactulose, Husk of Isfagul"
-* #5737 "Askorbin kislotasi, Nikotinamid, Kalsiy pantotenat , A-tokoferol asetat, Karbonil temir, Rux oksid, Marganes (II) sulfat"
+* #5737 "Askorbin kislotasi, Nikotinamid, Kalsiy pantotenat, A-tokoferol asetat, Karbonil temir, Rux oksid, Marganes (II) sulfat"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Аскорбиновая кислота, Никотинамид, пантотенат кальция, α-токоферола ацетат, Карбонильное железо, Оксид  цинка, Сульфат марганца (II)"
+  * ^designation[=].value = "Аскорбиновая кислота, Никотинамид, пантотенат кальция, α-токоферола ацетат, Карбонильное железо, Оксид цинка, Сульфат марганца (II)"
   * ^designation[+].language = #en
   * ^designation[=].value = "Ascorbic acid, Nicotinamide, Calcium pantothenate, A-tocopherol acetate, Carbonyl iron, Zinc oxide, Manganese(II) sulfate"
 * #5738 "Salbutamol, Gvayfenezin, Mentol, Bromgeksin gidroxlorid"
@@ -20145,11 +20145,11 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Амантадин, Цитиколин"
   * ^designation[+].language = #en
   * ^designation[=].value = "Амантадин, Цитиколин"
-* #5755 "Хлорфенамин, Декстрометорфан, Фенилэфрин, Кофеин  , Парацетамол"
+* #5755 "Хлорфенамин, Декстрометорфан, Фенилэфрин, Кофеин, Парацетамол"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Хлорфенамин, Декстрометорфан, Фенилэфрин, Кофеин  , Парацетамол"
+  * ^designation[=].value = "Хлорфенамин, Декстрометорфан, Фенилэфрин, Кофеин, Парацетамол"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Хлорфенамин, Декстрометорфан, Фенилэфрин, Кофеин  , Парацетамол"
+  * ^designation[=].value = "Хлорфенамин, Декстрометорфан, Фенилэфрин, Кофеин, Парацетамол"
 * #5756 "Хлорфенамин, Парацетамол, Аскорбиновая кислота"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Хлорфенамин, Парацетамол, Аскорбиновая кислота"
@@ -20170,11 +20170,11 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Питофенон, Метамизол, Фенпивериния бромид"
   * ^designation[+].language = #en
   * ^designation[=].value = "Питофенон, Метамизол, Фенпивериния бромид"
-* #5761 "Амлодипин, Периндоприла  терт-бутиламина"
+* #5761 "Амлодипин, Периндоприла терт-бутиламина"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Амлодипин, Периндоприла  терт-бутиламина"
+  * ^designation[=].value = "Амлодипин, Периндоприла терт-бутиламина"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Амлодипин, Периндоприла  терт-бутиламина"
+  * ^designation[=].value = "Амлодипин, Периндоприла терт-бутиламина"
 * #5762 "Рибофлавин, Тиамин, Ретинол, Никотинамид, Пиридоксин, Аскорбиновая кислота"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Рибофлавин, Тиамин, Ретинол, Никотинамид, Пиридоксин, Аскорбиновая кислота"
@@ -20430,11 +20430,11 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "L-фенилаланин, L-Лизина, Лейцин, Аргинин, Глицин"
   * ^designation[+].language = #en
   * ^designation[=].value = "L-фенилаланин, L-Лизина, Лейцин, Аргинин, Глицин"
-* #5815 "Фенирамин, фенилэфрин , Кофеин  , Парацетамол"
+* #5815 "Фенирамин, фенилэфрин, Кофеин, Парацетамол"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Фенирамин, фенилэфрин , Кофеин  , Парацетамол"
+  * ^designation[=].value = "Фенирамин, фенилэфрин, Кофеин, Парацетамол"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Фенирамин, фенилэфрин , Кофеин  , Парацетамол"
+  * ^designation[=].value = "Фенирамин, фенилэфрин, Кофеин, Парацетамол"
 * #5816 "Питофенон, Метамизол, Фенпивериния бромид"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Питофенон, Метамизол, Фенпивериния бромид"
@@ -20630,11 +20630,11 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Мята перечная, Солодки корни, Чай китайский"
   * ^designation[+].language = #en
   * ^designation[=].value = "Мята перечная, Солодки корни, Чай китайский"
-* #5856 "Селенистая кислота, Цинк, Сульфат марганца, Сульфат меди , Хром (III) хлорид"
+* #5856 "Селенистая кислота, Цинк, Сульфат марганца, Сульфат меди, Хром (III) хлорид"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Селенистая кислота, Цинк, Сульфат марганца, Сульфат меди , Хром (III) хлорид"
+  * ^designation[=].value = "Селенистая кислота, Цинк, Сульфат марганца, Сульфат меди, Хром (III) хлорид"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Селенистая кислота, Цинк, Сульфат марганца, Сульфат меди , Хром (III) хлорид"
+  * ^designation[=].value = "Селенистая кислота, Цинк, Сульфат марганца, Сульфат меди, Хром (III) хлорид"
 * #5857 "Вода для инъекций, Аргинин"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Вода для инъекций, Аргинин"
@@ -20680,11 +20680,11 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "L-фенилаланин, Валин, L-Лизина, Лейцин, Аргинин"
   * ^designation[+].language = #en
   * ^designation[=].value = "L-фенилаланин, Валин, L-Лизина, Лейцин, Аргинин"
-* #5867 "Ацетилсалициловая кислота, Кофеин  , Парацетамол"
+* #5867 "Ацетилсалициловая кислота, Кофеин, Парацетамол"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Ацетилсалициловая кислота, Кофеин  , Парацетамол"
+  * ^designation[=].value = "Ацетилсалициловая кислота, Кофеин, Парацетамол"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Ацетилсалициловая кислота, Кофеин  , Парацетамол"
+  * ^designation[=].value = "Ацетилсалициловая кислота, Кофеин, Парацетамол"
 * #5868 "Imidazoliletanamid pentandioy kislotasi"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Имидазолилэтанамид пентандиовой кислоты"
@@ -20705,11 +20705,11 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Фенамина бисульфат"
   * ^designation[+].language = #en
   * ^designation[=].value = "Phenamine bisulfate"
-* #5873 "Эзетимиб,  Розувастатин"
+* #5873 "Эзетимиб, Розувастатин"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Эзетимиб,  Розувастатин"
+  * ^designation[=].value = "Эзетимиб, Розувастатин"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Эзетимиб,  Розувастатин"
+  * ^designation[=].value = "Эзетимиб, Розувастатин"
 * #5874 "Dorivor romashka"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Pharmaceutical camomile"
@@ -20735,16 +20735,16 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "L-цистеин, Глицин, Моноаммония глицирризинат"
   * ^designation[+].language = #en
   * ^designation[=].value = "L-цистеин, Глицин, Моноаммония глицирризинат"
-* #5879 "Фенирамин, Фенилэфрин, Кофеин  , Парацетамол, Аскорбиновая кислота"
+* #5879 "Фенирамин, Фенилэфрин, Кофеин, Парацетамол, Аскорбиновая кислота"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Фенирамин, Фенилэфрин, Кофеин  , Парацетамол, Аскорбиновая кислота"
+  * ^designation[=].value = "Фенирамин, Фенилэфрин, Кофеин, Парацетамол, Аскорбиновая кислота"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Фенирамин, Фенилэфрин, Кофеин  , Парацетамол, Аскорбиновая кислота"
-* #5880 "Пропифеназон, Кофеин  , Парацетамол"
+  * ^designation[=].value = "Фенирамин, Фенилэфрин, Кофеин, Парацетамол, Аскорбиновая кислота"
+* #5880 "Пропифеназон, Кофеин, Парацетамол"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Пропифеназон, Кофеин  , Парацетамол"
+  * ^designation[=].value = "Пропифеназон, Кофеин, Парацетамол"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Пропифеназон, Кофеин  , Парацетамол"
+  * ^designation[=].value = "Пропифеназон, Кофеин, Парацетамол"
 * #5881 "Ацетат натрия, Ксилитол, Натрия хлорид, Глюкоза, Кальция хлорид, Магния хлорид, Калия хлорид"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Ацетат натрия, Ксилитол, Натрия хлорид, Глюкоза, Кальция хлорид, Магния хлорид, Калия хлорид"
@@ -20810,16 +20810,16 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Холекальциферол, Кальция карбонат"
   * ^designation[+].language = #en
   * ^designation[=].value = "Холекальциферол, Кальция карбонат"
-* #5894 "Хлорфенамин, Фенилэфрин, Кофеин  , Парацетамол, Аскорбиновая кислота"
+* #5894 "Хлорфенамин, Фенилэфрин, Кофеин, Парацетамол, Аскорбиновая кислота"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Хлорфенамин, Фенилэфрин, Кофеин  , Парацетамол, Аскорбиновая кислота"
+  * ^designation[=].value = "Хлорфенамин, Фенилэфрин, Кофеин, Парацетамол, Аскорбиновая кислота"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Хлорфенамин, Фенилэфрин, Кофеин  , Парацетамол, Аскорбиновая кислота"
-* #5895 "Цинк, Борная кислота, витамин Д3, Сульфат марганца, Сульфат меди , Кальция карбонат"
+  * ^designation[=].value = "Хлорфенамин, Фенилэфрин, Кофеин, Парацетамол, Аскорбиновая кислота"
+* #5895 "Цинк, Борная кислота, витамин Д3, Сульфат марганца, Сульфат меди, Кальция карбонат"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Цинк, Борная кислота, витамин Д3, Сульфат марганца, Сульфат меди , Кальция карбонат"
+  * ^designation[=].value = "Цинк, Борная кислота, витамин Д3, Сульфат марганца, Сульфат меди, Кальция карбонат"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Цинк, Борная кислота, витамин Д3, Сульфат марганца, Сульфат меди , Кальция карбонат"
+  * ^designation[=].value = "Цинк, Борная кислота, витамин Д3, Сульфат марганца, Сульфат меди, Кальция карбонат"
 * #5896 "Цетилпиридин хлорид, Бензокаин"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Цетилпиридин хлорид, Бензокаин"
@@ -20915,11 +20915,11 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Серратиопептидаза, Диклофенак"
   * ^designation[+].language = #en
   * ^designation[=].value = "Серратиопептидаза, Диклофенак"
-* #5917 "Кофеин  , Парацетамол"
+* #5917 "Кофеин, Парацетамол"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Кофеин  , Парацетамол"
+  * ^designation[=].value = "Кофеин, Парацетамол"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Кофеин  , Парацетамол"
+  * ^designation[=].value = "Кофеин, Парацетамол"
 * #5918 "Амоксициллин, Клавулановая кислота"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Амоксициллин, Клавулановая кислота"
@@ -20935,11 +20935,11 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Натрия хлорид, Глюкоза, Калия хлорид"
   * ^designation[+].language = #en
   * ^designation[=].value = "Натрия хлорид, Глюкоза, Калия хлорид"
-* #5921 "Калия и натрия этидроната  дигидрат, Аскорбиновая кислота"
+* #5921 "Калия и натрия этидроната дигидрат, Аскорбиновая кислота"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Калия и натрия этидроната  дигидрат, Аскорбиновая кислота"
+  * ^designation[=].value = "Калия и натрия этидроната дигидрат, Аскорбиновая кислота"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Калия и натрия этидроната  дигидрат, Аскорбиновая кислота"
+  * ^designation[=].value = "Калия и натрия этидроната дигидрат, Аскорбиновая кислота"
 * #5922 "Левокарнитин, Цитиколина натрия"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Левокарнитин, Цитиколина натрия"
@@ -21065,11 +21065,11 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Аспартат магния, Калия L-Аспартат"
   * ^designation[+].language = #en
   * ^designation[=].value = "Аспартат магния, Калия L-Аспартат"
-* #5947 "Аланин, Аспарагиновая кислота, L-фенилаланин, Дигидрата кальция хлорида, Валин, L-Лизина, Гистидин, Натрия гидроксид, Лейцин, L-триптофан, Аргинин, Глютаминовая кислота, L-орнитин L-аспартат, Натрия хлорид, L-пролин, Натрия ацетата тригидрата,  L-серин,  Изолейцин, Яблочная кислота, Глицин, L-Метионин, Ацетилтирозин, Магния хлорид, Ацетилцистеин, Калия хлорид, L-Треонин"
+* #5947 "Аланин, Аспарагиновая кислота, L-фенилаланин, Дигидрата кальция хлорида, Валин, L-Лизина, Гистидин, Натрия гидроксид, Лейцин, L-триптофан, Аргинин, Глютаминовая кислота, L-орнитин L-аспартат, Натрия хлорид, L-пролин, Натрия ацетата тригидрата, L-серин, Изолейцин, Яблочная кислота, Глицин, L-Метионин, Ацетилтирозин, Магния хлорид, Ацетилцистеин, Калия хлорид, L-Треонин"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Аланин, Аспарагиновая кислота, L-фенилаланин, Дигидрата кальция хлорида, Валин, L-Лизина, Гистидин, Натрия гидроксид, Лейцин, L-триптофан, Аргинин, Глютаминовая кислота, L-орнитин L-аспартат, Натрия хлорид, L-пролин, Натрия ацетата тригидрата,  L-серин,  Изолейцин, Яблочная кислота, Глицин, L-Метионин, Ацетилтирозин, Магния хлорид, Ацетилцистеин, Калия хлорид, L-Треонин"
+  * ^designation[=].value = "Аланин, Аспарагиновая кислота, L-фенилаланин, Дигидрата кальция хлорида, Валин, L-Лизина, Гистидин, Натрия гидроксид, Лейцин, L-триптофан, Аргинин, Глютаминовая кислота, L-орнитин L-аспартат, Натрия хлорид, L-пролин, Натрия ацетата тригидрата, L-серин, Изолейцин, Яблочная кислота, Глицин, L-Метионин, Ацетилтирозин, Магния хлорид, Ацетилцистеин, Калия хлорид, L-Треонин"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Аланин, Аспарагиновая кислота, L-фенилаланин, Дигидрата кальция хлорида, Валин, L-Лизина, Гистидин, Натрия гидроксид, Лейцин, L-триптофан, Аргинин, Глютаминовая кислота, L-орнитин L-аспартат, Натрия хлорид, L-пролин, Натрия ацетата тригидрата,  L-серин,  Изолейцин, Яблочная кислота, Глицин, L-Метионин, Ацетилтирозин, Магния хлорид, Ацетилцистеин, Калия хлорид, L-Треонин"
+  * ^designation[=].value = "Аланин, Аспарагиновая кислота, L-фенилаланин, Дигидрата кальция хлорида, Валин, L-Лизина, Гистидин, Натрия гидроксид, Лейцин, L-триптофан, Аргинин, Глютаминовая кислота, L-орнитин L-аспартат, Натрия хлорид, L-пролин, Натрия ацетата тригидрата, L-серин, Изолейцин, Яблочная кислота, Глицин, L-Метионин, Ацетилтирозин, Магния хлорид, Ацетилцистеин, Калия хлорид, L-Треонин"
 * #5948 "Этилметилгидроксипиридина сукцинат, Пирацетам"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Этилметилгидроксипиридина сукцинат, Пирацетам"
@@ -21400,11 +21400,11 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Миконазол, Полимиксина B сульфат, Неомицин, Центелла азиатская, Метронидазол"
   * ^designation[+].language = #en
   * ^designation[=].value = "Миконазол, Полимиксина B сульфат, Неомицин, Центелла азиатская, Метронидазол"
-* #6016 "Кофеин  , Парацетамол"
+* #6016 "Кофеин, Парацетамол"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Кофеин  , Парацетамол"
+  * ^designation[=].value = "Кофеин, Парацетамол"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Кофеин  , Парацетамол"
+  * ^designation[=].value = "Кофеин, Парацетамол"
 * #6017 "Дигидрата кальция хлорида, Натрия хлорид, Сорбитол, Натрий лактат, Магния хлорид, Калия хлорид"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Дигидрата кальция хлорида, Натрия хлорид, Сорбитол, Натрий лактат, Магния хлорид, Калия хлорид"
@@ -21435,16 +21435,16 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Натрия хлорид, Сорбитол, Кальция хлорид, Натрий лактат, Магния хлорид, Калия хлорид"
   * ^designation[+].language = #en
   * ^designation[=].value = "Натрия хлорид, Сорбитол, Кальция хлорид, Натрий лактат, Магния хлорид, Калия хлорид"
-* #6024 "Амлодипин, Лизиноприл,  Розувастатин"
+* #6024 "Амлодипин, Лизиноприл, Розувастатин"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Амлодипин, Лизиноприл,  Розувастатин"
+  * ^designation[=].value = "Амлодипин, Лизиноприл, Розувастатин"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Амлодипин, Лизиноприл,  Розувастатин"
-* #6025 "Нистатин, Метронидазол , Хлорамфеникол"
+  * ^designation[=].value = "Амлодипин, Лизиноприл, Розувастатин"
+* #6025 "Нистатин, Метронидазол, Хлорамфеникол"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Нистатин, Метронидазол , Хлорамфеникол"
+  * ^designation[=].value = "Нистатин, Метронидазол, Хлорамфеникол"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Нистатин, Метронидазол , Хлорамфеникол"
+  * ^designation[=].value = "Нистатин, Метронидазол, Хлорамфеникол"
 * #6026 "Ацетат натрия, Натрия хлорид, Калия хлорид"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Ацетат натрия, Натрия хлорид, Калия хлорид"
@@ -21735,11 +21735,11 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Полисахарид серотипа 3, Полисахарид серотипа 6В, Белок CRM197, Полисахарид серотипа 23F, Полисахарид серотипа 14, Полисахарид серотипа 1, Полисахарид серотипа 7F, Полисахарид серотипа 19F, Полисахарид серотипа 19А, Полисахарид серотипа 6А, Полисахарид серотипа 4, Полисахарид серотипа 9V, Полисахарид серотипа 18 С, Полисахарид серотипа 5"
   * ^designation[+].language = #en
   * ^designation[=].value = "Полисахарид серотипа 3, Полисахарид серотипа 6В, Белок CRM197, Полисахарид серотипа 23F, Полисахарид серотипа 14, Полисахарид серотипа 1, Полисахарид серотипа 7F, Полисахарид серотипа 19F, Полисахарид серотипа 19А, Полисахарид серотипа 6А, Полисахарид серотипа 4, Полисахарид серотипа 9V, Полисахарид серотипа 18 С, Полисахарид серотипа 5"
-* #6090 "Периндоприл, Амлодипин,  Розувастатин"
+* #6090 "Периндоприл, Амлодипин, Розувастатин"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Периндоприл, Амлодипин,  Розувастатин"
+  * ^designation[=].value = "Периндоприл, Амлодипин, Розувастатин"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Периндоприл, Амлодипин,  Розувастатин"
+  * ^designation[=].value = "Периндоприл, Амлодипин, Розувастатин"
 * #6091 "Натрия гидрокарбонат, Натрия хлорид, Калия хлорид"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Натрия гидрокарбонат, Натрия хлорид, Калия хлорид"
@@ -21820,11 +21820,11 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Метилурацил, Хлорамфеникол"
   * ^designation[+].language = #en
   * ^designation[=].value = "Метилурацил, Хлорамфеникол"
-* #6108 "Натрия гидрокарбонат, Термопсиса ланцетного  трава"
+* #6108 "Натрия гидрокарбонат, Термопсиса ланцетного трава"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Натрия гидрокарбонат, Термопсиса ланцетного  трава"
+  * ^designation[=].value = "Натрия гидрокарбонат, Термопсиса ланцетного трава"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Натрия гидрокарбонат, Термопсиса ланцетного  трава"
+  * ^designation[=].value = "Натрия гидрокарбонат, Термопсиса ланцетного трава"
 * #6109 "Фенилбутазон, Салициламид, Дексаметазон, Цианокобаламин"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Фенилбутазон, Салициламид, Дексаметазон, Цианокобаламин"
@@ -21845,11 +21845,11 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Сферантус индийский, Расторопша пятнистая, Вербезина белая, Паслен черный, Цикорий обыкновенный, Барбарис остистый, Солодка голая, Редька посевная, Гребенщик французкий (Тамарикс гребенщик), Берхавия раскидистая (Пунарнава), Пикрориза курроа"
   * ^designation[+].language = #en
   * ^designation[=].value = "Сферантус индийский, Расторопша пятнистая, Вербезина белая, Паслен черный, Цикорий обыкновенный, Барбарис остистый, Солодка голая, Редька посевная, Гребенщик французкий (Тамарикс гребенщик), Берхавия раскидистая (Пунарнава), Пикрориза курроа"
-* #6114 "Хлорфенамин, Фенилэфрин, Кофеин  , Парацетамол"
+* #6114 "Хлорфенамин, Фенилэфрин, Кофеин, Парацетамол"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Хлорфенамин, Фенилэфрин, Кофеин  , Парацетамол"
+  * ^designation[=].value = "Хлорфенамин, Фенилэфрин, Кофеин, Парацетамол"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Хлорфенамин, Фенилэфрин, Кофеин  , Парацетамол"
+  * ^designation[=].value = "Хлорфенамин, Фенилэфрин, Кофеин, Парацетамол"
 * #6115 "Вирусы Гриппа -A/ (H3N2), Вирусы Гриппа -B, Вирусы Гриппа -A/ (H1N1)"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Вирусы Гриппа -A/ (H3N2), Вирусы Гриппа -B, Вирусы Гриппа -A/ (H1N1)"
@@ -21895,11 +21895,11 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Эноксолон, Бензокаин, Хлоргексидин"
   * ^designation[+].language = #en
   * ^designation[=].value = "Эноксолон, Бензокаин, Хлоргексидин"
-* #6124 "Дексхлорфенирамин, Фенилэфрин, Кофеин  , Парацетамол"
+* #6124 "Дексхлорфенирамин, Фенилэфрин, Кофеин, Парацетамол"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Дексхлорфенирамин, Фенилэфрин, Кофеин  , Парацетамол"
+  * ^designation[=].value = "Дексхлорфенирамин, Фенилэфрин, Кофеин, Парацетамол"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Дексхлорфенирамин, Фенилэфрин, Кофеин  , Парацетамол"
+  * ^designation[=].value = "Дексхлорфенирамин, Фенилэфрин, Кофеин, Парацетамол"
 * #6125 "Цетилпиридин хлорид, Грамицидин"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Цетилпиридин хлорид, Грамицидин"
@@ -21925,11 +21925,11 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Повидон, Поливиниловый спирт"
   * ^designation[+].language = #en
   * ^designation[=].value = "Повидон, Поливиниловый спирт"
-* #6130 "Тиамин , Лидокаин, Цианокобаламин, Пиридоксин"
+* #6130 "Тиамин, Лидокаин, Цианокобаламин, Пиридоксин"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Тиамин , Лидокаин, Цианокобаламин, Пиридоксин"
+  * ^designation[=].value = "Тиамин, Лидокаин, Цианокобаламин, Пиридоксин"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Тиамин , Лидокаин, Цианокобаламин, Пиридоксин"
+  * ^designation[=].value = "Тиамин, Лидокаин, Цианокобаламин, Пиридоксин"
 * #6131 "L-орнитин L-аспартат, Сорбитол"
   * ^designation[0].language = #ru
   * ^designation[=].value = "L-орнитин L-аспартат, Сорбитол"
@@ -21950,11 +21950,11 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Гепарин, Бензокаин"
   * ^designation[+].language = #en
   * ^designation[=].value = "Гепарин, Бензокаин"
-* #6136 "Циластатин , L-Лизина"
+* #6136 "Циластатин, L-Лизина"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Циластатин , L-Лизина"
+  * ^designation[=].value = "Циластатин, L-Лизина"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Циластатин , L-Лизина"
+  * ^designation[=].value = "Циластатин, L-Лизина"
 * #6137 "Калия аспарагинат, магния аспарагинат"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Калия аспарагинат, магния аспарагинат"
@@ -21980,11 +21980,11 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Периндоприл, Амлодипин, Аторвастатин"
   * ^designation[+].language = #en
   * ^designation[=].value = "Периндоприл, Амлодипин, Аторвастатин"
-* #6143 "Метилурацил , Хлорамфеникол"
+* #6143 "Метилурацил, Хлорамфеникол"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Метилурацил , Хлорамфеникол"
+  * ^designation[=].value = "Метилурацил, Хлорамфеникол"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Метилурацил , Хлорамфеникол"
+  * ^designation[=].value = "Метилурацил, Хлорамфеникол"
 * #6144 "Лидокаин, Титана Диоксид, Буфексамак, Висмута субгаллат"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Лидокаин, Титана Диоксид, Буфексамак, Висмута субгаллат"
@@ -22470,11 +22470,11 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Амоксициллин, Клавулановая кислота"
   * ^designation[+].language = #en
   * ^designation[=].value = "Амоксициллин, Клавулановая кислота"
-* #6242 "Напроксен, Никокодеин, Метамизол, Кофеин  , Фенобарбитал"
+* #6242 "Напроксен, Никокодеин, Метамизол, Кофеин, Фенобарбитал"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Напроксен, Никокодеин, Метамизол, Кофеин  , Фенобарбитал"
+  * ^designation[=].value = "Напроксен, Никокодеин, Метамизол, Кофеин, Фенобарбитал"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Напроксен, Никокодеин, Метамизол, Кофеин  , Фенобарбитал"
+  * ^designation[=].value = "Напроксен, Никокодеин, Метамизол, Кофеин, Фенобарбитал"
 * #6243 "тиамин, Железо, Эдетат натрия, бензиловый спирт, цианокобаламин, пиридоксин"
   * ^designation[0].language = #ru
   * ^designation[=].value = "тиамин, Железо, Эдетат натрия, бензиловый спирт, цианокобаламин, пиридоксин"
@@ -22505,11 +22505,11 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "L-Лизина, β-Эсцин"
   * ^designation[+].language = #en
   * ^designation[=].value = "L-Лизина, β-Эсцин"
-* #6250 "Периндоприл, Амлодипин,  Розувастатин"
+* #6250 "Периндоприл, Амлодипин, Розувастатин"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Периндоприл, Амлодипин,  Розувастатин"
+  * ^designation[=].value = "Периндоприл, Амлодипин, Розувастатин"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Периндоприл, Амлодипин,  Розувастатин"
+  * ^designation[=].value = "Периндоприл, Амлодипин, Розувастатин"
 * #6251 "Кальций хлор, Натрия хлорид, Сорбитол, Натрий лактат, Магния хлорид, Калия хлорид"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Кальций хлор, Натрия хлорид, Сорбитол, Натрий лактат, Магния хлорид, Калия хлорид"
@@ -22835,11 +22835,11 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Натрия хлорид, Декстроза, Калия хлорид"
   * ^designation[+].language = #en
   * ^designation[=].value = "Натрия хлорид, Декстроза, Калия хлорид"
-* #6320 "Хлорфенамин, Фенилэфрин, Кофеин  , Парацетамол"
+* #6320 "Хлорфенамин, Фенилэфрин, Кофеин, Парацетамол"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Хлорфенамин, Фенилэфрин, Кофеин  , Парацетамол"
+  * ^designation[=].value = "Хлорфенамин, Фенилэфрин, Кофеин, Парацетамол"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Хлорфенамин, Фенилэфрин, Кофеин  , Парацетамол"
+  * ^designation[=].value = "Хлорфенамин, Фенилэфрин, Кофеин, Парацетамол"
 * #6321 "L-Лизина, Эсцин"
   * ^designation[0].language = #ru
   * ^designation[=].value = "L-Лизина, Эсцин"
@@ -22900,16 +22900,16 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Пиперациллин, Тазобактам"
   * ^designation[+].language = #en
   * ^designation[=].value = "Пиперациллин, Тазобактам"
-* #6333 "Кофеин  , Парацетамол, Аскорбиновая кислота"
+* #6333 "Кофеин, Парацетамол, Аскорбиновая кислота"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Кофеин  , Парацетамол, Аскорбиновая кислота"
+  * ^designation[=].value = "Кофеин, Парацетамол, Аскорбиновая кислота"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Кофеин  , Парацетамол, Аскорбиновая кислота"
-* #6334 "Рибофлавин, Тиамин, Селенистая кислота, Цинк, L-Лизина, Калия йодид, Сульфат меди , Цианокобаламин, Пиридоксин"
+  * ^designation[=].value = "Кофеин, Парацетамол, Аскорбиновая кислота"
+* #6334 "Рибофлавин, Тиамин, Селенистая кислота, Цинк, L-Лизина, Калия йодид, Сульфат меди, Цианокобаламин, Пиридоксин"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Рибофлавин, Тиамин, Селенистая кислота, Цинк, L-Лизина, Калия йодид, Сульфат меди , Цианокобаламин, Пиридоксин"
+  * ^designation[=].value = "Рибофлавин, Тиамин, Селенистая кислота, Цинк, L-Лизина, Калия йодид, Сульфат меди, Цианокобаламин, Пиридоксин"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Рибофлавин, Тиамин, Селенистая кислота, Цинк, L-Лизина, Калия йодид, Сульфат меди , Цианокобаламин, Пиридоксин"
+  * ^designation[=].value = "Рибофлавин, Тиамин, Селенистая кислота, Цинк, L-Лизина, Калия йодид, Сульфат меди, Цианокобаламин, Пиридоксин"
 * #6335 "Ситаглиптин, Метформин"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Ситаглиптин, Метформин"
@@ -22925,11 +22925,11 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Ацетат натрия, Ксилитол, Натрия хлорид, Кальция хлорид, Магния хлорид, Калия хлорид"
   * ^designation[+].language = #en
   * ^designation[=].value = "Ацетат натрия, Ксилитол, Натрия хлорид, Кальция хлорид, Магния хлорид, Калия хлорид"
-* #6338 "Карбонильное  железо , Оксид  цинка, Никотинамид, Сульфат марганца, А‑токоферола ацетат, Аскорбиновая кислота, Пантотенат кальция"
+* #6338 "Карбонильное железо, Оксид цинка, Никотинамид, Сульфат марганца, А‑токоферола ацетат, Аскорбиновая кислота, Пантотенат кальция"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Карбонильное  железо , Оксид  цинка, Никотинамид, Сульфат марганца, А‑токоферола ацетат, Аскорбиновая кислота, Пантотенат кальция"
+  * ^designation[=].value = "Карбонильное железо, Оксид цинка, Никотинамид, Сульфат марганца, А‑токоферола ацетат, Аскорбиновая кислота, Пантотенат кальция"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Карбонильное  железо , Оксид  цинка, Никотинамид, Сульфат марганца, А‑токоферола ацетат, Аскорбиновая кислота, Пантотенат кальция"
+  * ^designation[=].value = "Карбонильное железо, Оксид цинка, Никотинамид, Сульфат марганца, А‑токоферола ацетат, Аскорбиновая кислота, Пантотенат кальция"
 * #6339 "Кальций хлор, Натрия хлорид, Сорбитол, Раствор лактата натрия (соединение), Магния хлорид, Калия хлорид"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Кальций хлор, Натрия хлорид, Сорбитол, Раствор лактата натрия (соединение), Магния хлорид, Калия хлорид"
@@ -22985,11 +22985,11 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Натрия хлорид, Кальция хлорид, Калия хлорид"
   * ^designation[+].language = #en
   * ^designation[=].value = "Натрия хлорид, Кальция хлорид, Калия хлорид"
-* #6352 "Хлорфенамин, Фенилэфрин, Кофеин  , Парацетамол"
+* #6352 "Хлорфенамин, Фенилэфрин, Кофеин, Парацетамол"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Хлорфенамин, Фенилэфрин, Кофеин  , Парацетамол"
+  * ^designation[=].value = "Хлорфенамин, Фенилэфрин, Кофеин, Парацетамол"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Хлорфенамин, Фенилэфрин, Кофеин  , Парацетамол"
+  * ^designation[=].value = "Хлорфенамин, Фенилэфрин, Кофеин, Парацетамол"
 * #6353 "L-Лизина, Эсцинат"
   * ^designation[0].language = #ru
   * ^designation[=].value = "L-Лизина, Эсцинат"
@@ -23230,11 +23230,11 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Сульбактам, Цефтриаксон"
   * ^designation[+].language = #en
   * ^designation[=].value = "Сульбактам, Цефтриаксон"
-* #6404 "Аргинин,  Левокарнитин"
+* #6404 "Аргинин, Левокарнитин"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Аргинин,  Левокарнитин"
+  * ^designation[=].value = "Аргинин, Левокарнитин"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Аргинин,  Левокарнитин"
+  * ^designation[=].value = "Аргинин, Левокарнитин"
 * #6405 "Триметоприм, Сульфаметоксазол"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Триметоприм, Сульфаметоксазол"
@@ -23340,11 +23340,11 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Алтея лекарственного травы экстракт, Перец длинный, Солодка голая, Надземной части оносмы прицветковой, Иссоп лекарственный"
   * ^designation[+].language = #en
   * ^designation[=].value = "Алтея лекарственного травы экстракт, Перец длинный, Солодка голая, Надземной части оносмы прицветковой, Иссоп лекарственный"
-* #6426 "Пропифеназон, Кофеин  , Парацетамол"
+* #6426 "Пропифеназон, Кофеин, Парацетамол"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Пропифеназон, Кофеин  , Парацетамол"
+  * ^designation[=].value = "Пропифеназон, Кофеин, Парацетамол"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Пропифеназон, Кофеин  , Парацетамол"
+  * ^designation[=].value = "Пропифеназон, Кофеин, Парацетамол"
 * #6427 "Доксиламин, Сухой экстракт пассифлоры"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Доксиламин, Сухой экстракт пассифлоры"
@@ -23455,11 +23455,11 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Натрия хлорид, Сорбитол, Кальция хлорид, Натрий лактат, Магния хлорид, Калия хлорид"
   * ^designation[+].language = #en
   * ^designation[=].value = "Натрия хлорид, Сорбитол, Кальция хлорид, Натрий лактат, Магния хлорид, Калия хлорид"
-* #6451 "Фенирамин, Фенилэфрин, Кофеин  , Парацетамол"
+* #6451 "Фенирамин, Фенилэфрин, Кофеин, Парацетамол"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Фенирамин, Фенилэфрин, Кофеин  , Парацетамол"
+  * ^designation[=].value = "Фенирамин, Фенилэфрин, Кофеин, Парацетамол"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Фенирамин, Фенилэфрин, Кофеин  , Парацетамол"
+  * ^designation[=].value = "Фенирамин, Фенилэфрин, Кофеин, Парацетамол"
 * #6452 "Гидрохлоротиазид, Валсартан"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Гидрохлоротиазид, Валсартан"
@@ -23620,11 +23620,11 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Ципрофлоксацин, Орнидазол"
   * ^designation[+].language = #en
   * ^designation[=].value = "Ципрофлоксацин, Орнидазол"
-* #6487 "Рибофлавин, Тиамин, Столбики с рыльцами кукурузы, Цинк, Фосфат кальция, Гидроксиэтилцеллюлоза, Магния оксид, Никотинамид, Холекальциферол, Метилцеллюлоза, Фторид натрия, Сульфат марганца, Полигликолевая кислота, Сульфат меди , Цианокобаламин, Пиридоксин, А-токоферола ацетат, Железа сульфат, Гидроталцит, Аскорбиновая кислота, Сульфат кобальта, Витамин А, Кроскармеллоза, Пантотенат кальция"
+* #6487 "Рибофлавин, Тиамин, Столбики с рыльцами кукурузы, Цинк, Фосфат кальция, Гидроксиэтилцеллюлоза, Магния оксид, Никотинамид, Холекальциферол, Метилцеллюлоза, Фторид натрия, Сульфат марганца, Полигликолевая кислота, Сульфат меди, Цианокобаламин, Пиридоксин, А-токоферола ацетат, Железа сульфат, Гидроталцит, Аскорбиновая кислота, Сульфат кобальта, Витамин А, Кроскармеллоза, Пантотенат кальция"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Рибофлавин, Тиамин, Столбики с рыльцами кукурузы, Цинк, Фосфат кальция, Гидроксиэтилцеллюлоза, Магния оксид, Никотинамид, Холекальциферол, Метилцеллюлоза, Фторид натрия, Сульфат марганца, Полигликолевая кислота, Сульфат меди , Цианокобаламин, Пиридоксин, А-токоферола ацетат, Железа сульфат, Гидроталцит, Аскорбиновая кислота, Сульфат кобальта, Витамин А, Кроскармеллоза, Пантотенат кальция"
+  * ^designation[=].value = "Рибофлавин, Тиамин, Столбики с рыльцами кукурузы, Цинк, Фосфат кальция, Гидроксиэтилцеллюлоза, Магния оксид, Никотинамид, Холекальциферол, Метилцеллюлоза, Фторид натрия, Сульфат марганца, Полигликолевая кислота, Сульфат меди, Цианокобаламин, Пиридоксин, А-токоферола ацетат, Железа сульфат, Гидроталцит, Аскорбиновая кислота, Сульфат кобальта, Витамин А, Кроскармеллоза, Пантотенат кальция"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Рибофлавин, Тиамин, Столбики с рыльцами кукурузы, Цинк, Фосфат кальция, Гидроксиэтилцеллюлоза, Магния оксид, Никотинамид, Холекальциферол, Метилцеллюлоза, Фторид натрия, Сульфат марганца, Полигликолевая кислота, Сульфат меди , Цианокобаламин, Пиридоксин, А-токоферола ацетат, Железа сульфат, Гидроталцит, Аскорбиновая кислота, Сульфат кобальта, Витамин А, Кроскармеллоза, Пантотенат кальция"
+  * ^designation[=].value = "Рибофлавин, Тиамин, Столбики с рыльцами кукурузы, Цинк, Фосфат кальция, Гидроксиэтилцеллюлоза, Магния оксид, Никотинамид, Холекальциферол, Метилцеллюлоза, Фторид натрия, Сульфат марганца, Полигликолевая кислота, Сульфат меди, Цианокобаламин, Пиридоксин, А-токоферола ацетат, Железа сульфат, Гидроталцит, Аскорбиновая кислота, Сульфат кобальта, Витамин А, Кроскармеллоза, Пантотенат кальция"
 * #6488 "2,4-дихлорбензиловый спирт, Амилметакрезол"
   * ^designation[0].language = #ru
   * ^designation[=].value = "2,4-дихлорбензиловый спирт, Амилметакрезол"
@@ -23675,11 +23675,11 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Ментол, Бензилпенициллин, Бензокаин"
   * ^designation[+].language = #en
   * ^designation[=].value = "Ментол, Бензилпенициллин, Бензокаин"
-* #6499 "Пропифеназон, Кофеин  , Парацетамол"
+* #6499 "Пропифеназон, Кофеин, Парацетамол"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Пропифеназон, Кофеин  , Парацетамол"
+  * ^designation[=].value = "Пропифеназон, Кофеин, Парацетамол"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Пропифеназон, Кофеин  , Парацетамол"
+  * ^designation[=].value = "Пропифеназон, Кофеин, Парацетамол"
 * #6500 "Махешринггхи, Ашвагандха, Барбарис обыкновенный, Эмблика лекарственная"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Махешринггхи, Ашвагандха, Барбарис обыкновенный, Эмблика лекарственная"
@@ -23730,11 +23730,11 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Натрий гидрофосфат рибофлавин"
   * ^designation[+].language = #en
   * ^designation[=].value = "Riboflavin sodium phosphate"
-* #6510 "Тиамин, Натрий гидрофосфат рибофлавин, Никотинамид, Экстракт плаценты, Кофеин  , пиридоксин"
+* #6510 "Тиамин, Натрий гидрофосфат рибофлавин, Никотинамид, Экстракт плаценты, Кофеин, пиридоксин"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Тиамин, Натрий гидрофосфат рибофлавин, Никотинамид, Экстракт плаценты, Кофеин  , пиридоксин"
+  * ^designation[=].value = "Тиамин, Натрий гидрофосфат рибофлавин, Никотинамид, Экстракт плаценты, Кофеин, пиридоксин"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Тиамин, Натрий гидрофосфат рибофлавин, Никотинамид, Экстракт плаценты, Кофеин  , пиридоксин"
+  * ^designation[=].value = "Тиамин, Натрий гидрофосфат рибофлавин, Никотинамид, Экстракт плаценты, Кофеин, пиридоксин"
 * #6511 "Gvozdichnoye yog‘i"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Гвоздичное масло"
@@ -24195,11 +24195,11 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Железница узколистная"
   * ^designation[+].language = #en
   * ^designation[=].value = "Sideritis scardica"
-* #6612 "Хвощ полевой , Опунция (кактус) инжирный, Железница узколистная, Болдо, Торичник красный"
+* #6612 "Хвощ полевой, Опунция (кактус) инжирный, Железница узколистная, Болдо, Торичник красный"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Хвощ полевой , Опунция (кактус) инжирный, Железница узколистная, Болдо, Торичник красный"
+  * ^designation[=].value = "Хвощ полевой, Опунция (кактус) инжирный, Железница узколистная, Болдо, Торичник красный"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Хвощ полевой , Опунция (кактус) инжирный, Железница узколистная, Болдо, Торичник красный"
+  * ^designation[=].value = "Хвощ полевой, Опунция (кактус) инжирный, Железница узколистная, Болдо, Торичник красный"
 * #6614 "Имбирь лекарственный, Адхатода сосудистая, Солодка голая, Мята перечная"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Имбирь лекарственный, Адхатода сосудистая, Солодка голая, Мята перечная"
@@ -24245,11 +24245,11 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Ацетат натрия, Ксилитол, Натрия хлорид, Магния хлорид, Калия хлорид"
   * ^designation[+].language = #en
   * ^designation[=].value = "Ацетат натрия, Ксилитол, Натрия хлорид, Магния хлорид, Калия хлорид"
-* #6623 "Дротаверин, Фенирамин, Напроксен, Кофеин  , Парацетамол"
+* #6623 "Дротаверин, Фенирамин, Напроксен, Кофеин, Парацетамол"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Дротаверин, Фенирамин, Напроксен, Кофеин  , Парацетамол"
+  * ^designation[=].value = "Дротаверин, Фенирамин, Напроксен, Кофеин, Парацетамол"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Дротаверин, Фенирамин, Напроксен, Кофеин  , Парацетамол"
+  * ^designation[=].value = "Дротаверин, Фенирамин, Напроксен, Кофеин, Парацетамол"
 * #6624 "Диэтаноламина глюкуронат, Никотинамид, Бетаина глюкуронат"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Диэтаноламина глюкуронат, Никотинамид, Бетаина глюкуронат"
@@ -24545,11 +24545,11 @@ Description: "International non-proprietary name (INN) identifiers of the DMED p
   * ^designation[=].value = "Вода очищенная, Инозин"
   * ^designation[+].language = #en
   * ^designation[=].value = "Вода очищенная, Инозин"
-* #6689 "Хлорфенамин, Кофеин  , Парацетамол, Аскорбиновая кислота"
+* #6689 "Хлорфенамин, Кофеин, Парацетамол, Аскорбиновая кислота"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Хлорфенамин, Кофеин  , Парацетамол, Аскорбиновая кислота"
+  * ^designation[=].value = "Хлорфенамин, Кофеин, Парацетамол, Аскорбиновая кислота"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Хлорфенамин, Кофеин  , Парацетамол, Аскорбиновая кислота"
+  * ^designation[=].value = "Хлорфенамин, Кофеин, Парацетамол, Аскорбиновая кислота"
 * #6690 "Ментол, Диклофенак, Льняное масло, Метилсалицилат"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Ментол, Диклофенак, Льняное масло, Метилсалицилат"

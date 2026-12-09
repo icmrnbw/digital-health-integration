@@ -1,21 +1,20 @@
-Invariant: prescription-dispense-handover
+Invariant: prescription-md-1
 Description: "A completed dispense has the quantity, handover time and receiver"
 Severity: #error
 Expression: "status = 'completed' implies (quantity.exists() and whenHandedOver.exists() and receiver.exists())"
 
-Invariant: prescription-dispense-declined-reason
+Invariant: prescription-md-2
 Description: "A declined dispense has a reason and no handover"
 Severity: #error
 Expression: "status = 'declined' implies (notPerformedReason.exists() and whenHandedOver.empty())"
 
 Profile: PrescriptionMedicationDispense
 Parent: UZCoreMedicationDispense
-Id: prescription-medication-dispense
-Title: "Prescription Medication Dispense"
+Id: prescription-medicationdispense
+Title: "Prescription MedicationDispense"
 Description: "Medication actually supplied by a pharmacy against a DMED electronic prescription."
-* ^status = #active
+* ^status = #draft
 * ^experimental = true
-* ^publisher = "Uzinfocom"
 * insert PrescriptionMetaSource
 
 * identifier 1..* MS
@@ -46,7 +45,7 @@ Description: "Medication actually supplied by a pharmacy against a DMED electron
   * value 1..1 MS
   * use 0..0
 * status MS
-* obeys prescription-dispense-handover and prescription-dispense-declined-reason
+* obeys prescription-md-1 and prescription-md-2
 * category MS
 * medication only CodeableReference(PrescriptionMedication)
 * subject MS

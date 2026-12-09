@@ -3,9 +3,8 @@ Parent: UZCoreMedication
 Id: prescription-medication
 Title: "Prescription Medication"
 Description: "Medication prescribed, dispensed or administered in the Prescription integration, such as a Pharmaceutical Committee registry product or a dispensed batch."
-* ^status = #active
+* ^status = #draft
 * ^experimental = true
-* ^publisher = "Uzinfocom"
 
 * identifier ^slicing.discriminator.type = #value
 * identifier ^slicing.discriminator.path = "system"

@@ -1,11 +1,10 @@
 Profile: PrescriptionMeasureReport
 Parent: MeasureReport
-Id: prescription-measure-report
-Title: "Prescription Measure Report"
+Id: prescription-measurereport
+Title: "Prescription MeasureReport"
 Description: "Summary or subject-level reporting over prescription requests, dispensing and administrations."
-* ^status = #active
+* ^status = #draft
 * ^experimental = true
-* ^publisher = "Uzinfocom"
 * insert PrescriptionMetaSource
 
 * status MS
@@ -13,7 +12,7 @@ Description: "Summary or subject-level reporting over prescription requests, dis
 * measure MS
 * subject MS
 * date 1..1 MS
-* period 1..1 MS
+* period MS
 * period.start 1..1 MS
 * period.end 1..1 MS
 * reporter 1..1 MS
