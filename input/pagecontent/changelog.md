@@ -2,11 +2,21 @@
 
 #### Changed
 
+[Blood Service Operations](CodeSystem-blood-component-processing-cs.html) adds a code for referral of plasma for fractionation.
+
+[Blood ServiceRequest](StructureDefinition-blood-servicerequest.html) adds a [plasma fractionation example](ServiceRequest-example-blood-plasma-fractionation-order.html) with a fresh frozen plasma unit and the fractionation plant as performer.
+
 Form 096 and Form 097 terminology and mappings are extended for the DMED integration. [Fetal presentation](ValueSet-fetal-presentation-vs.html) adds vertex, face, brow, complete breech, incomplete breech (`38049006`) and knee presentation. [Admission laboratory test codes](ValueSet-maternal-laboratory-and-blood-code-vs.html) add the complete blood count, HBsAg, toxoplasmosis, urinalysis, vaginal smear, stool, HIV 1+2, HIV 1, HIV 2 and rapid HIV tests, and a free-text result may go in `valueString`. Gestational age, characteristics of previous pregnancies and special features of delivery reuse the Form 111 codes. The Form 096 mapping adds the condition on discharge or transfer and allows a free-text allergen and amniotic fluid description; the Form 097 mapping adds the durations of the three stages of labor. LOINC `57057-2` is no longer sent in the Form 096 `Composition.type`, which is bound to the national composition type value set. Fields sent without a code now have one: prenatal care (LOINC `75204-8`), engagement of the presenting part (SNOMED CT `364610007`), deaths after birth, and the new mother-needs-patronage field (local codes `chr-0035-00028` to `chr-0035-00031`). Yes/no fields are sent as `valueBoolean`. The diagnosis role `discharge` codes the diagnosis given at an unsatisfactory discharge or transfer. [Form 097](form-097-mapping.html) maps the newborn Patient, identified before a PINFL is issued by a temporary medical record number (`MRT`) scoped to the maternity hospital's tax ID, and adds the facility where the mother had prenatal care (LOINC `75204-8` with the Organization as `performer`, now allowed in the mother section), the interval from rupture of membranes to delivery (LOINC `106790-9`) and a death after birth (LOINC `81956-5`).
+
+[ServiceRequest treatment bases](CodeSystem-orders-service-request-basis-cs.html) are updated from the supplied DHP list, and the 48 codes absent from it are retired, so new data can no longer use them. The new [DMED source codes](CodeSystem-dmed-orders-service-request-basis-cs.html), their [value set](ValueSet-dmed-orders-service-request-basis-vs.html) and [ConceptMap](ConceptMap-dmed-orders-service-request-basis-to-dhp.html) map DMED treatment bases to DHP codes.
 
 #### Breaking changes
 
 [Form 096](form-096-mapping.html) no longer sends a Patient for a newborn: each newborn is a panel Observation on the mother (code `chr-0035-00013`) whose `hasMember` lists the child's observations, including birth order (LOINC `73771-8`), sex (LOINC `76689-9`), delivery method (LOINC `57071-3`), fetal complications, death after birth (LOINC `81956-5`) and eye prophylaxis, now a yes/no Observation instead of a Procedure; fetal observations reference the panel in `focus`, and the newborn section no longer allows Patient entries. The `form-096-history` and `form-096-current-pregnancy` questionnaires are removed, so the medical history and current pregnancy sections no longer allow QuestionnaireResponse: previous pregnancies, epidemiological history, course of pregnancy and condition on arrival are Observations with `valueString`. Onset of labor (LOINC `56866-7`) is sent as a date instead of text, and a maternal death as the discharge disposition `exp` instead of `Patient.deceased[x]`.
+
+#### Documentation
+
+[Orders](orders.html) is rewritten in the same layout as the other integration pages: a resource diagram and one mapping table per resource, covering the referral, each approval step, the benefit and the discharge summary. The benefit example is now a UZ Core Socioeconomic Observation, as the page describes, the specialist role is held by a urologist with the urologist code, and the national commission step is owned by a national commission organization.
 
 ### Version 0.14.0
 
