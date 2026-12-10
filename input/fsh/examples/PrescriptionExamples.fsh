@@ -205,7 +205,7 @@ Description: "An ordinary prescription for one tablet three times a day for 30 d
 * identifier[dmedPrescription].value = "A00012076"
 * identifier[dmedPrescriptionUUID].value = "8fe0325e-79bb-4f0c-9e8a-3f47523578d1"
 * status = #active
-* category = $medicationrequest-admin-location#outpatient "Outpatient"
+* category[outpatient] = $medicationrequest-admin-location#outpatient "Outpatient"
 * medication = Reference(example-prescription-medication)
 * subject = Reference(Patient/example-prescription-patient) "Example patient"
 * authoredOn = "2026-09-17T09:00:00+05:00"
@@ -256,8 +256,8 @@ Description: "A 30-day reimbursement prescription awaiting reviewer confirmation
 * identifier[dmedPrescription].value = "R00012077"
 * identifier[dmedPrescriptionUUID].value = "1ddb576e-7ced-4d26-98af-3a9560eb02f3"
 * status = #active
-* category[0] = $medicationrequest-admin-location#outpatient "Outpatient"
-* category[+] = $medication-request-order-type-cs#rembr-0001-00001 "Reimburseable Order"
+* category[outpatient] = $medicationrequest-admin-location#outpatient "Outpatient"
+* category[reimbursement] = $medication-request-order-type-cs#rembr-0001-00001 "Reimburseable Order"
 * medication = Reference(example-prescription-reimbursement-medication)
 * subject = Reference(Patient/example-prescription-patient) "Example patient"
 * authoredOn = "2026-09-17T09:15:00+05:00"
@@ -390,7 +390,7 @@ Description: "Digital signature of a specific prescription version."
 
 RuleSet: PrescriptionExampleOrdinaryBody
 * meta.source = $dmed-prescription-source
-* category = $medicationrequest-admin-location#outpatient "Outpatient"
+* category[outpatient] = $medicationrequest-admin-location#outpatient "Outpatient"
 * medication = Reference(example-prescription-medication)
 * subject = Reference(Patient/example-prescription-patient) "Example patient"
 * requester = Reference(PractitionerRole/example-prescriber-role) "Family doctor"
@@ -435,8 +435,8 @@ Description: "A reimbursement prescription the clinic reviewer returned to the d
 * identifier[dmedPrescription].value = "R00012078"
 * status = #on-hold
 * statusReason.text = "Уточните дозировку"
-* category[0] = $medicationrequest-admin-location#outpatient "Outpatient"
-* category[+] = $medication-request-order-type-cs#rembr-0001-00001 "Reimburseable Order"
+* category[outpatient] = $medicationrequest-admin-location#outpatient "Outpatient"
+* category[reimbursement] = $medication-request-order-type-cs#rembr-0001-00001 "Reimburseable Order"
 * medication = Reference(example-prescription-reimbursement-medication)
 * subject = Reference(Patient/example-prescription-patient) "Example patient"
 * authoredOn = "2026-09-17T09:20:00+05:00"

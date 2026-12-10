@@ -1,24 +1,9 @@
 Invariant: prescription-mr-1
-Description: "Exactly one DMED prescription business identifier is present"
-Severity: #error
-Expression: "identifier.where(system = 'https://dhp.uz/fhir/core/sid/doc/uz/dmed-prescription').count() = 1"
-
-Invariant: prescription-mr-2
-Description: "The prescription is categorised as outpatient"
-Severity: #error
-Expression: "category.coding.where(system = 'http://terminology.hl7.org/CodeSystem/medicationrequest-admin-location' and code = 'outpatient').exists()"
-
-Invariant: prescription-mr-3
 Description: "A reimbursement prescription has a clinical reason or diagnosis"
 Severity: #error
 Expression: "category.coding.where(system = 'https://terminology.dhp.uz/fhir/core/CodeSystem/medication-request-order-type-cs' and code = 'rembr-0001-00001').exists() implies reason.exists()"
 
-Invariant: prescription-mr-4
-Description: "A prescription, ordinary or reimbursement, supplies no more than 90 days"
-Severity: #error
-Expression: "dispenseRequest.expectedSupplyDuration.code = 'd' and dispenseRequest.expectedSupplyDuration.value <= 90"
-
-Invariant: prescription-mr-5
+Invariant: prescription-mr-2
 Description: "Each dosage instruction has a route, or a method when DMED gives a method rather than a route"
 Severity: #error
 Expression: "dosageInstruction.all(route.exists() or method.exists())"
@@ -31,7 +16,7 @@ Description: "Electronic prescription created in DMED."
 * ^status = #draft
 * ^experimental = true
 * insert PrescriptionMetaSource
-* obeys prescription-mr-1 and prescription-mr-2 and prescription-mr-3 and prescription-mr-4 and prescription-mr-5
+* obeys prescription-mr-1 and prescription-mr-2
 
 * identifier 1..* MS
 * identifier ^slicing.discriminator.type = #value
@@ -56,7 +41,15 @@ Description: "Electronic prescription created in DMED."
 * statusChanged MS
 * intent = #order
 * category 1..* MS
-* category ^short = "Always outpatient; a reimbursement prescription also has the UZ Core reimbursable order code rembr-0001-00001"
+* category ^slicing.discriminator.type = #value
+* category ^slicing.discriminator.path = "$this"
+* category ^slicing.rules = #open
+* category ^slicing.ordered = false
+* category contains outpatient 1..1 MS and reimbursement 0..1 MS
+* category[outpatient] = $medicationrequest-admin-location#outpatient
+* category[outpatient] ^short = "Always outpatient"
+* category[reimbursement] = $medication-request-order-type-cs#rembr-0001-00001
+* category[reimbursement] ^short = "Present on a reimbursement prescription"
 * medication only CodeableReference(PrescriptionMedication)
 * subject MS
 * encounter MS
@@ -97,6 +90,8 @@ Description: "Electronic prescription created in DMED."
 * dispenseRequest.quantity.system 1..1 MS
 * dispenseRequest.quantity.code 1..1 MS
 * dispenseRequest.expectedSupplyDuration 1..1 MS
+* dispenseRequest.expectedSupplyDuration ^maxValueQuantity = 90 'd' "days"
+* dispenseRequest.expectedSupplyDuration ^short = "At most 90 days"
 * dispenseRequest.expectedSupplyDuration.value 1..1 MS
 * dispenseRequest.expectedSupplyDuration.unit 1..1 MS
 * dispenseRequest.expectedSupplyDuration.system 1..1 MS
