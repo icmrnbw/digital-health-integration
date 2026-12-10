@@ -39,9 +39,11 @@ jobs:
           # That script gates on `curl -sSf tx.fhir.org`, but tx.fhir.org's http
           # root now returns 404 (the https /r4 API is fine), so the gate aborts
           # the whole build. Fetching the jar directly avoids the broken check.
+          # Pin the last compatible publisher for reproducible CI and release builds.
+          # 3.0.10 requires a separate migration of the site scripts and template.
           mkdir -p input-cache
           curl -fL --retry 4 --retry-delay 10 -o input-cache/publisher.jar \
-            https://github.com/HL7/fhir-ig-publisher/releases/latest/download/publisher.jar
+            https://github.com/HL7/fhir-ig-publisher/releases/download/3.0.9/publisher.jar
           file input-cache/publisher.jar | grep -q "Java archive" || { echo "::error::publisher.jar download invalid"; exit 1; }
 
       - name: Check that the IG builds successfully
@@ -52,7 +54,7 @@ jobs:
           # scripts/_genonce.sh uses the same broken `curl -sSf tx.fhir.org` check and falls
           # back to `-tx n/a`, which disables terminology validation and floods QA
           # with spurious errors/warnings.
-          java -jar input-cache/publisher.jar -ig . -tx https://tx.fhir.org
+          bash scripts/ci-publisher.sh -ig . -tx https://tx.fhir.org
           echo "✅ IG built successfully"
 
       - name: Check QA report
@@ -109,6 +111,15 @@ jobs:
           fi
 
           echo "✅ QA check passed: $ERRORS errors (≤$MAX_ALLOWED_ERRORS) and $WARNINGS warnings (≤$MAX_ALLOWED_WARNINGS)"
+
+      - name: Upload build resource diagnostics
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: ig-build-resources-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/ig-build-resources.log
+          retention-days: 7
+          if-no-files-found: ignore
 
       - name: Upload QA report
         if: always() && hashFiles('output/qa.json') != ''

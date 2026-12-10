@@ -16,6 +16,8 @@
 
 [Blood ServiceRequest](StructureDefinition-blood-servicerequest.html): добавлен [пример направления на фракционирование](ServiceRequest-example-blood-plasma-fractionation-order.html) с единицей свежезамороженной плазмы и предприятием по фракционированию в качестве исполнителя.
 
+CI и релизные сборки явно используют IG Publisher 3.0.9 вместо загрузки последней версии. Для Publisher 3.0.10 требуется отдельная адаптация скриптов сайта и шаблона; пороги QA и подавление предупреждений не изменены. CI и релизные сборки резервируют не менее 8 ГиБ swap для совместного пика памяти Publisher и Jekyll и записывают память машины и RSS процессов в лог сборки и диагностический артефакт.
+
 [ServiceRequest treatment bases](CodeSystem-orders-service-request-basis-cs.html) обновлены по предоставленному списку DHP, а 48 кодов, которых в нём нет, выведены из употребления, поэтому в новых данных их использовать нельзя. Новые [исходные коды DMED](CodeSystem-dmed-orders-service-request-basis-cs.html), их [набор значений](ValueSet-dmed-orders-service-request-basis-vs.html) и [ConceptMap](ConceptMap-dmed-orders-service-request-basis-to-dhp.html) сопоставляют основания лечения DMED с кодами DHP.
 
 #### Документация
