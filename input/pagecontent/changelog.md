@@ -2,7 +2,7 @@
 
 #### Added
 
-The [Pharmaceutical Committee registry ATC map](ConceptMap-pharmcom-registry-atc-to-who-atc-cm.html) replaces 76 registry ATC codes that are not in the current WHO ATC.
+The [Pharmaceutical Committee registry ATC map](ConceptMap-pharmcom-registry-atc-to-who-atc-cm.html) maps the 76 [outdated registry ATC codes](CodeSystem-pharmcom-registry-atc-cs.html), which are not in WHO ATC 2026, to current WHO ATC codes.
 
 The [Pharmaceutical Committee registry dose form map](ConceptMap-pharmcom-registry-dose-form-to-medication-doseform-cm.html) maps the 650 registry dose forms to UZ Core dose forms.
 

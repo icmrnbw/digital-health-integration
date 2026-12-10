@@ -2,14 +2,15 @@ Instance: pharmcom-registry-atc-to-who-atc-cm
 InstanceOf: ConceptMap
 Usage: #definition
 Title: "Pharmaceutical Committee registry ATC to current WHO ATC"
-Description: "Maps ATC codes of the Pharmaceutical Committee drug registry that are not in the current WHO ATC, mostly codes WHO has moved, to a current WHO ATC code."
+Description: "Maps the outdated ATC codes of the Pharmaceutical Committee drug registry, mostly codes WHO has moved, to a current WHO ATC code."
 * url = "https://terminology.dhp.uz/fhir/integrations/ConceptMap/pharmcom-registry-atc-to-who-atc-cm"
 * name = "PharmcomRegistryAtcToWhoAtcCM"
 * status = #draft
 * experimental = false
 * publisher = "Uzinfocom"
+* sourceScopeCanonical = Canonical(PharmcomRegistryAtcVS)
 
-* group[+].source = $atc
+* group[+].source = Canonical(PharmcomRegistryAtcCS)
 * group[=].target = "http://www.whocc.no/atc|2026"
 * group[=].element[+].code = #A02DA
 * group[=].element[=].target[+].code = #A03AX13

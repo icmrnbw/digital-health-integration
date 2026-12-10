@@ -6,7 +6,7 @@
 
 [Карта действующих веществ реестра Фармкомитета](ConceptMap-pharmcom-registry-substance-to-inn-cm.html) сопоставляет 1 426 из 1 802 [действующих веществ реестра](CodeSystem-pharmcom-registry-substance-cs.html) в препаратах с кодами МНН, включая соли и гидраты, с кодами МНН UZ Core для `Medication.ingredient`.
 
-[Карта кодов АТХ реестра Фармкомитета](ConceptMap-pharmcom-registry-atc-to-who-atc-cm.html) заменяет 76 кодов АТХ реестра, которых нет в текущем WHO ATC.
+[Карта кодов АТХ реестра Фармкомитета](ConceptMap-pharmcom-registry-atc-to-who-atc-cm.html) сопоставляет 76 [устаревших кодов АТХ реестра](CodeSystem-pharmcom-registry-atc-cs.html), которых нет в WHO ATC 2026, с текущими кодами WHO ATC.
 
 [Карта лекарственных форм реестра Фармкомитета](ConceptMap-pharmcom-registry-dose-form-to-medication-doseform-cm.html) сопоставляет 650 форм реестра с формами UZ Core.
 

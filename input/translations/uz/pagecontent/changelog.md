@@ -2,7 +2,7 @@
 
 #### Qo'shildi
 
-[Farmatsevtika qo'mitasi reyestri ATX kodlari xaritasi](ConceptMap-pharmcom-registry-atc-to-who-atc-cm.html) reyestrning joriy WHO ATC da yo'q 76 ta ATX kodini almashtiradi.
+[Farmatsevtika qo'mitasi reyestri ATX kodlari xaritasi](ConceptMap-pharmcom-registry-atc-to-who-atc-cm.html) WHO ATC 2026 da yo'q 76 ta [eskirgan reyestr ATX kodini](CodeSystem-pharmcom-registry-atc-cs.html) joriy WHO ATC kodlari bilan bog'laydi.
 
 [Farmatsevtika qo'mitasi reyestri dori shakllari xaritasi](ConceptMap-pharmcom-registry-dose-form-to-medication-doseform-cm.html) reyestrning 650 ta dori shaklini UZ Core dori shakllari bilan bog'laydi.
 
