@@ -12,7 +12,7 @@
 
 [Blood ServiceRequest](StructureDefinition-blood-servicerequest.html): yangi muzlatilgan plazma birligi va ijrochi sifatida fraksiyalash korxonasi ko'rsatilgan [fraksiyalashga yo'naltirish misoli](ServiceRequest-example-blood-plasma-fractionation-order.html) qo'shildi.
 
-CI va reliz yig'ishlarida eng so'nggi versiyani yuklab olish o'rniga IG Publisher 3.0.9 aniq belgilandi. Publisher 3.0.10 uchun sayt skriptlari va shablonini alohida moslashtirish kerak; QA chegaralari va ogohlantirishlarni bostirish qoidalari o'zgartirilmadi.
+CI va reliz yig'ishlarida eng so'nggi versiyani yuklab olish o'rniga IG Publisher 3.0.9 aniq belgilandi. Publisher 3.0.10 uchun sayt skriptlari va shablonini alohida moslashtirish kerak; QA chegaralari va ogohlantirishlarni bostirish qoidalari o'zgartirilmadi. CI va reliz yig'ishlari Publisher va Jekyll xotirasining birgalikdagi eng yuqori sarfi uchun kamida 8 GiB swap ajratadi; mashina xotirasi va jarayonlarning RSS ko'rsatkichlari yig'ish jurnaliga va diagnostika artefaktiga yoziladi.
 
 [ServiceRequest treatment bases](CodeSystem-orders-service-request-basis-cs.html) taqdim etilgan DHP ro'yxati asosida yangilandi, unda mavjud bo'lmagan 48 ta kod foydalanishdan chiqarildi, shuning uchun ular yangi ma'lumotlarda ishlatilmaydi. Yangi [DMED manba kodlari](CodeSystem-dmed-orders-service-request-basis-cs.html), ularning [qiymatlar to'plami](ValueSet-dmed-orders-service-request-basis-vs.html) va [ConceptMap](ConceptMap-dmed-orders-service-request-basis-to-dhp.html) DMED davolash asoslarini DHP kodlariga moslashtiradi.
 
