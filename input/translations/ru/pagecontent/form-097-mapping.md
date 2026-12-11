@@ -43,7 +43,7 @@
 |----|----|------------|------|---------------|
 | Hujjat instansiyasi UUID | Идентификатор документа | Composition.identifier | `urn:ietf:rfc:3986` | urn:uuid:997f9511-f30c-52e5-b827-557766550097 |
 | Shakl raqami | Номер формы | Composition.identifier | `https://dhp.uz/fhir/core/sid/doc/uz/form-number` | 097 |
-| Hujjat holati | Статус документа | Composition.status | `final`, отправляется после закрытия карты при выписке, переводе или смерти, для мертворождённого - сразу после протокола родов, а для живорождённого, умершего до связывания с пациентом с ПИНФЛ, - сразу после записи о смерти; повторная редакция уже отправленного документа - тоже `final` | final |
+| Hujjat holati | Статус документа | Composition.status | `final`, отправляется после закрытия карты при выписке, переводе или смерти, для мертворождённого - сразу после протокола родов, а для живорождённого, умершего до связывания с пациентом с ПИНФЛ, - сразу после записи о смерти; повторная редакция уже отправленного документа - `amended` | final |
 | Hujjat turi | Тип документа | Composition.type | [Composition Type](https://terminology.dhp.uz/fhir/core/ValueSet/composition-type-vs) `emdoc-0010-0017` "Newborn development medical record", а также LOINC `18842-5` "Discharge summary" | - |
 | Hujjat kategoriyasi | Категория документа | Composition.category | [Composition Category](https://terminology.dhp.uz/fhir/core/ValueSet/composition-category-vs) `Comp-001-0001` "Medical record" и [Document Category](ValueSet-document-category-vs.html) `form-097` "Newborn development medical record" | - |
 | Yangi tug'ilgan chaqaloq | Новорождённый | Composition.subject | [Patient](https://dhp.uz/fhir/core/en/StructureDefinition-uz-core-patient.html) | Karimov Aziz Shavkatovich |
