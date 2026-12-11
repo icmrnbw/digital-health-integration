@@ -8,7 +8,7 @@ Description: "Composition profile for Form 097 (Yangi tug'ilgan chaqaloq rivojla
 * identifier 1..*
 * identifier ^short = "Document instance UUID and form number (097)"
 
-* status ^short = "Document status: preliminary while the newborn is in the maternity hospital, final at discharge, transfer or death"
+* status ^short = "Document status: final, sent once the record is closed at discharge, transfer or death, or for a stillborn right after the delivery record; a later revision of a document already sent is amended"
 
 * type = $composition-type-cs#emdoc-0010-0017 "Newborn development medical record"
 * type ^short = "Form 097 document type (newborn development medical record); LOINC 18842-5 \"Discharge summary\" may be sent as an additional coding"

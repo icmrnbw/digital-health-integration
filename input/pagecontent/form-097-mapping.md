@@ -23,6 +23,8 @@ Each of the 11 sections of the Composition carries its own `section.code` (LOINC
 
 Delivery facts that Form 096 and Form 097 share keep the mother as their subject and the mother's delivery encounter, so the two documents describe the same delivery with the same business identifiers.
 
+When Form 097 is sent: for a live-born child, only after the sending system has linked the newborn to an identified patient with a PINFL; the document's Patient is that patient, identified by the PINFL. A newborn never linked to such a patient is not sent. For a stillborn child, Form 097 is sent right after the delivery record with the temporary medical record number, since no PINFL is issued.
+
 For a complete reference instance, see the [Form 097 newborn development example](Bundle-example-form-097-newborn-development.html).
 
 ---
@@ -39,13 +41,13 @@ For a complete reference instance, see the [Form 097 newborn development example
 |----|----|------------|------|---------------|
 | Hujjat instansiyasi UUID | Идентификатор документа | Composition.identifier | `urn:ietf:rfc:3986` | urn:uuid:997f9511-f30c-52e5-b827-557766550097 |
 | Shakl raqami | Номер формы | Composition.identifier | `https://dhp.uz/fhir/core/sid/doc/uz/form-number` | 097 |
-| Hujjat holati | Статус документа | Composition.status | `preliminary` while the newborn is in the maternity hospital, `final` at discharge, transfer or death | final |
+| Hujjat holati | Статус документа | Composition.status | `final`, sent once the record is closed at discharge, transfer or death, or for a stillborn right after the delivery record; a later revision of a document already sent is `amended` | final |
 | Hujjat turi | Тип документа | Composition.type | [Composition Type](https://terminology.dhp.uz/fhir/core/ValueSet/composition-type-vs) `emdoc-0010-0017` "Newborn development medical record", plus LOINC `18842-5` "Discharge summary" | - |
 | Hujjat kategoriyasi | Категория документа | Composition.category | [Composition Category](https://terminology.dhp.uz/fhir/core/ValueSet/composition-category-vs) `Comp-001-0001` "Medical record" and [Document Category](ValueSet-document-category-vs.html) `form-097` "Newborn development medical record" | - |
 | Yangi tug'ilgan chaqaloq | Новорождённый | Composition.subject | [Patient](https://dhp.uz/fhir/core/en/StructureDefinition-uz-core-patient.html) | Karimov Aziz Shavkatovich |
-| Chaqaloqning vaqtinchalik identifikatori | Временный идентификатор новорождённого | Patient.identifier | `use` `temp`, `type` `MRT` "Temporary Medical Record Number"<br>`system` `https://dhp.uz/fhir/core/sid/pid/uz/prn/{soliq-id}/mrt` with the maternity hospital's tax ID<br>`value` = the internal newborn identifier assigned by the sending system; no tax ID, no Form 097 | 3f6c2a9e-8b1d-4c7a-9e2f-5a1b7d0c4e88 |
-| Chaqaloqning JShShIRi | ПИНФЛ новорождённого | Patient.identifier[nationalId] | `system` `https://dhp.uz/fhir/core/sid/pid/uz/ni`<br>`type` `NI`; once issued, sent in the next revision together with the temporary identifier | - |
-| Yozuv holati | Активность записи | Patient.active | always `false` for a newborn | false |
+| Chaqaloqning JShShIRi | ПИНФЛ новорождённого | Patient.identifier[nationalId] | `system` `https://dhp.uz/fhir/core/sid/pid/uz/ni`<br>`type` `NI`; required for a live-born child: the PINFL of the identified patient the newborn is linked to. A stillborn has none | 50106260100012 |
+| Chaqaloqning vaqtinchalik identifikatori | Временный идентификатор новорождённого | Patient.identifier | `use` `temp`, `type` `MRT` "Temporary Medical Record Number"<br>`system` `https://dhp.uz/fhir/core/sid/pid/uz/prn/{soliq-id}/mrt` with the maternity hospital's tax ID<br>`value` = the internal newborn identifier assigned by the sending system. Sent for a stillborn instead of the PINFL; no tax ID, no Form 097. A document already sent with only this identifier keeps it as the first identifier in later revisions, with the PINFL second | 3f6c2a9e-8b1d-4c7a-9e2f-5a1b7d0c4e88 |
+| Yozuv holati | Активность записи | Patient.active | `true` for a newborn identified by PINFL; `false` for a stillborn | true |
 | Tug'ruqxonada bo'lish davri | Пребывание в родильном доме | Composition.encounter | [Encounter](https://dhp.uz/fhir/core/en/StructureDefinition-uz-core-encounter.html) | 2026-06-01 - 2026-06-07 |
 | Tibbiy karta raqami | Номер медицинской карты | [Encounter](https://dhp.uz/fhir/core/en/StructureDefinition-uz-core-encounter.html).identifier | `system` `https://dhp.uz/fhir/core/sid/doc/uz/medical-record-number` | MRN-097-2026-0001 |
 | Davolovchi shifokor | Лечащий врач | Encounter.participant.actor | [PractitionerRole](https://dhp.uz/fhir/core/en/StructureDefinition-uz-core-practitioner-role.html) | Attending neonatologist |

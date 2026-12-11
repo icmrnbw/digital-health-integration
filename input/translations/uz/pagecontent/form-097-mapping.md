@@ -25,6 +25,8 @@ Composition'ning 11 ta bo'limining har biri o'z `section.code` qiymatiga ega (mo
 
 096 va 097-shakllar uchun umumiy bo'lgan tug'ruq ma'lumotlari subyekt sifatida onani va onaning tug'ruq Encounter'ini saqlaydi, shu sababli ikkala hujjat bir xil tug'ruqni bir xil biznes identifikatorlari bilan tavsiflaydi.
 
+Shakl 097 qachon yuboriladi: tirik tug'ilgan bola uchun - faqat yuboruvchi tizim chaqaloqni JShShIRga ega identifikatsiya qilingan bemorga bog'lagandan keyin; hujjatdagi Patient - JShShIR bo'yicha identifikatsiya qilingan shu bemor. Bunday bemorga bog'lanmagan chaqaloq yuborilmaydi. O'lik tug'ilgan bola uchun shakl 097 tug'ruq bayonnomasidan so'ng darhol vaqtinchalik tibbiy karta raqami bilan yuboriladi, chunki unga JShShIR berilmaydi.
+
 To'liq namunaviy nusxa uchun [097-shakl misoli](Bundle-example-form-097-newborn-development.html)ga qarang.
 
 ---
@@ -41,13 +43,13 @@ To'liq namunaviy nusxa uchun [097-shakl misoli](Bundle-example-form-097-newborn-
 |----|----|------------|------|---------------|
 | Hujjat instansiyasi UUID | Идентификатор документа | Composition.identifier | `urn:ietf:rfc:3986` | urn:uuid:997f9511-f30c-52e5-b827-557766550097 |
 | Shakl raqami | Номер формы | Composition.identifier | `https://dhp.uz/fhir/core/sid/doc/uz/form-number` | 097 |
-| Hujjat holati | Статус документа | Composition.status | `preliminary` chaqaloq tug'ruqxonada bo'lganda, `final` chiqarish, o'tkazish yoki vafotda | final |
+| Hujjat holati | Статус документа | Composition.status | `final`, karta chiqarish, o'tkazish yoki vafotda yopilgach, o'lik tug'ilganda esa tug'ruq bayonnomasidan so'ng darhol yuboriladi; avval yuborilgan hujjatning keyingi tahriri `amended` | final |
 | Hujjat turi | Тип документа | Composition.type | [Composition Type](https://terminology.dhp.uz/fhir/core/ValueSet/composition-type-vs) `emdoc-0010-0017` "Newborn development medical record", hamda LOINC `18842-5` "Discharge summary" | - |
 | Hujjat kategoriyasi | Категория документа | Composition.category | [Composition Category](https://terminology.dhp.uz/fhir/core/ValueSet/composition-category-vs) `Comp-001-0001` "Medical record" va [Document Category](ValueSet-document-category-vs.html) `form-097` "Newborn development medical record" | - |
 | Yangi tug'ilgan chaqaloq | Новорождённый | Composition.subject | [Patient](https://dhp.uz/fhir/core/en/StructureDefinition-uz-core-patient.html) | Karimov Aziz Shavkatovich |
-| Chaqaloqning vaqtinchalik identifikatori | Временный идентификатор новорождённого | Patient.identifier | `use` `temp`, `type` `MRT` "Temporary Medical Record Number"<br>`system` `https://dhp.uz/fhir/core/sid/pid/uz/prn/{soliq-id}/mrt` tug'ruqxona STIR bilan<br>`value` = yuboruvchi tizimdagi chaqaloqning ichki identifikatori; STIR bo'lmasa, 097 yuborilmaydi | 3f6c2a9e-8b1d-4c7a-9e2f-5a1b7d0c4e88 |
-| Chaqaloqning JShShIRi | ПИНФЛ новорождённого | Patient.identifier[nationalId] | `system` `https://dhp.uz/fhir/core/sid/pid/uz/ni`<br>`type` `NI`; berilgandan keyin keyingi tahrirda vaqtinchalik identifikator bilan birga yuboriladi | - |
-| Yozuv holati | Активность записи | Patient.active | chaqaloq uchun doim `false` | false |
+| Chaqaloqning JShShIRi | ПИНФЛ новорождённого | Patient.identifier[nationalId] | `system` `https://dhp.uz/fhir/core/sid/pid/uz/ni`<br>`type` `NI`; tirik tug'ilgan bola uchun majburiy: chaqaloq bog'langan identifikatsiya qilingan bemorning JShShIRi. O'lik tug'ilganda yo'q | 50106260100012 |
+| Chaqaloqning vaqtinchalik identifikatori | Временный идентификатор новорождённого | Patient.identifier | `use` `temp`, `type` `MRT` "Temporary Medical Record Number"<br>`system` `https://dhp.uz/fhir/core/sid/pid/uz/prn/{soliq-id}/mrt` tug'ruqxona STIR bilan<br>`value` = yuboruvchi tizimdagi chaqaloqning ichki identifikatori. O'lik tug'ilgan bola uchun JShShIR o'rniga yuboriladi; STIR bo'lmasa, 097 yuborilmaydi. Hujjat avval faqat shu identifikator bilan yuborilgan bo'lsa, keyingi tahrirlarda u birinchi, JShShIR esa ikkinchi bo'lib qoladi | 3f6c2a9e-8b1d-4c7a-9e2f-5a1b7d0c4e88 |
+| Yozuv holati | Активность записи | Patient.active | JShShIR bo'yicha identifikatsiya qilingan chaqaloqda `true`; o'lik tug'ilganda `false` | true |
 | Tug'ruqxonada bo'lish davri | Пребывание в родильном доме | Composition.encounter | [Encounter](https://dhp.uz/fhir/core/en/StructureDefinition-uz-core-encounter.html) | 2026-06-01 - 2026-06-07 |
 | Tibbiy karta raqami | Номер медицинской карты | [Encounter](https://dhp.uz/fhir/core/en/StructureDefinition-uz-core-encounter.html).identifier | `system` `https://dhp.uz/fhir/core/sid/doc/uz/medical-record-number` | MRN-097-2026-0001 |
 | Davolovchi shifokor | Лечащий врач | Encounter.participant.actor | [PractitionerRole](https://dhp.uz/fhir/core/en/StructureDefinition-uz-core-practitioner-role.html) | Davolovchi neonatolog |

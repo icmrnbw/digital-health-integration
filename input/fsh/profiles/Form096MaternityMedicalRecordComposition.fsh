@@ -8,7 +8,7 @@ Description: "Composition profile for Form 096 (Tug'ruq tibbiy kartasi): the rec
 * identifier 1..*
 * identifier ^short = "Document instance UUID and form number (096)"
 
-* status ^short = "Document status: preliminary while the woman is in the maternity hospital, final once the record is closed at discharge"
+* status ^short = "Document status: final, sent once the record is closed at discharge; a later revision of a document already sent is amended"
 
 * type = $composition-type-cs#emdoc-0010-0016 "Maternity (delivery) medical record"
 * type ^short = "Form 096 document type (maternity medical record)"
