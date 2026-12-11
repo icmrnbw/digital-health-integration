@@ -1,7 +1,7 @@
 ValueSet: Form096MaternalLaboratoryAndBloodCodeVS
 Id: maternal-laboratory-and-blood-code-vs
-Title: "Form 096 Admission Laboratory Test Codes"
-Description: "Observation.code for the Form 096 admission laboratory fields: blood group, Rh factor, hemoglobin, blood group antibodies, complete blood count, RW (syphilis), HBsAg, toxoplasmosis, urinalysis, vaginal smear, stool for ova and parasites, HIV (1+2, 1, 2 and rapid test), gonococcus, and any other analysis. Codes shared with Form 111 are the same as in Form 111. Results go in Observation.value[x]: the UZ Core blood-group-vs, the UZ Core blood-rh-vs, positive-negative-result-vs, or valueString when the result is free text."
+Title: "Form 096 admission laboratory test"
+Description: "Observation codes for admission laboratory tests in Form 096. Tests shared with Form 111 use the same codes. Results go in Observation.value[x] as a code from blood-group-vs, blood-rh-vs or positive-negative-result-vs, or as valueString for free text."
 * insert IntegrationsValueSet(maternal-laboratory-and-blood-code-vs)
 * ^status = #draft
 * ^experimental = true

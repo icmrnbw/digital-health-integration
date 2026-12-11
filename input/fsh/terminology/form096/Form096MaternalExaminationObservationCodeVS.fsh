@@ -1,7 +1,7 @@
 ValueSet: Form096MaternalExaminationObservationCodeVS
 Id: maternal-examination-observation-code-vs
-Title: "Form 096 Maternal and Fetal Examination Codes"
-Description: "Observation.code for the Form 096 general, obstetric and fetal examination fields on admission: general condition, heart, pulse, blood pressure, respiratory and digestive systems, height, weight, temperature, pelvimetry, abdominal circumference, fundal height, per fetus the lie, position, presentation, engagement of the presenting part, site of heart sounds, heart rate and estimated weight, the onset of labor, the course of pregnancy and the condition on arrival. Pelvimetry is one Observation with the Form 111 codes chr-0035-00002 to chr-0035-00008 and chr-0023-00002. General condition values come from satisfactory-status-vs, lie from fetal-lie-vs and presentation from fetal-presentation-vs."
+Title: "Form 096 maternal and fetal examination"
+Description: "Observation codes for general, obstetric and fetal examinations on admission in Form 096. Pelvimetry is recorded as one Observation. General condition values come from satisfactory-status-vs, lie from fetal-lie-vs and presentation from fetal-presentation-vs."
 * insert IntegrationsValueSet(maternal-examination-observation-code-vs)
 * ^status = #draft
 * ^experimental = true

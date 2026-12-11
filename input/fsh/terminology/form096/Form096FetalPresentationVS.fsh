@@ -1,6 +1,6 @@
 ValueSet: Form096FetalPresentationVS
 Id: fetal-presentation-vs
-Title: "Form 096 Fetal Presentation"
+Title: "Form 096 fetal presentation"
 Description: "Fetal presentation codes for Form 096 observations and newborn presentation at birth. Transverse lie is represented separately using fetal-lie-vs."
 * insert IntegrationsValueSet(fetal-presentation-vs)
 * ^status = #draft

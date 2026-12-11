@@ -1,7 +1,7 @@
 CodeSystem: Form096LoincSupplementCS
 Id: form096-loinc-supplement-cs
-Title: "Form 096 LOINC Displays"
-Description: "Uzbek and Russian displays for the LOINC codes listed in the Form 096 ValueSets."
+Title: "Form 096 LOINC translations"
+Description: "Form 096 LOINC supplement with translations in Uzbek and Russian"
 
 * insert SupplementCodeSystemDraft(form096-loinc-supplement-cs, $loinc, 2.82.0)
 

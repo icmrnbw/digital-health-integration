@@ -1,7 +1,7 @@
 ValueSet: Form096PregnancyObstetricHistoryCodeVS
 Id: pregnancy-obstetric-history-code-vs
-Title: "Form 096 Medical and Obstetric History Codes"
-Description: "Observation.code for the Form 096 history fields: spouse health, menarche, age at first sexual activity, previous pregnancies, abortions and their outcomes, weights of previous newborns, gravidity, parity, last menstrual period, quickening, gestational age, characteristics of previous pregnancies, number of prenatal visits, whether the woman had prenatal care (also used by Form 097 with the facility as performer), epidemiological history, employer and occupation. Codes shared with Form 111 are the same as in Form 111. Previous pregnancy outcome values come from form111-previous-pregnancy-outcome-vs and previous delivery term values from form111-previous-delivery-term-vs."
+Title: "Form 096 medical and obstetric history"
+Description: "Observation codes for medical and obstetric histories in Form 096. Fields shared with Form 111 use the same codes. Form 097 also uses the prenatal care indicator with the facility as performer. Previous pregnancy outcome values come from form111-previous-pregnancy-outcome-vs and previous delivery term values from form111-previous-delivery-term-vs."
 * insert IntegrationsValueSet(pregnancy-obstetric-history-code-vs)
 * ^status = #draft
 * ^experimental = true
