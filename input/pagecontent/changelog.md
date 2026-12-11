@@ -2,6 +2,10 @@
 
 #### Added
 
+<!-- CORE-RELEASE #200 -->
+
+DMED source code systems and [ConceptMaps](form-066-mapping.html) for Form 066 map medical care form, delay to admission, bed type, health state at discharge, payment type, social status, benefit category and tuberculosis drug resistance to the codes the document sends. Treatment result and diagnosis type reuse the Form 003 and Form 027 maps. DMED `insurance_17_decree` maps to the single general PF-17 coverage code `covtp-0001-00015`; no specific fund is inferred.
+
 [Procedure priority](ValueSet-procedure-priority-vs.html) marks an operation as main or concomitant with HL7 v2 table 0418 codes `1` and `2`, with Russian and Uzbek [translations](CodeSystem-procedure-priority-cs.html). [Surgical procedure](StructureDefinition-form-066-surgical-procedure.html) carries it in the optional `category[priority]` slice, which the [form 066](form-066-mapping.html) mapping fills for the main and concomitant operations.
 
 #### Changed
@@ -9,6 +13,8 @@
 [Blood Service Operations](CodeSystem-blood-component-processing-cs.html) adds a code for referral of plasma for fractionation.
 
 [Blood ServiceRequest](StructureDefinition-blood-servicerequest.html) adds a [plasma fractionation example](ServiceRequest-example-blood-plasma-fractionation-order.html) with a fresh frozen plasma unit and the fractionation plant as performer.
+
+[Donor deferral reasons](CodeSystem-donor-deferral-reason-cs.html) include code `donrsn-0001-00042` for a sample tube rejected at reception.
 
 [Form 003](form-003-mapping.html) and [Form 027](form-027-mapping.html) send the hospitalization identifier assigned by the information system in `https://dhp.uz/fhir/core/sid/doc/uz/medical-record-number` instead of the inpatient card number, which stays in the Form 003 section text. The [Form 066](form-066-mapping.html), [Form 066-1](form-066-1-mapping.html), [Form 096](form-096-mapping.html) and [Form 097](form-097-mapping.html) mapping pages and examples, which already sent this identifier, now describe it the same way, and the [medical record number](NamingSystem-medical-record-number-system.html) NamingSystem defines the system as the hospitalization identifier.
 
@@ -19,6 +25,8 @@ The dispensary EpisodeOfCare examples, including Form 027, and the [Narcology](n
 #### Documentation
 
 [Orders](orders.html) is rewritten in the same layout as the other integration pages: a resource diagram and one mapping table per resource, covering the referral, each approval step, the benefit and the discharge summary. The benefit example is now a UZ Core Socioeconomic Observation, as the page describes, the specialist role is held by a urologist with the urologist code, and the national commission step is owned by a national commission organization.
+
+The Integrations menu lists the integrations in alphabetical order.
 
 ### Version 0.14.0
 

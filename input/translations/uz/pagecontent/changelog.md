@@ -2,6 +2,10 @@
 
 #### Qo'shildi
 
+<!-- CORE-RELEASE #200 -->
+
+066-shakl uchun DMED tokenlari kod tizimlari va [ConceptMap'lar](form-066-mapping.html) tibbiy yordam shakli, yetkazish muddati, o'rin turi, chiqarishdagi holat, to'lov turi, ijtimoiy holat, imtiyoz toifasi va silga qarshi dorilarga chidamlilikni hujjat yuboradigan kodlarga moslaydi. Davolash natijasi va tashxis turi 003 va 027-shakllar xaritalaridan foydalanadi. DMED `insurance_17_decree` yagona umumiy PF-17 moliyalashtirish kodi `covtp-0001-00015` ga moslashtiriladi; aniq jamg'arma manbadan taxmin qilinmaydi.
+
 [Procedure priority](ValueSet-procedure-priority-vs.html) operatsiyani HL7 v2 0418 jadvalining `1` va `2` kodlari bilan asosiy yoki yondosh deb belgilaydi, rus va o'zbek tillaridagi [tarjimalari](CodeSystem-procedure-priority-cs.html) bilan. [Surgical procedure](StructureDefinition-form-066-surgical-procedure.html) uni ixtiyoriy `category[priority]` kesimida uzatadi, [066-shakl](form-066-mapping.html) moslashtirishi esa uni asosiy va yondosh operatsiyalar uchun to'ldiradi.
 
 #### O'zgartirildi
@@ -14,9 +18,13 @@
 
 Dispanser hisobi EpisodeOfCare misollari, jumladan 027-shakl, hamda [Narkologiya](narcology.html), [Psixiatriya](psychiatry.html) va [Gepatit](hepatitis.html) hisob epizodlari `mserv-0001-00004` (Davolash xizmatlari) yoki `mserv-0001-00001` o'rniga alohida Core `chr-0130-0001` (Dispanser kuzatuvi) turidan foydalanadi.
 
+[Donorni chetlatish sabablari](CodeSystem-donor-deferral-reason-cs.html) ro'yxatiga `donrsn-0001-00042` «Probirkani qabul qilishdan rad etish» kodi qo'shildi.
+
 [ServiceRequest treatment bases](CodeSystem-orders-service-request-basis-cs.html) taqdim etilgan DHP ro'yxati asosida yangilandi, unda mavjud bo'lmagan 48 ta kod foydalanishdan chiqarildi, shuning uchun ular yangi ma'lumotlarda ishlatilmaydi. Yangi [DMED manba kodlari](CodeSystem-dmed-orders-service-request-basis-cs.html), ularning [qiymatlar to'plami](ValueSet-dmed-orders-service-request-basis-vs.html) va [ConceptMap](ConceptMap-dmed-orders-service-request-basis-to-dhp.html) DMED davolash asoslarini DHP kodlariga moslashtiradi.
 
 #### Hujjatlashtirish
+
+Integrations menyusidagi integratsiyalar alifbo tartibida joylashtirildi.
 
 [Orders](orders.html) sahifasi boshqa integratsiya sahifalari shaklida qayta yozildi: resurslar diagrammasi va har bir resurs uchun bitta moslik jadvali - yo'llanma, har bir tasdiqlash bosqichi, imtiyoz va chiqish epikrizi. Imtiyoz misoli endi sahifada tavsiflanganidek UZ Core ijtimoiy-iqtisodiy kuzatuvi hisoblanadi, mutaxassis rolini urolog kodi bilan urolog egallaydi, respublika komissiyasi bosqichi esa respublika komissiyasi tashkilotiga tegishli.
 
