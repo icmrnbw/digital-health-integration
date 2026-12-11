@@ -97,7 +97,7 @@ ConceptMap [причин отмены DMED](ConceptMap-dmed-prescription-cancell
 | :--- | :--- | :--- | :--- |
 | Торговое наименование DMED | - | `48210` | `identifier[dmedMedication]` |
 | Группа упаковок реестра | - | `102345` | `identifier[uzpharmBoxGroupID]` |
-| Позиция склада отделения | - | `222`, из [example-prescription-course-medication](Medication-example-prescription-course-medication.html) | `identifier` с системой `https://dhp.uz/fhir/core/sid/doc/uz/dmed-treatment-item` |
+| Позиция склада отделения | - | `222`, из [example-prescription-course-medication](Medication-example-prescription-course-medication.html) | `identifier` с системой `https://dhp.uz/fhir/core/sid/prd/uz/dmed-treatment-item` |
 | Лекарство | [MedicationClassificationVS](https://dhp.uz/fhir/core/ValueSet-medication-classification-vs.html) | `inn-medication-name-cs#005325` (парацетамол) (обязательно) | `code` |
 | Статус | [MedicationStatusVS](https://dhp.uz/fhir/core/ValueSet-medication-status-vs.html) | `active` (обязательно) | `status` |
 | Лекарственная форма | [MedicationDoseFormVS](https://dhp.uz/fhir/core/ValueSet-medication-doseform-vs.html) | `medication-doseform-cs#TAB101` (таблетки) (обязательно) | `doseForm` |

@@ -97,7 +97,7 @@ Misol: [example-prescription-medication](Medication-example-prescription-medicat
 | :--- | :--- | :--- | :--- |
 | DMED savdo nomi | - | `48210` | `identifier[dmedMedication]` |
 | Reyestr qadoq guruhi | - | `102345` | `identifier[uzpharmBoxGroupID]` |
-| Bo'lim ombori pozitsiyasi | - | `222`, [example-prescription-course-medication](Medication-example-prescription-course-medication.html) dan | `https://dhp.uz/fhir/core/sid/doc/uz/dmed-treatment-item` tizimli `identifier` |
+| Bo'lim ombori pozitsiyasi | - | `222`, [example-prescription-course-medication](Medication-example-prescription-course-medication.html) dan | `https://dhp.uz/fhir/core/sid/prd/uz/dmed-treatment-item` tizimli `identifier` |
 | Dori | [MedicationClassificationVS](https://dhp.uz/fhir/core/ValueSet-medication-classification-vs.html) | `inn-medication-name-cs#005325` (paratsetamol) (majburiy) | `code` |
 | Holat | [MedicationStatusVS](https://dhp.uz/fhir/core/ValueSet-medication-status-vs.html) | `active` (majburiy) | `status` |
 | Dori shakli | [MedicationDoseFormVS](https://dhp.uz/fhir/core/ValueSet-medication-doseform-vs.html) | `medication-doseform-cs#TAB101` (tabletkalar) (majburiy) | `doseForm` |

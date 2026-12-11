@@ -36,7 +36,7 @@ Description: "Medication administration performed by healthcare personnel in a D
 * encounter MS
 * encounter ^comment = "The appointment Encounter the treatment course was created in, when DHP has it. Not sent for courses without an appointment."
 * occurence[x] only dateTime
-* occurenceDateTime 1..1 MS
+* occurenceDateTime MS
 * recorded 1..1 MS
 * performer 1..* MS
 * performer.actor only CodeableReference(UZCorePractitionerRole)

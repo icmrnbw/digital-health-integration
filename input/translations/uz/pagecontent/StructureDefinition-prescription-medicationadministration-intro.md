@@ -14,7 +14,7 @@ Har bir dori yuborishda quyidagilar bo'lishi shart:
 - har biri o'zining qat'iy `system` i va `value` ga ega uchta identifikator: dori yuborish (`use` `official` bilan), davolash kursi va kurs buyurtmasi;
 - `status`, `medication` va bemor ([Patient](https://dhp.uz/fhir/core/uz/StructureDefinition-uz-core-patient.html), `subject`);
 - doza yuborilgan vaqt (`occurenceDateTime`) va qayd etilgan vaqt (`recorded`);
-- dozani kim yuborgani (`performer.actor`, [PractitionerRole](https://dhp.uz/fhir/core/uz/StructureDefinition-uz-core-practitionerrole.html));
+- dozani kim yuborgani (`performer.actor`, [PractitionerRole](https://dhp.uz/fhir/core/uz/StructureDefinition-uz-core-practitioner-role.html));
 - yuborish yo'li (`route`) va doza (`value`, `unit`, `system` va `code`) bilan `dosage`.
 
 #### Har bir Prescription MedicationAdministration quyidagilarni qo'llab-quvvatlashi shart

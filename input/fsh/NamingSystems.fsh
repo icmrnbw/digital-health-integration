@@ -382,6 +382,7 @@ Description: "Identifier of a DMED ward stock item administered in a treatment c
 * date = "2026-12-01"
 * publisher = "Uzinfocom"
 * responsible = "DMED"
+* description = "DMED ward stock item identifier. The value is the DMED ID of the stock item, which represents one batch of a medicine."
 * jurisdiction = urn:iso:std:iso:3166#UZ "Uzbekistan"
 * uniqueId[0].type = #uri
 * uniqueId[=].value = $dmed-treatment-item-id

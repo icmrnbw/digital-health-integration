@@ -15,7 +15,7 @@ Har bir Provenance da quyidagilar bo'lishi shart:
 - imzolash vaqti (`occurredDateTime`) va qayd etilgan vaqt (`recorded`);
 - [UZ Core provenance faoliyat turlari](https://dhp.uz/fhir/core/uz/ValueSet-provenance-activity-types-vs.html) dan faoliyat (`activity`);
 - bemor (`patient`);
-- `type` va `who` dagi [PractitionerRole](https://dhp.uz/fhir/core/uz/StructureDefinition-uz-core-practitionerrole.html) bilan kamida bitta ishtirokchi (`agent`).
+- `type` va `who` dagi [PractitionerRole](https://dhp.uz/fhir/core/uz/StructureDefinition-uz-core-practitioner-role.html) bilan kamida bitta ishtirokchi (`agent`).
 
 `signature` yuborilganda unda `type`, `when`, `who`, `targetFormat`, `sigFormat` va `data` bo'lishi shart.
 

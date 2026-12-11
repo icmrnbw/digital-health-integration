@@ -15,7 +15,7 @@ Prescription Provenance фиксирует подпись врача под од
 - время подписания (`occurredDateTime`) и время записи (`recorded`);
 - вид деятельности (`activity`) из [видов деятельности provenance UZ Core](https://dhp.uz/fhir/core/ru/ValueSet-provenance-activity-types-vs.html);
 - пациента (`patient`);
-- хотя бы одного участника (`agent`) с `type` и [PractitionerRole](https://dhp.uz/fhir/core/ru/StructureDefinition-uz-core-practitionerrole.html) в `who`.
+- хотя бы одного участника (`agent`) с `type` и [PractitionerRole](https://dhp.uz/fhir/core/ru/StructureDefinition-uz-core-practitioner-role.html) в `who`.
 
 Если передаётся `signature`, она должна содержать `type`, `when`, `who`, `targetFormat`, `sigFormat` и `data`.
 

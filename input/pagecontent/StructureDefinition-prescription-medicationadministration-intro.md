@@ -12,7 +12,7 @@ Each administration must have:
 - three identifiers, each with its fixed `system` and a `value`: the administration (with `use` `official`), the treatment course and the course order;
 - a `status`, the `medication` and the [Patient](https://dhp.uz/fhir/core/en/StructureDefinition-uz-core-patient.html) (`subject`);
 - when the dose was given (`occurenceDateTime`) and recorded (`recorded`);
-- who gave it (`performer.actor`, a [PractitionerRole](https://dhp.uz/fhir/core/en/StructureDefinition-uz-core-practitionerrole.html));
+- who gave it (`performer.actor`, a [PractitionerRole](https://dhp.uz/fhir/core/en/StructureDefinition-uz-core-practitioner-role.html));
 - the `dosage` with a `route` and the dose (`value`, `unit`, `system` and `code`).
 
 #### Each Prescription MedicationAdministration Must Support

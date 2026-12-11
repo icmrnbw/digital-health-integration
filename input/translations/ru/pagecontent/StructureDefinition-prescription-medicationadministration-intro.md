@@ -14,7 +14,7 @@ Prescription MedicationAdministration фиксирует дозу, котору�
 - три идентификатора, каждый со своей фиксированной `system` и `value`: введения (с `use` `official`), курса лечения и назначения курса;
 - `status`, `medication` и пациента ([Patient](https://dhp.uz/fhir/core/ru/StructureDefinition-uz-core-patient.html), `subject`);
 - время введения дозы (`occurenceDateTime`) и время записи (`recorded`);
-- кто ввёл дозу (`performer.actor`, [PractitionerRole](https://dhp.uz/fhir/core/ru/StructureDefinition-uz-core-practitionerrole.html));
+- кто ввёл дозу (`performer.actor`, [PractitionerRole](https://dhp.uz/fhir/core/ru/StructureDefinition-uz-core-practitioner-role.html));
 - `dosage` с путём введения (`route`) и дозой (`value`, `unit`, `system` и `code`).
 
 #### Каждый Prescription MedicationAdministration должен поддерживать

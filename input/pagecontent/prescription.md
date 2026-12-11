@@ -95,7 +95,7 @@ Example: [example-prescription-medication](Medication-example-prescription-medic
 | :--- | :--- | :--- | :--- |
 | DMED trade name | - | `48210` | `identifier[dmedMedication]` |
 | Registry box group | - | `102345` | `identifier[uzpharmBoxGroupID]` |
-| Ward stock item | - | `222`, from [example-prescription-course-medication](Medication-example-prescription-course-medication.html) | `identifier` with system `https://dhp.uz/fhir/core/sid/doc/uz/dmed-treatment-item` |
+| Ward stock item | - | `222`, from [example-prescription-course-medication](Medication-example-prescription-course-medication.html) | `identifier` with system `https://dhp.uz/fhir/core/sid/prd/uz/dmed-treatment-item` |
 | Medicine | [MedicationClassificationVS](https://dhp.uz/fhir/core/ValueSet-medication-classification-vs.html) | `inn-medication-name-cs#005325` (paracetamol) (required) | `code` |
 | Status | [MedicationStatusVS](https://dhp.uz/fhir/core/ValueSet-medication-status-vs.html) | `active` (required) | `status` |
 | Dose form | [MedicationDoseFormVS](https://dhp.uz/fhir/core/ValueSet-medication-doseform-vs.html) | `medication-doseform-cs#TAB101` (tablets) (required) | `doseForm` |

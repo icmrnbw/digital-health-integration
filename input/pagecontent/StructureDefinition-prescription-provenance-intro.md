@@ -13,7 +13,7 @@ Each Provenance must have:
 - when the signing happened (`occurredDateTime`) and when it was recorded (`recorded`);
 - the activity (`activity`) from the [UZ Core provenance activity types](https://dhp.uz/fhir/core/en/ValueSet-provenance-activity-types-vs.html);
 - the patient (`patient`);
-- at least one `agent` with its `type` and the [PractitionerRole](https://dhp.uz/fhir/core/en/StructureDefinition-uz-core-practitionerrole.html) in `who`.
+- at least one `agent` with its `type` and the [PractitionerRole](https://dhp.uz/fhir/core/en/StructureDefinition-uz-core-practitioner-role.html) in `who`.
 
 When a `signature` is sent, it must have its `type`, `when`, `who`, `targetFormat`, `sigFormat` and `data`.
 
