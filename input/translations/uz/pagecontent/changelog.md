@@ -2,6 +2,10 @@
 
 #### Qo'shildi
 
+<!-- CORE-RELEASE #200 -->
+
+066-shakl uchun DMED tokenlari kod tizimlari va [ConceptMap'lar](form-066-mapping.html) tibbiy yordam shakli, yetkazish muddati, o'rin turi, chiqarishdagi holat, to'lov turi, ijtimoiy holat, imtiyoz toifasi va silga qarshi dorilarga chidamlilikni hujjat yuboradigan kodlarga moslaydi. Davolash natijasi va tashxis turi 003 va 027-shakllar xaritalaridan foydalanadi. DMED `insurance_17_decree` yagona umumiy PF-17 moliyalashtirish kodi `covtp-0001-00015` ga moslashtiriladi; aniq jamg'arma manbadan taxmin qilinmaydi.
+
 [Farmatsevtika qo'mitasi reyestri ATX kodlari xaritasi](ConceptMap-pharmcom-registry-atc-to-who-atc-cm.html) WHO ATC 2026 da yo'q 76 ta [eskirgan reyestr ATX kodini](CodeSystem-pharmcom-registry-atc-cs.html) joriy WHO ATC kodlari bilan bog'laydi.
 
 [Farmatsevtika qo'mitasi reyestri dori shakllari xaritasi](ConceptMap-pharmcom-registry-dose-form-to-medication-doseform-cm.html) reyestrning 650 ta dori shaklini UZ Core dori shakllari bilan bog'laydi.
@@ -18,9 +22,13 @@
 
 CI va reliz yig'ishlari Publisher va Jekyll xotirasining birgalikdagi eng yuqori sarfi uchun kamida 8 GiB swap ajratadi; mashina xotirasi va jarayonlarning RSS ko'rsatkichlari yig'ish jurnaliga va diagnostika artefaktiga yoziladi.
 
+[Donorni chetlatish sabablari](CodeSystem-donor-deferral-reason-cs.html) ro'yxatiga `donrsn-0001-00042` «Probirkani qabul qilishdan rad etish» kodi qo'shildi.
+
 [ServiceRequest treatment bases](CodeSystem-orders-service-request-basis-cs.html) taqdim etilgan DHP ro'yxati asosida yangilandi, unda mavjud bo'lmagan 48 ta kod foydalanishdan chiqarildi, shuning uchun ular yangi ma'lumotlarda ishlatilmaydi. Yangi [DMED manba kodlari](CodeSystem-dmed-orders-service-request-basis-cs.html), ularning [qiymatlar to'plami](ValueSet-dmed-orders-service-request-basis-vs.html) va [ConceptMap](ConceptMap-dmed-orders-service-request-basis-to-dhp.html) DMED davolash asoslarini DHP kodlariga moslashtiradi.
 
 #### Hujjatlashtirish
+
+Integrations menyusidagi integratsiyalar alifbo tartibida joylashtirildi.
 
 [Orders](orders.html) sahifasi boshqa integratsiya sahifalari shaklida qayta yozildi: resurslar diagrammasi va har bir resurs uchun bitta moslik jadvali - yo'llanma, har bir tasdiqlash bosqichi, imtiyoz va chiqish epikrizi. Imtiyoz misoli endi sahifada tavsiflanganidek UZ Core ijtimoiy-iqtisodiy kuzatuvi hisoblanadi, mutaxassis rolini urolog kodi bilan urolog egallaydi, respublika komissiyasi bosqichi esa respublika komissiyasi tashkilotiga tegishli.
 
