@@ -51,7 +51,7 @@ Description: "Maps the outdated ATC codes of the Pharmaceutical Committee drug r
 * group[=].element[+].code = #G02CP03
 * group[=].element[=].target[+].code = #G02CX04
 * group[=].element[=].target[=].display = "Cimicifugae rhizoma"
-* group[=].element[=].target[=].relationship = #related-to
+* group[=].element[=].target[=].relationship = #equivalent
 * group[=].element[+].code = #G04BP01
 * group[=].element[=].target[+].code = #G04BX
 * group[=].element[=].target[=].display = "Other urologicals"
@@ -93,9 +93,7 @@ Description: "Maps the outdated ATC codes of the Pharmaceutical Committee drug r
 * group[=].element[=].target[=].display = "ceftriaxone and beta-lactamase inhibitor"
 * group[=].element[=].target[=].relationship = #equivalent
 * group[=].element[+].code = #J03AX
-* group[=].element[=].target[+].code = #A03AX
-* group[=].element[=].target[=].display = "Other drugs for functional gastrointestinal disorders"
-* group[=].element[=].target[=].relationship = #related-to
+* group[=].element[=].noMap = true
 * group[=].element[+].code = #J05AE06
 * group[=].element[=].target[+].code = #J05AR10
 * group[=].element[=].target[=].display = "lopinavir and ritonavir"
