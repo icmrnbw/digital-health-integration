@@ -6,27 +6,30 @@ Description: "ATC codes of the Pharmaceutical Committee drug registry that are n
 * ^language = #en
 * ^publisher = "Uzinfocom"
 
-* #A02DA
-* #A03AD51
-* #A11DB01
-* #B02AB10
-* #B03AC01
-* #B03AC02
-* #B03AC04
-* #B03AC06
-* #C02BC02
-* #G02CP03
-* #G04BP01
-* #G04BP30
-* #G04BX50
-* #J01DA
+// Registry export 2026-11-23, certificate.atcs. Translate Russian where English is missing.
+// Use the recorded composition where a registry label names a different substance or class:
+// B02AB10, C02BC02, J03AX and N06BX23.
+* #A02DA "Carminative drugs"
+* #A03AD51 "Papaverine in combination with other drugs"
+* #A11DB01 "Thiamine (vitamin B1) and pyridoxine (vitamin B6)"
+* #B02AB10 "Gabexate mesilate"
+* #B03AC01 "Dextriferron"
+* #B03AC02 "Iron oxide saccharate"
+* #B03AC04 "FERRI (III) HYDROXYDI POLYMALTOSUM COMPLEXUS"
+* #B03AC06 "ferric oxide dextran"
+* #C02BC02 "Hexamethonium bromide"
+* #G02CP03 "Other herbal medicines used in gynecology. Cimicifugi drug"
+* #G04BP01 "Herbs used to treat urological diseases. bearberry leaves"
+* #G04BP30 "Combination of herbs used to treat urological diseases"
+* #G04BX50 "Various drugs, including combinations"
+* #J01DA "Cephalosporins"
 * #J01DA04 "cefazolin"
 * #J01DA10 "cefotaxime"
-* #J01DA24
+* #J01DA24 "Cefepime"
 * #J01DA32 "cefoperazone and beta-lactamase inhibitor"
 * #J01DA33 "cefpodoxime"
 * #J01DA63 "ceftriaxone and beta-lactamase inhibitor"
-* #J03AX
+* #J03AX "Affinity-purified antibodies to human interferon gamma"
 * #J05AE06 "lopinavir and ritonavir"
 * #J05AF30 "zidovudine and lamivudine"
 * #J05AX12 "dolutegravir"
@@ -72,16 +75,16 @@ Description: "ATC codes of the Pharmaceutical Committee drug registry that are n
 * #L04AA37 "baricitinib"
 * #L04AA52 "ofatumumab"
 * #M02AA96 "dexketoprofen"
-* #N03AA05
+* #N03AA05 "Benzobarbital"
 * #N03AX12 "gabapentin"
 * #N03AX16 "pregabalin"
-* #N06BX23
-* #R05CA50
+* #N06BX23 "Calcium hopantenate"
+* #R05CA50 "Others"
 * #S01AX11 "ofloxacin"
 * #S01AX13 "ciprofloxacin"
 * #S01AX19 "levofloxacin"
 * #S01AX22 "moxifloxacin"
-* #V30
+* #V30 "Other medicines"
 
 ValueSet: PharmcomRegistryAtcVS
 Id: pharmcom-registry-atc-vs
