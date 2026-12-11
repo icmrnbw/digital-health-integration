@@ -217,7 +217,6 @@
             "https://dhp.uz/fhir/core/StructureDefinition/uz-core-patient"
           ]
         },
-        "active": false,
         "identifier": [
           {
             "use": "temp",
