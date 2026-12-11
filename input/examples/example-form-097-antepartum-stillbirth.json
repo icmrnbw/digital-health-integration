@@ -241,6 +241,7 @@
         ],
         "gender": "male",
         "birthDate": "2026-08-16",
+        "deceasedBoolean": true,
         "managingOrganization": {
           "reference": "urn:uuid:09600004-1111-2222-3333-444444444444"
         },
