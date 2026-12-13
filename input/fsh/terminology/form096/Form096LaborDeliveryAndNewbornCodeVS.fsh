@@ -1,6 +1,6 @@
 ValueSet: Form096LaborDeliveryAndNewbornCodeVS
 Id: labor-delivery-and-newborn-code-vs
-Title: "Form 096 Labor, Delivery and Newborn Codes"
+Title: "Form 096 labor, delivery and newborn"
 Description: "Observation.code for the Form 096 labor and newborn fields: time of rupture of membranes, special features of delivery, duration of labor and of each stage, live births and stillbirths in this delivery, and per newborn whether born alive, weight, length, head and chest circumference, general condition and the 1-minute Apgar score; also placenta and membranes completeness, cord length and blood loss. Each newborn is a panel Observation on the mother with the Form 111 code chr-0035-00013 (values from form111-newborn-birth-condition-vs); its members add birth order, sex, delivery method (values from form111-birth-type-vs), fetal complications and death after birth. Also deaths after birth in this delivery, whether the mother needs patronage, and, for Form 097, the hours from rupture of membranes to delivery. Yes/no fields are sent as valueBoolean."
 * insert IntegrationsValueSet(labor-delivery-and-newborn-code-vs)
 * ^status = #draft

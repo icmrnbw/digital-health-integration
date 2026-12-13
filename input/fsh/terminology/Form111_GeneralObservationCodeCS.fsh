@@ -1,6 +1,6 @@
 CodeSystem: Form111_GeneralObservationCodeCS
 Id: form111-general-observation-code-cs
-Title: "Form 111 General Observation Code"
+Title: "Form 111 general observation"
 Description: "Form 111 General Observation Code for clinical documents and other knowledge resources in Uzbekistan integrations. Based on Ministry of Health Order 399."
 * insert OriginalCodeSystemDraft(form111-general-observation-code-cs)
 * ^property[0].code = #status
