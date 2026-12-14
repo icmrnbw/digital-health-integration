@@ -97,7 +97,7 @@ Usage: #definition
 * publisher = "Uzinfocom"
 * responsible = "Uzinfocom"
 * date = "2026-11-23"
-* description = "Number of a medical case: the episode of outpatient visits a medical information system (DMED `medical_case_id`) opens for a patient. Medical case numbers and inpatient record numbers come from different number sequences, so a medical case is never identified in the medical record number system."
+* description = "Number of a medical case: the episode of outpatient visits a medical information system (DMED `medical_case_id`) opens for a patient. Medical case numbers and hospitalization identifiers come from different number sequences, so a medical case is never identified in the medical record number system."
 * jurisdiction = urn:iso:std:iso:3166#UZ "Uzbekistan"
 * usage = "Used in Encounter.identifier of the outpatient visit a Form 027 extract is written from"
 * uniqueId[0].type = #uri
