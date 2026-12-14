@@ -63,6 +63,7 @@ jobs:
           # targetScope value set carries LOINC valueset-supplement extensions; ignoreWarnings can't suppress errors.
           # The same bug fails pharm-0001-0052 4 times in the prescription and administration-method route maps,
           # whose targetScope is core route-code-vs (valueset-supplement extension); the ceiling already covers them.
+          # Fix: https://github.com/hapifhir/org.hl7.fhir.core/pull/2914 - drop these 6 once a publisher ships it.
           MAX_ALLOWED_ERRORS=28
           MAX_ALLOWED_WARNINGS=446
 
