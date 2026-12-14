@@ -15,6 +15,10 @@ Description: "Example of Form 096 (Tug'ruq tibbiy kartasi) represented as a FHIR
 * entry[=].resource = composition-096-001
 * entry[+].fullUrl = "urn:uuid:09600002-1111-2222-3333-444444444444"
 * entry[=].resource = patient-096-mother
+* entry[+].fullUrl = "urn:uuid:09600300-1111-2222-3333-444444444444"
+* entry[=].resource = patient-096-newborn-one
+* entry[+].fullUrl = "urn:uuid:09600301-1111-2222-3333-444444444444"
+* entry[=].resource = patient-096-newborn-two
 * entry[+].fullUrl = "urn:uuid:09600003-1111-2222-3333-444444444444"
 * entry[=].resource = encounter-096-001
 * entry[+].fullUrl = "urn:uuid:09600004-1111-2222-3333-444444444444"
@@ -440,7 +444,9 @@ Usage: #inline
 
 * section[newbornDeliveryRecord].title = "Newborn delivery record"
 * section[newbornDeliveryRecord].code = $loinc#57075-4 "Newborn delivery information"
-* section[newbornDeliveryRecord].entry[0] = Reference(urn:uuid:09600009-1111-2222-3333-444444444444)
+* section[newbornDeliveryRecord].entry[0] = Reference(urn:uuid:09600300-1111-2222-3333-444444444444)
+* section[newbornDeliveryRecord].entry[+] = Reference(urn:uuid:09600301-1111-2222-3333-444444444444)
+* section[newbornDeliveryRecord].entry[+] = Reference(urn:uuid:09600009-1111-2222-3333-444444444444)
 * section[newbornDeliveryRecord].entry[+] = Reference(urn:uuid:09600010-1111-2222-3333-444444444444)
 * section[newbornDeliveryRecord].entry[+] = Reference(urn:uuid:09600093-1111-2222-3333-444444444444)
 * section[newbornDeliveryRecord].entry[+] = Reference(urn:uuid:09600094-1111-2222-3333-444444444444)
@@ -664,13 +670,46 @@ Usage: #inline
 * code = $occupation-cs#3222.1
 
 
+Instance: patient-096-newborn-one
+InstanceOf: UZCorePatient
+Usage: #inline
+* language = #en
+// Live-born twin whose PINFL was issued before the record was sent.
+* active = true
+* identifier[nationalId].value = "51608260100012"
+* name.use = #official
+* name.text = "Karimov Timur"
+* name.family = "Karimov"
+* name.given = "Timur"
+* gender = #male
+* birthDate = "2026-08-16"
+* multipleBirthInteger = 1
+* managingOrganization = Reference(urn:uuid:09600004-1111-2222-3333-444444444444)
+
+
+Instance: patient-096-newborn-two
+InstanceOf: UZCorePatient
+Usage: #inline
+* language = #en
+* active = true
+* identifier[nationalId].value = "61608260100024"
+* name.use = #official
+* name.text = "Karimova Madina"
+* name.family = "Karimova"
+* name.given = "Madina"
+* gender = #female
+* birthDate = "2026-08-16"
+* multipleBirthInteger = 2
+* managingOrganization = Reference(urn:uuid:09600004-1111-2222-3333-444444444444)
+
+
 Instance: observation-096-newborn-one-sex
 InstanceOf: UZCoreObservation
 Usage: #inline
 * language = #en
 * status = #final
 * code = $loinc#76689-9 "Sex assigned at birth"
-* subject = Reference(urn:uuid:09600002-1111-2222-3333-444444444444)
+* subject = Reference(urn:uuid:09600300-1111-2222-3333-444444444444)
 * encounter = Reference(urn:uuid:09600003-1111-2222-3333-444444444444)
 * effectiveDateTime = "2026-08-16T12:20:00+05:00"
 * performer = Reference(urn:uuid:09600008-1111-2222-3333-444444444444)
@@ -683,7 +722,7 @@ Usage: #inline
 * language = #en
 * status = #final
 * code = $loinc#76689-9 "Sex assigned at birth"
-* subject = Reference(urn:uuid:09600002-1111-2222-3333-444444444444)
+* subject = Reference(urn:uuid:09600301-1111-2222-3333-444444444444)
 * encounter = Reference(urn:uuid:09600003-1111-2222-3333-444444444444)
 * effectiveDateTime = "2026-08-16T12:27:00+05:00"
 * performer = Reference(urn:uuid:09600008-1111-2222-3333-444444444444)
@@ -1820,15 +1859,15 @@ Usage: #inline
 * valueCodeableConcept = $sct#385669000 "Successful"
 
 
-// Newborn one: a panel on the mother (code chr-0035-00013) whose hasMember lists this child's facts.
-// Every member has the mother as subject; Form 096 sends no Patient for the child.
+// Newborn one: a panel (code chr-0035-00013) whose hasMember lists this child's facts.
+// The child has a PINFL, so the panel and every member have the child's Patient as subject.
 Instance: observation-096-newborn-one-birth-status
 InstanceOf: UZCoreObservation
 Usage: #inline
 * language = #en
 * status = #final
 * code = $form111-general-obs-cs#chr-0035-00013 "Live/stillbirth status"
-* subject = Reference(urn:uuid:09600002-1111-2222-3333-444444444444)
+* subject = Reference(urn:uuid:09600300-1111-2222-3333-444444444444)
 * encounter = Reference(urn:uuid:09600003-1111-2222-3333-444444444444)
 * effectiveDateTime = "2026-08-16T12:20:00+05:00"
 * performer = Reference(urn:uuid:09600008-1111-2222-3333-444444444444)
@@ -1856,7 +1895,7 @@ Usage: #inline
 * language = #en
 * status = #final
 * code = $sct#271692001 "Presentation of fetus"
-* subject = Reference(urn:uuid:09600002-1111-2222-3333-444444444444)
+* subject = Reference(urn:uuid:09600300-1111-2222-3333-444444444444)
 * encounter = Reference(urn:uuid:09600003-1111-2222-3333-444444444444)
 * effectiveDateTime = "2026-08-16T12:20:00+05:00"
 * performer = Reference(urn:uuid:09600008-1111-2222-3333-444444444444)
@@ -1869,7 +1908,7 @@ Usage: #inline
 * language = #en
 * status = #final
 * code = $loinc#8339-4 "Birth weight Measured"
-* subject = Reference(urn:uuid:09600002-1111-2222-3333-444444444444)
+* subject = Reference(urn:uuid:09600300-1111-2222-3333-444444444444)
 * encounter = Reference(urn:uuid:09600003-1111-2222-3333-444444444444)
 * effectiveDateTime = "2026-08-16T12:20:00+05:00"
 * performer = Reference(urn:uuid:09600008-1111-2222-3333-444444444444)
@@ -1882,7 +1921,7 @@ Usage: #inline
 * language = #en
 * status = #final
 * code = $loinc#89269-5 "Body height Measured --at birth"
-* subject = Reference(urn:uuid:09600002-1111-2222-3333-444444444444)
+* subject = Reference(urn:uuid:09600300-1111-2222-3333-444444444444)
 * encounter = Reference(urn:uuid:09600003-1111-2222-3333-444444444444)
 * effectiveDateTime = "2026-08-16T12:20:00+05:00"
 * performer = Reference(urn:uuid:09600008-1111-2222-3333-444444444444)
@@ -1895,7 +1934,7 @@ Usage: #inline
 * language = #en
 * status = #final
 * code = $loinc#9843-4 "Head Occipital-frontal circumference"
-* subject = Reference(urn:uuid:09600002-1111-2222-3333-444444444444)
+* subject = Reference(urn:uuid:09600300-1111-2222-3333-444444444444)
 * encounter = Reference(urn:uuid:09600003-1111-2222-3333-444444444444)
 * effectiveDateTime = "2026-08-16T12:20:00+05:00"
 * performer = Reference(urn:uuid:09600008-1111-2222-3333-444444444444)
@@ -1909,7 +1948,7 @@ Usage: #inline
 * language = #en
 * status = #final
 * code = $sct#248366000 "Chest circumference"
-* subject = Reference(urn:uuid:09600002-1111-2222-3333-444444444444)
+* subject = Reference(urn:uuid:09600300-1111-2222-3333-444444444444)
 * encounter = Reference(urn:uuid:09600003-1111-2222-3333-444444444444)
 * effectiveDateTime = "2026-08-16T12:20:00+05:00"
 * performer = Reference(urn:uuid:09600008-1111-2222-3333-444444444444)
@@ -1922,7 +1961,7 @@ Usage: #inline
 * language = #en
 * status = #final
 * code = $form111-assessment-obs-cs#chr-0005-00003 "General condition"
-* subject = Reference(urn:uuid:09600002-1111-2222-3333-444444444444)
+* subject = Reference(urn:uuid:09600300-1111-2222-3333-444444444444)
 * encounter = Reference(urn:uuid:09600003-1111-2222-3333-444444444444)
 * effectiveDateTime = "2026-08-16T12:20:00+05:00"
 * performer = Reference(urn:uuid:09600008-1111-2222-3333-444444444444)
@@ -1936,7 +1975,7 @@ Usage: #inline
 * language = #en
 * status = #final
 * code = $loinc#9272-6 "1 minute Apgar Score"
-* subject = Reference(urn:uuid:09600002-1111-2222-3333-444444444444)
+* subject = Reference(urn:uuid:09600300-1111-2222-3333-444444444444)
 * encounter = Reference(urn:uuid:09600003-1111-2222-3333-444444444444)
 * effectiveDateTime = "2026-08-16T12:20:00+05:00"
 * performer = Reference(urn:uuid:09600008-1111-2222-3333-444444444444)
@@ -1949,7 +1988,7 @@ Usage: #inline
 * language = #en
 * status = #final
 * code = $sct#249194006 "Length of umbilical cord"
-* subject = Reference(urn:uuid:09600002-1111-2222-3333-444444444444)
+* subject = Reference(urn:uuid:09600300-1111-2222-3333-444444444444)
 * encounter = Reference(urn:uuid:09600003-1111-2222-3333-444444444444)
 * effectiveDateTime = "2026-08-16T12:20:00+05:00"
 * performer = Reference(urn:uuid:09600008-1111-2222-3333-444444444444)
@@ -1963,7 +2002,7 @@ Usage: #inline
 * language = #en
 * status = #final
 * code.text = "Umbilical cord entanglement"
-* subject = Reference(urn:uuid:09600002-1111-2222-3333-444444444444)
+* subject = Reference(urn:uuid:09600300-1111-2222-3333-444444444444)
 * encounter = Reference(urn:uuid:09600003-1111-2222-3333-444444444444)
 * effectiveDateTime = "2026-08-16T12:20:00+05:00"
 * performer = Reference(urn:uuid:09600008-1111-2222-3333-444444444444)
@@ -1976,7 +2015,7 @@ Usage: #inline
 * language = #en
 * status = #final
 * code.text = "Umbilical cord characteristics"
-* subject = Reference(urn:uuid:09600002-1111-2222-3333-444444444444)
+* subject = Reference(urn:uuid:09600300-1111-2222-3333-444444444444)
 * encounter = Reference(urn:uuid:09600003-1111-2222-3333-444444444444)
 * effectiveDateTime = "2026-08-16T12:20:00+05:00"
 * performer = Reference(urn:uuid:09600008-1111-2222-3333-444444444444)
@@ -1989,7 +2028,7 @@ Usage: #inline
 * language = #en
 * status = #final
 * code = $form096-newborn-eye-prophylaxis-cs#chr-0085-0001 "Neonatal ocular prophylaxis against gonococcal ophthalmia"
-* subject = Reference(urn:uuid:09600002-1111-2222-3333-444444444444)
+* subject = Reference(urn:uuid:09600300-1111-2222-3333-444444444444)
 * encounter = Reference(urn:uuid:09600003-1111-2222-3333-444444444444)
 * effectiveDateTime = "2026-08-16T12:28:00+05:00"
 * performer = Reference(urn:uuid:09600008-1111-2222-3333-444444444444)
@@ -2003,7 +2042,7 @@ Usage: #inline
 * language = #en
 * status = #final
 * code = $form111-general-obs-cs#chr-0035-00013 "Live/stillbirth status"
-* subject = Reference(urn:uuid:09600002-1111-2222-3333-444444444444)
+* subject = Reference(urn:uuid:09600301-1111-2222-3333-444444444444)
 * encounter = Reference(urn:uuid:09600003-1111-2222-3333-444444444444)
 * effectiveDateTime = "2026-08-16T12:27:00+05:00"
 * performer = Reference(urn:uuid:09600008-1111-2222-3333-444444444444)
@@ -2031,7 +2070,7 @@ Usage: #inline
 * language = #en
 * status = #final
 * code = $sct#271692001 "Presentation of fetus"
-* subject = Reference(urn:uuid:09600002-1111-2222-3333-444444444444)
+* subject = Reference(urn:uuid:09600301-1111-2222-3333-444444444444)
 * encounter = Reference(urn:uuid:09600003-1111-2222-3333-444444444444)
 * effectiveDateTime = "2026-08-16T12:27:00+05:00"
 * performer = Reference(urn:uuid:09600008-1111-2222-3333-444444444444)
@@ -2044,7 +2083,7 @@ Usage: #inline
 * language = #en
 * status = #final
 * code = $loinc#8339-4 "Birth weight Measured"
-* subject = Reference(urn:uuid:09600002-1111-2222-3333-444444444444)
+* subject = Reference(urn:uuid:09600301-1111-2222-3333-444444444444)
 * encounter = Reference(urn:uuid:09600003-1111-2222-3333-444444444444)
 * effectiveDateTime = "2026-08-16T12:27:00+05:00"
 * performer = Reference(urn:uuid:09600008-1111-2222-3333-444444444444)
@@ -2057,7 +2096,7 @@ Usage: #inline
 * language = #en
 * status = #final
 * code = $loinc#89269-5 "Body height Measured --at birth"
-* subject = Reference(urn:uuid:09600002-1111-2222-3333-444444444444)
+* subject = Reference(urn:uuid:09600301-1111-2222-3333-444444444444)
 * encounter = Reference(urn:uuid:09600003-1111-2222-3333-444444444444)
 * effectiveDateTime = "2026-08-16T12:27:00+05:00"
 * performer = Reference(urn:uuid:09600008-1111-2222-3333-444444444444)
@@ -2070,7 +2109,7 @@ Usage: #inline
 * language = #en
 * status = #final
 * code = $loinc#9843-4 "Head Occipital-frontal circumference"
-* subject = Reference(urn:uuid:09600002-1111-2222-3333-444444444444)
+* subject = Reference(urn:uuid:09600301-1111-2222-3333-444444444444)
 * encounter = Reference(urn:uuid:09600003-1111-2222-3333-444444444444)
 * effectiveDateTime = "2026-08-16T12:27:00+05:00"
 * performer = Reference(urn:uuid:09600008-1111-2222-3333-444444444444)
@@ -2084,7 +2123,7 @@ Usage: #inline
 * language = #en
 * status = #final
 * code = $sct#248366000 "Chest circumference"
-* subject = Reference(urn:uuid:09600002-1111-2222-3333-444444444444)
+* subject = Reference(urn:uuid:09600301-1111-2222-3333-444444444444)
 * encounter = Reference(urn:uuid:09600003-1111-2222-3333-444444444444)
 * effectiveDateTime = "2026-08-16T12:27:00+05:00"
 * performer = Reference(urn:uuid:09600008-1111-2222-3333-444444444444)
@@ -2097,7 +2136,7 @@ Usage: #inline
 * language = #en
 * status = #final
 * code = $form111-assessment-obs-cs#chr-0005-00003 "General condition"
-* subject = Reference(urn:uuid:09600002-1111-2222-3333-444444444444)
+* subject = Reference(urn:uuid:09600301-1111-2222-3333-444444444444)
 * encounter = Reference(urn:uuid:09600003-1111-2222-3333-444444444444)
 * effectiveDateTime = "2026-08-16T12:27:00+05:00"
 * performer = Reference(urn:uuid:09600008-1111-2222-3333-444444444444)
@@ -2111,7 +2150,7 @@ Usage: #inline
 * language = #en
 * status = #final
 * code = $loinc#9272-6 "1 minute Apgar Score"
-* subject = Reference(urn:uuid:09600002-1111-2222-3333-444444444444)
+* subject = Reference(urn:uuid:09600301-1111-2222-3333-444444444444)
 * encounter = Reference(urn:uuid:09600003-1111-2222-3333-444444444444)
 * effectiveDateTime = "2026-08-16T12:27:00+05:00"
 * performer = Reference(urn:uuid:09600008-1111-2222-3333-444444444444)
@@ -2124,7 +2163,7 @@ Usage: #inline
 * language = #en
 * status = #final
 * code = $sct#249194006 "Length of umbilical cord"
-* subject = Reference(urn:uuid:09600002-1111-2222-3333-444444444444)
+* subject = Reference(urn:uuid:09600301-1111-2222-3333-444444444444)
 * encounter = Reference(urn:uuid:09600003-1111-2222-3333-444444444444)
 * effectiveDateTime = "2026-08-16T12:27:00+05:00"
 * performer = Reference(urn:uuid:09600008-1111-2222-3333-444444444444)
@@ -2137,7 +2176,7 @@ Usage: #inline
 * language = #en
 * status = #final
 * code.text = "Umbilical cord entanglement"
-* subject = Reference(urn:uuid:09600002-1111-2222-3333-444444444444)
+* subject = Reference(urn:uuid:09600301-1111-2222-3333-444444444444)
 * encounter = Reference(urn:uuid:09600003-1111-2222-3333-444444444444)
 * effectiveDateTime = "2026-08-16T12:27:00+05:00"
 * performer = Reference(urn:uuid:09600008-1111-2222-3333-444444444444)
@@ -2150,7 +2189,7 @@ Usage: #inline
 * language = #en
 * status = #final
 * code.text = "Umbilical cord characteristics"
-* subject = Reference(urn:uuid:09600002-1111-2222-3333-444444444444)
+* subject = Reference(urn:uuid:09600301-1111-2222-3333-444444444444)
 * encounter = Reference(urn:uuid:09600003-1111-2222-3333-444444444444)
 * effectiveDateTime = "2026-08-16T12:27:00+05:00"
 * performer = Reference(urn:uuid:09600008-1111-2222-3333-444444444444)
@@ -2163,7 +2202,7 @@ Usage: #inline
 * language = #en
 * status = #final
 * code = $form096-newborn-eye-prophylaxis-cs#chr-0085-0001 "Neonatal ocular prophylaxis against gonococcal ophthalmia"
-* subject = Reference(urn:uuid:09600002-1111-2222-3333-444444444444)
+* subject = Reference(urn:uuid:09600301-1111-2222-3333-444444444444)
 * encounter = Reference(urn:uuid:09600003-1111-2222-3333-444444444444)
 * effectiveDateTime = "2026-08-16T12:34:00+05:00"
 * performer = Reference(urn:uuid:09600008-1111-2222-3333-444444444444)
@@ -2485,7 +2524,7 @@ Usage: #inline
 * language = #en
 * status = #final
 * code = $loinc#73771-8 "Birth order"
-* subject = Reference(urn:uuid:09600002-1111-2222-3333-444444444444)
+* subject = Reference(urn:uuid:09600300-1111-2222-3333-444444444444)
 * encounter = Reference(urn:uuid:09600003-1111-2222-3333-444444444444)
 * effectiveDateTime = "2026-08-16T12:20:00+05:00"
 * performer = Reference(urn:uuid:09600008-1111-2222-3333-444444444444)
@@ -2498,7 +2537,7 @@ Usage: #inline
 * language = #en
 * status = #final
 * code = $loinc#57071-3 "Obstetric delivery method"
-* subject = Reference(urn:uuid:09600002-1111-2222-3333-444444444444)
+* subject = Reference(urn:uuid:09600300-1111-2222-3333-444444444444)
 * encounter = Reference(urn:uuid:09600003-1111-2222-3333-444444444444)
 * effectiveDateTime = "2026-08-16T12:20:00+05:00"
 * performer = Reference(urn:uuid:09600008-1111-2222-3333-444444444444)
@@ -2511,7 +2550,7 @@ Usage: #inline
 * language = #en
 * status = #final
 * code = $form111-general-obs-cs#chr-0035-00029 "Fetal complications"
-* subject = Reference(urn:uuid:09600002-1111-2222-3333-444444444444)
+* subject = Reference(urn:uuid:09600300-1111-2222-3333-444444444444)
 * encounter = Reference(urn:uuid:09600003-1111-2222-3333-444444444444)
 * effectiveDateTime = "2026-08-16T12:20:00+05:00"
 * performer = Reference(urn:uuid:09600008-1111-2222-3333-444444444444)
@@ -2524,7 +2563,7 @@ Usage: #inline
 * language = #en
 * status = #final
 * code = $loinc#73771-8 "Birth order"
-* subject = Reference(urn:uuid:09600002-1111-2222-3333-444444444444)
+* subject = Reference(urn:uuid:09600301-1111-2222-3333-444444444444)
 * encounter = Reference(urn:uuid:09600003-1111-2222-3333-444444444444)
 * effectiveDateTime = "2026-08-16T12:27:00+05:00"
 * performer = Reference(urn:uuid:09600008-1111-2222-3333-444444444444)
@@ -2537,7 +2576,7 @@ Usage: #inline
 * language = #en
 * status = #final
 * code = $loinc#57071-3 "Obstetric delivery method"
-* subject = Reference(urn:uuid:09600002-1111-2222-3333-444444444444)
+* subject = Reference(urn:uuid:09600301-1111-2222-3333-444444444444)
 * encounter = Reference(urn:uuid:09600003-1111-2222-3333-444444444444)
 * effectiveDateTime = "2026-08-16T12:27:00+05:00"
 * performer = Reference(urn:uuid:09600008-1111-2222-3333-444444444444)
@@ -2550,7 +2589,7 @@ Usage: #inline
 * language = #en
 * status = #final
 * code = $form111-general-obs-cs#chr-0035-00029 "Fetal complications"
-* subject = Reference(urn:uuid:09600002-1111-2222-3333-444444444444)
+* subject = Reference(urn:uuid:09600301-1111-2222-3333-444444444444)
 * encounter = Reference(urn:uuid:09600003-1111-2222-3333-444444444444)
 * effectiveDateTime = "2026-08-16T12:27:00+05:00"
 * performer = Reference(urn:uuid:09600008-1111-2222-3333-444444444444)

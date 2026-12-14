@@ -111,9 +111,9 @@ Description: "Composition profile for Form 096 (Tug'ruq tibbiy kartasi): the rec
 * section[newbornDeliveryRecord].code 1..1
 * section[newbornDeliveryRecord].code = $loinc#57075-4 "Newborn delivery information"
 * section[newbornDeliveryRecord].code ^short = "For each newborn: born alive or dead, birth order, sex, delivery method, presentation, weight, length, head and chest circumference, condition, Apgar score, cord, eye prophylaxis, fetal complications, death after birth; live births, stillbirths, deaths after birth, placenta, membranes and blood loss"
-* section[newbornDeliveryRecord].entry only Reference(UZCoreObservation or UZCoreCondition or UZCoreProcedure or UZCoreImmunization)
-* section[newbornDeliveryRecord].entry ^short = "One newborn panel per child with its member observations, and the delivery-wide observations and procedures"
-* section[newbornDeliveryRecord].entry ^definition = "Form 096 sends no Patient for a newborn. Each newborn is one panel Observation with code chr-0035-00013 (born alive or dead) and the mother as subject; its hasMember lists that child's own observations, which also have the mother as subject. Fetal observations in section 4 reference the panel in Observation.focus. Delivery-wide counts, placenta, membranes and blood loss are separate Observations on the mother. Form 097 records the child as its own Patient."
+* section[newbornDeliveryRecord].entry only Reference(UZCorePatient or UZCoreObservation or UZCoreCondition or UZCoreProcedure or UZCoreImmunization)
+* section[newbornDeliveryRecord].entry ^short = "The Patient of each newborn with a PINFL, one newborn panel per child with its member observations, and the delivery-wide observations and procedures"
+* section[newbornDeliveryRecord].entry ^definition = "Each newborn is one panel Observation with code chr-0035-00013 (born alive or dead); its hasMember lists that child's own observations. A newborn with a PINFL is its own Patient, identified by the PINFL, and is the subject of its panel and members. Until the PINFL is issued, and always for a stillborn child, the panel and members have the mother as subject and no Patient is sent for the child; once the PINFL is issued, a later amended revision adds the Patient and moves the panel and members to it. Fetal observations in section 4 reference the panel in Observation.focus. Delivery-wide counts, placenta, membranes and blood loss are separate Observations on the mother."
 
 // 7. Tug'ruqdan keyingi davr
 * section[postpartumPeriod].title 1..1
