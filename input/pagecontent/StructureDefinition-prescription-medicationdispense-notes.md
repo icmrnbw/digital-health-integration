@@ -16,11 +16,12 @@ GET [base]/MedicationDispense?identifier=https://dhp.uz/fhir/core/sid/doc/uz/dme
 GET [base]/MedicationDispense?prescription=MedicationRequest/[id]
 GET [base]/MedicationDispense?patient=Patient/[id]&status=completed
 GET [base]/MedicationDispense?performer=PractitionerRole/[id]&whenhandedover=ge2026-09-01
-GET [base]/MedicationDispense?medication.identifier=https://mobile-api.aslbelgisi.uz/gtin%7C[gtin]
+GET [base]/Medication?identifier=https://mobile-api.aslbelgisi.uz/gtin%7C[gtin]&_elements=id
+GET [base]/MedicationDispense?medication=Medication/[id1],Medication/[id2]
 GET [base]/MedicationDispense?identifier=https://mobile-api.aslbelgisi.uz/marking%7C[code]
 ```
 
-The GTIN search goes through the batch Medication, which carries the GTIN. The GTIN and marking code searches trace a product or package to its dispenses; they do not identify a dispense.
+A GTIN search takes two steps, because the GTIN is on the batch Medication: find the Medications with that GTIN, then the dispenses that reference any of them. The GTIN and marking code searches trace a product or package to its dispenses; they do not identify a dispense.
 
 **Create a dispense**
 
