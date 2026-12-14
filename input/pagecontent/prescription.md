@@ -95,6 +95,7 @@ Example: [example-prescription-medication](Medication-example-prescription-medic
 | :--- | :--- | :--- | :--- |
 | DMED trade name | - | `48210` | `identifier[dmedMedication]` |
 | Registry box group | - | `102345` | `identifier[uzpharmBoxGroupID]` |
+| GTIN | - | `09506000134352`, from [example-prescription-medication-batch](Medication-example-prescription-medication-batch.html) | `identifier[globalTradeItemID]` |
 | Ward stock item | - | `222`, from [example-prescription-course-medication](Medication-example-prescription-course-medication.html) | `identifier` with system `https://dhp.uz/fhir/core/sid/prd/uz/dmed-treatment-item` |
 | Medicine | [MedicationClassificationVS](https://dhp.uz/fhir/core/ValueSet-medication-classification-vs.html) | `inn-medication-name-cs#005325` (paracetamol) (required) | `code` |
 | Status | [MedicationStatusVS](https://dhp.uz/fhir/core/ValueSet-medication-status-vs.html) | `active` (required) | `status` |
@@ -135,7 +136,6 @@ Example: [example-prescription-dispense](MedicationDispense-example-prescription
 | Information to record | Value set | Example code | Stored in |
 | :--- | :--- | :--- | :--- |
 | Dispense identifier | - | `DISP-A00012076-01` (required) | `identifier[dmedDispense]` |
-| GTIN | - | `09506000134352` | `identifier[globalTradeItemID]` |
 | Package marking codes | - | `010950600013435221DEMO-PACK-001` | `identifier[markingID]` |
 | Status | [MedicationDispenseStatusVS](https://dhp.uz/fhir/core/ValueSet-medicationdispense-status-vs.html) | `completed` | `status` |
 | Reason not dispensed | [MedicationDispenseStatusReasonVS](https://dhp.uz/fhir/core/ValueSet-medicationdispense-status-reason-vs.html) | `medicationdispense-status-reason#frr04` (Product unavailable), from [example-prescription-dispense-declined](MedicationDispense-example-prescription-dispense-declined.html) | `notPerformedReason` |
@@ -149,7 +149,7 @@ Example: [example-prescription-dispense](MedicationDispense-example-prescription
 | Handed over | - | `2026-09-18T10:40:00+05:00` | `whenHandedOver` |
 | Received by | - | reference to [Patient](#supporting-resources), or the trustee | `receiver` |
 
-A completed dispense has a quantity, handover time and receiver; a declined one has a reason and no handover. Only the dispense identifier identifies the event: the GTIN, package codes and batch number must not be used to update or deduplicate dispenses. Package codes may be incomplete for dispenses made in the DMED web interface, so a dispense is not rejected for missing codes and the quantity is not derived from them. A dispense recorded by mistake is set to `entered-in-error` together with its ChargeItem, and its history is kept.
+A completed dispense has a quantity, handover time and receiver; a declined one has a reason and no handover. Only the dispense identifier identifies the event: the package codes and batch number must not be used to update or deduplicate dispenses. Package codes may be incomplete for dispenses made in the DMED web interface, so a dispense is not rejected for missing codes and the quantity is not derived from them. A dispense recorded by mistake is set to `entered-in-error` together with its ChargeItem, and its history is kept.
 
 ### Recording the sale amount (ChargeItem) {#recording-the-sale-amount}
 

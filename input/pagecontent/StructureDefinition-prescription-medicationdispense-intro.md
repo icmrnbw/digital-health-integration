@@ -13,11 +13,11 @@ Each dispense must have:
 - a `status`, the `medication` and the patient (`subject`);
 - the pharmacist (`performer.actor`), the prescription (`authorizingPrescription`) and when the dispense was recorded (`recorded`).
 
-A `completed` dispense must also have the quantity (`value`, `unit`, `system` and `code`), the handover time (`whenHandedOver`) and the `receiver`. A `declined` dispense must have a `notPerformedReason` and no `whenHandedOver`. A GTIN or package marking code, when sent, has its fixed `system` and a `value` and no `use`.
+A `completed` dispense must also have the quantity (`value`, `unit`, `system` and `code`), the handover time (`whenHandedOver`) and the `receiver`. A `declined` dispense must have a `notPerformedReason` and no `whenHandedOver`. A package marking code, when sent, has its fixed `system` and a `value` and no `use`.
 
 #### Each Prescription MedicationDispense Must Support
 
-- the dispense identifier, the GTIN of the product and the marking codes of the packages handed over (`identifier`);
+- the dispense identifier and the marking codes of the packages handed over (`identifier`);
 - the status (`status`) and the outpatient category (`category`);
 - the medicine (`medication`), the patient (`subject`) and the pharmacist (`performer`);
 - the prescription (`authorizingPrescription`);
@@ -106,10 +106,6 @@ The pharmacist hands over 80 of the 90 prescribed tablets from one batch; the re
       "value": "DISP-A00012076-01"
     },
     {
-      "system": "https://mobile-api.aslbelgisi.uz/gtin",
-      "value": "09506000134352"
-    },
-    {
       "system": "https://mobile-api.aslbelgisi.uz/marking",
       "value": "010950600013435221DEMO-PACK-001"
     },
@@ -169,7 +165,7 @@ The pharmacist hands over 80 of the 90 prescribed tablets from one batch; the re
 }
 ```
 
-The GTIN identifies the product and each marking code one package handed over. Only the dispense identifier identifies the dispense: do not use the GTIN, the marking codes or the batch to update or deduplicate dispenses. Marking codes may be missing, so a dispense is not rejected without them and the quantity is not derived from them. A dispense recorded by mistake is set to `entered-in-error` together with its ChargeItem.
+Each marking code identifies one package handed over, and the product GTIN is on the batch Medication. Only the dispense identifier identifies the dispense: do not use the marking codes or the batch to update or deduplicate dispenses. Marking codes may be missing, so a dispense is not rejected without them and the quantity is not derived from them. A dispense recorded by mistake is set to `entered-in-error` together with its ChargeItem.
 
 #### A declined dispense
 

@@ -97,6 +97,7 @@ Misol: [example-prescription-medication](Medication-example-prescription-medicat
 | :--- | :--- | :--- | :--- |
 | DMED savdo nomi | - | `48210` | `identifier[dmedMedication]` |
 | Reyestr qadoq guruhi | - | `102345` | `identifier[uzpharmBoxGroupID]` |
+| GTIN | - | `09506000134352`, [example-prescription-medication-batch](Medication-example-prescription-medication-batch.html) dan | `identifier[globalTradeItemID]` |
 | Bo'lim ombori pozitsiyasi | - | `222`, [example-prescription-course-medication](Medication-example-prescription-course-medication.html) dan | `https://dhp.uz/fhir/core/sid/prd/uz/dmed-treatment-item` tizimli `identifier` |
 | Dori | [MedicationClassificationVS](https://dhp.uz/fhir/core/ValueSet-medication-classification-vs.html) | `inn-medication-name-cs#005325` (paratsetamol) (majburiy) | `code` |
 | Holat | [MedicationStatusVS](https://dhp.uz/fhir/core/ValueSet-medication-status-vs.html) | `active` (majburiy) | `status` |
@@ -137,7 +138,6 @@ Misol: [example-prescription-dispense](MedicationDispense-example-prescription-d
 | Qayd etiladigan ma'lumot | Ma'lumotnoma | Misol kodi | Qayerda saqlanadi |
 | :--- | :--- | :--- | :--- |
 | Dori berish identifikatori | - | `DISP-A00012076-01` (majburiy) | `identifier[dmedDispense]` |
-| GTIN | - | `09506000134352` | `identifier[globalTradeItemID]` |
 | Qadoq markirovka kodlari | - | `010950600013435221DEMO-PACK-001` | `identifier[markingID]` |
 | Holat | [MedicationDispenseStatusVS](https://dhp.uz/fhir/core/ValueSet-medicationdispense-status-vs.html) | `completed` | `status` |
 | Berilmaganlik sababi | [MedicationDispenseStatusReasonVS](https://dhp.uz/fhir/core/ValueSet-medicationdispense-status-reason-vs.html) | `medicationdispense-status-reason#frr04` (Mahsulot mavjud emas), [example-prescription-dispense-declined](MedicationDispense-example-prescription-dispense-declined.html) dan | `notPerformedReason` |
@@ -151,7 +151,7 @@ Misol: [example-prescription-dispense](MedicationDispense-example-prescription-d
 | Topshirilgan | - | `2026-09-18T10:40:00+05:00` | `whenHandedOver` |
 | Qabul qiluvchi | - | [Patient](#supporting-resources) yoki ishonchli shaxsga havola | `receiver` |
 
-Yakunlangan dori berishda miqdor, topshirish vaqti va qabul qiluvchi bo'ladi; rad etilganida sabab bo'ladi va topshirish bo'lmaydi. Hodisani faqat dori berish identifikatori aniqlaydi: GTIN, qadoq kodlari va partiya raqami dori berishlarni yangilash yoki takrorlanishini bartaraf etish uchun ishlatilmasligi kerak. DMED veb-interfeysida rasmiylashtirilgan dori berishlarda qadoq kodlari to'liq bo'lmasligi mumkin, shuning uchun dori berish kodlar yo'qligi sababli rad etilmaydi va miqdor ulardan chiqarilmaydi. Xato qayd etilgan dori berish ChargeItem i bilan birga `entered-in-error` ga o'tkaziladi va tarixi saqlanadi.
+Yakunlangan dori berishda miqdor, topshirish vaqti va qabul qiluvchi bo'ladi; rad etilganida sabab bo'ladi va topshirish bo'lmaydi. Hodisani faqat dori berish identifikatori aniqlaydi: qadoq kodlari va partiya raqami dori berishlarni yangilash yoki takrorlanishini bartaraf etish uchun ishlatilmasligi kerak. DMED veb-interfeysida rasmiylashtirilgan dori berishlarda qadoq kodlari to'liq bo'lmasligi mumkin, shuning uchun dori berish kodlar yo'qligi sababli rad etilmaydi va miqdor ulardan chiqarilmaydi. Xato qayd etilgan dori berish ChargeItem i bilan birga `entered-in-error` ga o'tkaziladi va tarixi saqlanadi.
 
 ### Sotuv summasini qayd etish (ChargeItem) {#recording-the-sale-amount}
 

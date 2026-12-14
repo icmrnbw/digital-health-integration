@@ -176,6 +176,7 @@ Description: "The batch of paracetamol tablets actually dispensed, shared by all
 * language = #en
 * identifier[dmedMedication].value = "48210"
 * identifier[uzpharmBoxGroupID].value = "102345"
+* identifier[globalTradeItemID].value = "09506000134352"
 * code = $inn-medication-name-cs#005325 "paracetamol"
 * status = #active
 * doseForm = $medication-doseform-cs#TAB101 "tablets"
@@ -304,7 +305,6 @@ Title: "Example Prescription MedicationDispense - Completed Dispense"
 Description: "An allowed partial dispense of 80 tablets from one batch against an ordinary prescription for 90 tablets."
 * meta.source = $dmed-prescription-source
 * identifier[dmedDispense].value = "DISP-A00012076-01"
-* identifier[globalTradeItemID].value = "09506000134352"
 // Illustrative package codes, not production marking codes.
 * identifier[markingID][0].value = "010950600013435221DEMO-PACK-001"
 * identifier[markingID][1].value = "010950600013435221DEMO-PACK-002"

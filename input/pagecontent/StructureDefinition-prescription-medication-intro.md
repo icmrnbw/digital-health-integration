@@ -126,6 +126,10 @@ The batch a pharmacy hands over is a separate Medication with the same product d
     {
       "system": "https://uzpharminfo.uz/boxGroupId",
       "value": "102345"
+    },
+    {
+      "system": "https://mobile-api.aslbelgisi.uz/gtin",
+      "value": "09506000134352"
     }
   ],
   "code": {

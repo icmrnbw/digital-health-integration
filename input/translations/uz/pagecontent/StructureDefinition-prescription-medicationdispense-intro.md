@@ -15,11 +15,11 @@ Har bir dori berishda quyidagilar bo'lishi shart:
 - `status`, `medication` va bemor (`subject`);
 - farmatsevt (`performer.actor`), retsept (`authorizingPrescription`) va dori berish qayd etilgan vaqt (`recorded`).
 
-`completed` dori berishda miqdor (`value`, `unit`, `system` va `code`), topshirish vaqti (`whenHandedOver`) va oluvchi (`receiver`) ham bo'lishi shart. `declined` dori berishda `notPerformedReason` bo'lishi va `whenHandedOver` bo'lmasligi shart. GTIN yoki qadoq markirovka kodi yuborilganda o'zining qat'iy `system` i va `value` ga ega bo'ladi, `use` esa bo'lmaydi.
+`completed` dori berishda miqdor (`value`, `unit`, `system` va `code`), topshirish vaqti (`whenHandedOver`) va oluvchi (`receiver`) ham bo'lishi shart. `declined` dori berishda `notPerformedReason` bo'lishi va `whenHandedOver` bo'lmasligi shart. Qadoq markirovka kodi yuborilganda o'zining qat'iy `system` i va `value` ga ega bo'ladi, `use` esa bo'lmaydi.
 
 #### Har bir Prescription MedicationDispense quyidagilarni qo'llab-quvvatlashi shart
 
-- dori berish identifikatori, mahsulot GTIN i va topshirilgan qadoqlarning markirovka kodlari (`identifier`);
+- dori berish identifikatori va topshirilgan qadoqlarning markirovka kodlari (`identifier`);
 - status (`status`) va ambulator toifa (`category`);
 - dori (`medication`), bemor (`subject`) va farmatsevt (`performer`);
 - retsept (`authorizingPrescription`);
@@ -108,10 +108,6 @@ Farmatsevt bitta partiyadan buyurilgan 90 ta tabletkadan 80 tasini topshiradi; q
       "value": "DISP-A00012076-01"
     },
     {
-      "system": "https://mobile-api.aslbelgisi.uz/gtin",
-      "value": "09506000134352"
-    },
-    {
       "system": "https://mobile-api.aslbelgisi.uz/marking",
       "value": "010950600013435221DEMO-PACK-001"
     },
@@ -171,7 +167,7 @@ Farmatsevt bitta partiyadan buyurilgan 90 ta tabletkadan 80 tasini topshiradi; q
 }
 ```
 
-GTIN mahsulotni, har bir markirovka kodi esa topshirilgan bitta qadoqni bildiradi. Dori berishni faqat dori berish identifikatori aniqlaydi: dori berishlarni yangilash yoki takrorlarini aniqlash uchun GTIN, markirovka kodlari yoki partiyadan foydalanmang. Markirovka kodlari bo'lmasligi mumkin, shuning uchun ularsiz dori berish rad etilmaydi va miqdor ulardan chiqarilmaydi. Xato qayd etilgan dori berish ChargeItem i bilan birga `entered-in-error` ga o'tkaziladi.
+Har bir markirovka kodi topshirilgan bitta qadoqni bildiradi, mahsulot GTIN i esa partiya Medication ida ko'rsatiladi. Dori berishni faqat dori berish identifikatori aniqlaydi: dori berishlarni yangilash yoki takrorlarini aniqlash uchun markirovka kodlari yoki partiyadan foydalanmang. Markirovka kodlari bo'lmasligi mumkin, shuning uchun ularsiz dori berish rad etilmaydi va miqdor ulardan chiqarilmaydi. Xato qayd etilgan dori berish ChargeItem i bilan birga `entered-in-error` ga o'tkaziladi.
 
 #### Rad etilgan dori berish
 

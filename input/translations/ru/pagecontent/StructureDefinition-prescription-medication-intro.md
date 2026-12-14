@@ -128,6 +128,10 @@ Prescription Medication - это лекарство интеграции Prescri
     {
       "system": "https://uzpharminfo.uz/boxGroupId",
       "value": "102345"
+    },
+    {
+      "system": "https://mobile-api.aslbelgisi.uz/gtin",
+      "value": "09506000134352"
     }
   ],
   "code": {

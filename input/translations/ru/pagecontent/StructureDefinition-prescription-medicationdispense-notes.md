@@ -18,11 +18,11 @@ GET [base]/MedicationDispense?identifier=https://dhp.uz/fhir/core/sid/doc/uz/dme
 GET [base]/MedicationDispense?prescription=MedicationRequest/[id]
 GET [base]/MedicationDispense?patient=Patient/[id]&status=completed
 GET [base]/MedicationDispense?performer=PractitionerRole/[id]&whenhandedover=ge2026-09-01
-GET [base]/MedicationDispense?identifier=https://mobile-api.aslbelgisi.uz/gtin%7C[gtin]
+GET [base]/MedicationDispense?medication.identifier=https://mobile-api.aslbelgisi.uz/gtin%7C[gtin]
 GET [base]/MedicationDispense?identifier=https://mobile-api.aslbelgisi.uz/marking%7C[code]
 ```
 
-Поиск по GTIN и коду маркировки позволяет проследить препарат или упаковку до отпусков; он не идентифицирует отпуск.
+Поиск по GTIN идёт через Medication партии, в котором указан GTIN. Поиск по GTIN и коду маркировки позволяет проследить препарат или упаковку до отпусков; он не идентифицирует отпуск.
 
 **Создание отпуска**
 
@@ -85,7 +85,7 @@ If-None-Exist: identifier=https://dhp.uz/fhir/core/sid/doc/uz/dmed-dispense%7CDI
 }
 ```
 
-`If-None-Exist` делает создание условным по бизнес-идентификатору: если ресурс с таким идентификатором уже существует, сервер не создаёт второй, поэтому повторная доставка безопасна. В транзакционном Bundle тот же запрос указывается в `entry.request.ifNoneExist`, как в [транзакции отпуска](Bundle-example-prescription-dispense-transaction.html). Делайте создание условным только по идентификатору отпуска, никогда по GTIN или коду маркировки: у всех упаковок препарата один и тот же GTIN, а коды маркировки могут отсутствовать.
+`If-None-Exist` делает создание условным по бизнес-идентификатору: если ресурс с таким идентификатором уже существует, сервер не создаёт второй, поэтому повторная доставка безопасна. В транзакционном Bundle тот же запрос указывается в `entry.request.ifNoneExist`, как в [транзакции отпуска](Bundle-example-prescription-dispense-transaction.html). Делайте создание условным только по идентификатору отпуска, никогда по коду маркировки: коды маркировки могут отсутствовать, а у ошибочного отпуска и его замены код может совпадать.
 
 **Пометка ошибочно записанного отпуска**
 

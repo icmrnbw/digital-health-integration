@@ -16,11 +16,11 @@ GET [base]/MedicationDispense?identifier=https://dhp.uz/fhir/core/sid/doc/uz/dme
 GET [base]/MedicationDispense?prescription=MedicationRequest/[id]
 GET [base]/MedicationDispense?patient=Patient/[id]&status=completed
 GET [base]/MedicationDispense?performer=PractitionerRole/[id]&whenhandedover=ge2026-09-01
-GET [base]/MedicationDispense?identifier=https://mobile-api.aslbelgisi.uz/gtin%7C[gtin]
+GET [base]/MedicationDispense?medication.identifier=https://mobile-api.aslbelgisi.uz/gtin%7C[gtin]
 GET [base]/MedicationDispense?identifier=https://mobile-api.aslbelgisi.uz/marking%7C[code]
 ```
 
-The GTIN and marking code searches trace a product or package to its dispenses; they do not identify a dispense.
+The GTIN search goes through the batch Medication, which carries the GTIN. The GTIN and marking code searches trace a product or package to its dispenses; they do not identify a dispense.
 
 **Create a dispense**
 
@@ -83,7 +83,7 @@ If-None-Exist: identifier=https://dhp.uz/fhir/core/sid/doc/uz/dmed-dispense%7CDI
 }
 ```
 
-`If-None-Exist` makes the create conditional on the business identifier: when a resource with that identifier already exists, the server does not create a second one, so a repeated delivery is safe. In a transaction Bundle the same query goes in `entry.request.ifNoneExist`, as in the [dispense transaction](Bundle-example-prescription-dispense-transaction.html). Make the create conditional on the dispense identifier only, never on the GTIN or a marking code: every package of a product has the same GTIN, and marking codes may be missing.
+`If-None-Exist` makes the create conditional on the business identifier: when a resource with that identifier already exists, the server does not create a second one, so a repeated delivery is safe. In a transaction Bundle the same query goes in `entry.request.ifNoneExist`, as in the [dispense transaction](Bundle-example-prescription-dispense-transaction.html). Make the create conditional on the dispense identifier only, never on a marking code: marking codes may be missing, and an erroneous dispense and its replacement can share one.
 
 **Mark a dispense recorded by mistake**
 

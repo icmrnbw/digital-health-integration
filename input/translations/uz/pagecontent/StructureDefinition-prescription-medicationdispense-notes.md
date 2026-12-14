@@ -18,11 +18,11 @@ GET [base]/MedicationDispense?identifier=https://dhp.uz/fhir/core/sid/doc/uz/dme
 GET [base]/MedicationDispense?prescription=MedicationRequest/[id]
 GET [base]/MedicationDispense?patient=Patient/[id]&status=completed
 GET [base]/MedicationDispense?performer=PractitionerRole/[id]&whenhandedover=ge2026-09-01
-GET [base]/MedicationDispense?identifier=https://mobile-api.aslbelgisi.uz/gtin%7C[gtin]
+GET [base]/MedicationDispense?medication.identifier=https://mobile-api.aslbelgisi.uz/gtin%7C[gtin]
 GET [base]/MedicationDispense?identifier=https://mobile-api.aslbelgisi.uz/marking%7C[code]
 ```
 
-GTIN va markirovka kodi bo'yicha qidiruv mahsulot yoki qadoqni dori berishlargacha kuzatish imkonini beradi; u dori berishni aniqlamaydi.
+GTIN bo'yicha qidiruv GTIN ko'rsatilgan partiya Medication i orqali o'tadi. GTIN va markirovka kodi bo'yicha qidiruv mahsulot yoki qadoqni dori berishlargacha kuzatish imkonini beradi; u dori berishni aniqlamaydi.
 
 **Dori berishni yaratish**
 
@@ -85,7 +85,7 @@ If-None-Exist: identifier=https://dhp.uz/fhir/core/sid/doc/uz/dmed-dispense%7CDI
 }
 ```
 
-`If-None-Exist` yaratishni biznes identifikatoriga shartli qiladi: shu identifikatorli resurs allaqachon mavjud bo'lsa, server ikkinchisini yaratmaydi, shuning uchun takroriy yetkazish xavfsiz. Tranzaksiya Bundle ida xuddi shu so'rov `entry.request.ifNoneExist` da beriladi, [dori berish tranzaksiyasi](Bundle-example-prescription-dispense-transaction.html) dagi kabi. Yaratishni faqat dori berish identifikatoriga shartli qiling, hech qachon GTIN yoki markirovka kodiga emas: mahsulotning barcha qadoqlari bir xil GTIN ga ega, markirovka kodlari esa bo'lmasligi mumkin.
+`If-None-Exist` yaratishni biznes identifikatoriga shartli qiladi: shu identifikatorli resurs allaqachon mavjud bo'lsa, server ikkinchisini yaratmaydi, shuning uchun takroriy yetkazish xavfsiz. Tranzaksiya Bundle ida xuddi shu so'rov `entry.request.ifNoneExist` da beriladi, [dori berish tranzaksiyasi](Bundle-example-prescription-dispense-transaction.html) dagi kabi. Yaratishni faqat dori berish identifikatoriga shartli qiling, hech qachon markirovka kodiga emas: markirovka kodlari bo'lmasligi mumkin, xato dori berish va uning o'rnini bosuvchisida esa kod bir xil bo'lishi mumkin.
 
 **Xato qayd etilgan dori berishni belgilash**
 

@@ -97,6 +97,7 @@ ConceptMap [причин отмены DMED](ConceptMap-dmed-prescription-cancell
 | :--- | :--- | :--- | :--- |
 | Торговое наименование DMED | - | `48210` | `identifier[dmedMedication]` |
 | Группа упаковок реестра | - | `102345` | `identifier[uzpharmBoxGroupID]` |
+| GTIN | - | `09506000134352`, из [example-prescription-medication-batch](Medication-example-prescription-medication-batch.html) | `identifier[globalTradeItemID]` |
 | Позиция склада отделения | - | `222`, из [example-prescription-course-medication](Medication-example-prescription-course-medication.html) | `identifier` с системой `https://dhp.uz/fhir/core/sid/prd/uz/dmed-treatment-item` |
 | Лекарство | [MedicationClassificationVS](https://dhp.uz/fhir/core/ValueSet-medication-classification-vs.html) | `inn-medication-name-cs#005325` (парацетамол) (обязательно) | `code` |
 | Статус | [MedicationStatusVS](https://dhp.uz/fhir/core/ValueSet-medication-status-vs.html) | `active` (обязательно) | `status` |
@@ -137,7 +138,6 @@ Provenance фиксирует подпись врача под версией р
 | Записываемая информация | Справочник | Пример кода | Где хранится |
 | :--- | :--- | :--- | :--- |
 | Идентификатор отпуска | - | `DISP-A00012076-01` (обязательно) | `identifier[dmedDispense]` |
-| GTIN | - | `09506000134352` | `identifier[globalTradeItemID]` |
 | Коды маркировки упаковок | - | `010950600013435221DEMO-PACK-001` | `identifier[markingID]` |
 | Статус | [MedicationDispenseStatusVS](https://dhp.uz/fhir/core/ValueSet-medicationdispense-status-vs.html) | `completed` | `status` |
 | Причина невыдачи | [MedicationDispenseStatusReasonVS](https://dhp.uz/fhir/core/ValueSet-medicationdispense-status-reason-vs.html) | `medicationdispense-status-reason#frr04` (Продукт недоступен), из [example-prescription-dispense-declined](MedicationDispense-example-prescription-dispense-declined.html) | `notPerformedReason` |
@@ -151,7 +151,7 @@ Provenance фиксирует подпись врача под версией р
 | Выдано | - | `2026-09-18T10:40:00+05:00` | `whenHandedOver` |
 | Получатель | - | ссылка на [Patient](#supporting-resources) или доверенное лицо | `receiver` |
 
-Завершённый отпуск содержит количество, время выдачи и получателя; отклонённый - причину и не содержит выдачи. Событие идентифицирует только идентификатор отпуска: GTIN, коды упаковок и номер партии нельзя использовать для обновления или дедупликации отпусков. Для отпусков, оформленных в веб-интерфейсе DMED, коды упаковок могут быть неполными, поэтому отпуск не отклоняется из-за отсутствия кодов и количество не выводится из них. Ошибочно зарегистрированный отпуск переводится в `entered-in-error` вместе с его ChargeItem, история сохраняется.
+Завершённый отпуск содержит количество, время выдачи и получателя; отклонённый - причину и не содержит выдачи. Событие идентифицирует только идентификатор отпуска: коды упаковок и номер партии нельзя использовать для обновления или дедупликации отпусков. Для отпусков, оформленных в веб-интерфейсе DMED, коды упаковок могут быть неполными, поэтому отпуск не отклоняется из-за отсутствия кодов и количество не выводится из них. Ошибочно зарегистрированный отпуск переводится в `entered-in-error` вместе с его ChargeItem, история сохраняется.
 
 ### Запись суммы продажи (ChargeItem) {#recording-the-sale-amount}
 
