@@ -196,7 +196,7 @@ MedicationAdministration фиксирует дозу, введённую мед�
 | Способ | [DMEDAdministrationMethodVS](ValueSet-dmed-administration-method-vs.html) | - | `dosage.method` |
 | Доза | [MedicationTotalVolumeUnitsVS](https://dhp.uz/fhir/core/ValueSet-medication-total-volume-units-vs.html) | `1` `piece` | `dosage.dose` |
 
-`basedOn` и `encounter` заполняются, когда в DHP есть CarePlan курса и Encounter приёма, что верно для курсов, начатых на амбулаторном приёме; идентификаторы курса передаются всегда. `dosage.method` содержит код способа введения DMED вместе с путём, который задаёт для него ConceptMap [способов введения DMED](ConceptMap-dmed-administration-method-to-fhir-route.html). `occurenceDateTime` - написание элемента в R5.
+`basedOn` и `encounter` заполняются, когда в DHP есть CarePlan курса и Encounter приёма, что верно для курсов, начатых на амбулаторном приёме; идентификаторы курса передаются всегда. `dosage.method` содержит код способа введения DMED, а `dosage.route` - путь, который задаёт для него ConceptMap [способов введения DMED](ConceptMap-dmed-administration-method-to-fhir-route.html); для двух способов без пути передаётся только `dosage.method`. `occurenceDateTime` - написание элемента в R5.
 
 ### Отправка данных (Bundle) {#sending-the-data}
 
@@ -220,7 +220,7 @@ MedicationAdministration фиксирует дозу, введённую мед�
 | Время приёма | [Время приёма DMED](ConceptMap-dmed-prescription-receive-mode-to-event-timing.html) | `timing.repeat.when` | 6 из 7; "в любое время" не передаёт `when` |
 | Период частоты | [Период частоты DMED](ConceptMap-dmed-prescription-frequency-period-to-units-of-time.html) | `timing.repeat.periodUnit` | 4 из 4 |
 | Причина отмены | [Причина отмены DMED](ConceptMap-dmed-prescription-cancellation-reason-to-status-reason.html) | SNOMED CT, иначе `statusReason.text` | 1 из 2; "другое" передаётся только текстом |
-| Способ введения | [Способ введения DMED](ConceptMap-dmed-administration-method-to-fhir-route.html) | SNOMED CT или путь UZ Core, передаётся в `dosage.method` | 19 из 21 |
+| Способ введения | [Способ введения DMED](ConceptMap-dmed-administration-method-to-fhir-route.html) | SNOMED CT или путь UZ Core, передаётся в `dosage.route` | 19 из 21 |
 
 Сопоставление МНН берёт код МНН UZ Core, если в UZ Core есть МНН с тем же названием или реестр Фармацевтического комитета однозначно его называет, а в остальных случаях - самый частый код WHO ATC среди торговых наименований этого МНН. Сопоставления [ATC](ConceptMap-pharmcom-registry-atc-to-who-atc-cm.html), [лекарственных форм](ConceptMap-pharmcom-registry-dose-form-to-medication-doseform-cm.html) и [действующих веществ](ConceptMap-pharmcom-registry-substance-to-inn-cm.html) реестра Фармацевтического комитета переводят коды реестра тем же способом. Более старая кодовая система путей введения DMED в UZ Core использует текстовые коды и не является источником этих кодов.
 

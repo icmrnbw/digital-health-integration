@@ -371,7 +371,7 @@ Instance: dmed-administration-method-to-fhir-route
 InstanceOf: ConceptMap
 Usage: #definition
 Title: "DMED administration method to FHIR route"
-Description: "Maps the DMED treatment course administration method to UZ Core routes of administration, sent in `MedicationAdministration.dosage.method` next to the DMED code. The DMED list names routes rather than techniques, so the targets are SNOMED CT routes, and `parenteral` maps to the UZ Core local route because SNOMED CT has no parenteral route in its route hierarchy. `subarachnoid` maps to the intrathecal route, which is the same space, and `transmucosal` follows its DMED label Трансбуккально to the buccal route. `combined` and `endoneural` have no route and stay unmapped; for them only the DMED code is sent."
+Description: "Maps the DMED treatment course administration method to UZ Core routes of administration, sent in `MedicationAdministration.dosage.route`, while the DMED code goes in `dosage.method`. The DMED list names routes rather than techniques, so the targets are SNOMED CT routes, and `parenteral` maps to the UZ Core local route because SNOMED CT has no parenteral route in its route hierarchy. `subarachnoid` maps to the intrathecal route, which is the same space, and `transmucosal` follows its DMED label Трансбуккально to the buccal route. `combined` and `endoneural` have no route and stay unmapped; for them only the DMED code is sent, in `dosage.method`."
 * url = "https://terminology.dhp.uz/fhir/integrations/ConceptMap/dmed-administration-method-to-fhir-route"
 * name = "DMEDAdministrationMethodToFHIRRoute"
 * status = #draft

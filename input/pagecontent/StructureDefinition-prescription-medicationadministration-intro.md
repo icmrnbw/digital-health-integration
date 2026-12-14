@@ -13,7 +13,7 @@ Each administration must have:
 - a `status`, the `medication` and the [Patient](https://dhp.uz/fhir/core/en/StructureDefinition-uz-core-patient.html) (`subject`);
 - when the dose was given (`occurenceDateTime`) and recorded (`recorded`);
 - who gave it (`performer.actor`, a [PractitionerRole](https://dhp.uz/fhir/core/en/StructureDefinition-uz-core-practitioner-role.html));
-- the `dosage` with a `route` and the dose (`value`, `unit`, `system` and `code`).
+- the `dosage` with the dose (`value`, `unit`, `system` and `code`) and a `route`, or a `method` for the two administration methods that have no route.
 
 #### Each Prescription MedicationAdministration Must Support
 
@@ -29,7 +29,7 @@ The examples below go from the smallest valid administration to a complete one. 
 
 #### The smallest Prescription MedicationAdministration
 
-The profile requires the three identifiers, the medicine, the patient, the times, the performer and the route and dose, and every resource names its profile in `meta.profile`. This much passes validation:
+The profile requires the three identifiers, the medicine, the patient, the times, the performer, the dose and a route or method, and every resource names its profile in `meta.profile`. This much passes validation:
 
 ```json
 {

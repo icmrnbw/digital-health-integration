@@ -1,3 +1,8 @@
+Invariant: prescription-ma-1
+Description: "The dosage has a route, or a method when the administration method has no route"
+Severity: #error
+Expression: "dosage.route.exists() or dosage.method.exists()"
+
 Profile: PrescriptionMedicationAdministration
 Parent: UZCoreMedicationAdministration
 Id: prescription-medicationadministration
@@ -6,6 +11,7 @@ Description: "Medication administration performed by healthcare personnel in a D
 * ^status = #draft
 * ^experimental = true
 * insert PrescriptionMetaSource
+* obeys prescription-ma-1
 
 * identifier 1..* MS
 * identifier ^slicing.discriminator.type = #value
@@ -43,9 +49,10 @@ Description: "Medication administration performed by healthcare personnel in a D
 * request 0..0
 * dosage 1..1 MS
 * dosage.text MS
-* dosage.route 1..1 MS
+* dosage.route MS
+* dosage.route ^comment = "The route that the DMED administration method to FHIR route ConceptMap gives for the DMED administration method. Left out for `combined` and `endoneural`, which have no route; the DMED code in `method` is then the only coding."
 * dosage.method MS
-* dosage.method ^comment = "The DMED administration method code from DMEDAdministrationMethodCS, plus the route that the DMED administration method to FHIR route ConceptMap gives for it."
+* dosage.method ^comment = "The DMED administration method code from DMEDAdministrationMethodCS."
 * dosage.dose 1..1 MS
 * dosage.dose.value 1..1 MS
 * dosage.dose.unit 1..1 MS

@@ -196,7 +196,7 @@ Misol: [example-prescription-administration](MedicationAdministration-example-pr
 | Usul | [DMEDAdministrationMethodVS](ValueSet-dmed-administration-method-vs.html) | - | `dosage.method` |
 | Doza | [MedicationTotalVolumeUnitsVS](https://dhp.uz/fhir/core/ValueSet-medication-total-volume-units-vs.html) | `1` `piece` | `dosage.dose` |
 
-`basedOn` va `encounter` DHP da kursning CarePlan i va qabul Encounter i bo'lganda to'ldiriladi, bu ambulator qabulda boshlangan kurslar uchun to'g'ri; kurs identifikatorlari doim yuboriladi. `dosage.method` DMED yuborish usuli kodini va [DMED yuborish usuli](ConceptMap-dmed-administration-method-to-fhir-route.html) ConceptMap i u uchun beradigan yuborish yo'lini o'z ichiga oladi. `occurenceDateTime` - elementning R5 dagi yozilishi.
+`basedOn` va `encounter` DHP da kursning CarePlan i va qabul Encounter i bo'lganda to'ldiriladi, bu ambulator qabulda boshlangan kurslar uchun to'g'ri; kurs identifikatorlari doim yuboriladi. `dosage.method` DMED yuborish usuli kodini, `dosage.route` esa [DMED yuborish usuli](ConceptMap-dmed-administration-method-to-fhir-route.html) ConceptMap i u uchun beradigan yuborish yo'lini o'z ichiga oladi; yo'li yo'q ikki usul uchun faqat `dosage.method` yuboriladi. `occurenceDateTime` - elementning R5 dagi yozilishi.
 
 ### Ma'lumotlarni yuborish (Bundle) {#sending-the-data}
 
@@ -220,7 +220,7 @@ Ushbu ConceptMap lar DMED kodlarini o'tkazadi. Faqat shubhasiz mosliklar e'lon q
 | Qabul qilish vaqti | [DMED qabul qilish vaqti](ConceptMap-dmed-prescription-receive-mode-to-event-timing.html) | `timing.repeat.when` | 7 dan 6; "istalgan vaqtda" `when` yubormaydi |
 | Chastota davri | [DMED chastota davri](ConceptMap-dmed-prescription-frequency-period-to-units-of-time.html) | `timing.repeat.periodUnit` | 4 dan 4 |
 | Bekor qilish sababi | [DMED bekor qilish sababi](ConceptMap-dmed-prescription-cancellation-reason-to-status-reason.html) | SNOMED CT, aks holda `statusReason.text` | 2 dan 1; "boshqa" faqat matn bilan yuboriladi |
-| Yuborish usuli | [DMED yuborish usuli](ConceptMap-dmed-administration-method-to-fhir-route.html) | SNOMED CT yoki UZ Core yo'li, `dosage.method` da yuboriladi | 21 dan 19 |
+| Yuborish usuli | [DMED yuborish usuli](ConceptMap-dmed-administration-method-to-fhir-route.html) | SNOMED CT yoki UZ Core yo'li, `dosage.route` da yuboriladi | 21 dan 19 |
 
 XPN mosligi UZ Core da xuddi shu nomli XPN bo'lsa yoki Farmatsevtika qo'mitasi reyestri uni shubhasiz ko'rsatsa UZ Core XPN kodini, aks holda XPN savdo nomlari orasidagi eng ko'p uchraydigan WHO ATC kodini oladi. Farmatsevtika qo'mitasi reyestrining [ATC](ConceptMap-pharmcom-registry-atc-to-who-atc-cm.html), [dori shakli](ConceptMap-pharmcom-registry-dose-form-to-medication-doseform-cm.html) va [faol modda](ConceptMap-pharmcom-registry-substance-to-inn-cm.html) mosliklari reyestr kodlarini xuddi shunday o'tkazadi. UZ Core dagi eskiroq DMED yuborish yo'li kod tizimi matnli kodlardan foydalanadi va bu kodlarning manbai emas.
 

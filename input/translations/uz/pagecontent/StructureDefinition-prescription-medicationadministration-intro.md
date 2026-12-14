@@ -15,7 +15,7 @@ Har bir dori yuborishda quyidagilar bo'lishi shart:
 - `status`, `medication` va bemor ([Patient](https://dhp.uz/fhir/core/uz/StructureDefinition-uz-core-patient.html), `subject`);
 - doza yuborilgan vaqt (`occurenceDateTime`) va qayd etilgan vaqt (`recorded`);
 - dozani kim yuborgani (`performer.actor`, [PractitionerRole](https://dhp.uz/fhir/core/uz/StructureDefinition-uz-core-practitioner-role.html));
-- yuborish yo'li (`route`) va doza (`value`, `unit`, `system` va `code`) bilan `dosage`.
+- doza (`value`, `unit`, `system` va `code`) va yuborish yo'li (`route`) yoki, yo'li yo'q ikki yuborish usuli uchun, usul (`method`) bilan `dosage`.
 
 #### Har bir Prescription MedicationAdministration quyidagilarni qo'llab-quvvatlashi shart
 
@@ -31,7 +31,7 @@ Quyidagi misollar eng kichik yaroqli dori yuborishdan to'liq dori yuborishgacha 
 
 #### Eng kichik Prescription MedicationAdministration
 
-Profil uchta identifikator, dori, bemor, vaqtlar, ijrochi, yuborish yo'li va dozani talab qiladi, har bir resurs esa o'z profilini `meta.profile` da ko'rsatadi. Validatsiyadan o'tish uchun shu yetarli:
+Profil uchta identifikator, dori, bemor, vaqtlar, ijrochi, doza va yuborish yo'li yoki usulini talab qiladi, har bir resurs esa o'z profilini `meta.profile` da ko'rsatadi. Validatsiyadan o'tish uchun shu yetarli:
 
 ```json
 {

@@ -194,7 +194,7 @@ Example: [example-prescription-administration](MedicationAdministration-example-
 | Method | [DMEDAdministrationMethodVS](ValueSet-dmed-administration-method-vs.html) | - | `dosage.method` |
 | Dose | [MedicationTotalVolumeUnitsVS](https://dhp.uz/fhir/core/ValueSet-medication-total-volume-units-vs.html) | `1` `piece` | `dosage.dose` |
 
-`basedOn` and `encounter` are filled when the DHP has the CarePlan of the course and the appointment Encounter, which is the case for courses started at an outpatient appointment; the course identifiers are always sent. `dosage.method` carries the DMED administration method code together with the route that the [DMED administration method](ConceptMap-dmed-administration-method-to-fhir-route.html) ConceptMap gives for it. `occurenceDateTime` is the R5 spelling of the element.
+`basedOn` and `encounter` are filled when the DHP has the CarePlan of the course and the appointment Encounter, which is the case for courses started at an outpatient appointment; the course identifiers are always sent. `dosage.method` carries the DMED administration method code, and `dosage.route` the route that the [DMED administration method](ConceptMap-dmed-administration-method-to-fhir-route.html) ConceptMap gives for it; the two methods without a route send only `dosage.method`. `occurenceDateTime` is the R5 spelling of the element.
 
 ### Sending the data (Bundle) {#sending-the-data}
 
@@ -218,7 +218,7 @@ These ConceptMaps translate the DMED codes. Only mappings without doubt are publ
 | Intake timing | [DMED intake timing](ConceptMap-dmed-prescription-receive-mode-to-event-timing.html) | `timing.repeat.when` | 6 of 7; at any time sends no `when` |
 | Frequency period | [DMED frequency period](ConceptMap-dmed-prescription-frequency-period-to-units-of-time.html) | `timing.repeat.periodUnit` | 4 of 4 |
 | Cancellation reason | [DMED cancellation reason](ConceptMap-dmed-prescription-cancellation-reason-to-status-reason.html) | SNOMED CT, otherwise `statusReason.text` | 1 of 2; other sends only text |
-| Administration method | [DMED administration method](ConceptMap-dmed-administration-method-to-fhir-route.html) | SNOMED CT or UZ Core route, sent in `dosage.method` | 19 of 21 |
+| Administration method | [DMED administration method](ConceptMap-dmed-administration-method-to-fhir-route.html) | SNOMED CT or UZ Core route, sent in `dosage.route` | 19 of 21 |
 
 The INN map takes the UZ Core INN code when one has the same name or the Pharmaceutical Committee registry names it without doubt, and otherwise the most frequent WHO ATC code among the INN's trade names. The [Pharmaceutical Committee registry ATC](ConceptMap-pharmcom-registry-atc-to-who-atc-cm.html), [dose form](ConceptMap-pharmcom-registry-dose-form-to-medication-doseform-cm.html) and [active substance](ConceptMap-pharmcom-registry-substance-to-inn-cm.html) maps translate registry codes the same way. The older UZ Core DMED route code system uses text codes and is not the source of these route codes.
 

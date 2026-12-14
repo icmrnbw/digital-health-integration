@@ -15,7 +15,7 @@ Prescription MedicationAdministration фиксирует дозу, котору�
 - `status`, `medication` и пациента ([Patient](https://dhp.uz/fhir/core/ru/StructureDefinition-uz-core-patient.html), `subject`);
 - время введения дозы (`occurenceDateTime`) и время записи (`recorded`);
 - кто ввёл дозу (`performer.actor`, [PractitionerRole](https://dhp.uz/fhir/core/ru/StructureDefinition-uz-core-practitioner-role.html));
-- `dosage` с путём введения (`route`) и дозой (`value`, `unit`, `system` и `code`).
+- `dosage` с дозой (`value`, `unit`, `system` и `code`) и путём введения (`route`) или, для двух способов введения без пути, способом (`method`).
 
 #### Каждый Prescription MedicationAdministration должен поддерживать
 
@@ -31,7 +31,7 @@ Prescription MedicationAdministration фиксирует дозу, котору�
 
 #### Наименьший Prescription MedicationAdministration
 
-Профиль требует три идентификатора, лекарство, пациента, время, исполнителя, путь введения и дозу, а каждый ресурс указывает свой профиль в `meta.profile`. Этого достаточно для прохождения валидации:
+Профиль требует три идентификатора, лекарство, пациента, время, исполнителя, дозу и путь или способ введения, а каждый ресурс указывает свой профиль в `meta.profile`. Этого достаточно для прохождения валидации:
 
 ```json
 {

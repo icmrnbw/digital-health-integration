@@ -61,6 +61,8 @@ jobs:
           # Known baseline from the checks added in publisher 3.0.1-3.0.4; lower back to 0 as it is cleared.
           # +2: core validator bug (6.8.1+) fails the local target codes of dmed-form-003-analyses-cm because its
           # targetScope value set carries LOINC valueset-supplement extensions; ignoreWarnings can't suppress errors.
+          # The same bug fails pharm-0001-0052 4 times in the prescription and administration-method route maps,
+          # whose targetScope is core route-code-vs (valueset-supplement extension); the ceiling already covers them.
           MAX_ALLOWED_ERRORS=28
           MAX_ALLOWED_WARNINGS=446
 
