@@ -388,24 +388,6 @@ Description: "Digital signature of a specific prescription version."
   * sigFormat = #application/jose
   * data = "ZXhhbXBsZS1zaWduYXR1cmU="
 
-Instance: example-prescription-resignature
-InstanceOf: PrescriptionProvenance
-Usage: #example
-Title: "Example Prescription Provenance - Repeated Signature"
-Description: "Repeated signature of a reimbursement prescription after an edit. The entity points to the version signed before; there is no electronic signature because DMED does not have one."
-* meta.source = $dmed-prescription-source
-* target = Reference(example-reimbursement-prescription)
-* occurredDateTime = "2026-09-18T10:15:00+05:00"
-* recorded = "2026-09-18T10:15:00+05:00"
-* activity = $v3-DocumentCompletion#LA "legally authenticated"
-* patient = Reference(Patient/example-prescription-patient) "Example patient"
-* agent
-  * type = http://terminology.hl7.org/CodeSystem/provenance-participant-type#author "Author"
-  * who = Reference(PractitionerRole/example-prescriber-role) "Family doctor"
-* entity
-  * role = #revision
-  * what = Reference(MedicationRequest/example-reimbursement-prescription/_history/1) "Previously signed version"
-
 RuleSet: PrescriptionExampleOrdinaryBody
 * meta.source = $dmed-prescription-source
 * category[outpatient] = $medicationrequest-admin-location#outpatient "Outpatient"
@@ -568,7 +550,7 @@ Instance: example-prescription-transaction
 InstanceOf: Bundle
 Usage: #example
 Title: "Example Bundle - Prescription Transaction"
-Description: "Atomic creation of a medication, an ordinary prescription and its signature provenance."
+Description: "Atomic creation of a medication and an ordinary prescription."
 * type = #transaction
 * timestamp = "2026-09-17T09:01:05+05:00"
 * entry[0]
@@ -585,12 +567,6 @@ Description: "Atomic creation of a medication, an ordinary prescription and its 
     * method = #POST
     * url = "MedicationRequest"
     * ifNoneExist = "identifier=https://dhp.uz/fhir/core/sid/doc/uz/dmed-prescription|A00012076"
-* entry[+]
-  * fullUrl = "https://example.org/fhir/Provenance/example-prescription-signature"
-  * resource = example-prescription-signature
-  * request
-    * method = #POST
-    * url = "Provenance"
 
 Instance: example-prescription-dispense-transaction
 InstanceOf: Bundle
@@ -625,14 +601,11 @@ Instance: example-prescription-transaction-response
 InstanceOf: Bundle
 Usage: #example
 Title: "Example Bundle - Prescription Transaction Response"
-Description: "DHP response to the prescription transaction: the medication already existed, the prescription and its provenance were created."
+Description: "DHP response to the prescription transaction: the medication already existed, the prescription was created."
 * type = #transaction-response
 * timestamp = "2026-09-17T09:01:06+05:00"
 * entry[0].response
   * status = "200 OK"
-  * etag = "W/\"1\""
-* entry[+].response
-  * status = "201 Created"
   * etag = "W/\"1\""
 * entry[+].response
   * status = "201 Created"

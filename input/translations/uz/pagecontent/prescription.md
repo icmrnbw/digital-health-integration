@@ -110,11 +110,11 @@ Misol: [example-prescription-medication](Medication-example-prescription-medicat
 
 ### Retseptni imzolash (Provenance) {#signing-the-prescription}
 
-Provenance shifokorning retsept versiyasiga qo'ygan imzosini qayd etadi. U retsept imzolanganda retsept bilan birga, tahrirdan keyin imzolanganda esa yana yuboriladi; holat o'zgarishlari va tasdiqlashlar AuditEvent da qayd etiladi.
+DMED integratsiyasi Provenance yubormaydi: DMED da retsept bir martalik kod bilan imzolanadi, raqamli imzo yo'q. Shifokor `MedicationRequest.requester` da, imzolangan vaqt `MedicationRequest.authoredOn` da ko'rsatiladi, DHP ga har bir so'rov esa AuditEvent da qayd etiladi. Quyidagi profil raqamli imzosi bor tizimlar uchun.
 
 Profil: [PrescriptionProvenance](StructureDefinition-prescription-provenance.html)
 
-Misollar: [example-prescription-signature](Provenance-example-prescription-signature.html), [example-prescription-resignature](Provenance-example-prescription-resignature.html)
+Misol: [example-prescription-signature](Provenance-example-prescription-signature.html)
 
 | Qayd etiladigan ma'lumot | Ma'lumotnoma | Misol kodi | Qayerda saqlanadi |
 | :--- | :--- | :--- | :--- |
@@ -125,7 +125,6 @@ Misollar: [example-prescription-signature](Provenance-example-prescription-signa
 | Bemor | - | [Patient](#supporting-resources) ga havola | `patient` |
 | Imzolagan shifokor | - | `provenance-participant-type#author` (Muallif) va [PractitionerRole](#supporting-resources) ga havola | `agent.type`, `agent.who` |
 | Imzo | - | `urn:iso-astm:E1762-95:2013#1.2.840.10065.1.12.1.1` (Author's Signature), `application/jose` | `signature` |
-| Avval imzolangan versiya | - | `revision` va MedicationRequest ning oldingi versiyasiga havola, [example-prescription-resignature](Provenance-example-prescription-resignature.html) dan | `entity.role`, `entity.what` |
 
 Profil UZ Core Provenance dan emas, asosiy Provenance dan olingan, chunki UZ Core Provenance hali `target` da MedicationRequest ga ruxsat bermaydi. UZ Core harakat bog'lanishi saqlangan. Imzo retseptning bitta versiyasiga tegishli; keyingi tahrir yangi Provenance bilan qayta imzolanadi.
 
@@ -202,7 +201,7 @@ Misol: [example-prescription-administration](MedicationAdministration-example-pr
 
 ### Ma'lumotlarni yuborish (Bundle) {#sending-the-data}
 
-Retsept Medication va Provenance bilan, dori berish esa partiya Medication i va ChargeItem bilan tranzaksiya Bundle ida yuboriladi, shunda har biri atomar saqlanadi. Har bir yozuv identifikator bo'yicha shartli yaratishdan foydalanadi, shuning uchun qayta yetkazish dublikat yaratmaydi; yangilanishlar versiyani hisobga oladi.
+Retsept Medication bilan, dori berish esa partiya Medication i va ChargeItem bilan tranzaksiya Bundle ida yuboriladi, shunda har biri atomar saqlanadi. Har bir yozuv identifikator bo'yicha shartli yaratishdan foydalanadi, shuning uchun qayta yetkazish dublikat yaratmaydi; yangilanishlar versiyani hisobga oladi.
 
 Misol: [example-prescription-transaction](Bundle-example-prescription-transaction.html), [example-prescription-dispense-transaction](Bundle-example-prescription-dispense-transaction.html)
 

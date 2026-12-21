@@ -2,8 +2,6 @@
 
 #### Добавлено
 
-[Prescription Provenance](StructureDefinition-prescription-provenance.html) получил [пример повторной подписи](Provenance-example-prescription-resignature.html) со ссылкой на ранее подписанную версию.
-
 [Идентификатор доверенного лица DMED](NamingSystem-dmed-related-person-identifier-system.html) - новая система идентификаторов для человека, которому доверено получить препарат по рецепту. Значение соединяет UUID пациента и UUID родственника в DMED.
 
 Новое внутреннее расширение [Eligibility Part Revision](StructureDefinition-eligibility-part-revision.html): сервис льготной госпитализации DHP ставит его на собранные им ресурсы, по одной метке на каждую часть исходных данных, чтобы документ формы 066 собирался только из актуальных ресурсов. Другим системам не нужно его ставить, и его можно не учитывать.
@@ -11,6 +9,8 @@
 #### Изменено
 
 [Prescription Medication](StructureDefinition-prescription-medication.html): в примерах у торгового наименования и его партий разные ключи `dmedMedication`, а примеры [транзакции рецепта](Bundle-example-prescription-transaction.html) и [отпуска](Bundle-example-prescription-dispense-transaction.html) находят или создают Medication только по этому ключу, без `lot-number`.
+
+В [примере транзакции](Bundle-example-prescription-transaction.html) больше нет Provenance, а на странице [рецепта](prescription.html#signing-the-prescription) объяснено, что интеграция DMED его не отправляет.
 
 ### Версия 0.15.0
 

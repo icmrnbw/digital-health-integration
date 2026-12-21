@@ -108,11 +108,11 @@ Example: [example-prescription-medication](Medication-example-prescription-medic
 
 ### Signing the prescription (Provenance) {#signing-the-prescription}
 
-A Provenance records the doctor's signature of a prescription version. It is sent with the prescription when the prescription is signed, and again when it is signed after an edit; status changes and approvals are recorded in AuditEvent.
+The DMED integration does not send a Provenance, because DMED signs with a one-time code and has no digital signature. The doctor is in `MedicationRequest.requester`, the signing time in `MedicationRequest.authoredOn`, and each request to the DHP is recorded in AuditEvent. The profile below is for a system that has a digital signature.
 
 Profile: [PrescriptionProvenance](StructureDefinition-prescription-provenance.html)
 
-Examples: [example-prescription-signature](Provenance-example-prescription-signature.html), [example-prescription-resignature](Provenance-example-prescription-resignature.html)
+Example: [example-prescription-signature](Provenance-example-prescription-signature.html)
 
 | Information to record | Value set | Example code | Stored in |
 | :--- | :--- | :--- | :--- |
@@ -123,7 +123,6 @@ Examples: [example-prescription-signature](Provenance-example-prescription-signa
 | Patient | - | reference to [Patient](#supporting-resources) | `patient` |
 | Signing doctor | - | `provenance-participant-type#author` (Author) and a reference to [PractitionerRole](#supporting-resources) | `agent.type`, `agent.who` |
 | Signature | - | `urn:iso-astm:E1762-95:2013#1.2.840.10065.1.12.1.1` (Author's Signature), `application/jose` | `signature` |
-| Previously signed version | - | `revision` and a reference to the previous version of the MedicationRequest, from [example-prescription-resignature](Provenance-example-prescription-resignature.html) | `entity.role`, `entity.what` |
 
 The profile derives from base Provenance rather than UZ Core Provenance, because UZ Core Provenance does not yet allow a MedicationRequest as `target`. It keeps the UZ Core activity binding. A signature belongs to one prescription version; a later edit is signed again with a new Provenance.
 
@@ -200,7 +199,7 @@ Example: [example-prescription-administration](MedicationAdministration-example-
 
 ### Sending the data (Bundle) {#sending-the-data}
 
-A prescription is sent as a transaction Bundle with its Medication and Provenance, and a dispense with its batch Medication and ChargeItem, so that each is stored atomically. Each entry uses conditional create on its identifier, so a repeated delivery does not create duplicates; updates are version-aware.
+A prescription is sent as a transaction Bundle with its Medication, and a dispense with its batch Medication and ChargeItem, so that each is stored atomically. Each entry uses conditional create on its identifier, so a repeated delivery does not create duplicates; updates are version-aware.
 
 Example: [example-prescription-transaction](Bundle-example-prescription-transaction.html), [example-prescription-dispense-transaction](Bundle-example-prescription-dispense-transaction.html)
 

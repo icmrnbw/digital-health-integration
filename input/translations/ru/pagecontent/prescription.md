@@ -110,11 +110,11 @@ ConceptMap [причин отмены DMED](ConceptMap-dmed-prescription-cancell
 
 ### Подписание рецепта (Provenance) {#signing-the-prescription}
 
-Provenance фиксирует подпись врача под версией рецепта. Он отправляется вместе с рецептом при подписании и повторно при подписании после изменения; изменения статуса и согласования фиксируются в AuditEvent.
+Интеграция DMED не отправляет Provenance: рецепт в DMED подписывают одноразовым кодом, цифровой подписи нет. Врач указан в `MedicationRequest.requester`, время подписи в `MedicationRequest.authoredOn`, а каждое обращение к DHP фиксируется в AuditEvent. Профиль ниже предназначен для систем, у которых есть цифровая подпись.
 
 Профиль: [PrescriptionProvenance](StructureDefinition-prescription-provenance.html)
 
-Примеры: [example-prescription-signature](Provenance-example-prescription-signature.html), [example-prescription-resignature](Provenance-example-prescription-resignature.html)
+Пример: [example-prescription-signature](Provenance-example-prescription-signature.html)
 
 | Записываемая информация | Справочник | Пример кода | Где хранится |
 | :--- | :--- | :--- | :--- |
@@ -125,7 +125,6 @@ Provenance фиксирует подпись врача под версией р
 | Пациент | - | ссылка на [Patient](#supporting-resources) | `patient` |
 | Подписавший врач | - | `provenance-participant-type#author` (Автор) и ссылка на [PractitionerRole](#supporting-resources) | `agent.type`, `agent.who` |
 | Подпись | - | `urn:iso-astm:E1762-95:2013#1.2.840.10065.1.12.1.1` (Author's Signature), `application/jose` | `signature` |
-| Ранее подписанная версия | - | `revision` и ссылка на предыдущую версию MedicationRequest, из [example-prescription-resignature](Provenance-example-prescription-resignature.html) | `entity.role`, `entity.what` |
 
 Профиль основан на базовом Provenance, а не на Provenance UZ Core, поскольку Provenance UZ Core пока не допускает MedicationRequest в `target`. Привязка действия UZ Core сохранена. Подпись относится к одной версии рецепта; последующее изменение подписывается снова новым Provenance.
 
@@ -202,7 +201,7 @@ MedicationAdministration фиксирует дозу, введённую мед�
 
 ### Отправка данных (Bundle) {#sending-the-data}
 
-Рецепт отправляется транзакционным Bundle вместе с Medication и Provenance, а отпуск - с Medication партии и ChargeItem, чтобы каждый сохранялся атомарно. Каждая запись использует условное создание по идентификатору, поэтому повторная доставка не создаёт дубликатов; обновления учитывают версию.
+Рецепт отправляется транзакционным Bundle вместе с Medication, а отпуск - с Medication партии и ChargeItem, чтобы каждый сохранялся атомарно. Каждая запись использует условное создание по идентификатору, поэтому повторная доставка не создаёт дубликатов; обновления учитывают версию.
 
 Пример: [example-prescription-transaction](Bundle-example-prescription-transaction.html), [example-prescription-dispense-transaction](Bundle-example-prescription-dispense-transaction.html)
 
