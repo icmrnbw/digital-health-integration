@@ -95,7 +95,8 @@ ConceptMap [причин отмены DMED](ConceptMap-dmed-prescription-cancell
 
 | Записываемая информация | Справочник | Пример кода | Где хранится |
 | :--- | :--- | :--- | :--- |
-| Торговое наименование DMED | - | `48210` | `identifier[dmedMedication]` |
+| Торговое наименование DMED | - | `recExampleTN00001` | `identifier[dmedMedication]` |
+| Ключ партии | - | `recExampleTN00001-00b02da8fa99ecf7c5fb6ddf1919e987f21dfd7ddb5b5d53bcbd01044e7e37d7`, из [example-prescription-medication-batch](Medication-example-prescription-medication-batch.html) | `identifier[dmedMedication]` |
 | Группа упаковок реестра | - | `102345` | `identifier[uzpharmBoxGroupID]` |
 | GTIN | - | `09506000134352`, из [example-prescription-medication-batch](Medication-example-prescription-medication-batch.html) | `identifier[globalTradeItemID]` |
 | Позиция склада отделения | - | `222`, из [example-prescription-course-medication](Medication-example-prescription-course-medication.html) | `identifier` с системой `https://dhp.uz/fhir/core/sid/prd/uz/dmed-treatment-item` |
@@ -113,7 +114,7 @@ Provenance фиксирует подпись врача под версией р
 
 Профиль: [PrescriptionProvenance](StructureDefinition-prescription-provenance.html)
 
-Пример: [example-prescription-signature](Provenance-example-prescription-signature.html)
+Примеры: [example-prescription-signature](Provenance-example-prescription-signature.html), [example-prescription-resignature](Provenance-example-prescription-resignature.html)
 
 | Записываемая информация | Справочник | Пример кода | Где хранится |
 | :--- | :--- | :--- | :--- |
@@ -124,6 +125,7 @@ Provenance фиксирует подпись врача под версией р
 | Пациент | - | ссылка на [Patient](#supporting-resources) | `patient` |
 | Подписавший врач | - | `provenance-participant-type#author` (Автор) и ссылка на [PractitionerRole](#supporting-resources) | `agent.type`, `agent.who` |
 | Подпись | - | `urn:iso-astm:E1762-95:2013#1.2.840.10065.1.12.1.1` (Author's Signature), `application/jose` | `signature` |
+| Ранее подписанная версия | - | `revision` и ссылка на предыдущую версию MedicationRequest, из [example-prescription-resignature](Provenance-example-prescription-resignature.html) | `entity.role`, `entity.what` |
 
 Профиль основан на базовом Provenance, а не на Provenance UZ Core, поскольку Provenance UZ Core пока не допускает MedicationRequest в `target`. Привязка действия UZ Core сохранена. Подпись относится к одной версии рецепта; последующее изменение подписывается снова новым Provenance.
 

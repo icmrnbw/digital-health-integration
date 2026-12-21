@@ -1,3 +1,15 @@
+### In development
+
+#### Added
+
+[DMED related person identifier](NamingSystem-dmed-related-person-identifier-system.html) is a new identifier system for a person trusted to receive a prescription. Its value joins the DMED UUIDs of the patient and the relative.
+
+[Prescription Provenance](StructureDefinition-prescription-provenance.html) adds an [example of a repeated signature](Provenance-example-prescription-resignature.html) that points to the version signed before.
+
+#### Changed
+
+[Prescription Medication](StructureDefinition-prescription-medication.html) examples give a trade name and its batches separate `dmedMedication` keys, and the [transaction](Bundle-example-prescription-transaction.html) and [dispense](Bundle-example-prescription-dispense-transaction.html) examples find or create a Medication by that key alone, without `lot-number`.
+
 ### Version 0.15.0
 
 #### Added

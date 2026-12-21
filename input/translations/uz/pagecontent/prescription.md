@@ -95,7 +95,8 @@ Misol: [example-prescription-medication](Medication-example-prescription-medicat
 
 | Qayd etiladigan ma'lumot | Ma'lumotnoma | Misol kodi | Qayerda saqlanadi |
 | :--- | :--- | :--- | :--- |
-| DMED savdo nomi | - | `48210` | `identifier[dmedMedication]` |
+| DMED savdo nomi | - | `recExampleTN00001` | `identifier[dmedMedication]` |
+| Partiya kaliti | - | `recExampleTN00001-00b02da8fa99ecf7c5fb6ddf1919e987f21dfd7ddb5b5d53bcbd01044e7e37d7`, [example-prescription-medication-batch](Medication-example-prescription-medication-batch.html) dan | `identifier[dmedMedication]` |
 | Reyestr qadoq guruhi | - | `102345` | `identifier[uzpharmBoxGroupID]` |
 | GTIN | - | `09506000134352`, [example-prescription-medication-batch](Medication-example-prescription-medication-batch.html) dan | `identifier[globalTradeItemID]` |
 | Bo'lim ombori pozitsiyasi | - | `222`, [example-prescription-course-medication](Medication-example-prescription-course-medication.html) dan | `https://dhp.uz/fhir/core/sid/prd/uz/dmed-treatment-item` tizimli `identifier` |
@@ -113,7 +114,7 @@ Provenance shifokorning retsept versiyasiga qo'ygan imzosini qayd etadi. U retse
 
 Profil: [PrescriptionProvenance](StructureDefinition-prescription-provenance.html)
 
-Misol: [example-prescription-signature](Provenance-example-prescription-signature.html)
+Misollar: [example-prescription-signature](Provenance-example-prescription-signature.html), [example-prescription-resignature](Provenance-example-prescription-resignature.html)
 
 | Qayd etiladigan ma'lumot | Ma'lumotnoma | Misol kodi | Qayerda saqlanadi |
 | :--- | :--- | :--- | :--- |
@@ -124,6 +125,7 @@ Misol: [example-prescription-signature](Provenance-example-prescription-signatur
 | Bemor | - | [Patient](#supporting-resources) ga havola | `patient` |
 | Imzolagan shifokor | - | `provenance-participant-type#author` (Muallif) va [PractitionerRole](#supporting-resources) ga havola | `agent.type`, `agent.who` |
 | Imzo | - | `urn:iso-astm:E1762-95:2013#1.2.840.10065.1.12.1.1` (Author's Signature), `application/jose` | `signature` |
+| Avval imzolangan versiya | - | `revision` va MedicationRequest ning oldingi versiyasiga havola, [example-prescription-resignature](Provenance-example-prescription-resignature.html) dan | `entity.role`, `entity.what` |
 
 Profil UZ Core Provenance dan emas, asosiy Provenance dan olingan, chunki UZ Core Provenance hali `target` da MedicationRequest ga ruxsat bermaydi. UZ Core harakat bog'lanishi saqlangan. Imzo retseptning bitta versiyasiga tegishli; keyingi tahrir yangi Provenance bilan qayta imzolanadi.
 

@@ -144,7 +144,7 @@ Title: "Example Prescription Medication - Registry Product"
 Description: "Paracetamol tablets: a DMED trade name with its Pharmaceutical Committee registry identifier."
 * meta.source = $dmed-prescription-source
 * language = #en
-* identifier[dmedMedication].value = "48210"
+* identifier[dmedMedication].value = "recExampleTN00001"
 * identifier[uzpharmBoxGroupID].value = "102345"
 * code = $inn-medication-name-cs#005325 "paracetamol"
 * status = #active
@@ -174,7 +174,7 @@ Title: "Example Prescription Medication - Dispensed Batch"
 Description: "The batch of paracetamol tablets actually dispensed, shared by all dispenses of this batch."
 * meta.source = $dmed-prescription-source
 * language = #en
-* identifier[dmedMedication].value = "48210"
+* identifier[dmedMedication].value = "recExampleTN00001-00b02da8fa99ecf7c5fb6ddf1919e987f21dfd7ddb5b5d53bcbd01044e7e37d7"
 * identifier[uzpharmBoxGroupID].value = "102345"
 * identifier[globalTradeItemID].value = "09506000134352"
 * code = $inn-medication-name-cs#005325 "paracetamol"
@@ -191,7 +191,7 @@ Title: "Example Prescription Medication - Reimbursed Product"
 Description: "Metformin tablets: a DMED trade name on the reimbursement list, with its Pharmaceutical Committee registry identifier."
 * meta.source = $dmed-prescription-source
 * language = #en
-* identifier[dmedMedication].value = "48377"
+* identifier[dmedMedication].value = "recExampleTN00002"
 * identifier[uzpharmBoxGroupID].value = "104512"
 * code = $inn-medication-name-cs#004274 "metformin"
 * status = #active
@@ -388,6 +388,24 @@ Description: "Digital signature of a specific prescription version."
   * sigFormat = #application/jose
   * data = "ZXhhbXBsZS1zaWduYXR1cmU="
 
+Instance: example-prescription-resignature
+InstanceOf: PrescriptionProvenance
+Usage: #example
+Title: "Example Prescription Provenance - Repeated Signature"
+Description: "Repeated signature of a reimbursement prescription after an edit. The entity points to the version signed before; there is no electronic signature because DMED does not have one."
+* meta.source = $dmed-prescription-source
+* target = Reference(example-reimbursement-prescription)
+* occurredDateTime = "2026-09-18T10:15:00+05:00"
+* recorded = "2026-09-18T10:15:00+05:00"
+* activity = $v3-DocumentCompletion#LA "legally authenticated"
+* patient = Reference(Patient/example-prescription-patient) "Example patient"
+* agent
+  * type = http://terminology.hl7.org/CodeSystem/provenance-participant-type#author "Author"
+  * who = Reference(PractitionerRole/example-prescriber-role) "Family doctor"
+* entity
+  * role = #revision
+  * what = Reference(MedicationRequest/example-reimbursement-prescription/_history/1) "Previously signed version"
+
 RuleSet: PrescriptionExampleOrdinaryBody
 * meta.source = $dmed-prescription-source
 * category[outpatient] = $medicationrequest-admin-location#outpatient "Outpatient"
@@ -559,7 +577,7 @@ Description: "Atomic creation of a medication, an ordinary prescription and its 
   * request
     * method = #POST
     * url = "Medication"
-    * ifNoneExist = "identifier=https://uzpharminfo.uz/boxGroupId|102345&lot-number:missing=true"
+    * ifNoneExist = "identifier=https://dhp.uz/fhir/core/sid/prd/uz/dmed-medication|recExampleTN00001"
 * entry[+]
   * fullUrl = "https://example.org/fhir/MedicationRequest/example-ordinary-prescription"
   * resource = example-ordinary-prescription
@@ -578,7 +596,7 @@ Instance: example-prescription-dispense-transaction
 InstanceOf: Bundle
 Usage: #example
 Title: "Example Bundle - Dispense Transaction"
-Description: "A dispense from one batch: the batch Medication is found or created by box group ID and lot number, then the dispense and its charge are created."
+Description: "A dispense from one batch: the batch Medication is found or created by its own DMED key, then the dispense and its charge are created."
 * type = #transaction
 * timestamp = "2026-09-18T10:40:05+05:00"
 * entry[0]
@@ -587,7 +605,7 @@ Description: "A dispense from one batch: the batch Medication is found or create
   * request
     * method = #POST
     * url = "Medication"
-    * ifNoneExist = "identifier=https://uzpharminfo.uz/boxGroupId|102345&lot-number=PCM-0926"
+    * ifNoneExist = "identifier=https://dhp.uz/fhir/core/sid/prd/uz/dmed-medication|recExampleTN00001-00b02da8fa99ecf7c5fb6ddf1919e987f21dfd7ddb5b5d53bcbd01044e7e37d7"
 * entry[+]
   * fullUrl = "https://example.org/fhir/MedicationDispense/example-prescription-dispense"
   * resource = example-prescription-dispense

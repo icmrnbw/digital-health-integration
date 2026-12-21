@@ -93,7 +93,8 @@ Example: [example-prescription-medication](Medication-example-prescription-medic
 
 | Information to record | Value set | Example code | Stored in |
 | :--- | :--- | :--- | :--- |
-| DMED trade name | - | `48210` | `identifier[dmedMedication]` |
+| DMED trade name | - | `recExampleTN00001` | `identifier[dmedMedication]` |
+| Batch key | - | `recExampleTN00001-00b02da8fa99ecf7c5fb6ddf1919e987f21dfd7ddb5b5d53bcbd01044e7e37d7`, from [example-prescription-medication-batch](Medication-example-prescription-medication-batch.html) | `identifier[dmedMedication]` |
 | Registry box group | - | `102345` | `identifier[uzpharmBoxGroupID]` |
 | GTIN | - | `09506000134352`, from [example-prescription-medication-batch](Medication-example-prescription-medication-batch.html) | `identifier[globalTradeItemID]` |
 | Ward stock item | - | `222`, from [example-prescription-course-medication](Medication-example-prescription-course-medication.html) | `identifier` with system `https://dhp.uz/fhir/core/sid/prd/uz/dmed-treatment-item` |
@@ -111,7 +112,7 @@ A Provenance records the doctor's signature of a prescription version. It is sen
 
 Profile: [PrescriptionProvenance](StructureDefinition-prescription-provenance.html)
 
-Example: [example-prescription-signature](Provenance-example-prescription-signature.html)
+Examples: [example-prescription-signature](Provenance-example-prescription-signature.html), [example-prescription-resignature](Provenance-example-prescription-resignature.html)
 
 | Information to record | Value set | Example code | Stored in |
 | :--- | :--- | :--- | :--- |
@@ -122,6 +123,7 @@ Example: [example-prescription-signature](Provenance-example-prescription-signat
 | Patient | - | reference to [Patient](#supporting-resources) | `patient` |
 | Signing doctor | - | `provenance-participant-type#author` (Author) and a reference to [PractitionerRole](#supporting-resources) | `agent.type`, `agent.who` |
 | Signature | - | `urn:iso-astm:E1762-95:2013#1.2.840.10065.1.12.1.1` (Author's Signature), `application/jose` | `signature` |
+| Previously signed version | - | `revision` and a reference to the previous version of the MedicationRequest, from [example-prescription-resignature](Provenance-example-prescription-resignature.html) | `entity.role`, `entity.what` |
 
 The profile derives from base Provenance rather than UZ Core Provenance, because UZ Core Provenance does not yet allow a MedicationRequest as `target`. It keeps the UZ Core activity binding. A signature belongs to one prescription version; a later edit is signed again with a new Provenance.
 

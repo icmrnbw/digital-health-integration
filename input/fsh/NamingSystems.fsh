@@ -330,6 +330,7 @@ Description: "Identifier assigned to a medication dictionary entry used by DMED 
 * date = "2026-09-17"
 * publisher = "Uzinfocom"
 * responsible = "DMED"
+* description = "DMED medication key. The value for a trade name is the Airtable record ID of its dictionary entry. The value for a dispensed batch is that ID, a hyphen and the lowercase hexadecimal SHA-256 of the lot number exactly as DMED holds it, in UTF-8."
 * jurisdiction = urn:iso:std:iso:3166#UZ "Uzbekistan"
 * usage = "Used in PrescriptionMedication.identifier in addition to national pharmaceutical identifiers carried by UZCoreMedication."
 * uniqueId[0].type = #uri
@@ -368,6 +369,25 @@ Description: "Identifier assigned to a medication administration event performed
 * jurisdiction = urn:iso:std:iso:3166#UZ "Uzbekistan"
 * uniqueId[0].type = #uri
 * uniqueId[=].value = $dmed-administration-id
+* uniqueId[=].preferred = true
+
+Instance: dmed-related-person-identifier-system
+InstanceOf: NamingSystem
+Usage: #definition
+Title: "DMED Related Person Identifier System"
+Description: "Identifier of the relationship between a patient and a relative recorded in DMED."
+* url = "https://terminology.dhp.uz/fhir/integrations/NamingSystem/dmed-related-person-identifier-system"
+* name = "DMEDRelatedPersonIdentifierSystem"
+* status = #active
+* kind = #identifier
+* date = "2026-12-21"
+* publisher = "Uzinfocom"
+* responsible = "DMED"
+* description = "DMED related person identifier. The value is the DMED UUID of the patient, a hyphen and the DMED UUID of the relative, so a person who is a relative of two patients has two identifiers."
+* jurisdiction = urn:iso:std:iso:3166#UZ "Uzbekistan"
+* usage = "Used in RelatedPerson.identifier for a person trusted to receive a prescription, in addition to the PINFL and passport when DMED has them."
+* uniqueId[0].type = #uri
+* uniqueId[=].value = "https://dhp.uz/fhir/core/sid/pid/uz/dmed-related-person"
 * uniqueId[=].preferred = true
 
 Instance: dmed-treatment-item-identifier-system

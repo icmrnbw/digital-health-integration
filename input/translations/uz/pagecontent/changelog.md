@@ -1,3 +1,15 @@
+### Ishlab chiqilmoqda
+
+#### Qo'shildi
+
+[DMED ishonchli shaxs identifikatori](NamingSystem-dmed-related-person-identifier-system.html) - retsept bo'yicha dorini olish ishonib topshirilgan shaxs uchun yangi identifikatorlar tizimi. Qiymat bemor va qarindoshning DMED dagi UUID larini birlashtiradi.
+
+[Prescription Provenance](StructureDefinition-prescription-provenance.html) uchun avval imzolangan versiyaga havola qiladigan [takroriy imzo misoli](Provenance-example-prescription-resignature.html) qo'shildi.
+
+#### O'zgartirildi
+
+[Prescription Medication](StructureDefinition-prescription-medication.html) misollarida savdo nomi va uning partiyalari alohida `dmedMedication` kalitlariga ega, [retsept](Bundle-example-prescription-transaction.html) va [dori berish](Bundle-example-prescription-dispense-transaction.html) tranzaksiyasi misollari esa Medication ni `lot-number` siz, faqat shu kalit bo'yicha topadi yoki yaratadi.
+
 ### Versiya 0.15.0
 
 #### Qo'shildi
