@@ -6,6 +6,8 @@
 
 [Prescription Provenance](StructureDefinition-prescription-provenance.html) uchun avval imzolangan versiyaga havola qiladigan [takroriy imzo misoli](Provenance-example-prescription-resignature.html) qo'shildi.
 
+Yangi ichki [Eligibility Part Revision](StructureDefinition-eligibility-part-revision.html) kengaytmasi qo'shildi: DHP imtiyozli gospitalizatsiya servisi uni o'zi yig'gan resurslarga har bir manba ma'lumotlar qismi uchun bitta belgi sifatida qo'yadi, shunda 066-shakl hujjati faqat dolzarb resurslardan yig'iladi. Boshqa tizimlar uni qo'ymasligi kerak va uni e'tiborsiz qoldirishi mumkin.
+
 #### O'zgartirildi
 
 [Prescription Medication](StructureDefinition-prescription-medication.html) misollarida savdo nomi va uning partiyalari alohida `dmedMedication` kalitlariga ega, [retsept](Bundle-example-prescription-transaction.html) va [dori berish](Bundle-example-prescription-dispense-transaction.html) tranzaksiyasi misollari esa Medication ni `lot-number` siz, faqat shu kalit bo'yicha topadi yoki yaratadi.

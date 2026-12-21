@@ -6,6 +6,8 @@
 
 [Prescription Provenance](StructureDefinition-prescription-provenance.html) adds an [example of a repeated signature](Provenance-example-prescription-resignature.html) that points to the version signed before.
 
+[Eligibility Part Revision](StructureDefinition-eligibility-part-revision.html) is a new internal extension that the DHP preferential hospitalization service writes on the resources it builds, one mark per source data part, so that the Form 066 document is built only from up-to-date resources. Other systems should not set it and can ignore it.
+
 #### Changed
 
 [Prescription Medication](StructureDefinition-prescription-medication.html) examples give a trade name and its batches separate `dmedMedication` keys, and the [transaction](Bundle-example-prescription-transaction.html) and [dispense](Bundle-example-prescription-dispense-transaction.html) examples find or create a Medication by that key alone, without `lot-number`.
