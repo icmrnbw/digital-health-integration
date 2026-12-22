@@ -360,7 +360,6 @@ Description: "Identifier of an outpatient appointment recorded in DMED."
 * status = #active
 * kind = #identifier
 * date = "2026-12-22"
-* publisher = "Uzinfocom"
 * responsible = "DMED"
 * description = "DMED appointment identifier. The value is the DMED ID of the appointment followed by `-appointment`, as in the DMED treatment course export."
 * jurisdiction = urn:iso:std:iso:3166#UZ "Uzbekistan"
@@ -379,7 +378,6 @@ Description: "Identifier of the relationship between a patient and a relative re
 * status = #active
 * kind = #identifier
 * date = "2026-12-21"
-* publisher = "Uzinfocom"
 * responsible = "DMED"
 * description = "DMED related person identifier. The value is the DMED UUID of the patient, a hyphen and the DMED UUID of the relative, so a person who is a relative of two patients has two identifiers."
 * jurisdiction = urn:iso:std:iso:3166#UZ "Uzbekistan"
