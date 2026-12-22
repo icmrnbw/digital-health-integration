@@ -2,7 +2,13 @@
 
 #### Добавлено
 
+[Лекарственные формы DMED по airtable_id](CodeSystem-dmed-prescription-dose-form-airtable-cs.html) и [пути введения DMED по airtable_id](CodeSystem-dmed-prescription-route-airtable-cs.html) с наборами значений кодируют формы и пути DMED по `airtable_id`, одинаковому во всех средах DMED, с русскими, узбекскими и английскими названиями.
+
 Новое внутреннее расширение [Eligibility Part Revision](StructureDefinition-eligibility-part-revision.html): сервис льготной госпитализации DHP ставит его на собранные им ресурсы, по одной метке на каждую часть исходных данных, чтобы документ формы 066 собирался только из актуальных ресурсов. Другим системам не нужно его ставить, и его можно не учитывать.
+
+#### Несовместимые изменения
+
+ConceptMap [лекарственных форм DMED](ConceptMap-dmed-prescription-dose-form-to-medication-doseform-cm.html) и [путей введения DMED](ConceptMap-dmed-prescription-route-to-fhir-route.html) сопоставляют значения DMED по `airtable_id` вместо внутреннего номера записи, а `dosageInstruction.method` содержит `airtable_id` пути. В сопоставление форм добавлены Система вагинальная терапевтическая, Порошок для инъекций и Гель офтальмологический, Тест-полоски оставлены без соответствия, две формы без `airtable_id` пока не включены; в сопоставление путей добавлено Внутривенное введение. Кодовые системы `dmed-prescription-dose-form-cs` и `dmed-prescription-route-cs` и их наборы значений с кодами по внутреннему номеру записи удалены.
 
 ### Версия 0.15.0
 
