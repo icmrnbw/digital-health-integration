@@ -383,7 +383,7 @@ Description: "Identifier of the relationship between a patient and a relative re
 * jurisdiction = urn:iso:std:iso:3166#UZ "Uzbekistan"
 * usage = "Used in RelatedPerson.identifier for a person trusted to receive a prescription, in addition to the PINFL and passport when DMED has them."
 * uniqueId[0].type = #uri
-* uniqueId[=].value = "https://dhp.uz/fhir/core/sid/pid/uz/dmed-related-person"
+* uniqueId[=].value = $dmed-related-person-id
 * uniqueId[=].preferred = true
 
 Instance: dmed-treatment-item-identifier-system
