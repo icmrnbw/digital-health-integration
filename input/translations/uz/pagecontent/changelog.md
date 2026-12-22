@@ -2,6 +2,8 @@
 
 #### Qo'shildi
 
+[DMED qabul identifikatori](NamingSystem-dmed-appointment-identifier-system.html) retsept yoki davolash kursi yaratilgan qabul Encounter ini topish uchun ishlatiladigan `https://dhp.uz/fhir/core/sid/org/uz/dmed` tizimini tavsiflaydi. Qiymat - DMED dagi qabul ID si va `-appointment` qo'shimchasi.
+
 [DMED ishonchli shaxs identifikatori](NamingSystem-dmed-related-person-identifier-system.html) - retsept bo'yicha dorini olish ishonib topshirilgan shaxs uchun yangi identifikatorlar tizimi. Qiymat bemor va qarindoshning DMED dagi UUID larini birlashtiradi.
 
 Yangi ichki [Eligibility Part Revision](StructureDefinition-eligibility-part-revision.html) kengaytmasi qo'shildi: DHP imtiyozli gospitalizatsiya servisi uni o'zi yig'gan resurslarga har bir manba ma'lumotlar qismi uchun bitta belgi sifatida qo'yadi, shunda 066-shakl hujjati faqat dolzarb resurslardan yig'iladi. Boshqa tizimlar uni qo'ymasligi kerak va uni e'tiborsiz qoldirishi mumkin.

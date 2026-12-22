@@ -371,6 +371,25 @@ Description: "Identifier assigned to a medication administration event performed
 * uniqueId[=].value = $dmed-administration-id
 * uniqueId[=].preferred = true
 
+Instance: dmed-appointment-identifier-system
+InstanceOf: NamingSystem
+Usage: #definition
+Title: "DMED Appointment Identifier System"
+Description: "Identifier of an outpatient appointment recorded in DMED."
+* url = "https://terminology.dhp.uz/fhir/integrations/NamingSystem/dmed-appointment-identifier-system"
+* name = "DMEDAppointmentIdentifierSystem"
+* status = #active
+* kind = #identifier
+* date = "2026-12-22"
+* publisher = "Uzinfocom"
+* responsible = "DMED"
+* description = "DMED appointment identifier. The value is the DMED ID of the appointment followed by `-appointment`, as in the DMED treatment course export."
+* jurisdiction = urn:iso:std:iso:3166#UZ "Uzbekistan"
+* usage = "Used in Encounter.identifier of the appointment Encounter, so that a prescription or a medication administration can find the appointment it was created in."
+* uniqueId[0].type = #uri
+* uniqueId[=].value = $dmed-appointment-id
+* uniqueId[=].preferred = true
+
 Instance: dmed-related-person-identifier-system
 InstanceOf: NamingSystem
 Usage: #definition

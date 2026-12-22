@@ -634,6 +634,8 @@ InstanceOf: UZCoreEncounter
 Usage: #example
 Title: "Example UZ Core Encounter - Appointment"
 Description: "Outpatient appointment at which the doctor started the treatment course."
+* identifier[0].system = $dmed-appointment-id
+* identifier[=].value = "41270-appointment"
 * status = #completed
 * type[nationalType] = $encounter-type-cs#mserv-0001-00004 "Treatment services"
 * subject = Reference(example-prescription-patient)

@@ -2,6 +2,8 @@
 
 #### Added
 
+[DMED appointment identifier](NamingSystem-dmed-appointment-identifier-system.html) describes the existing system `https://dhp.uz/fhir/core/sid/org/uz/dmed` that identifies the appointment Encounter a prescription or a treatment course was created in. Its value is the DMED appointment ID followed by `-appointment`.
+
 [DMED related person identifier](NamingSystem-dmed-related-person-identifier-system.html) is a new identifier system for a person trusted to receive a prescription. Its value joins the DMED UUIDs of the patient and the relative.
 
 [Eligibility Part Revision](StructureDefinition-eligibility-part-revision.html) is a new internal extension that the DHP preferential hospitalization service writes on the resources it builds, one mark per source data part, so that the Form 066 document is built only from up-to-date resources. Other systems should not set it and can ignore it.

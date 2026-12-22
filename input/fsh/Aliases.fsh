@@ -301,6 +301,7 @@ Alias: $form-044-observation-code-cs = https://terminology.dhp.uz/fhir/integrati
 // ===================== PRESCRIPTION =====================
 Alias: $atc = http://www.whocc.no/atc
 Alias: $dmed-administration-id = https://dhp.uz/fhir/core/sid/doc/uz/dmed-administration
+Alias: $dmed-appointment-id = https://dhp.uz/fhir/core/sid/org/uz/dmed
 Alias: $dmed-administration-method-cs = https://terminology.dhp.uz/fhir/integrations/CodeSystem/dmed-administration-method-cs
 Alias: $dmed-dispense-id = https://dhp.uz/fhir/core/sid/doc/uz/dmed-dispense
 Alias: $dmed-medication-id = https://dhp.uz/fhir/core/sid/prd/uz/dmed-medication
