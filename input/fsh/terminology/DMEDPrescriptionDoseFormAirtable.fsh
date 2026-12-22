@@ -4,7 +4,6 @@ Title: "DMED prescription dose form by airtable_id"
 Description: "DMED prescription dose forms, coded by their DMED `airtable_id`, which is the same on every DMED environment, with the Russian names DMED shows and the Uzbek and English names where DMED has them."
 * insert OriginalCodeSystemDraft(dmed-prescription-dose-form-airtable-cs)
 * ^language = #ru
-* ^publisher = "Uzinfocom"
 * #rec0O63tYZHs4w9U2 "Аэрозоль для ингаляций дозированный"
   * ^designation[0].language = #uz
   * ^designation[=].value = "Dozalanadigan inhalyatsiya uchun aerozol"
@@ -1404,7 +1403,6 @@ Description: "Maps the DMED dose form, by its DMED `airtable_id`, to the UZ Core
 * name = "DMEDPrescriptionDoseFormToMedicationDoseFormCM"
 * status = #draft
 * experimental = false
-* publisher = "Uzinfocom"
 * sourceScopeCanonical = Canonical(DMEDPrescriptionDoseFormAirtableVS)
 * targetScopeCanonical = "https://terminology.dhp.uz/fhir/core/ValueSet/medication-doseform-vs"
 * group[+].source = Canonical(DMEDPrescriptionDoseFormAirtableCS)

@@ -3,7 +3,6 @@ Id: prescription-error-cs
 Title: "Prescription integration error"
 Description: "Stable prescription-specific error codes used in OperationOutcome.issue.details.coding."
 * insert OriginalCodeSystemDraft(prescription-error-cs)
-* ^publisher = "Uzinfocom"
 * #terminology-crosswalk-not-found "Ma'lumotnomada kod moslashuvi topilmadi"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Не найдено соответствие кода в справочнике"
@@ -83,7 +82,6 @@ Title: "DMED prescription status"
 Description: "DMED prescription statuses. DMED combines prescription, approval and dispensing states in one status."
 * insert OriginalCodeSystemDraft(dmed-prescription-status-cs)
 * ^language = #en
-* ^publisher = "Uzinfocom"
 * #approve "Approved"
   * ^designation.language = #ru
   * ^designation.value = "Подтвержден"
@@ -127,7 +125,6 @@ Title: "DMED prescription route by airtable_id"
 Description: "DMED prescription routes of administration, coded by their DMED `airtable_id`, which is the same on every DMED environment, with the Russian names DMED shows and the Uzbek and English names where DMED has them."
 * insert OriginalCodeSystemDraft(dmed-prescription-route-airtable-cs)
 * ^language = #ru
-* ^publisher = "Uzinfocom"
 * #recyhaMKmgwbuYqSU "Пероральный"
   * ^designation[0].language = #uz
   * ^designation[=].value = "Ogʼiz orqali"
@@ -401,7 +398,6 @@ Title: "DMED administration method"
 Description: "Administration methods of a DMED treatment course item, with the Russian names DMED shows. DMED shows the name of parenteral with a typo, corrected here."
 * insert OriginalCodeSystemDraft(dmed-administration-method-cs)
 * ^language = #ru
-* ^publisher = "Uzinfocom"
 * #caudal "Каудально"
 * #combined "Комбинированно"
 * #endoneural "Эндоневрально"
