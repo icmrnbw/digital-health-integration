@@ -7,7 +7,6 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * name = "DMEDPrescriptionInnToMedicationClassificationCM"
 * status = #draft
 * experimental = false
-* publisher = "Uzinfocom"
 * sourceScopeCanonical = Canonical(DMEDPrescriptionInnAirtableVS)
 
 * group[+].source = Canonical(DMEDPrescriptionInnAirtableCS)

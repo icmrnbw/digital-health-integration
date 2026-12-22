@@ -3,7 +3,6 @@ Id: dmed-prescription-inn-airtable-cs
 Title: "DMED prescription INN by airtable_id"
 Description: "Single-substance DMED international non-proprietary names (INN), coded by their DMED `airtable_id`, with Uzbek, Russian and English names. The `airtable_id` is the same on every DMED environment, unlike the internal record number. Combination INN have no `airtable_id` and are not in this code system: a combination is sent as its components."
 * insert OriginalCodeSystemDraft(dmed-prescription-inn-airtable-cs)
-* ^publisher = "Uzinfocom"
 
 * #rec013FlnG1drdg0v "Pidotimod"
   * ^designation[0].language = #ru
