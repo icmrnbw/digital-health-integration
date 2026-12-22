@@ -2,7 +2,17 @@
 
 #### Qo'shildi
 
+[airtable_id bo'yicha DMED XPN](CodeSystem-dmed-prescription-inn-airtable-cs.html) va uning [qiymatlar to'plami](ValueSet-dmed-prescription-inn-airtable-vs.html) 2 749 ta bir komponentli DMED XPN ini barcha DMED muhitlarida bir xil bo'lgan `airtable_id` si bo'yicha kodlaydi.
+
 Yangi ichki [Eligibility Part Revision](StructureDefinition-eligibility-part-revision.html) kengaytmasi qo'shildi: DHP imtiyozli gospitalizatsiya servisi uni o'zi yig'gan resurslarga har bir manba ma'lumotlar qismi uchun bitta belgi sifatida qo'yadi, shunda 066-shakl hujjati faqat dolzarb resurslardan yig'iladi. Boshqa tizimlar uni qo'ymasligi kerak va uni e'tiborsiz qoldirishi mumkin.
+
+#### O'zgartirildi
+
+[Prescription Medication](StructureDefinition-prescription-medication.html) da `code` majburiy emas: UZ Core XPN kodi yo'q XPN yoki kombinatsiyalangan XPN bo'yicha yozilgan dorining kodi yo'q, nomi esa matn bilan yuboriladi, [kodsiz XPN](Medication-example-prescription-inn-medication-without-code.html) va [kombinatsiya](Medication-example-prescription-combination-medication.html) misollaridagi kabi.
+
+#### Buzuvchi o'zgarishlar
+
+[DMED XPN](ConceptMap-dmed-prescription-inn-to-medication-classification-cm.html) ConceptMap i DMED XPN ini ichki yozuv raqami o'rniga `airtable_id` bo'yicha va faqat UZ Core XPN kodlariga moslaydi: ATC guruhi olib tashlandi. UZ Core XPN kodi yo'q XPN rad etilmaydi, nomi bilan yuboriladi. Ichki yozuv raqami bilan kodlangan DMED XPN kod tizimi `dmed-prescription-inn-cs` va uning qiymatlar to'plami `dmed-prescription-inn-vs` olib tashlandi.
 
 ### Versiya 0.15.0
 

@@ -2,7 +2,17 @@
 
 #### Added
 
+[DMED prescription INN by airtable_id](CodeSystem-dmed-prescription-inn-airtable-cs.html), with its [value set](ValueSet-dmed-prescription-inn-airtable-vs.html), codes the 2 749 single-substance DMED INN by their `airtable_id`, which is the same on every DMED environment.
+
 [Eligibility Part Revision](StructureDefinition-eligibility-part-revision.html) is a new internal extension that the DHP preferential hospitalization service writes on the resources it builds, one mark per source data part, so that the Form 066 document is built only from up-to-date resources. Other systems should not set it and can ignore it.
+
+#### Changed
+
+[Prescription Medication](StructureDefinition-prescription-medication.html) makes `code` optional: a medicine prescribed by an INN without a UZ Core INN code, or by a combination INN, has no code and is named as text, as the [INN without code](Medication-example-prescription-inn-medication-without-code.html) and [combination](Medication-example-prescription-combination-medication.html) examples show.
+
+#### Breaking changes
+
+The [DMED INN](ConceptMap-dmed-prescription-inn-to-medication-classification-cm.html) ConceptMap maps DMED INN by `airtable_id` instead of the internal record number, and only to UZ Core INN codes: its ATC group is removed. An INN without a UZ Core INN code is sent by its name instead of being rejected. The DMED prescription INN code system `dmed-prescription-inn-cs` and its value set `dmed-prescription-inn-vs`, coded by the internal record number, are removed.
 
 ### Version 0.15.0
 

@@ -2,7 +2,17 @@
 
 #### Добавлено
 
+[МНН DMED по airtable_id](CodeSystem-dmed-prescription-inn-airtable-cs.html) с [набором значений](ValueSet-dmed-prescription-inn-airtable-vs.html) кодирует 2 749 однокомпонентных МНН DMED по `airtable_id`, одинаковому во всех средах DMED.
+
 Новое внутреннее расширение [Eligibility Part Revision](StructureDefinition-eligibility-part-revision.html): сервис льготной госпитализации DHP ставит его на собранные им ресурсы, по одной метке на каждую часть исходных данных, чтобы документ формы 066 собирался только из актуальных ресурсов. Другим системам не нужно его ставить, и его можно не учитывать.
+
+#### Изменено
+
+В [Prescription Medication](StructureDefinition-prescription-medication.html) `code` стал необязательным: у лекарства, выписанного по МНН без кода МНН UZ Core или по комбинированному МНН, кода нет, а название передаётся текстом, как в примерах [МНН без кода](Medication-example-prescription-inn-medication-without-code.html) и [комбинации](Medication-example-prescription-combination-medication.html).
+
+#### Несовместимые изменения
+
+ConceptMap [МНН DMED](ConceptMap-dmed-prescription-inn-to-medication-classification-cm.html) сопоставляет МНН DMED по `airtable_id` вместо внутреннего номера записи и только с кодами МНН UZ Core: группа ATC удалена. МНН без кода МНН UZ Core передаётся по названию, а не отклоняется. Кодовая система МНН DMED `dmed-prescription-inn-cs` и её набор значений `dmed-prescription-inn-vs` с кодами по внутреннему номеру записи удалены.
 
 ### Версия 0.15.0
 
