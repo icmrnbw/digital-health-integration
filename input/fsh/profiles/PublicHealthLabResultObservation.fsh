@@ -31,7 +31,7 @@ Description: "Result of the examination of one sample in a public health laborat
 * subject only Reference(UZCoreLocation)
 * subject ^short = "Sampling object: the LIS SES sends the object address in display; the PHR manager adds the Location reference"
 * subject.display MS
-* basedOn 1..* MS
+* basedOn 0..* MS
 * basedOn only Reference(PublicHealthLabServiceRequest)
 * specimen 1..1 MS
 * specimen only Reference(PublicHealthLabSpecimen)

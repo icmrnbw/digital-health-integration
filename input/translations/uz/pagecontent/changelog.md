@@ -16,6 +16,8 @@ Yangi ichki [Eligibility Part Revision](StructureDefinition-eligibility-part-rev
 
 #### O'zgartirildi
 
+* [Public Health Laboratory DiagnosticReport](StructureDefinition-public-health-lab-diagnosticreport.html) va [Public Health Laboratory Result Observation](StructureDefinition-public-health-lab-result-observation.html) profillarida `basedOn` maydonining minimal kardinaliteti 1 dan 0 ga kamaytirildi. [Public Health Laboratory Specimen](StructureDefinition-public-health-lab-specimen.html) profilida `request` maydonining minimal kardinaliteti 1 dan 0 ga kamaytirildi. Bu maydonlar PublicHealthLabServiceRequest'ga havola qiladi.
+
 [Prescription Medication](StructureDefinition-prescription-medication.html) da `code` majburiy emas: UZ Core XPN kodi yo'q XPN yoki kombinatsiyalangan XPN bo'yicha yozilgan dorining kodi yo'q, nomi esa matn bilan yuboriladi, [kodsiz XPN](Medication-example-prescription-inn-medication-without-code.html) va [kombinatsiya](Medication-example-prescription-combination-medication.html) misollaridagi kabi.
 
 #### Buzuvchi o'zgarishlar
