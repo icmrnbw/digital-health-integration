@@ -12,6 +12,10 @@
 
 [Substance names](ValueSet-substance-names-vs.html) binds the sample type in `Specimen.type`. It combines SNOMED CT substances, with Uzbek and Russian [translations](CodeSystem-substance-names-snomed-cs.html), and the national [Substance name](CodeSystem-substance-names-cs.html) codes.
 
+#### Changed
+
+[Form 096](form-096-mapping.html) maps the department to its own Location next to the ward, with `identifier[unit]` of type `Branch` holding the department identifier and the department name, as the main example now shows. The completed Encounters in the four additional Form 096 examples carry `actualPeriod.end`.
+
 ### Version 0.15.0
 
 #### Added

@@ -12,6 +12,10 @@
 
 Yangi ichki [Eligibility Part Revision](StructureDefinition-eligibility-part-revision.html) kengaytmasi qo'shildi: DHP imtiyozli gospitalizatsiya servisi uni o'zi yig'gan resurslarga har bir manba ma'lumotlar qismi uchun bitta belgi sifatida qo'yadi, shunda 066-shakl hujjati faqat dolzarb resurslardan yig'iladi. Boshqa tizimlar uni qo'ymasligi kerak va uni e'tiborsiz qoldirishi mumkin.
 
+#### O'zgartirildi
+
+[096-shakl](form-096-mapping.html) bo'limni palatadan alohida Location sifatida uzatadi: `Branch` turidagi `identifier[unit]` bo'lim identifikatorini, `name` esa uning nomini saqlaydi; bu asosiy misolda ko'rsatilgan. 096-shaklning to'rtta qo'shimcha misolidagi yakunlangan Encounter'larda `actualPeriod.end` bor.
+
 ### Versiya 0.15.0
 
 #### Qo'shildi
