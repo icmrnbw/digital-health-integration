@@ -14,11 +14,7 @@
 
 Новое внутреннее расширение [Eligibility Part Revision](StructureDefinition-eligibility-part-revision.html): сервис льготной госпитализации DHP ставит его на собранные им ресурсы, по одной метке на каждую часть исходных данных, чтобы документ формы 066 собирался только из актуальных ресурсов. Другим системам не нужно его ставить, и его можно не учитывать.
 
-
-
 #### Изменено
-
-* В профилях [Public Health Laboratory DiagnosticReport](StructureDefinition-public-health-lab-diagnosticreport.html) и [Public Health Laboratory Result Observation](StructureDefinition-public-health-lab-result-observation.html) минимальная кардинальность `basedOn` снижена с 1 до 0. В профиле [Public Health Laboratory Specimen](StructureDefinition-public-health-lab-specimen.html) минимальная кардинальность `request` снижена с 1 до 0. Эти поля ссылаются на PublicHealthLabServiceRequest.
 
 В [Prescription Medication](StructureDefinition-prescription-medication.html) `code` стал необязательным: у лекарства, выписанного по МНН без кода МНН UZ Core или по комбинированному МНН, кода нет, а название передаётся текстом, как в примерах [МНН без кода](Medication-example-prescription-inn-medication-without-code.html) и [комбинации](Medication-example-prescription-combination-medication.html).
 

@@ -14,11 +14,7 @@
 
 [Substance names](ValueSet-substance-names-vs.html) binds the sample type in `Specimen.type`. It combines SNOMED CT substances, with Uzbek and Russian [translations](CodeSystem-substance-names-snomed-cs.html), and the national [Substance name](CodeSystem-substance-names-cs.html) codes.
 
-
-
 #### Changed
-
-* [Public Health Laboratory DiagnosticReport](StructureDefinition-public-health-lab-diagnosticreport.html) and [Public Health Laboratory Result Observation](StructureDefinition-public-health-lab-result-observation.html): lowered the minimum cardinality of `basedOn` from 1 to 0. [Public Health Laboratory Specimen](StructureDefinition-public-health-lab-specimen.html): lowered the minimum cardinality of `request` from 1 to 0. These fields reference PublicHealthLabServiceRequest.
 
 [Prescription Medication](StructureDefinition-prescription-medication.html) makes `code` optional: a medicine prescribed by an INN without a UZ Core INN code, or by a combination INN, has no code and is named as text, as the [INN without code](Medication-example-prescription-inn-medication-without-code.html) and [combination](Medication-example-prescription-combination-medication.html) examples show.
 
