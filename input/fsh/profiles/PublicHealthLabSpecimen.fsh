@@ -34,7 +34,7 @@ Description: "Sample of water, air, soil or food taken by the SES at a sampling 
 * subject ^short = "Sampling object: the LIS SES sends the object address in display; the PHR manager adds the Location reference"
 * subject.display MS
 * receivedTime MS
-* request 1..* MS
+* request 0..* MS
 * request only Reference(PublicHealthLabServiceRequest)
 * request ^short = "Sampling act"
 * collection 1..1 MS
