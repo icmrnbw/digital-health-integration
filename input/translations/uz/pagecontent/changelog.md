@@ -12,6 +12,10 @@
 
 Yangi ichki [Eligibility Part Revision](StructureDefinition-eligibility-part-revision.html) kengaytmasi qo'shildi: DHP imtiyozli gospitalizatsiya servisi uni o'zi yig'gan resurslarga har bir manba ma'lumotlar qismi uchun bitta belgi sifatida qo'yadi, shunda 066-shakl hujjati faqat dolzarb resurslardan yig'iladi. Boshqa tizimlar uni qo'ymasligi kerak va uni e'tiborsiz qoldirishi mumkin.
 
+#### O'zgartirildi
+
+[Farmatsevtika qo'mitasi reyestri ATX xaritasi](ConceptMap-pharmcom-registry-atc-to-who-atc-cm.html) WHO ATC 2026 da yo'q reyestr kodi A11BA03 ni A11BA «Polivitaminlar» ga moslaydi.
+
 ### Versiya 0.15.0
 
 #### Qo'shildi

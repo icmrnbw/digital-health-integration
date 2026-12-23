@@ -12,6 +12,10 @@
 
 [Substance names](ValueSet-substance-names-vs.html) binds the sample type in `Specimen.type`. It combines SNOMED CT substances, with Uzbek and Russian [translations](CodeSystem-substance-names-snomed-cs.html), and the national [Substance name](CodeSystem-substance-names-cs.html) codes.
 
+#### Changed
+
+The [Pharmaceutical Committee registry ATC map](ConceptMap-pharmcom-registry-atc-to-who-atc-cm.html) maps registry code A11BA03, which is not in WHO ATC 2026, to A11BA "Multivitamins, plain".
+
 ### Version 0.15.0
 
 #### Added
