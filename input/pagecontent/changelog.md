@@ -14,12 +14,6 @@
 
 [Substance names](ValueSet-substance-names-vs.html) binds the sample type in `Specimen.type`. It combines SNOMED CT substances, with Uzbek and Russian [translations](CodeSystem-substance-names-snomed-cs.html), and the national [Substance name](CodeSystem-substance-names-cs.html) codes.
 
-
-
-#### Changed
-
-* [Public Health Laboratory DiagnosticReport](StructureDefinition-public-health-lab-diagnosticreport.html) and [Public Health Laboratory Result Observation](StructureDefinition-public-health-lab-result-observation.html): lowered the minimum cardinality of `basedOn` from 1 to 0. [Public Health Laboratory Specimen](StructureDefinition-public-health-lab-specimen.html): lowered the minimum cardinality of `request` from 1 to 0. These fields reference PublicHealthLabServiceRequest.
-
 #### Breaking changes
 
 The [DMED dose form](ConceptMap-dmed-prescription-dose-form-to-medication-doseform-cm.html) and [DMED route](ConceptMap-dmed-prescription-route-to-fhir-route.html) ConceptMaps map DMED values by `airtable_id` instead of the internal record number, and `dosageInstruction.method` carries the route `airtable_id`. The dose form map adds Система вагинальная терапевтическая, Порошок для инъекций and Гель офтальмологический, leaves Тест-полоски unmapped, and leaves out two forms that have no `airtable_id` yet; the route map adds Внутривенное введение. The code systems `dmed-prescription-dose-form-cs` and `dmed-prescription-route-cs` and their value sets, coded by the internal record number, are removed.
