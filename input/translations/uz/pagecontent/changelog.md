@@ -14,6 +14,10 @@
 
 Yangi ichki [Eligibility Part Revision](StructureDefinition-eligibility-part-revision.html) kengaytmasi qo'shildi: DHP imtiyozli gospitalizatsiya servisi uni o'zi yig'gan resurslarga har bir manba ma'lumotlar qismi uchun bitta belgi sifatida qo'yadi, shunda 066-shakl hujjati faqat dolzarb resurslardan yig'iladi. Boshqa tizimlar uni qo'ymasligi kerak va uni e'tiborsiz qoldirishi mumkin.
 
+#### O'zgartirildi
+
+* [Public Health Laboratory DiagnosticReport](StructureDefinition-public-health-lab-diagnosticreport.html) va [Public Health Laboratory Result Observation](StructureDefinition-public-health-lab-result-observation.html) profillarida `basedOn` maydonining minimal kardinaliteti 1 dan 0 ga kamaytirildi. [Public Health Laboratory Specimen](StructureDefinition-public-health-lab-specimen.html) profilida `request` maydonining minimal kardinaliteti 1 dan 0 ga kamaytirildi. Bu maydonlar PublicHealthLabServiceRequest'ga havola qiladi.
+
 #### Buzuvchi o'zgarishlar
 
 [DMED dori shakli](ConceptMap-dmed-prescription-dose-form-to-medication-doseform-cm.html) va [DMED yuborish yo'li](ConceptMap-dmed-prescription-route-to-fhir-route.html) ConceptMap lari DMED qiymatlarini ichki yozuv raqami o'rniga `airtable_id` bo'yicha moslaydi, `dosageInstruction.method` esa yo'lning `airtable_id` sini saqlaydi. Shakllar mosligiga Система вагинальная терапевтическая, Порошок для инъекций va Гель офтальмологический qo'shildi, Тест-полоски mossiz qoldirildi, `airtable_id` si hali yo'q ikki shakl kiritilmadi; yo'llar mosligiga Внутривенное введение qo'shildi. Ichki yozuv raqami bilan kodlangan `dmed-prescription-dose-form-cs` va `dmed-prescription-route-cs` kod tizimlari va ularning qiymatlar to'plamlari olib tashlandi.

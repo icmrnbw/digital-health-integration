@@ -16,7 +16,7 @@ Description: "Examination report of one sample in the LIS SES: the sample result
   * system 1..1 MS
   * system = $sanitary-lab-report-number
   * value 1..1 MS
-* basedOn 1..* MS
+* basedOn 0..* MS
 * basedOn only Reference(PublicHealthLabServiceRequest)
 * basedOn ^short = "Sampling act"
 * status MS
