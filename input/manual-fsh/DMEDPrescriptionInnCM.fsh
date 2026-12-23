@@ -2,7 +2,7 @@ Instance: dmed-prescription-inn-to-medication-classification-cm
 InstanceOf: ConceptMap
 Usage: #definition
 Title: "DMED prescription INN to medication classification"
-Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ Core INN code for `Medication.code` and `Medication.ingredient.item`, where UZ Core has an INN with the same name or the Pharmaceutical Committee registry gives it without doubt. Only INN codes are mapped: an INN that is not here has no UZ Core INN code and is sent by its name as text, without `Medication.code`. A combination INN is sent as its components, each coded by this map where it can be, and has no `Medication.code` of its own. ATC codes are not derived from the INN."
+Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ Core INN code for `Medication.code` and `Medication.ingredient.item`, where UZ Core has an INN with the same name or the Pharmaceutical Committee registry gives it without doubt. A DMED INN that names the same substance, in any spelling, is `equivalent`; a salt, ester or hydrate of it is `source-is-narrower-than-target`; a DMED INN that names the base substance where UZ Core has only its salt is `source-is-broader-than-target`. Only INN codes are mapped: an INN that is not here has no UZ Core INN code and is sent by its name as text, without `Medication.code`. A combination INN is sent as its components, each coded by this map where it can be, and has no `Medication.code` of its own. ATC codes are not derived from the INN."
 * url = "https://terminology.dhp.uz/fhir/integrations/ConceptMap/dmed-prescription-inn-to-medication-classification-cm"
 * name = "DMEDPrescriptionInnToMedicationClassificationCM"
 * status = #draft
@@ -90,7 +90,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Pipemid kislota trigidrati"
 * group[=].element[=].target[+].code = #005576
 * group[=].element[=].target[=].display = "pipemid kislotasi"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #rec15lmyhsYFgGrGM
 * group[=].element[=].display = "Tafluprost"
 * group[=].element[=].target[+].code = #007012
@@ -100,7 +100,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Erlotinib gidroxlorid"
 * group[=].element[=].target[+].code = #009147
 * group[=].element[=].target[=].display = "erlotinib"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #rec1EqoOZQ5zWITW5
 * group[=].element[=].display = "Valasiklovir"
 * group[=].element[=].target[+].code = #001312
@@ -155,7 +155,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Trifluoperazin gidroxloridi"
 * group[=].element[=].target[+].code = #007680
 * group[=].element[=].target[=].display = "trifluoperazin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #rec1fb4xCByUxluHo
 * group[=].element[=].display = "Lapatinib"
 * group[=].element[=].target[+].code = #003560
@@ -176,11 +176,6 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].target[+].code = #009005
 * group[=].element[=].target[=].display = "enzalutamid"
 * group[=].element[=].target[=].relationship = #equivalent
-* group[=].element[+].code = #rec1oZvOjEfKrW0sH
-* group[=].element[=].display = "Fruktoza"
-* group[=].element[=].target[+].code = #008286
-* group[=].element[=].target[=].display = "fosfruktoza"
-* group[=].element[=].target[=].relationship = #equivalent
 * group[=].element[+].code = #rec1puYACzJ3pQI26
 * group[=].element[=].display = "Rebamipid"
 * group[=].element[=].target[+].code = #006083
@@ -190,22 +185,17 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Klobetazol propionat"
 * group[=].element[=].target[+].code = #003279
 * group[=].element[=].target[=].display = "klobetazol"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #rec1uO9CImsI7FZOA
 * group[=].element[=].display = "Ibandronat natriy monogidrat"
 * group[=].element[=].target[+].code = #002598
 * group[=].element[=].target[=].display = "ibandron kislotasi"
-* group[=].element[=].target[=].relationship = #equivalent
-* group[=].element[+].code = #rec1x6qxpD20lfPnG
-* group[=].element[=].display = "Teofillin"
-* group[=].element[=].target[+].code = #000403
-* group[=].element[=].target[=].display = "aminofillin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #rec20tTOsfx0UGovI
 * group[=].element[=].display = "Epinefrin gidrotartrat (adrenalin tartretet)"
 * group[=].element[=].target[+].code = #009078
 * group[=].element[=].target[=].display = "epinefrin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #rec23f1fmd9MDyBre
 * group[=].element[=].display = "Brolusizumab"
 * group[=].element[=].target[+].code = #001151
@@ -215,7 +205,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Galantamin gidroxlorid"
 * group[=].element[=].target[+].code = #001534
 * group[=].element[=].target[=].display = "galantamin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #rec24SQJQPmDZb7x6
 * group[=].element[=].display = "Karbosistein"
 * group[=].element[=].target[+].code = #003134
@@ -230,7 +220,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Sefiksim trigidrat"
 * group[=].element[=].target[+].code = #008547
 * group[=].element[=].target[=].display = "sefiksim"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #rec2AYX6M35nix3O7
 * group[=].element[=].display = "Sefkapen"
 * group[=].element[=].target[+].code = #008551
@@ -240,7 +230,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Natriy valproat"
 * group[=].element[=].target[+].code = #001335
 * group[=].element[=].target[=].display = "valproy kilotasi"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #rec2JZlZZNp87ahOn
 * group[=].element[=].display = "Linestrenol"
 * group[=].element[=].target[+].code = #003776
@@ -255,7 +245,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Entekavir monogidrat, entekavirga tenglashtirilgan"
 * group[=].element[=].target[+].code = #009050
 * group[=].element[=].target[=].display = "entekavir"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #rec2PgL8MDMe0284w
 * group[=].element[=].display = "Lansoprazol"
 * group[=].element[=].target[+].code = #003558
@@ -265,7 +255,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Sefepim gidroxlorid"
 * group[=].element[=].target[+].code = #008541
 * group[=].element[=].target[=].display = "sefepim"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #rec2R7qyAWHeUJiYC
 * group[=].element[=].display = "Zonizamid"
 * group[=].element[=].target[+].code = #002580
@@ -275,7 +265,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Kalsiy atorvastatin"
 * group[=].element[=].target[+].code = #000668
 * group[=].element[=].target[=].display = "atorvastatin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #rec2Vae2ta8HtE7QQ
 * group[=].element[=].display = "Glikvidon"
 * group[=].element[=].target[+].code = #001753
@@ -295,7 +285,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Levosetirizin gidroxlorid"
 * group[=].element[=].target[+].code = #003652
 * group[=].element[=].target[=].display = "levotsetirizin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #rec2sFAMhhWIAA0sg
 * group[=].element[=].display = "Vinorelbin"
 * group[=].element[=].target[+].code = #001452
@@ -310,7 +300,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Natriy dolutegravir"
 * group[=].element[=].target[+].code = #002402
 * group[=].element[=].target[=].display = "dolutegravir"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #rec3EKXHD1MKprBYS
 * group[=].element[=].display = "Galantamin"
 * group[=].element[=].target[+].code = #001534
@@ -385,12 +375,12 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Mometazon furoat mikronizatsiyalangan"
 * group[=].element[=].target[+].code = #004475
 * group[=].element[=].target[=].display = "mometazon"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #rec43U0be1m29Tnvu
 * group[=].element[=].display = "Sitikolinga ekvivalent natriy sitikolin"
 * group[=].element[=].target[+].code = #008792
 * group[=].element[=].target[=].display = "sitikolin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #rec45lJq1d24NNXQb
 * group[=].element[=].display = "Nonakog alfa"
 * group[=].element[=].target[+].code = #004913
@@ -415,7 +405,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Tolperizon gidroxloridi"
 * group[=].element[=].target[+].code = #007472
 * group[=].element[=].target[=].display = "tolperizon"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #rec4JhWdYqSjckcFX
 * group[=].element[=].display = "Lakozamid"
 * group[=].element[=].target[+].code = #003533
@@ -475,7 +465,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Trimebutin maleat"
 * group[=].element[=].target[+].code = #007642
 * group[=].element[=].target[=].display = "trimebutin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #rec4pD0Sg3jvQ79eq
 * group[=].element[=].display = "Sevelamer"
 * group[=].element[=].target[+].code = #006446
@@ -490,12 +480,12 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Alimemazin tartrat"
 * group[=].element[=].target[+].code = #000249
 * group[=].element[=].target[=].display = "alimemazin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #rec4zt1Ed5yTnXRnU
 * group[=].element[=].display = "Fetikonazol nitrat"
 * group[=].element[=].target[+].code = #007987
 * group[=].element[=].target[=].display = "fentikonazol"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #rec51AcUhTNSUwEUK
 * group[=].element[=].display = "Idoksurudin"
 * group[=].element[=].target[+].code = #002637
@@ -505,7 +495,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Xlorfenamin maleat"
 * group[=].element[=].target[+].code = #008440
 * group[=].element[=].target[=].display = "xlorfenamin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #rec52XRGlbVQx9bM5
 * group[=].element[=].display = "Ursodeoksixol kislotasi"
 * group[=].element[=].target[+].code = #007787
@@ -530,7 +520,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Dorzolamid gidroxloridi"
 * group[=].element[=].target[+].code = #002426
 * group[=].element[=].target[=].display = "dorzolamid"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #rec5Ld5Y2lBGMxd5m
 * group[=].element[=].display = "Ranibizumab"
 * group[=].element[=].target[+].code = #006059
@@ -605,7 +595,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Glyukozamin sulfat"
 * group[=].element[=].target[+].code = #001787
 * group[=].element[=].target[=].display = "glyukozamin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #rec6oS1THgl4Ap2mq
 * group[=].element[=].display = "Natriy tiopental"
 * group[=].element[=].target[+].code = #007359
@@ -618,9 +608,10 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].target[=].relationship = #equivalent
 * group[=].element[+].code = #rec6wOw2bL6KraiV3
 * group[=].element[=].display = "Izofan-insulin"
-* group[=].element[=].target[+].code = #002838
-* group[=].element[=].target[=].display = "odam insulini"
+* group[=].element[=].target[+].code = #002839
+* group[=].element[=].target[=].display = "insulin-izofan"
 * group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].comment = "Izofan-insulin is isophane insulin, UZ Core has its own code (was odam insulini)"
 * group[=].element[+].code = #rec70DvaGsy81nSll
 * group[=].element[=].display = "Velpatasvir"
 * group[=].element[=].target[+].code = #001386
@@ -655,7 +646,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Sildenafil sitrat"
 * group[=].element[=].target[+].code = #006552
 * group[=].element[=].target[=].display = "sildenafil"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #rec7XCere3Ne6sr8D
 * group[=].element[=].display = "Oseltamivir"
 * group[=].element[=].target[+].code = #005231
@@ -685,7 +676,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Kaspofungin atsetat"
 * group[=].element[=].target[+].code = #003192
 * group[=].element[=].target[=].display = "kaspofungin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #rec7h9X3rdZwQXO6L
 * group[=].element[=].display = "Insulin degludek"
 * group[=].element[=].target[+].code = #002830
@@ -710,7 +701,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "3-(2,2,2 - trimetilgidraziniy) propionat digidrat (meldoniy)"
 * group[=].element[=].target[+].code = #004075
 * group[=].element[=].target[=].display = "meldoniy"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #rec87TWhb0dKjV7Ia
 * group[=].element[=].display = "Valgansiklovir"
 * group[=].element[=].target[+].code = #001314
@@ -755,7 +746,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Bisoprolol gemifumarat"
 * group[=].element[=].target[+].code = #001055
 * group[=].element[=].target[=].display = "bisoprolol"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #rec8O3gvcX1oZQoes
 * group[=].element[=].display = "Benzatin benzilpenisillin"
 * group[=].element[=].target[+].code = #000892
@@ -815,7 +806,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Xloroparamin gidroxloridi"
 * group[=].element[=].target[+].code = #008424
 * group[=].element[=].target[=].display = "xloropiramin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #rec8rCwkJJxCaPl6R
 * group[=].element[=].display = "Doksorubisin"
 * group[=].element[=].target[+].code = #002394
@@ -840,7 +831,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Doksorubisin gidroxlorid"
 * group[=].element[=].target[+].code = #002394
 * group[=].element[=].target[=].display = "doksorubitsin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #rec982Bb3IDxqsLZY
 * group[=].element[=].display = "Zofenopril"
 * group[=].element[=].target[+].code = #002589
@@ -855,12 +846,12 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Sefepim gidroxlorid monogidrat"
 * group[=].element[=].target[+].code = #008541
 * group[=].element[=].target[=].display = "sefepim"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #rec9QDKwePh2Jjbkq
 * group[=].element[=].display = "Flutikazon furoat mikronizatsiyalangan"
 * group[=].element[=].target[+].code = #008196
 * group[=].element[=].target[=].display = "flutikazona furoat"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #rec9RRfJTrVaLv6Ek
 * group[=].element[=].display = "Abirateron asetat"
 * group[=].element[=].target[+].code = #000017
@@ -890,7 +881,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Meropenem trigidrat"
 * group[=].element[=].target[+].code = #004125
 * group[=].element[=].target[=].display = "meropenem"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #rec9XUfT5ZDYWRVzT
 * group[=].element[=].display = "5-Ftorurasil"
 * group[=].element[=].target[+].code = #008310
@@ -900,7 +891,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Fenilefrin gidroxlorid"
 * group[=].element[=].target[+].code = #007919
 * group[=].element[=].target[=].display = "fenilefrin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #rec9e6HX0L1YDvtDC
 * group[=].element[=].display = "Ftorurasil"
 * group[=].element[=].target[+].code = #008310
@@ -915,7 +906,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Betametazon dipropionat"
 * group[=].element[=].target[+].code = #000983
 * group[=].element[=].target[=].display = "betametazon"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #rec9ld9Rfvl7yP5Kl
 * group[=].element[=].display = "Lizinopril"
 * group[=].element[=].target[+].code = #003743
@@ -925,7 +916,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "L-arginin gidroxlorid"
 * group[=].element[=].target[+].code = #000586
 * group[=].element[=].target[=].display = "arginin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #rec9qkPqMsQvLNmrX
 * group[=].element[=].display = "Imatinib"
 * group[=].element[=].target[+].code = #002734
@@ -975,7 +966,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Olanzapin digidroxlorid trigidrat"
 * group[=].element[=].target[+].code = #005125
 * group[=].element[=].target[=].display = "olanzapin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recAjUxg1amgG6Kek
 * group[=].element[=].display = "Emtrisitabin"
 * group[=].element[=].target[+].code = #008979
@@ -990,7 +981,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Natriy sefuroksim"
 * group[=].element[=].target[+].code = #008597
 * group[=].element[=].target[=].display = "sefuroksim"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recAtNnzZYjMoywQt
 * group[=].element[=].display = "Trifosmin"
 * group[=].element[=].target[+].code = #007686
@@ -1000,7 +991,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Amantadin gidroxlorid"
 * group[=].element[=].target[+].code = #000343
 * group[=].element[=].target[=].display = "amantadin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recAw5Efw8lHnoP8L
 * group[=].element[=].display = "Dimetilsulfoksid"
 * group[=].element[=].target[+].code = #002243
@@ -1085,7 +1076,8 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Tiopental"
 * group[=].element[=].target[+].code = #007359
 * group[=].element[=].target[=].display = "tiopental natriy"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-broader-than-target
+* group[=].element[=].target[=].comment = "DMED names thiopental; UZ Core has only thiopental sodium"
 * group[=].element[+].code = #recBcwe6iL5F70Bhb
 * group[=].element[=].display = "Omeprazol"
 * group[=].element[=].target[+].code = #005164
@@ -1105,7 +1097,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Dekstran 4000"
 * group[=].element[=].target[+].code = #002019
 * group[=].element[=].target[=].display = "dekstran"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recBwNrTQajm5XQjE
 * group[=].element[=].display = "Sorafenib"
 * group[=].element[=].target[+].code = #006650
@@ -1130,17 +1122,17 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Tamsulozin gidroxlorid pellet 0,2%"
 * group[=].element[=].target[+].code = #006968
 * group[=].element[=].target[=].display = "tamsulozin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recCD8dalZ3bmTYCE
 * group[=].element[=].display = "Tiamin gidroxloridi"
 * group[=].element[=].target[+].code = #007226
 * group[=].element[=].target[=].display = "tiamin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recCErfkBhWLCwCdh
 * group[=].element[=].display = "Tetratsiklin gidroxloridi"
 * group[=].element[=].target[+].code = #007180
 * group[=].element[=].target[=].display = "tetratsiklin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recCK64fFwAb9dd1b
 * group[=].element[=].display = "Epinefrin"
 * group[=].element[=].target[+].code = #009078
@@ -1195,7 +1187,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Interferon alfa-2b"
 * group[=].element[=].target[+].code = #002845
 * group[=].element[=].target[=].display = "interferon alfa"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recD0XXmoMWeRWiH9
 * group[=].element[=].display = "Terbinafin"
 * group[=].element[=].target[+].code = #007134
@@ -1213,9 +1205,10 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].target[=].relationship = #equivalent
 * group[=].element[+].code = #recDA3TrH8oUgqaW9
 * group[=].element[=].display = "Kolistimetat natriy"
-* group[=].element[=].target[+].code = #003409
-* group[=].element[=].target[=].display = "kolistin"
+* group[=].element[=].target[+].code = #003408
+* group[=].element[=].target[=].display = "kolistimetat natriy"
 * group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].comment = "Kolistimetat natriy is colistimethate sodium, UZ Core has its own code (was kolistin)"
 * group[=].element[+].code = #recDHVqoSsMIlwpGv
 * group[=].element[=].display = "Ramipril"
 * group[=].element[=].target[+].code = #006048
@@ -1265,7 +1258,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Mometazon furoat monogidrat"
 * group[=].element[=].target[+].code = #004475
 * group[=].element[=].target[=].display = "mometazon"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recDrd4iV5VeLEkxT
 * group[=].element[=].display = "Nimorazol"
 * group[=].element[=].target[+].code = #004820
@@ -1285,7 +1278,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Dapoksetin gidroxlorid"
 * group[=].element[=].target[+].code = #001913
 * group[=].element[=].target[=].display = "dapoksetin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recE96K9g2c27V3lE
 * group[=].element[=].display = "Neomitsin"
 * group[=].element[=].target[+].code = #004726
@@ -1320,7 +1313,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Tetrakain gidroxlorid"
 * group[=].element[=].target[+].code = #007175
 * group[=].element[=].target[=].display = "tetrakain"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recEQK76ge0F2nY6B
 * group[=].element[=].display = "Pregabalin"
 * group[=].element[=].target[+].code = #005802
@@ -1345,7 +1338,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Tiazot kislotasining morfolin tuzi"
 * group[=].element[=].target[+].code = #007216
 * group[=].element[=].target[=].display = "tiazot kislotasi"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recF31WzYU2fTipTy
 * group[=].element[=].display = "Timopentin"
 * group[=].element[=].target[+].code = #007327
@@ -1370,7 +1363,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Sildenafil (sitrat shaklida)"
 * group[=].element[=].target[+].code = #006552
 * group[=].element[=].target[=].display = "sildenafil"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recFFh084lqNjr4XY
 * group[=].element[=].display = "Trospiy xlorid"
 * group[=].element[=].target[+].code = #007725
@@ -1390,12 +1383,12 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Kalsiy gopantenat"
 * group[=].element[=].target[+].code = #001811
 * group[=].element[=].target[=].display = "gopanten kislotasi"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recFOJBqT1vC2aPcM
 * group[=].element[=].display = "Epirubisin gidroxloridi"
 * group[=].element[=].target[+].code = #009082
 * group[=].element[=].target[=].display = "epirubitsin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recFRFtGA2GSpryv0
 * group[=].element[=].display = "Prifiniy bromid"
 * group[=].element[=].target[+].code = #005855
@@ -1435,12 +1428,12 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "In'yerferon alfa-2b rekombinant inson"
 * group[=].element[=].target[+].code = #002845
 * group[=].element[=].target[=].display = "interferon alfa"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recGKpF30z9xA4O3t
 * group[=].element[=].display = "Sitagliptin gidrxlorid monogidrat"
 * group[=].element[=].target[+].code = #006591
 * group[=].element[=].target[=].display = "sitagliptin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recGRc7kpZVYF3q0G
 * group[=].element[=].display = "Siklopiroks"
 * group[=].element[=].target[+].code = #008657
@@ -1535,7 +1528,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Seftazidim pentagidrat"
 * group[=].element[=].target[+].code = #008581
 * group[=].element[=].target[=].display = "seftazidim"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recHi3OHmifk1VYq9
 * group[=].element[=].display = "Papaverolin"
 * group[=].element[=].target[+].code = #005315
@@ -1576,16 +1569,11 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].target[+].code = #007873
 * group[=].element[=].target[=].display = "fenazon"
 * group[=].element[=].target[=].relationship = #equivalent
-* group[=].element[+].code = #recI1EgSkV84FKqJq
-* group[=].element[=].display = "Meglumin akridonatsetat"
-* group[=].element[=].target[+].code = #004007
-* group[=].element[=].target[=].display = "meglyumin"
-* group[=].element[=].target[=].relationship = #equivalent
 * group[=].element[+].code = #recI2VDQRVWZd86db
 * group[=].element[=].display = "Lidokain gidroxlorid"
 * group[=].element[=].target[+].code = #003735
 * group[=].element[=].target[=].display = "lidokain"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recI4fhuFbwljrD1L
 * group[=].element[=].display = "Razagilin mesilat"
 * group[=].element[=].target[+].code = #006023
@@ -1730,7 +1718,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Perindopril erbumin"
 * group[=].element[=].target[+].code = #005462
 * group[=].element[=].target[=].display = "perindopril"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recJRiJOYJ9Jn5T5W
 * group[=].element[=].display = "Mianserin"
 * group[=].element[=].target[+].code = #004305
@@ -1745,7 +1733,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Irinotekan gidroxlorid trigidrat"
 * group[=].element[=].target[+].code = #002965
 * group[=].element[=].target[=].display = "irinotekan"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recJbNO2Dh8fRZlWK
 * group[=].element[=].display = "Doferaziroks"
 * group[=].element[=].target[+].code = #002126
@@ -1755,22 +1743,17 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Kalsiy rozuvastatin"
 * group[=].element[=].target[+].code = #006261
 * group[=].element[=].target[=].display = "rozuvastatin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recJioKjeT8aAokaB
 * group[=].element[=].display = "Natriy tetradetsilsulfat"
 * group[=].element[=].target[+].code = #004653
 * group[=].element[=].target[=].display = "natriy tetradetsilsulfat"
 * group[=].element[=].target[=].relationship = #equivalent
-* group[=].element[+].code = #recJnZJeqU4k5otfC
-* group[=].element[=].display = "Glyukozaminglikan-peptid kompleksi"
-* group[=].element[=].target[+].code = #001787
-* group[=].element[=].target[=].display = "glyukozamin"
-* group[=].element[=].target[=].relationship = #equivalent
 * group[=].element[+].code = #recJooCrt5u7VJEdE
 * group[=].element[=].display = "Gopanten kislotasining kalsiy tuzi"
 * group[=].element[=].target[+].code = #001811
 * group[=].element[=].target[=].display = "gopanten kislotasi"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recJxi993olRIRyWp
 * group[=].element[=].display = "Netakimab"
 * group[=].element[=].target[+].code = #009337
@@ -1795,7 +1778,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Umifenovir gidroxlorid"
 * group[=].element[=].target[+].code = #007768
 * group[=].element[=].target[=].display = "umifenovir"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recKQfWfh1WadJfIV
 * group[=].element[=].display = "Ketorek"
 * group[=].element[=].target[+].code = #003225
@@ -1833,14 +1816,15 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].target[=].relationship = #equivalent
 * group[=].element[+].code = #recKof4mvWIjpgVcx
 * group[=].element[=].display = "Kreatinolfosfat"
-* group[=].element[=].target[+].code = #008282
-* group[=].element[=].target[=].display = "fosfokreatinin"
+* group[=].element[=].target[+].code = #003439
+* group[=].element[=].target[=].display = "kreatinolfosfat"
 * group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].comment = "Kreatinolfosfat is creatinolfosfate, UZ Core has its own code (was fosfokreatinin)"
 * group[=].element[+].code = #recKquTcIqOTjKwqr
 * group[=].element[=].display = "Tenofovir dizoproksil fumarat"
 * group[=].element[=].target[+].code = #007114
 * group[=].element[=].target[=].display = "tenofovir"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recKtjsKNNvghvU2L
 * group[=].element[=].display = "Difengidramin"
 * group[=].element[=].target[+].code = #002334
@@ -1850,12 +1834,12 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Dapagliflozin propandiol monogidrat"
 * group[=].element[=].target[+].code = #001905
 * group[=].element[=].target[=].display = "dapagliflozin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recKxGyW0BWrUggzW
 * group[=].element[=].display = "Sitikolinning natriyli tuzi"
 * group[=].element[=].target[+].code = #008792
 * group[=].element[=].target[=].display = "sitikolin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recL5arVI2MKi7XpL
 * group[=].element[=].display = "Tiaprid"
 * group[=].element[=].target[+].code = #007234
@@ -1885,7 +1869,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Amlodipin besilat"
 * group[=].element[=].target[+].code = #000431
 * group[=].element[=].target[=].display = "amlodipin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recLJhIldY8PlDDMv
 * group[=].element[=].display = "Amantadin"
 * group[=].element[=].target[+].code = #000343
@@ -1900,7 +1884,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Xlorgeksidin diglyukonat"
 * group[=].element[=].target[+].code = #008408
 * group[=].element[=].target[=].display = "xlorgeksidin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recLSoAsL4xBRtLHY
 * group[=].element[=].display = "Neostigmin metilsulfat"
 * group[=].element[=].target[+].code = #004727
@@ -1925,7 +1909,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Natriy ampissilin"
 * group[=].element[=].target[+].code = #000453
 * group[=].element[=].target[=].display = "ampitsillin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recLjjnuXRKXryNvz
 * group[=].element[=].display = "Nifuratel"
 * group[=].element[=].target[+].code = #004868
@@ -1980,7 +1964,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Lozartan kaliy"
 * group[=].element[=].target[+].code = #003817
 * group[=].element[=].target[=].display = "lozartan"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recMHULd9FD08EvY1
 * group[=].element[=].display = "Midekamisin"
 * group[=].element[=].target[+].code = #004326
@@ -1990,11 +1974,6 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Permetrin"
 * group[=].element[=].target[+].code = #005467
 * group[=].element[=].target[=].display = "permetrin"
-* group[=].element[=].target[=].relationship = #equivalent
-* group[=].element[+].code = #recMJzpU3BQidVXdD
-* group[=].element[=].display = "Mannitol"
-* group[=].element[=].target[+].code = #003962
-* group[=].element[=].target[=].display = "mannitola geksanitrat"
 * group[=].element[=].target[=].relationship = #equivalent
 * group[=].element[+].code = #recMQjtVcJ4W38fKS
 * group[=].element[=].display = "Sinakelset"
@@ -2015,7 +1994,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Bupivakain gidroxlorid"
 * group[=].element[=].target[+].code = #001219
 * group[=].element[=].target[=].display = "bupivakain"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recMhwVl90izorLcW
 * group[=].element[=].display = "Lomustin"
 * group[=].element[=].target[+].code = #003839
@@ -2030,12 +2009,12 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Esmalol gidroxlorid"
 * group[=].element[=].target[+].code = #009164
 * group[=].element[=].target[=].display = "esmolol"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recMpnhuEEknGYDoq
 * group[=].element[=].display = "Leypoprelin asetat"
 * group[=].element[=].target[+].code = #003662
 * group[=].element[=].target[=].display = "leyprorelin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recMqKsjYyFM2Wx1M
 * group[=].element[=].display = "Gopanten kislotasi"
 * group[=].element[=].target[+].code = #001811
@@ -2050,7 +2029,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Proksimetakain gidroxlorid"
 * group[=].element[=].target[+].code = #005884
 * group[=].element[=].target[=].display = "proksimetakain"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recN4dQPEIMsZL5d3
 * group[=].element[=].display = "Fentikonazol"
 * group[=].element[=].target[+].code = #007987
@@ -2060,12 +2039,12 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Natriy asiklovir"
 * group[=].element[=].target[+].code = #000747
 * group[=].element[=].target[=].display = "atsiklovir"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recN8MYb4kMnuknER
 * group[=].element[=].display = "Donepezilla gidroxlorid monogidrat"
 * group[=].element[=].target[+].code = #002412
 * group[=].element[=].target[=].display = "donepezil"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recNCt6AvSRU5Bo1B
 * group[=].element[=].display = "Kalsifediol"
 * group[=].element[=].target[+].code = #003038
@@ -2090,7 +2069,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Bendamustin gidroxlorid"
 * group[=].element[=].target[+].code = #000884
 * group[=].element[=].target[=].display = "bendamustin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recNZXaP3vGFf5kMu
 * group[=].element[=].display = "Mesna"
 * group[=].element[=].target[+].code = #004132
@@ -2125,12 +2104,13 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Metamizol"
 * group[=].element[=].target[+].code = #004159
 * group[=].element[=].target[=].display = "metamizol natriy"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-broader-than-target
+* group[=].element[=].target[=].comment = "DMED names metamizole; UZ Core has only metamizole sodium"
 * group[=].element[+].code = #recNvdHEeXMhmbxKe
 * group[=].element[=].display = "Steril natriy tuzi sefotaksim"
 * group[=].element[=].target[+].code = #008568
 * group[=].element[=].target[=].display = "sefotaksim"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recO0PPscmW2Ov4Bm
 * group[=].element[=].display = "Travoprost"
 * group[=].element[=].target[+].code = #007537
@@ -2155,7 +2135,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Trimetazidin digidroxloridi"
 * group[=].element[=].target[+].code = #007649
 * group[=].element[=].target[=].display = "trimetazidin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recOGT70PYLdLkh50
 * group[=].element[=].display = "Pramipeksol"
 * group[=].element[=].target[+].code = #005788
@@ -2180,7 +2160,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Ketorolak trometanin"
 * group[=].element[=].target[+].code = #003225
 * group[=].element[=].target[=].display = "ketorolak"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recOVgtK887fpfu0y
 * group[=].element[=].display = "Nimodipin"
 * group[=].element[=].target[+].code = #004819
@@ -2230,7 +2210,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Deksametazon natriy fosfat"
 * group[=].element[=].target[+].code = #001980
 * group[=].element[=].target[=].display = "deksametazon"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recPbyx9HIXmIyLyf
 * group[=].element[=].display = "Etamzilat"
 * group[=].element[=].target[+].code = #009195
@@ -2270,7 +2250,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Gemsitabin gidroxlorid"
 * group[=].element[=].target[+].code = #001642
 * group[=].element[=].target[=].display = "gemsitabin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recPxj26r7CAnLUhA
 * group[=].element[=].display = "Dopamin"
 * group[=].element[=].target[+].code = #002416
@@ -2290,7 +2270,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Paklitaksel (paklitakselning albumin bilan bog‘langan nanozarrachalari)"
 * group[=].element[=].target[+].code = #005268
 * group[=].element[=].target[=].display = "paklitaksel"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recQCmcokWqOjyJa7
 * group[=].element[=].display = "Silastatin"
 * group[=].element[=].target[+].code = #008683
@@ -2310,7 +2290,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Gidroksixloroxin sulfat"
 * group[=].element[=].target[+].code = #001695
 * group[=].element[=].target[=].display = "gidroksixloroxin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recQSRDWkjIbUltuF
 * group[=].element[=].display = "Benzobarbital"
 * group[=].element[=].target[+].code = #000909
@@ -2325,7 +2305,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Trombosin sulfat"
 * group[=].element[=].target[+].code = #007426
 * group[=].element[=].target[=].display = "tobramitsin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recQXbBxMXx5JaKAN
 * group[=].element[=].display = "Nilotinib"
 * group[=].element[=].target[+].code = #004810
@@ -2340,7 +2320,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Mikofenolat natriy"
 * group[=].element[=].target[+].code = #004339
 * group[=].element[=].target[=].display = "mikofenol kislotasi"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recQafFqQbFDr2srZ
 * group[=].element[=].display = "Oksibuprokai"
 * group[=].element[=].target[+].code = #005037
@@ -2360,7 +2340,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Natriy naproksen"
 * group[=].element[=].target[+].code = #004601
 * group[=].element[=].target[=].display = "naproksen"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recQk5A7SkliDCq9L
 * group[=].element[=].display = "Sulfanilamid"
 * group[=].element[=].target[+].code = #006828
@@ -2390,7 +2370,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Timolol maleat"
 * group[=].element[=].target[+].code = #007324
 * group[=].element[=].target[=].display = "timolol"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recR5iHIsRf2KNWX0
 * group[=].element[=].display = "Traneksam kislota"
 * group[=].element[=].target[+].code = #007555
@@ -2405,7 +2385,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Pirantel pamoat"
 * group[=].element[=].target[+].code = #005610
 * group[=].element[=].target[=].display = "pirantel"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recREDP5Sy5gKUjKF
 * group[=].element[=].display = "N-atsetilsistein"
 * group[=].element[=].target[+].code = #000733
@@ -2415,7 +2395,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Piridoksin gidroxlorid"
 * group[=].element[=].target[+].code = #005627
 * group[=].element[=].target[=].display = "piridoksin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recRGsRkUwjmNKAYD
 * group[=].element[=].display = "Olaparib"
 * group[=].element[=].target[+].code = #005126
@@ -2475,7 +2455,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Pirantel embonat"
 * group[=].element[=].target[+].code = #005610
 * group[=].element[=].target[=].display = "pirantel"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recSDJLtafzgN6RJa
 * group[=].element[=].display = "Levosetirizin"
 * group[=].element[=].target[+].code = #003652
@@ -2495,12 +2475,12 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Tetrizolin gidroxlorid"
 * group[=].element[=].target[+].code = #007182
 * group[=].element[=].target[=].display = "tetrizolin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recSOJISw4GCGCsZY
 * group[=].element[=].display = "Xlorgeksidin biglyukonat"
 * group[=].element[=].target[+].code = #008408
 * group[=].element[=].target[=].display = "xlorgeksidin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recSUERyphHevnkug
 * group[=].element[=].display = "Amoksitsillin"
 * group[=].element[=].target[+].code = #000439
@@ -2560,7 +2540,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Mikofenalat mofetil"
 * group[=].element[=].target[+].code = #004339
 * group[=].element[=].target[=].display = "mikofenol kislotasi"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recT9qBmM1xnmU2AZ
 * group[=].element[=].display = "Nitrendipin"
 * group[=].element[=].target[+].code = #004846
@@ -2570,7 +2550,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Palonosetron gidroxlorid"
 * group[=].element[=].target[+].code = #005290
 * group[=].element[=].target[=].display = "palonosetron"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recTBkvqXM3quwYzP
 * group[=].element[=].display = "Fosfomitsin"
 * group[=].element[=].target[+].code = #008283
@@ -2635,7 +2615,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Meglyumina natriy suktsinat"
 * group[=].element[=].target[+].code = #004007
 * group[=].element[=].target[=].display = "meglyumin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recU1CFPrbcj8EJdx
 * group[=].element[=].display = "Kalsiy folinat"
 * group[=].element[=].target[+].code = #003050
@@ -2645,7 +2625,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Umifenovir gidroxlorid monogidrati"
 * group[=].element[=].target[+].code = #007768
 * group[=].element[=].target[=].display = "umifenovir"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recU4bZey04nL7vpd
 * group[=].element[=].display = "Filgrastim"
 * group[=].element[=].target[+].code = #008030
@@ -2680,12 +2660,12 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Dekstran 40"
 * group[=].element[=].target[+].code = #002019
 * group[=].element[=].target[=].display = "dekstran"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recUj84wZMcrmqq7m
 * group[=].element[=].display = "Sumatriptan suktsinati"
 * group[=].element[=].target[+].code = #006863
 * group[=].element[=].target[=].display = "sumatriptan"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recUkZ6kf50G8ZD4c
 * group[=].element[=].display = "Rimantadin"
 * group[=].element[=].target[+].code = #006204
@@ -2700,12 +2680,12 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Tamsulozin gidroxloridi"
 * group[=].element[=].target[+].code = #006968
 * group[=].element[=].target[=].display = "tamsulozin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recV0nuQ6hWKYPRJ3
 * group[=].element[=].display = "Estradiol gemigidrat"
 * group[=].element[=].target[+].code = #009171
 * group[=].element[=].target[=].display = "estradiol"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recV3HEqEjHeGpnkD
 * group[=].element[=].display = "Setroreliks (setroreliks atsetat shaklida)"
 * group[=].element[=].target[+].code = #008517
@@ -2730,7 +2710,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Siklopentolat gidroxlorid"
 * group[=].element[=].target[+].code = #008656
 * group[=].element[=].target[=].display = "siklopentolat"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recVGB76Z6c4dU9kn
 * group[=].element[=].display = "Salmeterol"
 * group[=].element[=].target[+].code = #006384
@@ -2760,12 +2740,12 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Meldoniy digidrat"
 * group[=].element[=].target[+].code = #004075
 * group[=].element[=].target[=].display = "meldoniy"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recVSyi6IZv1LJV7N
 * group[=].element[=].display = "Natriy sulfasil"
 * group[=].element[=].target[+].code = #006850
 * group[=].element[=].target[=].display = "sulfatsetamid"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recVTp1wC9HyGOaWN
 * group[=].element[=].display = "Ketoprofen"
 * group[=].element[=].target[+].code = #003224
@@ -2800,7 +2780,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Tramadol gidroxlorid"
 * group[=].element[=].target[+].code = #007549
 * group[=].element[=].target[=].display = "tramadol"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recW0mQJencSuyhvX
 * group[=].element[=].display = "Pimekrolimus"
 * group[=].element[=].target[+].code = #005543
@@ -2825,7 +2805,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Feksofenadin gidroxlorid"
 * group[=].element[=].target[+].code = #007860
 * group[=].element[=].target[=].display = "feksofenadin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recWHLBdhX00PVz9x
 * group[=].element[=].display = "Amitriptilin"
 * group[=].element[=].target[+].code = #000417
@@ -2865,7 +2845,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Ipidakrin gidroxlorid monogidrat"
 * group[=].element[=].target[+].code = #002938
 * group[=].element[=].target[=].display = "ipidakrin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recWj7FZbHrZHDQL8
 * group[=].element[=].display = "Albendazol"
 * group[=].element[=].target[+].code = #000204
@@ -2880,12 +2860,12 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Mebeverin gidroxlorid 80% li pellet"
 * group[=].element[=].target[+].code = #003993
 * group[=].element[=].target[=].display = "mebeverin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recWwinYl1wsmMK8n
 * group[=].element[=].display = "Tofatsitinib sitrati"
 * group[=].element[=].target[+].code = #007523
 * group[=].element[=].target[=].display = "tofatsitinib"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recWyUzx3lrlR4HFx
 * group[=].element[=].display = "Essitalopram"
 * group[=].element[=].target[+].code = #009183
@@ -2900,12 +2880,12 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Sitagliptin fosfat"
 * group[=].element[=].target[+].code = #006591
 * group[=].element[=].target[=].display = "sitagliptin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recX1UdCgzI8GRZVJ
 * group[=].element[=].display = "Fruktoza dinatriy fosfat"
 * group[=].element[=].target[+].code = #008286
 * group[=].element[=].target[=].display = "fosfruktoza"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recX2h8uatbrO8MDC
 * group[=].element[=].display = "Biotin"
 * group[=].element[=].target[+].code = #001042
@@ -2930,7 +2910,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Olopatadin gidroxlorid"
 * group[=].element[=].target[+].code = #005145
 * group[=].element[=].target[=].display = "olopatadin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recXBBXGiPGDmz5ay
 * group[=].element[=].display = "Pipekuroniy bromid"
 * group[=].element[=].target[+].code = #005575
@@ -2975,7 +2955,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Setirizin gidroxlorid"
 * group[=].element[=].target[+].code = #008506
 * group[=].element[=].target[=].display = "setirizin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recXWA5XUg3y95yzn
 * group[=].element[=].display = "Fenpiveriniy bromid"
 * group[=].element[=].target[+].code = #007970
@@ -2985,7 +2965,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Brimonidin tartrat"
 * group[=].element[=].target[+].code = #001126
 * group[=].element[=].target[=].display = "brimonidin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recXhMHop8ZIOMvnd
 * group[=].element[=].display = "Limaprost"
 * group[=].element[=].target[+].code = #003755
@@ -3060,7 +3040,8 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Rekombinant inson follikulostimullovchi gormoni"
 * group[=].element[=].target[+].code = #008230
 * group[=].element[=].target[=].display = "follitropin alfa"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-broader-than-target
+* group[=].element[=].target[=].comment = "DMED names recombinant human FSH; UZ Core codes each follitropin separately, alfa is the one DMED products use"
 * group[=].element[+].code = #recYKtJbvWLazlv7x
 * group[=].element[=].display = "Eritromisin"
 * group[=].element[=].target[+].code = #009143
@@ -3070,12 +3051,13 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "valasiklovir gidroxlorid"
 * group[=].element[=].target[+].code = #001312
 * group[=].element[=].target[=].display = "valatsiklovir"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recYPAEnZOEYddNS0
 * group[=].element[=].display = "Geparin"
 * group[=].element[=].target[+].code = #001646
 * group[=].element[=].target[=].display = "geparin natriy"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-broader-than-target
+* group[=].element[=].target[=].comment = "DMED names heparin; UZ Core has only heparin sodium"
 * group[=].element[+].code = #recYPrAvVIdKeeIRr
 * group[=].element[=].display = "Klaritromisin"
 * group[=].element[=].target[+].code = #003243
@@ -3085,7 +3067,8 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Follitropin"
 * group[=].element[=].target[+].code = #008230
 * group[=].element[=].target[=].display = "follitropin alfa"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-broader-than-target
+* group[=].element[=].target[=].comment = "DMED names follitropin; UZ Core codes each follitropin separately, alfa is the one DMED products use"
 * group[=].element[+].code = #recYQfNX2AZ8NWRiv
 * group[=].element[=].display = "Aviptadil"
 * group[=].element[=].target[+].code = #000037
@@ -3110,7 +3093,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Montelukast natriy"
 * group[=].element[=].target[+].code = #004487
 * group[=].element[=].target[=].display = "montelukast"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recYdOJ6lUPG0h6Bb
 * group[=].element[=].display = "Dorzolamid"
 * group[=].element[=].target[+].code = #002426
@@ -3140,7 +3123,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Fentanil sitrat"
 * group[=].element[=].target[+].code = #007983
 * group[=].element[=].target[=].display = "fentanil"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recYx29JrngF1ZEwA
 * group[=].element[=].display = "Jozamisin"
 * group[=].element[=].target[+].code = #002140
@@ -3155,7 +3138,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Amantadin sulfat"
 * group[=].element[=].target[+].code = #000343
 * group[=].element[=].target[=].display = "amantadin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recZ4kiONQaFZCV4P
 * group[=].element[=].display = "Butokonazol"
 * group[=].element[=].target[+].code = #001269
@@ -3165,7 +3148,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Diklofenak natriy"
 * group[=].element[=].target[+].code = #002203
 * group[=].element[=].target[=].display = "diklofenak"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recZAOKRK5Wuxce2E
 * group[=].element[=].display = "Ketamin"
 * group[=].element[=].target[+].code = #003216
@@ -3190,12 +3173,12 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Fruktoza -1,6 - natriy difosfat tuzi"
 * group[=].element[=].target[+].code = #008286
 * group[=].element[=].target[=].display = "fosfruktoza"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recZNSDsvM2rbZLIb
 * group[=].element[=].display = "Doksilamin suksinat"
 * group[=].element[=].target[+].code = #002391
 * group[=].element[=].target[=].display = "doksilamin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recZQImkMrhkiFS3J
 * group[=].element[=].display = "Teykoplanin"
 * group[=].element[=].target[+].code = #007044
@@ -3225,7 +3208,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Levofloksasin laktat"
 * group[=].element[=].target[+].code = #003650
 * group[=].element[=].target[=].display = "levofloksatsin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recZgf7yIZjBcXysP
 * group[=].element[=].display = "Tretinoin"
 * group[=].element[=].target[+].code = #007597
@@ -3253,9 +3236,10 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].target[=].relationship = #equivalent
 * group[=].element[+].code = #recZy7EFqV3800vG7
 * group[=].element[=].display = "S-amlodipin besilat"
-* group[=].element[=].target[+].code = #000431
-* group[=].element[=].target[=].display = "amlodipin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[+].code = #003598
+* group[=].element[=].target[=].display = "levamlodipin"
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
+* group[=].element[=].target[=].comment = "S-amlodipin is levamlodipin; the besilate salt is narrower (was amlodipin)"
 * group[=].element[+].code = #recZzgChinNw078qZ
 * group[=].element[=].display = "Menadion natriy bisulfit"
 * group[=].element[=].target[+].code = #004080
@@ -3270,7 +3254,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Ketotifen fumarat"
 * group[=].element[=].target[+].code = #003227
 * group[=].element[=].target[=].display = "ketotifen"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recaGLT3pMsHdeD0X
 * group[=].element[=].display = "Estriol suksinat"
 * group[=].element[=].target[+].code = #009178
@@ -3305,7 +3289,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Klindamisin fosfat"
 * group[=].element[=].target[+].code = #003266
 * group[=].element[=].target[=].display = "klindamitsin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recaobVMfm9rrL0wp
 * group[=].element[=].display = "Ergometrin"
 * group[=].element[=].target[+].code = #009131
@@ -3350,7 +3334,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Azitromitsin digidrat"
 * group[=].element[=].target[+].code = #000136
 * group[=].element[=].target[=].display = "azitromitsin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recbQzQoSnE4XFvF4
 * group[=].element[=].display = "Foliy kislotasi"
 * group[=].element[=].target[+].code = #008227
@@ -3390,12 +3374,12 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Sefotaksim natriy"
 * group[=].element[=].target[+].code = #008568
 * group[=].element[=].target[=].display = "sefotaksim"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recbdgszOLzDmZPXL
 * group[=].element[=].display = "Robeprazol natriy"
 * group[=].element[=].target[+].code = #006008
 * group[=].element[=].target[=].display = "rabeprazol"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recbetfW6tBxMYRLm
 * group[=].element[=].display = "Dekstrometorfan"
 * group[=].element[=].target[+].code = #002022
@@ -3410,7 +3394,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Tiamin xlorid"
 * group[=].element[=].target[+].code = #007226
 * group[=].element[=].target[=].display = "tiamin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recbltFtbzAeu0JgM
 * group[=].element[=].display = "Karvedilol"
 * group[=].element[=].target[+].code = #003140
@@ -3425,7 +3409,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Azelastin gidroxlorid"
 * group[=].element[=].target[+].code = #000119
 * group[=].element[=].target[=].display = "azelastin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recbsmWoVtVhXa3yl
 * group[=].element[=].display = "Montelukast"
 * group[=].element[=].target[+].code = #004487
@@ -3435,7 +3419,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Levamizol gidroxlorid"
 * group[=].element[=].target[+].code = #003597
 * group[=].element[=].target[=].display = "levamizol"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recbzYX4hZ6gnXSEn
 * group[=].element[=].display = "Linagliptin"
 * group[=].element[=].target[+].code = #003758
@@ -3455,7 +3439,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Klasifediol monogidrat"
 * group[=].element[=].target[+].code = #003038
 * group[=].element[=].target[=].display = "kalsifediol"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recc7cGskTFzf5z3X
 * group[=].element[=].display = "Tramadol"
 * group[=].element[=].target[+].code = #007549
@@ -3485,7 +3469,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Steril natriyli seftriakson tuzi"
 * group[=].element[=].target[+].code = #008594
 * group[=].element[=].target[=].display = "seftriakson"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #reccOSanJfaNusOvF
 * group[=].element[=].display = "Allopurinol"
 * group[=].element[=].target[+].code = #000274
@@ -3495,12 +3479,12 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Sefazolinning steril natriyli tuzi"
 * group[=].element[=].target[+].code = #008522
 * group[=].element[=].target[=].display = "sefazolin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #reccZK1I0nwSFxlAF
 * group[=].element[=].display = "Terbinafin gidroxlorid"
 * group[=].element[=].target[+].code = #007134
 * group[=].element[=].target[=].display = "terbinafin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #reccZyTc8ck8wL1E5
 * group[=].element[=].display = "Rifamisin"
 * group[=].element[=].target[+].code = #006242
@@ -3535,7 +3519,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Metronidazol benzoat"
 * group[=].element[=].target[+].code = #004272
 * group[=].element[=].target[=].display = "metronidazol"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #reccnYap3EsIVs80q
 * group[=].element[=].display = "Fenilefrin"
 * group[=].element[=].target[+].code = #007919
@@ -3550,7 +3534,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Lerkanidipin gidroxlorid"
 * group[=].element[=].target[+].code = #003705
 * group[=].element[=].target[=].display = "lerkanidipin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #reccvNSGZew7cFxX7
 * group[=].element[=].display = "Triptorelina"
 * group[=].element[=].target[+].code = #007669
@@ -3560,7 +3544,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Ademetionin butandisulfonat"
 * group[=].element[=].target[+].code = #000069
 * group[=].element[=].target[=].display = "ademetionin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recd0lUrHZmzHJPx9
 * group[=].element[=].display = "Riboksin (inozin)"
 * group[=].element[=].target[+].code = #002817
@@ -3575,7 +3559,8 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Levotiroksin"
 * group[=].element[=].target[+].code = #003645
 * group[=].element[=].target[=].display = "levotiroksin natriy"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-broader-than-target
+* group[=].element[=].target[=].comment = "DMED names levothyroxine; UZ Core has only levothyroxine sodium"
 * group[=].element[+].code = #recd3vCmVuapDN504
 * group[=].element[=].display = "Palonoserton"
 * group[=].element[=].target[+].code = #005290
@@ -3600,7 +3585,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Fosfomisin trometamol"
 * group[=].element[=].target[+].code = #008283
 * group[=].element[=].target[=].display = "fosfomitsin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recdMmhxRt4t6YvHM
 * group[=].element[=].display = "Furosemid"
 * group[=].element[=].target[+].code = #008344
@@ -3640,7 +3625,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Metoklopramid gidroxlorid"
 * group[=].element[=].target[+].code = #004242
 * group[=].element[=].target[=].display = "metoklopramid"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recdsWknam4Jl8QT3
 * group[=].element[=].display = "Indakaterol"
 * group[=].element[=].target[+].code = #002774
@@ -3665,7 +3650,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Interferon beta 1 a"
 * group[=].element[=].target[+].code = #002847
 * group[=].element[=].target[=].display = "interferon beta"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recdyxPS6VzqHL3Oe
 * group[=].element[=].display = "Siklosporin A"
 * group[=].element[=].target[+].code = #008666
@@ -3690,7 +3675,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Natriy sitikolin"
 * group[=].element[=].target[+].code = #008792
 * group[=].element[=].target[=].display = "sitikolin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #rece9OcSzjBWVFR7z
 * group[=].element[=].display = "Baziliksimab"
 * group[=].element[=].target[+].code = #000757
@@ -3700,17 +3685,18 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Сипрофлоксатсин гидрохлорид"
 * group[=].element[=].target[+].code = #008770
 * group[=].element[=].target[=].display = "siprofloksatsin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #receFDc8vTf2XIOgJ
 * group[=].element[=].display = "Foliniy kislota"
 * group[=].element[=].target[+].code = #003050
 * group[=].element[=].target[=].display = "kalsiy folinat"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-broader-than-target
+* group[=].element[=].target[=].comment = "DMED names folinic acid; UZ Core has only calcium folinate"
 * group[=].element[+].code = #receNdKi4RCO4iOSs
 * group[=].element[=].display = "Klopidrogel bisulfat"
 * group[=].element[=].target[+].code = #003331
 * group[=].element[=].target[=].display = "klopidogrel"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #receOc6HggOMJ5G9j
 * group[=].element[=].display = "Gialuronidaza"
 * group[=].element[=].target[+].code = #001669
@@ -3750,17 +3736,17 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Levofloksasin gemigidrat"
 * group[=].element[=].target[+].code = #003650
 * group[=].element[=].target[=].display = "levofloksatsin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recefDbV0vPnNt3FU
 * group[=].element[=].display = "Bisoprolol fumarat"
 * group[=].element[=].target[+].code = #001055
 * group[=].element[=].target[=].display = "bisoprolol"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #receksxY0rQfo9sBT
 * group[=].element[=].display = "Propranolol gidroxloridi"
 * group[=].element[=].target[+].code = #005935
 * group[=].element[=].target[=].display = "propranolol"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recenDpNVHeNbPTWQ
 * group[=].element[=].display = "Noradrenalin"
 * group[=].element[=].target[+].code = #009338
@@ -3770,7 +3756,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Sitagliptin fosfat monogidrat"
 * group[=].element[=].target[+].code = #006591
 * group[=].element[=].target[=].display = "sitagliptin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recettJ2E2YZ1hQE5
 * group[=].element[=].display = "Oksaliplatin"
 * group[=].element[=].target[+].code = #005005
@@ -3815,7 +3801,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Streptomisin sulfat"
 * group[=].element[=].target[+].code = #006738
 * group[=].element[=].target[=].display = "streptomitsin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recf7iVitx3z1tKIY
 * group[=].element[=].display = "Bendamustin"
 * group[=].element[=].target[+].code = #000884
@@ -3890,12 +3876,12 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Fluoksetin gidroxlorid"
 * group[=].element[=].target[+].code = #008149
 * group[=].element[=].target[=].display = "fluoksetin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recff2XVx8iirsjii
 * group[=].element[=].display = "Pantoprazol natriy seskvigidrat"
 * group[=].element[=].target[+].code = #005312
 * group[=].element[=].target[=].display = "pantoprazol"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recffCZMqgYQpCVH3
 * group[=].element[=].display = "Furazolidon"
 * group[=].element[=].target[+].code = #008325
@@ -3945,12 +3931,13 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Kvetiapin fumarat"
 * group[=].element[=].target[+].code = #003207
 * group[=].element[=].target[=].display = "kvetiapin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recgXO5yGFg7Evxns
 * group[=].element[=].display = "Feniramin"
-* group[=].element[=].target[+].code = #007919
-* group[=].element[=].target[=].display = "fenilefrin"
+* group[=].element[=].target[+].code = #007928
+* group[=].element[=].target[=].display = "feniramin"
 * group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].comment = "Feniramin is pheniramine, UZ Core has its own code (was fenilefrin)"
 * group[=].element[+].code = #recgXkLGKjQSKmaF6
 * group[=].element[=].display = "Pretonamid"
 * group[=].element[=].target[+].code = #005829
@@ -3970,7 +3957,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Difengidramin gidroxlorid"
 * group[=].element[=].target[+].code = #002334
 * group[=].element[=].target[=].display = "difengidramin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recgdhYcBihbo8fkL
 * group[=].element[=].display = "Siklosporin"
 * group[=].element[=].target[+].code = #008666
@@ -3985,17 +3972,17 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Argini gidroxlorid"
 * group[=].element[=].target[+].code = #000586
 * group[=].element[=].target[=].display = "arginin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recgmuIcQ2f7cip6f
 * group[=].element[=].display = "Natriy gansiklovir"
 * group[=].element[=].target[+].code = #001581
 * group[=].element[=].target[=].display = "gansiklovir"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recgnFHxGxc7hSSVh
 * group[=].element[=].display = "Gidrokortizon asetat"
 * group[=].element[=].target[+].code = #001678
 * group[=].element[=].target[=].display = "gidrokortizon"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recgrS89Bkx8U6fsR
 * group[=].element[=].display = "Mebeverin"
 * group[=].element[=].target[+].code = #003993
@@ -4035,12 +4022,12 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Pemetreksed dinatriy"
 * group[=].element[=].target[+].code = #005386
 * group[=].element[=].target[=].display = "pemetreksed"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #rech9wTJfBQbeecHq
 * group[=].element[=].display = "Ambroksol gidroxlorid"
 * group[=].element[=].target[+].code = #000356
 * group[=].element[=].target[=].display = "ambroksol"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #rechElfgUK7J8Eujf
 * group[=].element[=].display = "Tenonitrozol"
 * group[=].element[=].target[+].code = #007112
@@ -4085,12 +4072,12 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Dofamin gidroxlorid"
 * group[=].element[=].target[+].code = #002416
 * group[=].element[=].target[=].display = "dopamin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #rechal5mIQ0LqY5Xw
 * group[=].element[=].display = "Enalapril maleat"
 * group[=].element[=].target[+].code = #008985
 * group[=].element[=].target[=].display = "enalapril"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #rechj49BU5rnNlgC4
 * group[=].element[=].display = "Diaserein"
 * group[=].element[=].target[+].code = #002153
@@ -4110,7 +4097,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Solifenasin suksinat"
 * group[=].element[=].target[+].code = #006617
 * group[=].element[=].target[=].display = "solifenatsin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #rechrTAWFVj6cITx9
 * group[=].element[=].display = "Dimetinden maleat"
 * group[=].element[=].target[+].code = #002246
@@ -4130,7 +4117,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Benzidamin gidroxlorid"
 * group[=].element[=].target[+].code = #000898
 * group[=].element[=].target[=].display = "benzidamin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #reci8iX51mLMXZ7T1
 * group[=].element[=].display = "Feksofenadin"
 * group[=].element[=].target[+].code = #007860
@@ -4155,7 +4142,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Ketamin gidroxlorid"
 * group[=].element[=].target[+].code = #003216
 * group[=].element[=].target[=].display = "ketamin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #reciK8A3hbc8ExHKF
 * group[=].element[=].display = "Sitarabin"
 * group[=].element[=].target[+].code = #008787
@@ -4176,16 +4163,11 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].target[+].code = #008105
 * group[=].element[=].target[=].display = "fluvoksamin"
 * group[=].element[=].target[=].relationship = #equivalent
-* group[=].element[+].code = #reciWPSp1qUL6Evok
-* group[=].element[=].display = "Kreatin fosfat natriy"
-* group[=].element[=].target[+].code = #008282
-* group[=].element[=].target[=].display = "fosfokreatinin"
-* group[=].element[=].target[=].relationship = #equivalent
 * group[=].element[+].code = #reciXgTB7rAhFpiCw
 * group[=].element[=].display = "Doksazozin mezilat"
 * group[=].element[=].target[+].code = #002382
 * group[=].element[=].target[=].display = "doksazozin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #reciXiwHOdfsZGoch
 * group[=].element[=].display = "Fentanil"
 * group[=].element[=].target[+].code = #007983
@@ -4195,7 +4177,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Naltrekson dekanoat"
 * group[=].element[=].target[+].code = #004580
 * group[=].element[=].target[=].display = "naltrekson"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recie1la8Z2b4hkjW
 * group[=].element[=].display = "Meloksikam"
 * group[=].element[=].target[+].code = #004069
@@ -4245,12 +4227,12 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Itoprid Gidroxlorid"
 * group[=].element[=].target[+].code = #002992
 * group[=].element[=].target[=].display = "itoprid"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recjBptBSGpfQhOrn
 * group[=].element[=].display = "Metoprolol tartrat"
 * group[=].element[=].target[+].code = #004253
 * group[=].element[=].target[=].display = "metoprolol"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recjDZMzrGlSBarMD
 * group[=].element[=].display = "Inkliziran"
 * group[=].element[=].target[+].code = #002815
@@ -4270,7 +4252,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Ezomeperazol magniy trigidrat"
 * group[=].element[=].target[+].code = #008850
 * group[=].element[=].target[=].display = "ezomeprazol"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recjVplXAOvv3PIt5
 * group[=].element[=].display = "Nifedipin"
 * group[=].element[=].target[+].code = #004859
@@ -4285,7 +4267,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Gidrokortizon natriy susksinat"
 * group[=].element[=].target[+].code = #001678
 * group[=].element[=].target[=].display = "gidrokortizon"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recjnPkzjF9CQdzUg
 * group[=].element[=].display = "Karboplatin"
 * group[=].element[=].target[+].code = #003130
@@ -4388,9 +4370,10 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].target[=].relationship = #equivalent
 * group[=].element[+].code = #recl7GhMOrPEyXdgN
 * group[=].element[=].display = "Bovgialuronidaza azoksimer"
-* group[=].element[=].target[+].code = #001669
-* group[=].element[=].target[=].display = "gialuronidaza"
+* group[=].element[=].target[+].code = #001083
+* group[=].element[=].target[=].display = "bovgialuronidaza azoksimer"
 * group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].comment = "Bovgialuronidaza azoksimer has its own UZ Core code (was gialuronidaza)"
 * group[=].element[+].code = #recl80ck5AN0WaVKE
 * group[=].element[=].display = "Fenazopiridin"
 * group[=].element[=].target[+].code = #007874
@@ -4415,7 +4398,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Tenofovir alafenamid gemifumarat"
 * group[=].element[=].target[+].code = #007115
 * group[=].element[=].target[=].display = "tenofovir alafenamid"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #reclYkV0kDVkkFypC
 * group[=].element[=].display = "Lenalidomid"
 * group[=].element[=].target[+].code = #003685
@@ -4425,12 +4408,12 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Amikasin sulfat"
 * group[=].element[=].target[+].code = #000381
 * group[=].element[=].target[=].display = "amikatsin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #reclZzbhU98ipDcXc
 * group[=].element[=].display = "Menformin gidroxlorid"
 * group[=].element[=].target[+].code = #004274
 * group[=].element[=].target[=].display = "metformin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recldtHCvrtRjYNxj
 * group[=].element[=].display = "Sulfametoksazol"
 * group[=].element[=].target[+].code = #006821
@@ -4515,7 +4498,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Atorvastatin kalsiy trigidrat"
 * group[=].element[=].target[+].code = #000668
 * group[=].element[=].target[=].display = "atorvastatin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recmmZsyPDLxqhHOz
 * group[=].element[=].display = "Famsiklovir"
 * group[=].element[=].target[+].code = #007822
@@ -4605,7 +4588,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Amitriptilin gidroxlorid"
 * group[=].element[=].target[+].code = #000417
 * group[=].element[=].target[=].display = "amitriptilin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recnSemOJSAGrzcDY
 * group[=].element[=].display = "Interferon alfa"
 * group[=].element[=].target[+].code = #002845
@@ -4615,12 +4598,12 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Levomepromazin maleat"
 * group[=].element[=].target[+].code = #003621
 * group[=].element[=].target[=].display = "levomepromazin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recnfAntUkcQXcCbQ
 * group[=].element[=].display = "Klomifen sitrat"
 * group[=].element[=].target[+].code = #003316
 * group[=].element[=].target[=].display = "klomifen"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recnh3kiei8fUundD
 * group[=].element[=].display = "Kabergolin"
 * group[=].element[=].target[+].code = #003010
@@ -4695,7 +4678,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Sefpodoksim proksetil"
 * group[=].element[=].target[+].code = #008574
 * group[=].element[=].target[=].display = "sefpodoksim"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recod9eNnpUauAqLI
 * group[=].element[=].display = "Gipromelloza"
 * group[=].element[=].target[+].code = #001713
@@ -4705,7 +4688,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Tamsulozin gidroxlorid pelletlari, tamsulozinni o‘z ichiga oladi"
 * group[=].element[=].target[+].code = #006968
 * group[=].element[=].target[=].display = "tamsulozin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recofy3AqGn9IUmLm
 * group[=].element[=].display = "Insulin glulizin"
 * group[=].element[=].target[+].code = #002827
@@ -4735,7 +4718,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Glyukozamin sulfat natriy tuzi"
 * group[=].element[=].target[+].code = #001787
 * group[=].element[=].target[=].display = "glyukozamin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recotaXE9PTpAwy5D
 * group[=].element[=].display = "Digidralazin"
 * group[=].element[=].target[+].code = #002171
@@ -4760,7 +4743,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Mometazon furoat"
 * group[=].element[=].target[+].code = #004475
 * group[=].element[=].target[=].display = "mometazon"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recp6VcgP1LG0DhuF
 * group[=].element[=].display = "Oksibutinin"
 * group[=].element[=].target[+].code = #005038
@@ -4780,7 +4763,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Bromgeksin gidroxlorid"
 * group[=].element[=].target[+].code = #001157
 * group[=].element[=].target[=].display = "bromgeksin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recpHlZY3xqNEuw1a
 * group[=].element[=].display = "Epoetin beta"
 * group[=].element[=].target[+].code = #009095
@@ -4845,26 +4828,16 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Riboflafin natriy fosfat"
 * group[=].element[=].target[+].code = #006163
 * group[=].element[=].target[=].display = "riboflavin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recq0x7WOPU8adHM8
 * group[=].element[=].display = "Demoksitosin"
 * group[=].element[=].target[+].code = #002072
 * group[=].element[=].target[=].display = "demoksitotsin"
 * group[=].element[=].target[=].relationship = #equivalent
-* group[=].element[+].code = #recq4nC2HN8m2hbfe
-* group[=].element[=].display = "Povidon-yodid"
-* group[=].element[=].target[+].code = #005713
-* group[=].element[=].target[=].display = "povidon"
-* group[=].element[=].target[=].relationship = #equivalent
 * group[=].element[+].code = #recqB0hl6Q1cW0afO
 * group[=].element[=].display = "Sisplatin"
 * group[=].element[=].target[+].code = #008782
 * group[=].element[=].target[=].display = "sisplatin"
-* group[=].element[=].target[=].relationship = #equivalent
-* group[=].element[+].code = #recqCDi5wCHmaqNHd
-* group[=].element[=].display = "Kreatin fosfat natriy tetragidrati"
-* group[=].element[=].target[+].code = #008282
-* group[=].element[=].target[=].display = "fosfokreatinin"
 * group[=].element[=].target[=].relationship = #equivalent
 * group[=].element[+].code = #recqOyuk7iTy5ucgn
 * group[=].element[=].display = "Niklozamid"
@@ -4895,7 +4868,8 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Protamin"
 * group[=].element[=].target[+].code = #005944
 * group[=].element[=].target[=].display = "protamina sulfat"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-broader-than-target
+* group[=].element[=].target[=].comment = "DMED names protamine; UZ Core has only protamine sulfate"
 * group[=].element[+].code = #recqdUwrgwPZWZsuM
 * group[=].element[=].display = "Tofasitinib"
 * group[=].element[=].target[+].code = #007523
@@ -4940,12 +4914,12 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Linkomisn gidroxlorid"
 * group[=].element[=].target[+].code = #003766
 * group[=].element[=].target[=].display = "linkomitsin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recr4aIhFg0dRWJ2B
 * group[=].element[=].display = "Flutikazon propionat"
 * group[=].element[=].target[+].code = #008195
 * group[=].element[=].target[=].display = "flutikazon"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recr4psXuxKab8bu2
 * group[=].element[=].display = "Interferon beta"
 * group[=].element[=].target[+].code = #002847
@@ -4990,7 +4964,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Loperamid gidroxlorid"
 * group[=].element[=].target[+].code = #003847
 * group[=].element[=].target[=].display = "loperamid"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recra3CVnvvlk7Tfb
 * group[=].element[=].display = "Sefepim"
 * group[=].element[=].target[+].code = #008541
@@ -5046,11 +5020,6 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].target[+].code = #004048
 * group[=].element[=].target[=].display = "mekobalamin"
 * group[=].element[=].target[=].relationship = #equivalent
-* group[=].element[+].code = #recsEFApfV4DhpWp2
-* group[=].element[=].display = "Kreatin fosfat natriy tuzi"
-* group[=].element[=].target[+].code = #008282
-* group[=].element[=].target[=].display = "fosfokreatinin"
-* group[=].element[=].target[=].relationship = #equivalent
 * group[=].element[+].code = #recsFRn5YEkFfLjCC
 * group[=].element[=].display = "Vareniklin"
 * group[=].element[=].target[+].code = #001358
@@ -5095,7 +5064,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Kalsiy zofenopril"
 * group[=].element[=].target[+].code = #002589
 * group[=].element[=].target[=].display = "zofenopril"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recsSpI5UNhb3TUhq
 * group[=].element[=].display = "Sefpodoksim"
 * group[=].element[=].target[+].code = #008574
@@ -5130,22 +5099,17 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Amiodaron gidroxlorid"
 * group[=].element[=].target[+].code = #000407
 * group[=].element[=].target[=].display = "amiodaron"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recsvnEtZhNnowS4x
 * group[=].element[=].display = "Labetalol"
 * group[=].element[=].target[+].code = #003518
 * group[=].element[=].target[=].display = "labetalol"
 * group[=].element[=].target[=].relationship = #equivalent
-* group[=].element[+].code = #rect4BgFOXwXaLPQK
-* group[=].element[=].display = "Mannit"
-* group[=].element[=].target[+].code = #003962
-* group[=].element[=].target[=].display = "mannitola geksanitrat"
-* group[=].element[=].target[=].relationship = #equivalent
 * group[=].element[+].code = #rect4JfEeZ6kU516o
 * group[=].element[=].display = "Prokain gidroxlorid"
 * group[=].element[=].target[+].code = #005872
 * group[=].element[=].target[=].display = "prokain"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #rectCXPlr53uRiC4F
 * group[=].element[=].display = "Metoprolol"
 * group[=].element[=].target[+].code = #004253
@@ -5170,12 +5134,12 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Sefazolin natriy"
 * group[=].element[=].target[+].code = #008522
 * group[=].element[=].target[=].display = "sefazolin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #rectR0jGq1cZEUvak
 * group[=].element[=].display = "Testosteron propionati"
 * group[=].element[=].target[+].code = #007167
 * group[=].element[=].target[=].display = "testosteron"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #rectU0VH5l8PKeZpF
 * group[=].element[=].display = "Oksitetrasisklin"
 * group[=].element[=].target[+].code = #005067
@@ -5195,7 +5159,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Tamoksifen sitrat"
 * group[=].element[=].target[+].code = #006965
 * group[=].element[=].target[=].display = "tamoksifen"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #rectghDhiDI8qfABj
 * group[=].element[=].display = "Norgestrel"
 * group[=].element[=].target[+].code = #004928
@@ -5210,7 +5174,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Nalbufin gidroxlorid digidrat"
 * group[=].element[=].target[+].code = #004570
 * group[=].element[=].target[=].display = "nalbufin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #rectyyr1D8MOvg50v
 * group[=].element[=].display = "Galotan"
 * group[=].element[=].target[+].code = #001558
@@ -5220,7 +5184,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Seftriakson natriy"
 * group[=].element[=].target[+].code = #008594
 * group[=].element[=].target[=].display = "seftriakson"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recu24XUJ7SsNsBlP
 * group[=].element[=].display = "Gliserol"
 * group[=].element[=].target[+].code = #001767
@@ -5240,7 +5204,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Pantoprazol (natriy sekvigidrat)"
 * group[=].element[=].target[+].code = #005312
 * group[=].element[=].target[=].display = "pantoprazol"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recuBHgsKyPAHpEgv
 * group[=].element[=].display = "Mikafungin"
 * group[=].element[=].target[+].code = #004337
@@ -5295,7 +5259,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "L-gistidin gidroxlorid monogidrat"
 * group[=].element[=].target[+].code = #001721
 * group[=].element[=].target[=].display = "gistidin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recuvhdKUcjrDQLIB
 * group[=].element[=].display = "Delamanid"
 * group[=].element[=].target[+].code = #002037
@@ -5320,7 +5284,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Donepezil gidroxlorid"
 * group[=].element[=].target[+].code = #002412
 * group[=].element[=].target[=].display = "donepezil"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recvH5DnT7qqWyxqA
 * group[=].element[=].display = "Proksimetakain"
 * group[=].element[=].target[+].code = #005884
@@ -5335,7 +5299,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Moksifloksasin gidroxlorid"
 * group[=].element[=].target[+].code = #004462
 * group[=].element[=].target[=].display = "moksifloksatsin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recvUuJSayFwFLdWA
 * group[=].element[=].display = "Rezerpin"
 * group[=].element[=].target[+].code = #006106
@@ -5370,7 +5334,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Vinorelbin tartrat"
 * group[=].element[=].target[+].code = #001452
 * group[=].element[=].target[=].display = "vinorelbin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recvmLuwQn9vWs6EV
 * group[=].element[=].display = "Medroksiprogesteron"
 * group[=].element[=].target[+].code = #004021
@@ -5390,12 +5354,12 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Fruktoza-1,6-difosfat uchnatriyli tuzi trigidrati"
 * group[=].element[=].target[+].code = #008286
 * group[=].element[=].target[=].display = "fosfruktoza"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recvzPwsGUf0AGXPz
 * group[=].element[=].display = "Metoprolol suksinat"
 * group[=].element[=].target[+].code = #004253
 * group[=].element[=].target[=].display = "metoprolol"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recvzTI1FCf58hhsl
 * group[=].element[=].display = "Sefaklor"
 * group[=].element[=].target[+].code = #008523
@@ -5405,12 +5369,12 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Deksametazon fosfat"
 * group[=].element[=].target[+].code = #001980
 * group[=].element[=].target[=].display = "deksametazon"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recw3uZnyMlvOZQok
 * group[=].element[=].display = "Ondasetrona gidroxloris"
 * group[=].element[=].target[+].code = #005179
 * group[=].element[=].target[=].display = "ondansetron"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recw70Rrdbzskzdcf
 * group[=].element[=].display = "Izokonazol"
 * group[=].element[=].target[+].code = #002666
@@ -5430,7 +5394,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Ivabradin gidroxlorid"
 * group[=].element[=].target[+].code = #002617
 * group[=].element[=].target[=].display = "ivabradin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recwKDPFPuJElOJ5n
 * group[=].element[=].display = "Gansiklovir"
 * group[=].element[=].target[+].code = #001581
@@ -5500,7 +5464,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Deksketoprofen trometamol"
 * group[=].element[=].target[+].code = #001995
 * group[=].element[=].target[=].display = "deksketoprofen"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recwy5nIpTNBrrg3O
 * group[=].element[=].display = "Ledipasvir"
 * group[=].element[=].target[+].code = #003655
@@ -5513,9 +5477,10 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].target[=].relationship = #equivalent
 * group[=].element[+].code = #recx5yjDBSF0WjkSW
 * group[=].element[=].display = "Enalaprilat"
-* group[=].element[=].target[+].code = #008985
-* group[=].element[=].target[=].display = "enalapril"
+* group[=].element[=].target[+].code = #008986
+* group[=].element[=].target[=].display = "enalaprilat"
 * group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].comment = "Enalaprilat has its own UZ Core code (was enalapril)"
 * group[=].element[+].code = #recxB3UuB7no0XAFO
 * group[=].element[=].display = "Mometazon"
 * group[=].element[=].target[+].code = #004475
@@ -5560,7 +5525,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Drtotaverin gidroxlorid"
 * group[=].element[=].target[+].code = #002468
 * group[=].element[=].target[=].display = "drotaverin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recxgtpiANqIQMa7W
 * group[=].element[=].display = "Udenafil"
 * group[=].element[=].target[+].code = #007754
@@ -5575,7 +5540,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Betagistin gidroxlorid"
 * group[=].element[=].target[+].code = #000976
 * group[=].element[=].target[=].display = "betagistin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recy0zrEfsDoNp9lh
 * group[=].element[=].display = "Peginterferon alfa-2a"
 * group[=].element[=].target[+].code = #005990
@@ -5591,11 +5556,6 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].target[+].code = #008568
 * group[=].element[=].target[=].display = "sefotaksim"
 * group[=].element[=].target[=].relationship = #equivalent
-* group[=].element[+].code = #recy9Lllo8SsIolog
-* group[=].element[=].display = "Dekstroza"
-* group[=].element[=].target[+].code = #002019
-* group[=].element[=].target[=].display = "dekstran"
-* group[=].element[=].target[=].relationship = #equivalent
 * group[=].element[+].code = #recy9iNdt4MMMlmZo
 * group[=].element[=].display = "Insulin glargin"
 * group[=].element[=].target[+].code = #002826
@@ -5610,7 +5570,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Ketoprofen lysinat"
 * group[=].element[=].target[+].code = #003224
 * group[=].element[=].target[=].display = "ketoprofen"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recyFga1lxPHpdozo
 * group[=].element[=].display = "Polikrezulen"
 * group[=].element[=].target[+].code = #005737
@@ -5685,7 +5645,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Gidroksazin gidroxlorid"
 * group[=].element[=].target[+].code = #001682
 * group[=].element[=].target[=].display = "gidroksizin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recydAMkrBD9C9xEQ
 * group[=].element[=].display = "Naltrekson"
 * group[=].element[=].target[+].code = #004580
@@ -5740,7 +5700,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Oseltamivir fosfat"
 * group[=].element[=].target[+].code = #005231
 * group[=].element[=].target[=].display = "oseltamivir"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #reczFlVA3j5WmEwxo
 * group[=].element[=].display = "Bevasizumab"
 * group[=].element[=].target[+].code = #000815
@@ -5760,7 +5720,7 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Seftriakson natriysi (steril)"
 * group[=].element[=].target[+].code = #008594
 * group[=].element[=].target[=].display = "seftriakson"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #reczYoYvfCECf0RJt
 * group[=].element[=].display = "Pentaeritritil tetranitran"
 * group[=].element[=].target[+].code = #005417
@@ -5800,17 +5760,17 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Memantin gidroxorid"
 * group[=].element[=].target[+].code = #004076
 * group[=].element[=].target[=].display = "memantin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #reczov1xp6YdrIu1U
 * group[=].element[=].display = "Ketorolak trometamol"
 * group[=].element[=].target[+].code = #003225
 * group[=].element[=].target[=].display = "ketorolak"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recztWIA6pxTU9lCa
 * group[=].element[=].display = "Gatifloksatsin seskvigidrat"
 * group[=].element[=].target[+].code = #001588
 * group[=].element[=].target[=].display = "gatifloksatsin"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #reczwqsCQ3Rtw3Rf8
 * group[=].element[=].display = "Atenolol"
 * group[=].element[=].target[+].code = #000651

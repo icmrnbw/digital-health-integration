@@ -20,7 +20,7 @@
 
 #### Несовместимые изменения
 
-ConceptMap [МНН DMED](ConceptMap-dmed-prescription-inn-to-medication-classification-cm.html) сопоставляет МНН DMED по `airtable_id` вместо внутреннего номера записи и только с кодами МНН UZ Core: группа ATC удалена. МНН без кода МНН UZ Core передаётся по названию, а не отклоняется. Кодовая система МНН DMED `dmed-prescription-inn-cs` и её набор значений `dmed-prescription-inn-vs` с кодами по внутреннему номеру записи удалены.
+ConceptMap [МНН DMED](ConceptMap-dmed-prescription-inn-to-medication-classification-cm.html) сопоставляет МНН DMED по `airtable_id` вместо внутреннего номера записи и только с кодами МНН UZ Core: группа ATC удалена. МНН без кода МНН UZ Core передаётся по названию, а не отклоняется. Соли, эфиры и гидраты МНН теперь сопоставляются как `source-is-narrower-than-target`, а не `equivalent`. Одиннадцать МНН, которым сопоставление давало код другого вещества, например теофиллин коду аминофиллина и декстроза коду декстрана, больше не сопоставляются и передаются по названию; ещё семь, например фенирамин и эналаприлат, теперь получают свой код МНН UZ Core. Кодовая система МНН DMED `dmed-prescription-inn-cs` и её набор значений `dmed-prescription-inn-vs` с кодами по внутреннему номеру записи удалены.
 
 ### Версия 0.15.0
 

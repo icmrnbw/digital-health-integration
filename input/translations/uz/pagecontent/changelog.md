@@ -20,7 +20,7 @@ Yangi ichki [Eligibility Part Revision](StructureDefinition-eligibility-part-rev
 
 #### Buzuvchi o'zgarishlar
 
-[DMED XPN](ConceptMap-dmed-prescription-inn-to-medication-classification-cm.html) ConceptMap i DMED XPN ini ichki yozuv raqami o'rniga `airtable_id` bo'yicha va faqat UZ Core XPN kodlariga moslaydi: ATC guruhi olib tashlandi. UZ Core XPN kodi yo'q XPN rad etilmaydi, nomi bilan yuboriladi. Ichki yozuv raqami bilan kodlangan DMED XPN kod tizimi `dmed-prescription-inn-cs` va uning qiymatlar to'plami `dmed-prescription-inn-vs` olib tashlandi.
+[DMED XPN](ConceptMap-dmed-prescription-inn-to-medication-classification-cm.html) ConceptMap i DMED XPN ini ichki yozuv raqami o'rniga `airtable_id` bo'yicha va faqat UZ Core XPN kodlariga moslaydi: ATC guruhi olib tashlandi. UZ Core XPN kodi yo'q XPN rad etilmaydi, nomi bilan yuboriladi. XPN ning tuzlari, efirlari va gidratlari endi `equivalent` o'rniga `source-is-narrower-than-target` sifatida moslanadi. Moslik boshqa modda kodini bergan o'n bitta XPN, masalan aminofillin kodiga teofillin va dekstran kodiga dekstroza, endi moslanmaydi va nomi bilan yuboriladi; yana yettitasi, masalan feniramin va enalaprilat, endi o'zining UZ Core XPN kodini oladi. Ichki yozuv raqami bilan kodlangan DMED XPN kod tizimi `dmed-prescription-inn-cs` va uning qiymatlar to'plami `dmed-prescription-inn-vs` olib tashlandi.
 
 ### Versiya 0.15.0
 

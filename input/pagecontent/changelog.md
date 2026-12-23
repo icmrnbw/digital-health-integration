@@ -20,7 +20,7 @@
 
 #### Breaking changes
 
-The [DMED INN](ConceptMap-dmed-prescription-inn-to-medication-classification-cm.html) ConceptMap maps DMED INN by `airtable_id` instead of the internal record number, and only to UZ Core INN codes: its ATC group is removed. An INN without a UZ Core INN code is sent by its name instead of being rejected. The DMED prescription INN code system `dmed-prescription-inn-cs` and its value set `dmed-prescription-inn-vs`, coded by the internal record number, are removed.
+The [DMED INN](ConceptMap-dmed-prescription-inn-to-medication-classification-cm.html) ConceptMap maps DMED INN by `airtable_id` instead of the internal record number, and only to UZ Core INN codes: its ATC group is removed. An INN without a UZ Core INN code is sent by its name instead of being rejected. Salts, esters and hydrates of an INN now map as `source-is-narrower-than-target` instead of `equivalent`. Eleven INN that the map gave a code of another substance, such as theophylline for aminophylline and dextrose for dextran, are no longer mapped and are sent by name; seven others, such as pheniramine and enalaprilat, now take their own UZ Core INN code. The DMED prescription INN code system `dmed-prescription-inn-cs` and its value set `dmed-prescription-inn-vs`, coded by the internal record number, are removed.
 
 ### Version 0.15.0
 
