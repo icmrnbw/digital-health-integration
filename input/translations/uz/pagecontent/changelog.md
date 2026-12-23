@@ -16,11 +16,7 @@
 
 Yangi ichki [Eligibility Part Revision](StructureDefinition-eligibility-part-revision.html) kengaytmasi qo'shildi: DHP imtiyozli gospitalizatsiya servisi uni o'zi yig'gan resurslarga har bir manba ma'lumotlar qismi uchun bitta belgi sifatida qo'yadi, shunda 066-shakl hujjati faqat dolzarb resurslardan yig'iladi. Boshqa tizimlar uni qo'ymasligi kerak va uni e'tiborsiz qoldirishi mumkin.
 
-
-
 #### O'zgartirildi
-
-* [Public Health Laboratory DiagnosticReport](StructureDefinition-public-health-lab-diagnosticreport.html) va [Public Health Laboratory Result Observation](StructureDefinition-public-health-lab-result-observation.html) profillarida `basedOn` maydonining minimal kardinaliteti 1 dan 0 ga kamaytirildi. [Public Health Laboratory Specimen](StructureDefinition-public-health-lab-specimen.html) profilida `request` maydonining minimal kardinaliteti 1 dan 0 ga kamaytirildi. Bu maydonlar PublicHealthLabServiceRequest'ga havola qiladi.
 
 [Prescription Medication](StructureDefinition-prescription-medication.html) misollarida savdo nomi va uning partiyalari alohida `dmedMedication` kalitlariga ega, [retsept](Bundle-example-prescription-transaction.html) va [dori berish](Bundle-example-prescription-dispense-transaction.html) tranzaksiyasi misollari esa Medication ni `lot-number` siz, faqat shu kalit bo'yicha topadi yoki yaratadi.
 

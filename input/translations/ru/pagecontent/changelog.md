@@ -16,11 +16,7 @@
 
 Новое внутреннее расширение [Eligibility Part Revision](StructureDefinition-eligibility-part-revision.html): сервис льготной госпитализации DHP ставит его на собранные им ресурсы, по одной метке на каждую часть исходных данных, чтобы документ формы 066 собирался только из актуальных ресурсов. Другим системам не нужно его ставить, и его можно не учитывать.
 
-
-
 #### Изменено
-
-* В профилях [Public Health Laboratory DiagnosticReport](StructureDefinition-public-health-lab-diagnosticreport.html) и [Public Health Laboratory Result Observation](StructureDefinition-public-health-lab-result-observation.html) минимальная кардинальность `basedOn` снижена с 1 до 0. В профиле [Public Health Laboratory Specimen](StructureDefinition-public-health-lab-specimen.html) минимальная кардинальность `request` снижена с 1 до 0. Эти поля ссылаются на PublicHealthLabServiceRequest.
 
 [Prescription Medication](StructureDefinition-prescription-medication.html): в примерах у торгового наименования и его партий разные ключи `dmedMedication`, а примеры [транзакции рецепта](Bundle-example-prescription-transaction.html) и [отпуска](Bundle-example-prescription-dispense-transaction.html) находят или создают Medication только по этому ключу, без `lot-number`.
 
