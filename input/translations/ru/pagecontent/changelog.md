@@ -14,7 +14,7 @@
 
 #### Изменено
 
-[Форма 096](form-096-mapping.html) передаёт отделение отдельным Location рядом с палатой: `identifier[unit]` с типом `Branch` содержит идентификатор отделения, `name` — его название; это показано в основном примере. Завершённые Encounter в четырёх дополнительных примерах формы 096 содержат `actualPeriod.end`.
+[Форма 096](form-096-mapping.html) передаёт отделение отдельным Location рядом с палатой: `identifier[unit]` с типом `Branch` содержит идентификатор отделения, `name` — его название; это показано в основном примере. Завершённые Encounter в четырёх дополнительных примерах формы 096 содержат `actualPeriod.end`, как и примеры [Encounter формы 066](Encounter-example-encounter-066.html) и [Encounter психиатрии](Encounter-example-psychiatry-encounter.html).
 
 #### Несовместимые изменения
 

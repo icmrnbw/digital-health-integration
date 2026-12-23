@@ -14,7 +14,7 @@ Yangi ichki [Eligibility Part Revision](StructureDefinition-eligibility-part-rev
 
 #### O'zgartirildi
 
-[096-shakl](form-096-mapping.html) bo'limni palatadan alohida Location sifatida uzatadi: `Branch` turidagi `identifier[unit]` bo'lim identifikatorini, `name` esa uning nomini saqlaydi; bu asosiy misolda ko'rsatilgan. 096-shaklning to'rtta qo'shimcha misolidagi yakunlangan Encounter'larda `actualPeriod.end` bor.
+[096-shakl](form-096-mapping.html) bo'limni palatadan alohida Location sifatida uzatadi: `Branch` turidagi `identifier[unit]` bo'lim identifikatorini, `name` esa uning nomini saqlaydi; bu asosiy misolda ko'rsatilgan. 096-shaklning to'rtta qo'shimcha misolidagi yakunlangan Encounter'larda `actualPeriod.end` bor, [066-shakl Encounter](Encounter-example-encounter-066.html) va [psixiatriya Encounter](Encounter-example-psychiatry-encounter.html) misollarida ham.
 
 #### Buzuvchi o'zgarishlar
 

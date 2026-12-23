@@ -7,6 +7,7 @@ Usage: #example
 * status = #completed
 * subject = Reference(Patient/example-patient-john)
 * actualPeriod.start = "2026-08-15"
+* actualPeriod.end = "2026-08-15"
 * type[0] = encounter-type-cs#mserv-0001-00004  "Treatment services"
 * participant[0].type = $v3-ParticipationType#ATND "attender"
 * participant[0].actor = Reference(PractitionerRole/example-commission-psychiatrist-role)

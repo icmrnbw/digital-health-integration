@@ -19,6 +19,7 @@ Usage: #example
 * class = $v3-ActCode#IMP "Inpatient encounter"
 * type = $encounter-type-cs#mserv-0001-00004 // Treatment
 * subject = Reference(ExamplePatient)
+* actualPeriod.end = "2026-08-18T15:00:00+05:00"
 
 * admission.origin.display = "Home"
 * admission.origin.extension[admissionOrigin].valueCodeableConcept = admit-source-home-cs#mserv-0003-00001 "From home"

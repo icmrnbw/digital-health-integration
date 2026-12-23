@@ -14,7 +14,7 @@
 
 #### Changed
 
-[Form 096](form-096-mapping.html) maps the department to its own Location next to the ward, with `identifier[unit]` of type `Branch` holding the department identifier and the department name, as the main example now shows. The completed Encounters in the four additional Form 096 examples carry `actualPeriod.end`.
+[Form 096](form-096-mapping.html) maps the department to its own Location next to the ward, with `identifier[unit]` of type `Branch` holding the department identifier and the department name, as the main example now shows. The completed Encounters in the four additional Form 096 examples carry `actualPeriod.end`, and so do the [Form 066 Encounter](Encounter-example-encounter-066.html) and [psychiatry Encounter](Encounter-example-psychiatry-encounter.html) examples.
 
 #### Breaking changes
 
