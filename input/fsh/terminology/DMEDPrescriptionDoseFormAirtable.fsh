@@ -2886,7 +2886,7 @@ Description: "Maps the DMED dose form, by its DMED `airtable_id`, to the UZ Core
 * group[=].element[=].display = "Спрей назальный, раствор"
 * group[=].element[=].target[+].code = #SPR105
 * group[=].element[=].target[=].display = "burun spreyi"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #reclLLGtxc7VQI4Qu
 * group[=].element[=].display = "Спрей сублингвальный дозированный"
 * group[=].element[=].target[+].code = #SPR106
@@ -3101,7 +3101,7 @@ Description: "Maps the DMED dose form, by its DMED `airtable_id`, to the UZ Core
 * group[=].element[=].display = "Капли для приёма внутрь, раствор"
 * group[=].element[=].target[+].code = #DRO107
 * group[=].element[=].target[=].display = "ichga qabul qilish uchun tomchilar"
-* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[=].target[=].relationship = #source-is-narrower-than-target
 * group[=].element[+].code = #recGBJOlh2INDZKDv
 * group[=].element[=].display = "Жидкость для приема внутрь"
 * group[=].element[=].target[+].code = #LIQ104
