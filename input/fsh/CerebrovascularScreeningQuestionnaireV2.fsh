@@ -224,13 +224,13 @@ Description: "Early detection questionnaire for cerebrovascular disease, version
 
 * item[+]
   * linkId = "excess-weight"
-  * text = "Sizda ortiqcha vazn bormi?"
+  * text = "Bemorda ortiqcha vazn bormi?"
     * extension[$translation-extension][+]
       * extension[lang].valueCode = #ru
-      * extension[content].valueString = "Есть ли у вас избыточный вес?"
+      * extension[content].valueString = "Есть ли у пациента избыточный вес?"
     * extension[$translation-extension][+]
       * extension[lang].valueCode = #en
-      * extension[content].valueString = "Are you overweight?"
+      * extension[content].valueString = "Is the patient overweight?"
   * type = #coding
   * required = true
   * answerOption[+].valueCoding = $v2-0532#Y "Yes"
@@ -438,3 +438,69 @@ Description: "Early detection questionnaire for cerebrovascular disease, version
     * answerOption[=].valueCoding.display.extension[$translation-extension][+]
       * extension[lang].valueCode = #en
       * extension[content].valueString = "High risk (9-18)"
+
+// Points: age 52 = 3, heredity 1, tobacco 1, stress 1, diet 1, excess weight yes = 1, other yes/no no = 0; total 8 = medium.
+Instance: example-cerebrovascular-screening-v2-questionnaire-response
+InstanceOf: UZCoreQuestionnaireResponse
+Usage: #example
+Title: "Tserebrovaskulyar patologiya skriningiga javob namunasi, 2-versiya"
+Description: "DMED tomonidan to'ldirilgan tserebrovaskulyar patologiyani erta aniqlash so'rovnomasining 2-versiyasiga javob namunasi"
+* questionnaire = Canonical(CerebrovascularScreeningQuestionnaireV2)
+* meta.source = "https://dhp.uz/fhir/source/dmed"
+* status = #completed
+* subject = Reference(example-salim)
+* authored = "2026-12-23T10:15:00+05:00"
+* language = #uz
+
+* item[+]
+  * linkId = "age"
+  * answer[+].valueInteger = 52
+
+* item[+]
+  * linkId = "heredity"
+  * answer[+].valueCoding = $cerebrovascular-heredity-cs#relative_before_50 "Ha, ota-ona yoki qarindoshlarda 50 yoshgacha"
+
+* item[+]
+  * linkId = "diabetes-or-kidney-disease"
+  * answer[+].valueCoding = $v2-0532#N "No"
+
+* item[+]
+  * linkId = "tobacco-use"
+  * answer[+].valueCoding = $cerebrovascular-tobacco-use-cs#regular "Ha, muntazam chekaman (kuniga 10 tagacha sigaret)"
+
+* item[+]
+  * linkId = "stress-frequency"
+  * answer[+].valueCoding = $cerebrovascular-stress-frequency-cs#occasionally "Vaqti-vaqti bilan (davriy ravishda)"
+
+* item[+]
+  * linkId = "diet"
+  * answer[+].valueCoding = $cerebrovascular-diet-cs#sometimes_unhealthy "Ba'zan ortiqcha ovqatlanaman, ko'p yog'li, shirin va sho'r taom yeyman"
+
+* item[+]
+  * linkId = "excess-weight"
+  * answer[+].valueCoding = $v2-0532#Y "Yes"
+
+* item[+]
+  * linkId = "low-physical-activity"
+  * answer[+].valueCoding = $v2-0532#N "No"
+
+* item[+]
+  * linkId = "high-blood-pressure"
+  * answer[+].valueCoding = $v2-0532#N "No"
+
+* item[+]
+  * linkId = "symptoms"
+  * answer[+].valueCoding = $v2-0532#N "No"
+
+* item[+]
+  * linkId = "high-cholesterol"
+  * answer[+].valueCoding = $v2-0532#N "No"
+
+* item[+]
+  * linkId = "cerebrovascular-risk-result"
+  * item[+]
+    * linkId = "cerebrovascular-risk-score"
+    * answer[+].valueInteger = 8
+  * item[+]
+    * linkId = "cerebrovascular-risk-category"
+    * answer[+].valueCoding = $cerebrovascular-risk-category-v2-cs#medium "O'rtacha xavf (3-8)"
