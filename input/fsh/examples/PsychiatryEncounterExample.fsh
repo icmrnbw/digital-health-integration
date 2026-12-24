@@ -5,6 +5,7 @@ Description: "Example encounter representing a patient visit in the Psychiatry s
 Usage: #example
 
 * status = #completed
+* class[dhpClass] = $v3-ActCode#AMB "ambulatory"
 * subject = Reference(Patient/example-patient-john)
 * actualPeriod.start = "2026-08-15"
 * actualPeriod.end = "2026-08-15"
