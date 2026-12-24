@@ -31,13 +31,13 @@ Description: "Early detection questionnaire for cerebrovascular disease, version
   * extension[$translation-extension][+]
     * extension[lang].valueCode = #en
     * extension[content].valueString = "Cerebrovascular disease early-detection questionnaire, version 2"
-* description = "DMED 2026-yil 22-dekabrdan beri to'ldiradigan so'rovnoma: yosh, o'nta xavf omili, xavf ballari yig'indisi va xavf kategoriyasi. Oldingi shakl bo'yicha javoblar CerebrovascularScreeningQuestionnaire so'rovnomasiga havola qiladi."
+* description = "Tserebrovaskulyar patologiya xavfini baholash so'rovnomasi: yosh, o'nta xavf omili, xavf ballari yig'indisi (0-18) va xavf kategoriyasi. Oldingi shakl bo'yicha javoblar CerebrovascularScreeningQuestionnaire so'rovnomasiga havola qiladi."
   * extension[$translation-extension][+]
     * extension[lang].valueCode = #ru
-    * extension[content].valueString = "Опросник, который DMED заполняет с 22 декабря 2026 года: возраст, десять факторов риска, сумма баллов и категория риска. Ответы по прежней форме ссылаются на опросник CerebrovascularScreeningQuestionnaire."
+    * extension[content].valueString = "Опросник оценки риска цереброваскулярной патологии: возраст, десять факторов риска, сумма баллов (0-18) и категория риска. Ответы по прежней форме ссылаются на опросник CerebrovascularScreeningQuestionnaire."
   * extension[$translation-extension][+]
     * extension[lang].valueCode = #en
-    * extension[content].valueString = "The questionnaire DMED fills in since 22 December 2026: age, ten risk factors, the risk point total and the risk category. Responses to the previous form reference CerebrovascularScreeningQuestionnaire."
+    * extension[content].valueString = "Cerebrovascular disease risk questionnaire: age, ten risk factors, the risk point total (0-18) and the risk category. Responses to the previous form reference CerebrovascularScreeningQuestionnaire."
 * code = $screening-code-cs#mserv-0007-00003 "Serebrovaskulyar kasalliklarni erta aniqlash so'rovnomasi"
   * display.extension[$translation-extension][+]
     * extension[lang].valueCode = #ru
@@ -444,7 +444,7 @@ Instance: example-cerebrovascular-screening-v2-questionnaire-response
 InstanceOf: UZCoreQuestionnaireResponse
 Usage: #example
 Title: "Tserebrovaskulyar patologiya skriningiga javob namunasi, 2-versiya"
-Description: "DMED tomonidan to'ldirilgan tserebrovaskulyar patologiyani erta aniqlash so'rovnomasining 2-versiyasiga javob namunasi"
+Description: "Tserebrovaskulyar patologiyani erta aniqlash so'rovnomasining 2-versiyasiga to'ldirilgan javob namunasi"
 * questionnaire = Canonical(CerebrovascularScreeningQuestionnaireV2)
 * meta.source = "https://dhp.uz/fhir/source/dmed"
 * status = #completed
