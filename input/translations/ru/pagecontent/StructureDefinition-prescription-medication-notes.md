@@ -24,7 +24,7 @@ GET [base]/Medication?code=https://terminology.dhp.uz/fhir/core/CodeSystem/inn-m
 ```http
 POST [base]/Medication
 Content-Type: application/fhir+json
-If-None-Exist: identifier=https://dhp.uz/fhir/core/sid/prd/uz/dmed-medication%7CrecExampleTN00001
+If-None-Exist: identifier=https://uzpharminfo.uz/boxGroupId%7C102345&lot-number:missing=true
 ```
 
 ```json
@@ -125,7 +125,7 @@ If-None-Exist: identifier=https://dhp.uz/fhir/core/sid/prd/uz/dmed-medication%7C
 }
 ```
 
-У препарата из реестра и его партий один и тот же box group ID, поэтому в условии он не используется. У каждого свой ключ DMED: у препарата это идентификатор записи Airtable торгового наименования, у партии - тот же идентификатор, дефис и SHA-256 номера партии строчными шестнадцатеричными цифрами; номер партии берётся точно как в DMED, в UTF-8. Тогда все отпуски партии ссылаются на один и тот же Medication. `If-None-Exist` делает создание условным по бизнес-идентификатору: если ресурс с таким идентификатором уже существует, сервер не создаёт второй, поэтому повторная доставка безопасна. В транзакционном Bundle тот же запрос указывается в `entry.request.ifNoneExist`, как в [транзакции рецепта](Bundle-example-prescription-transaction.html).
+Торговое наименование ищется по box group ID реестра Фармкомитета среди Medication без номера партии: реестр загружает препарат с этим идентификатором, но без ключа DMED, поэтому условие по ключу DMED создало бы дубль. У партии тот же box group ID, что и у препарата, поэтому партия ищется по своему ключу DMED: идентификатор записи Airtable торгового наименования, дефис и SHA-256 номера партии строчными шестнадцатеричными цифрами; номер партии берётся точно как в DMED, в UTF-8. Тогда все отпуски партии ссылаются на один и тот же Medication. `If-None-Exist` делает создание условным по бизнес-идентификатору: если ресурс с таким идентификатором уже существует, сервер не создаёт второй, поэтому повторная доставка безопасна. В транзакционном Bundle тот же запрос указывается в `entry.request.ifNoneExist`, как в [транзакции рецепта](Bundle-example-prescription-transaction.html).
 
 Полный список поддерживаемых параметров поиска приведён в [CapabilityStatement](https://dhp.uz/fhir/core/ru/CapabilityStatement-DHPCapabilityStatement.html).
 

@@ -8,7 +8,7 @@
 
 #### Изменено
 
-[Prescription Medication](StructureDefinition-prescription-medication.html): в примерах у торгового наименования и его партий разные ключи `dmedMedication`, а примеры [транзакции рецепта](Bundle-example-prescription-transaction.html) и [отпуска](Bundle-example-prescription-dispense-transaction.html) находят или создают Medication только по этому ключу, без `lot-number`.
+[Prescription Medication](StructureDefinition-prescription-medication.html): в примерах у торгового наименования и его партий разные ключи `dmedMedication`. Пример [транзакции рецепта](Bundle-example-prescription-transaction.html) находит или создаёт торговое наименование по box group ID реестра с `lot-number:missing=true`, потому что реестр загружает препараты без ключа DMED, а пример [отпуска](Bundle-example-prescription-dispense-transaction.html) находит или создаёт партию по её ключу `dmedMedication`.
 
 В [примере транзакции](Bundle-example-prescription-transaction.html) больше нет Provenance, а на странице [рецепта](prescription.html#signing-the-prescription) объяснено, что интеграция DMED его не отправляет.
 

@@ -8,7 +8,7 @@
 
 #### O'zgartirildi
 
-[Prescription Medication](StructureDefinition-prescription-medication.html) misollarida savdo nomi va uning partiyalari alohida `dmedMedication` kalitlariga ega, [retsept](Bundle-example-prescription-transaction.html) va [dori berish](Bundle-example-prescription-dispense-transaction.html) tranzaksiyasi misollari esa Medication ni `lot-number` siz, faqat shu kalit bo'yicha topadi yoki yaratadi.
+[Prescription Medication](StructureDefinition-prescription-medication.html) misollarida savdo nomi va uning partiyalari alohida `dmedMedication` kalitlariga ega. [Retsept tranzaksiyasi](Bundle-example-prescription-transaction.html) misoli savdo nomini reyestrning box group ID si va `lot-number:missing=true` bo'yicha topadi yoki yaratadi, chunki reyestr mahsulotlarni DMED kalitisiz yuklaydi, [dori berish tranzaksiyasi](Bundle-example-prescription-dispense-transaction.html) misoli esa partiyani o'z `dmedMedication` kaliti bo'yicha topadi yoki yaratadi.
 
 [Tranzaksiya misolida](Bundle-example-prescription-transaction.html) endi Provenance yo'q, [retsept](prescription.html#signing-the-prescription) sahifasida esa DMED integratsiyasi uni yubormasligi tushuntirilgan.
 

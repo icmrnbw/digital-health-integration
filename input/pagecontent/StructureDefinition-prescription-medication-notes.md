@@ -22,7 +22,7 @@ GET [base]/Medication?code=https://terminology.dhp.uz/fhir/core/CodeSystem/inn-m
 ```http
 POST [base]/Medication
 Content-Type: application/fhir+json
-If-None-Exist: identifier=https://dhp.uz/fhir/core/sid/prd/uz/dmed-medication%7CrecExampleTN00001
+If-None-Exist: identifier=https://uzpharminfo.uz/boxGroupId%7C102345&lot-number:missing=true
 ```
 
 ```json
@@ -123,7 +123,7 @@ If-None-Exist: identifier=https://dhp.uz/fhir/core/sid/prd/uz/dmed-medication%7C
 }
 ```
 
-The registry product and its batches share the box group ID, so it is not used in the condition. Each has its own DMED key: the Airtable record ID of the trade name for the product, and for a batch that ID, a hyphen and the lowercase hexadecimal SHA-256 of the lot number exactly as DMED holds it, in UTF-8. Every dispense of the batch then references the same Medication. `If-None-Exist` makes the create conditional on the business identifier: when a resource with that identifier already exists, the server does not create a second one, so a repeated delivery is safe. In a transaction Bundle the same query goes in `entry.request.ifNoneExist`, as in the [prescription transaction](Bundle-example-prescription-transaction.html).
+A trade name is found by its Pharmaceutical Committee registry box group ID among Medication resources without a lot number: the registry loads the product with that ID but without a DMED key, so a condition on the DMED key would create a duplicate. A batch shares the box group ID with its product, so it is found by its own DMED key: the Airtable record ID of the trade name, a hyphen and the lowercase hexadecimal SHA-256 of the lot number exactly as DMED holds it, in UTF-8. Every dispense of the batch then references the same Medication. `If-None-Exist` makes the create conditional on the business identifier: when a resource with that identifier already exists, the server does not create a second one, so a repeated delivery is safe. In a transaction Bundle the same query goes in `entry.request.ifNoneExist`, as in the [prescription transaction](Bundle-example-prescription-transaction.html).
 
 See the [CapabilityStatement](https://dhp.uz/fhir/core/en/CapabilityStatement-DHPCapabilityStatement.html) for the full list of supported search parameters.
 

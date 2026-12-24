@@ -24,7 +24,7 @@ GET [base]/Medication?code=https://terminology.dhp.uz/fhir/core/CodeSystem/inn-m
 ```http
 POST [base]/Medication
 Content-Type: application/fhir+json
-If-None-Exist: identifier=https://dhp.uz/fhir/core/sid/prd/uz/dmed-medication%7CrecExampleTN00001
+If-None-Exist: identifier=https://uzpharminfo.uz/boxGroupId%7C102345&lot-number:missing=true
 ```
 
 ```json
@@ -125,7 +125,7 @@ If-None-Exist: identifier=https://dhp.uz/fhir/core/sid/prd/uz/dmed-medication%7C
 }
 ```
 
-Reyestr mahsuloti va uning partiyalarida box group ID bir xil, shuning uchun u shartda ishlatilmaydi. Har birining o'z DMED kaliti bor: mahsulotda bu savdo nomining Airtable yozuvi identifikatori, partiyada esa shu identifikator, defis va partiya raqamining kichik harfli o'n oltilik SHA-256 qiymati; partiya raqami aynan DMED dagi kabi, UTF-8 da olinadi. Shunda partiyaning barcha dori berishlari bir xil Medication ga murojaat qiladi. `If-None-Exist` yaratishni biznes identifikatoriga shartli qiladi: shu identifikatorli resurs allaqachon mavjud bo'lsa, server ikkinchisini yaratmaydi, shuning uchun takroriy yetkazish xavfsiz. Tranzaksiya Bundle ida xuddi shu so'rov `entry.request.ifNoneExist` da beriladi, [retsept tranzaksiyasi](Bundle-example-prescription-transaction.html) dagi kabi.
+Savdo nomi Farmatsevtika qo'mitasi reyestrining box group ID si bo'yicha partiya raqami bo'lmagan Medication resurslari orasidan topiladi: reyestr mahsulotni shu identifikator bilan, lekin DMED kalitisiz yuklaydi, shuning uchun DMED kaliti bo'yicha shart dublikat yaratar edi. Partiyada mahsulot bilan bir xil box group ID bor, shuning uchun partiya o'z DMED kaliti bo'yicha topiladi: savdo nomining Airtable yozuvi identifikatori, defis va partiya raqamining kichik harfli o'n oltilik SHA-256 qiymati; partiya raqami aynan DMED dagi kabi, UTF-8 da olinadi. Shunda partiyaning barcha dori berishlari bir xil Medication ga murojaat qiladi. `If-None-Exist` yaratishni biznes identifikatoriga shartli qiladi: shu identifikatorli resurs allaqachon mavjud bo'lsa, server ikkinchisini yaratmaydi, shuning uchun takroriy yetkazish xavfsiz. Tranzaksiya Bundle ida xuddi shu so'rov `entry.request.ifNoneExist` da beriladi, [retsept tranzaksiyasi](Bundle-example-prescription-transaction.html) dagi kabi.
 
 Qo'llab-quvvatlanadigan qidiruv parametrlarining to'liq ro'yxati [CapabilityStatement](https://dhp.uz/fhir/core/uz/CapabilityStatement-DHPCapabilityStatement.html) da keltirilgan.
 

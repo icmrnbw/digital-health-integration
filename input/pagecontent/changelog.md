@@ -8,7 +8,7 @@
 
 #### Changed
 
-[Prescription Medication](StructureDefinition-prescription-medication.html) examples give a trade name and its batches separate `dmedMedication` keys, and the [transaction](Bundle-example-prescription-transaction.html) and [dispense](Bundle-example-prescription-dispense-transaction.html) examples find or create a Medication by that key alone, without `lot-number`.
+[Prescription Medication](StructureDefinition-prescription-medication.html) examples give a trade name and its batches separate `dmedMedication` keys. The [transaction](Bundle-example-prescription-transaction.html) example finds or creates the trade name by its registry box group ID with `lot-number:missing=true`, because the registry loads products without a DMED key, and the [dispense](Bundle-example-prescription-dispense-transaction.html) example finds or creates a batch by its own `dmedMedication` key.
 
 The [transaction example](Bundle-example-prescription-transaction.html) no longer has a Provenance, and the [Prescription](prescription.html#signing-the-prescription) page explains that the DMED integration does not send one.
 
