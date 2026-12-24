@@ -8,6 +8,8 @@
 
 #### Changed
 
+[Donor deferral reasons](CodeSystem-donor-deferral-reason-cs.html) now include positive and inconclusive test results for brucellosis (`donrsn-0001-00043`, `donrsn-0001-00044`) and malaria (`donrsn-0001-00045`, `donrsn-0001-00046`).
+
 [Prescription Medication](StructureDefinition-prescription-medication.html) examples give a trade name and its batches separate `dmedMedication` keys. The [transaction](Bundle-example-prescription-transaction.html) example finds or creates the trade name by its registry box group ID with `lot-number:missing=true`, because the registry loads products without a DMED key, and the [dispense](Bundle-example-prescription-dispense-transaction.html) example finds or creates a batch by its own `dmedMedication` key.
 
 The [transaction example](Bundle-example-prescription-transaction.html) no longer has a Provenance, and the [Prescription](prescription.html#signing-the-prescription) page explains that the DMED integration does not send one.
