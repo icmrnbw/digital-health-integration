@@ -8,6 +8,11 @@
 // age <30=0, 30-39=1, 40-49=2, 50-59=3, 60+=4; heredity, tobacco-use, stress-frequency and diet
 // 0/1/2 in answer order; each yes/no question yes=1, no=0. Max 18. Category: low 0-2,
 // medium 3-8, high 9-18 (cerebrovascular-risk-category-v2-cs).
+//
+// Answer codes: SNOMED CT where it has the same concept (8392000, 1359825002, 1193534004, 226234005,
+// checked on tx.fhir.org); local codes where it has none: SNOMED cigarette bands are 1-9/10-19/20-39
+// a day against DMED's up to 10 / 11 or more, and there is no concept for heredity before 50 or in two
+// or more relatives, occasional stress, or a sometimes unhealthy or unrestricted diet.
 Instance: CerebrovascularScreeningQuestionnaireV2
 InstanceOf: UZCoreQuestionnaire
 Usage: #definition
@@ -134,7 +139,10 @@ Description: "Early detection questionnaire for cerebrovascular disease, version
       * extension[content].valueString = "Do you use cigarettes or other tobacco products?"
   * type = #coding
   * required = true
-  * answerOption[+].valueCoding = $cerebrovascular-tobacco-use-cs#none "Yo'q, chekmayman"
+  * answerOption[+].valueCoding = $sct#8392000 "Non-smoker"
+  * answerOption[=].valueCoding.display.extension[$translation-extension][+]
+    * extension[lang].valueCode = #uz
+    * extension[content].valueString = "Yo'q, chekmayman"
   * answerOption[=].valueCoding.display.extension[$translation-extension][+]
     * extension[lang].valueCode = #ru
     * extension[content].valueString = "Нет, не курю"
@@ -167,7 +175,10 @@ Description: "Early detection questionnaire for cerebrovascular disease, version
       * extension[content].valueString = "Do you experience severe stress or constant nervous tension?"
   * type = #coding
   * required = true
-  * answerOption[+].valueCoding = $cerebrovascular-stress-frequency-cs#almost_never "Yo'q, deyarli hech qachon"
+  * answerOption[+].valueCoding = $sct#1359825002 "Low perceived stress"
+  * answerOption[=].valueCoding.display.extension[$translation-extension][+]
+    * extension[lang].valueCode = #uz
+    * extension[content].valueString = "Yo'q, deyarli hech qachon"
   * answerOption[=].valueCoding.display.extension[$translation-extension][+]
     * extension[lang].valueCode = #ru
     * extension[content].valueString = "Нет, почти никогда"
@@ -181,7 +192,10 @@ Description: "Early detection questionnaire for cerebrovascular disease, version
   * answerOption[=].valueCoding.display.extension[$translation-extension][+]
     * extension[lang].valueCode = #en
     * extension[content].valueString = "From time to time (periodically)"
-  * answerOption[+].valueCoding = $cerebrovascular-stress-frequency-cs#constantly "Ha, doimo stress ostida yashayman"
+  * answerOption[+].valueCoding = $sct#1193534004 "High perceived stress"
+  * answerOption[=].valueCoding.display.extension[$translation-extension][+]
+    * extension[lang].valueCode = #uz
+    * extension[content].valueString = "Ha, doimo stress ostida yashayman"
   * answerOption[=].valueCoding.display.extension[$translation-extension][+]
     * extension[lang].valueCode = #ru
     * extension[content].valueString = "Да, постоянно живу в стрессе"
@@ -200,7 +214,10 @@ Description: "Early detection questionnaire for cerebrovascular disease, version
       * extension[content].valueString = "How would you describe your daily diet?"
   * type = #coding
   * required = true
-  * answerOption[+].valueCoding = $cerebrovascular-diet-cs#healthy "To'g'ri ovqatlanaman (ko'p sabzavot, kam yog'li taom va tuz)"
+  * answerOption[+].valueCoding = $sct#226234005 "Healthy diet"
+  * answerOption[=].valueCoding.display.extension[$translation-extension][+]
+    * extension[lang].valueCode = #uz
+    * extension[content].valueString = "To'g'ri ovqatlanaman (ko'p sabzavot, kam yog'li taom va tuz)"
   * answerOption[=].valueCoding.display.extension[$translation-extension][+]
     * extension[lang].valueCode = #ru
     * extension[content].valueString = "Питаюсь правильно (много овощей, мало жирного и соли)"

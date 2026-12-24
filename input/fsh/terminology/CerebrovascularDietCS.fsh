@@ -4,11 +4,6 @@ Title: "Cerebrovascular screening v2: daily diet answers"
 Description: "Answer codes for the patient's daily diet, version 2 of the cerebrovascular disease early-detection questionnaire"
 * insert OriginalCodeSystem(cerebrovascular-diet-cs)
 
-* #healthy "To'g'ri ovqatlanaman (ko'p sabzavot, kam yog'li taom va tuz)"
-  * ^designation[0].language = #ru
-  * ^designation[=].value = "Питаюсь правильно (много овощей, мало жирного и соли)"
-  * ^designation[+].language = #en
-  * ^designation[=].value = "I eat healthily (plenty of vegetables, little fat and salt)"
 * #sometimes_unhealthy "Ba'zan ortiqcha ovqatlanaman, ko'p yog'li, shirin va sho'r taom yeyman"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Иногда переедаю, ем много жирного, сладкого и соленого"
