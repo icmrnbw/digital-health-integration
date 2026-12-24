@@ -2,21 +2,61 @@
 
 #### Qo'shildi
 
-[Public Health Laboratory Compliance Status to Observation Interpretation](ConceptMap-public-health-lab-compliance-status-to-interpretation.html) SEX LIS dagi ko'rsatkich natijasining me'yorga mosligi holatini, yangi [Public health laboratory compliance status](CodeSystem-public-health-lab-compliance-status-cs.html) kod tizimida kodlangan, `Observation.component.interpretation` bilan moslashtiradi: N, L, H, A va IND; noma'lum va qo'llanilmaydigan holat uchun interpretatsiya yuborilmaydi.
-
-[Public Health Laboratory DiagnosticReport](StructureDefinition-public-health-lab-diagnosticreport.html), [ServiceRequest](StructureDefinition-public-health-lab-servicerequest.html), [Specimen](StructureDefinition-public-health-lab-specimen.html) va [Result Observation](StructureDefinition-public-health-lab-result-observation.html) SEX LIS ning obyektda (Location) olingan suv, havo, tuproq va oziq-ovqat namunalarini sanitariya-laboratoriya tekshiruvini uzatadi: yo'llanma, namunalar, har bir ko'rsatkichi component bo'lgan namuna natijasi va tasdiqlangan bayonnoma. SEX LIS obyekt manzilini `subject.display` da yuboradi; Location havolasini PHR menejeri qo'shadi. Terminologiya: tadqiqot turi kategoriyasi uchun oziq-ovqat, havo, tuproq va suvning SNOMED CT kodlaridan iborat, modda nomlarining o'zbek va rus tillariga [tarjimalari](CodeSystem-substance-names-snomed-cs.html) bilan [Public health research types](ValueSet-public-health-research-type-vs.html) qiymatlar to'plami va `Observation.component.code` uchun SEX LIS ning o'zbek, rus va ingliz tillaridagi 3 005 ko'rsatkichini o'z ichiga olgan [Public health laboratory indicator](CodeSystem-public-health-lab-indicator-cs.html) kod tizimi ([ValueSet](ValueSet-public-health-lab-indicator-vs.html)). [Ko'rsatkichlar ConceptMap](ConceptMap-public-health-lab-indicator-to-standard.html) 326 ta ko'rsatkichni SNOMED CT moddalari va organizmlariga, 76 tasini esa suv, havo yoki oziq-ovqat uchun LOINC testlariga moslaydi. `ServiceRequest.performerType` dagi laboratoriya bo'limi [Public health laboratory departments](ValueSet-public-health-lab-department-vs.html) qiymatlar to'plamidan olinadi: UZ Core laboratoriya kategoriyalari va sanitariya-gigiyena, radiologiya hamda o‘ta xavfli infeksiyalar laboratoriyalari uchun yangi [Public health laboratory department](CodeSystem-public-health-lab-department-cs.html) kod tizimi. `DiagnosticReport.code` dagi bayonnoma turi [Public health laboratory report types](ValueSet-public-health-lab-report-type-vs.html) qiymatlar to'plamidan olinadi: suv, havo, tuproq va oziq-ovqat uchun UZ Core bayonnoma turlari. `ServiceRequest.category` dagi tekshiruv turi yangi [Public health inspection type](CodeSystem-public-health-inspection-type-cs.html) ([ValueSet](ValueSet-public-health-inspection-type-vs.html)) kod tizimidan olinadi. `ServiceRequest.code` dagi dalolatnoma shabloni [Public health sampling act templates](ValueSet-public-health-sampling-act-template-vs.html) qiymatlar to'plamidan olinadi: UZ Core suv, oziq-ovqat, havo, mikroiqlim va tuproq namunalarini olish dalolatnomalari. Misollar: qoldiq xlor me'yordan past va nitratlar me'yor doirasida bo'lgan [ichimlik suvi bayonnomasi](DiagnosticReport-example-public-health-lab-diagnosticreport.html) hamda laboratoriya rad etgan [namuna olish dalolatnomasi](ServiceRequest-example-public-health-lab-servicerequest-revoked.html). Dalolatnoma, namuna, laboratoriyada ro'yxatga olish, natija va bayonnoma raqamlari beshta yangi identifikator tizimida uzatiladi, masalan [namuna olish dalolatnomasi raqami](NamingSystem-sanitary-sampling-act-number-system.html), har biri `identifier` kesimida belgilangan; ro'yxatga olish raqami tizimi uni beradigan laboratoriya bilan cheklangan. [Public Health Laboratory](public-health-laboratory.html) sahifasi namuna olish dalolatnomasidan tasdiqlangan bayonnomagacha bo'lgan jarayonni tasvirlaydi.
-
-[Substance names](ValueSet-substance-names-vs.html) `Specimen.type` dagi namuna turini belgilaydi. U o'zbek va rus tillariga [tarjimalari](CodeSystem-substance-names-snomed-cs.html) bilan SNOMED CT moddalarini va milliy [Substance name](CodeSystem-substance-names-cs.html) kodlarini birlashtiradi.
-
-[UZ Core Device](https://dhp.uz/fhir/core/uz/StructureDefinition-uz-core-device.html) asosidagi [Medical Equipment Device](StructureDefinition-medical-equipment-device.html) tibbiy uskunalar kartalarini JihozMed tizimidan Supplies komponentiga uzatadi, [videokolonoskop namunasi](Device-example-medical-equipment-device-colonoscope.html) va u o'rnatilgan bo'lim bilan. [Medical Equipment](medical-equipment.html) sahifasi karta maydonlarini unga moslaydi. Uskuna `Device.type` da uch darajali 718 ta koddan iborat lokal [tibbiy uskunalar tasnifi](CodeSystem-device-classification-cs.html) kod tizimi bo'yicha tasniflanadi ([ValueSet](ValueSet-device-classification-vs.html)). JihozMed va UzASBO inventar raqamlari yangi [JihozMed](NamingSystem-jihozmed-inventory-number-system.html) va [UzASBO](NamingSystem-uzasbo-inventory-number-system.html) identifikator tizimlaridan foydalanadi: `https://dhp.uz/fhir/core/sid/prd/uz/device/jihozmed` va `https://dhp.uz/fhir/core/sid/prd/uz/device/uzasbo`. JihozMed karta UUIDsi (`doc_id`) ham inventar raqami o'zgarganda Device ni topish va yangilash uchun doimiy kalit sifatida yangi [JihozMed karta UUID](NamingSystem-jihozmed-card-uuid-system.html) identifikator tizimida uzatiladi: `https://dhp.uz/fhir/core/sid/prd/uz/device/jihozmed-uuid`. Ishlab chiqaruvchi mamlakati UZ Core `manufacturerCountry` xususiyatida uzatiladi. Device kengaytmalari ishlab chiqarilgan mamlakat, o'rnatilgan va kafolat tugash sanalari va UZS'dagi narxni uzatadi; [moliyalashtirish manbasi](StructureDefinition-funding-source.html) kengaytmasi kodlarni lokal [moliyalashtirish manbalari](CodeSystem-acquisition-funding-source-cs.html) kod tizimidan va UZ Core moliyalashtirish manbalari kodlaridan oladi ([ValueSet](ValueSet-acquisition-funding-source-vs.html)).
-
 [airtable_id bo'yicha DMED dori shakllari](CodeSystem-dmed-prescription-dose-form-airtable-cs.html) va [airtable_id bo'yicha DMED yuborish yo'llari](CodeSystem-dmed-prescription-route-airtable-cs.html) qiymatlar to'plamlari bilan DMED shakllari va yo'llarini barcha DMED muhitlarida bir xil bo'lgan `airtable_id` bo'yicha rus, o'zbek va ingliz nomlari bilan kodlaydi.
-
-Yangi ichki [Eligibility Part Revision](StructureDefinition-eligibility-part-revision.html) kengaytmasi qo'shildi: DHP imtiyozli gospitalizatsiya servisi uni o'zi yig'gan resurslarga har bir manba ma'lumotlar qismi uchun bitta belgi sifatida qo'yadi, shunda 066-shakl hujjati faqat dolzarb resurslardan yig'iladi. Boshqa tizimlar uni qo'ymasligi kerak va uni e'tiborsiz qoldirishi mumkin.
 
 #### Buzuvchi o'zgarishlar
 
 [DMED dori shakli](ConceptMap-dmed-prescription-dose-form-to-medication-doseform-cm.html) va [DMED yuborish yo'li](ConceptMap-dmed-prescription-route-to-fhir-route.html) ConceptMap lari DMED qiymatlarini ichki yozuv raqami o'rniga `airtable_id` bo'yicha moslaydi, `dosageInstruction.method` esa yo'lning `airtable_id` sini saqlaydi. Shakllar mosligiga Система вагинальная терапевтическая, Порошок для инъекций va Гель офтальмологический qo'shildi, Тест-полоски mossiz qoldirildi, `airtable_id` si hali yo'q ikki shakl kiritilmadi; yo'llar mosligiga Внутривенное введение qo'shildi. Ichki yozuv raqami bilan kodlangan `dmed-prescription-dose-form-cs` va `dmed-prescription-route-cs` kod tizimlari va ularning qiymatlar to'plamlari olib tashlandi.
+
+### Versiya 0.16.1
+
+#### O'zgartirildi
+
+Bu versiyaning mazmuni dhp.uz saytida e'lon qilinmagan 0.16.0 versiyasi bilan bir xil.
+
+### Versiya 0.16.0
+
+#### Qo'shildi
+
+[Eligibility Part Revision](StructureDefinition-eligibility-part-revision.html) - DHP imtiyozli gospitalizatsiya servisi 066-shakl hujjati faqat dolzarb resurslardan yig'ilishi uchun o'zi yig'adigan resurslarga qo'yadigan yangi ichki kengaytma. Boshqa tizimlar uni qo'ymasligi kerak va e'tiborsiz qoldirishi mumkin.
+
+[Ko'rsatkichning me'yorga mosligi holati](CodeSystem-public-health-lab-compliance-status-cs.html) - Observation interpretatsiya kodlariga [ConceptMap](ConceptMap-public-health-lab-compliance-status-to-interpretation.html) bilan yangi kod tizimi.
+
+[Medical Equipment Device](StructureDefinition-medical-equipment-device.html) JihozMed tizimidagi tibbiy uskunalar kartalarini Supplies komponentiga uzatadi, [videokolonoskop misolidagi](Device-example-medical-equipment-device-colonoscope.html) kabi. Device ni [karta UUID](NamingSystem-jihozmed-card-uuid-system.html) si bo'yicha toping va yangilang, chunki inventar raqamlari o'zgarishi mumkin. Yangi kengaytmalar o'rnatilgan va kafolat tugash sanalarini, narxni va moliyalashtirish manbasini uzatadi.
+
+[Modda nomlari](ValueSet-substance-names-vs.html) - namuna turi uchun yangi qiymatlar to'plami. U o'zbekcha va ruscha nomli SNOMED CT moddalarini milliy kodlar bilan birlashtiradi.
+
+[Namuna olish dalolatnomasi](NamingSystem-sanitary-sampling-act-number-system.html), [laboratoriyada ro'yxatga olish](NamingSystem-sanitary-lab-accession-number-system.html), [natija](NamingSystem-sanitary-lab-result-number-system.html) va [bayonnoma](NamingSystem-sanitary-lab-report-number-system.html) raqamlari uchun yangi identifikator tizimlari qo'shildi. Namuna raqamlari UZ Core [sanitariya namunasi raqami](https://dhp.uz/fhir/core/NamingSystem-uzb-sanitary-sample-number.html) tizimida yuboriladi.
+
+[Public Health Laboratory DiagnosticReport](StructureDefinition-public-health-lab-diagnosticreport.html), [ServiceRequest](StructureDefinition-public-health-lab-servicerequest.html), [Specimen](StructureDefinition-public-health-lab-specimen.html) va [Result Observation](StructureDefinition-public-health-lab-result-observation.html) SEX LIS dagi suv, havo, tuproq va oziq-ovqat tekshiruvlarini namuna olish dalolatnomasidan tasdiqlangan bayonnomagacha uzatadi, [ichimlik suvi misolidagi](DiagnosticReport-example-public-health-lab-diagnosticreport.html) kabi. Har bir ko'rsatkich namuna natijasining component i bo'ladi. Yana bir misol laboratoriya rad etgan [namuna olish dalolatnomasini](ServiceRequest-example-public-health-lab-servicerequest-revoked.html) ko'rsatadi.
+
+[Sanitariya laboratoriyasi ko'rsatkichlari](CodeSystem-public-health-lab-indicator-cs.html) SEX LIS ning o'zbek, rus va ingliz tillaridagi 3 005 ta ko'rsatkichini o'z ichiga oladi. [ConceptMap](ConceptMap-public-health-lab-indicator-to-standard.html) ularning 326 tasini SNOMED CT ga, 76 tasini LOINC ga moslaydi.
+
+[Tekshiruv turlari](ValueSet-public-health-inspection-type-vs.html), [tadqiqot turlari](ValueSet-public-health-research-type-vs.html), [namuna olish dalolatnomasi shablonlari](ValueSet-public-health-sampling-act-template-vs.html), [laboratoriya bo'limlari](ValueSet-public-health-lab-department-vs.html) va [bayonnoma turlari](ValueSet-public-health-lab-report-type-vs.html) - sanitariya laboratoriyasi yo'llanmasi va bayonnomasi uchun yangi qiymatlar to'plamlari.
+
+[Tibbiy uskunalar tasnifi](CodeSystem-device-classification-cs.html) - `Device.type` uchun uch darajali 718 ta kodli yangi kod tizimi, [moliyalashtirish manbalari](CodeSystem-acquisition-funding-source-cs.html) esa uskuna qanday mablag'ga olinganini ko'rsatadi.
+
+#### O'zgartirildi
+
+[Dispensary Condition](StructureDefinition-dispensary-condition.html) misollari endi DMED [dispanser hisobi raqamini](https://dhp.uz/fhir/core/NamingSystem-uzb-dispensary-registration-number-dmed.html) resursni nomlovchi qo'shimcha bilan olib yuradi, masalan `72414-dispensary-diagnosis`.
+
+Qo'llanma [UZ Core 0.16.0](https://dhp.uz/fhir/core/changelog.html) ga bog'liq.
+
+[Sick Leave CarePlan](StructureDefinition-sick-leave-careplan.html) ning `contributor` va `custodian` dagi tibbiy yordam jamoasi havolalari endi [UZ Core CareTeam](https://dhp.uz/fhir/core/uz/StructureDefinition-uz-core-careteam.html) ga yo'naltiriladi.
+
+#### Buzuvchi o'zgarishlar
+
+[003](form-003-mapping.html), [027](form-027-mapping.html), [066](form-066-mapping.html), [066-1](form-066-1-mapping.html), [096](form-096-mapping.html) va [097](form-097-mapping.html)-shakllar endi gospitalizatsiya identifikatorini har bir tibbiy axborot tizimi uchun alohida [tizimda](NamingSystem-medical-record-number-system.html) uzatadi, chunki raqamlar bir xil bo'lib qolishi mumkin. DMED uni `https://dhp.uz/fhir/core/sid/doc/uz/medical-record-number` o'rniga `https://dhp.uz/fhir/core/sid/doc/uz/medical-record-number/dmed` da uzatadi.
+
+[UZ Core Encounter](https://dhp.uz/fhir/core/uz/StructureDefinition-uz-core-encounter.html) endi aynan bitta milliy sinfni va `discharged`, `completed` yoki `discontinued` holatlarida tugash vaqtini talab qiladi. Bu [Ambulance Encounter](StructureDefinition-ambulance-encounter.html), [Cancer Encounter](StructureDefinition-cancer-encounter.html), [Hepatitis Encounter](StructureDefinition-hepatitis-encounter.html) va [UZ Core Encounter 066](StructureDefinition-uz-core-encounter-066.html) hamda ushbu qo'llanmadagi boshqa barcha tashriflarga tegishli. Agar tugash vaqti yozib olinmagan bo'lsa, `actualPeriod.end` da `data-absent-reason` yuboring. Misollar va JSON namunalari endi ikkala qoidaga ham mos.
+
+#### Hujjatlashtirish
+
+[Sanitariya laboratoriyasi](public-health-laboratory.html) - namuna olish dalolatnomasidan tasdiqlangan bayonnomagacha bo'lgan jarayon haqidagi yangi sahifa.
+
+[Shakllar sharhi](forms-overview.html) endi [044-shaklga](form-044-mapping.html) havola qiladi.
+
+[Tibbiy uskunalar](medical-equipment.html) - JihozMed kartasi maydonlarini FHIR ga moslaydigan yangi sahifa.
 
 ### Versiya 0.15.0
 
