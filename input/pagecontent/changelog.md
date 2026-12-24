@@ -6,6 +6,8 @@
 
 #### Changed
 
+[Donor deferral reasons](CodeSystem-donor-deferral-reason-cs.html) now include positive and inconclusive test results for brucellosis (`donrsn-0001-00043`, `donrsn-0001-00044`) and malaria (`donrsn-0001-00045`, `donrsn-0001-00046`).
+
 [Prescription Medication](StructureDefinition-prescription-medication.html) makes `code` optional: a medicine prescribed by an INN without a UZ Core INN code, or by a combination INN, has no code and is named as text, as the [INN without code](Medication-example-prescription-inn-medication-without-code.html) and [combination](Medication-example-prescription-combination-medication.html) examples show.
 
 #### Breaking changes

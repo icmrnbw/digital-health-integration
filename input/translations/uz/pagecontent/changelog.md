@@ -6,6 +6,8 @@
 
 #### O'zgartirildi
 
+[Donorni chetlatish sabablari](CodeSystem-donor-deferral-reason-cs.html) ro‘yxatiga brutsellyozga (`donrsn-0001-00043`, `donrsn-0001-00044`) va bezgakka (`donrsn-0001-00045`, `donrsn-0001-00046`) tekshiruvlarning ijobiy va shubhali natijalari qo‘shildi.
+
 [Prescription Medication](StructureDefinition-prescription-medication.html) da `code` majburiy emas: UZ Core XPN kodi yo'q XPN yoki kombinatsiyalangan XPN bo'yicha yozilgan dorining kodi yo'q, nomi esa matn bilan yuboriladi, [kodsiz XPN](Medication-example-prescription-inn-medication-without-code.html) va [kombinatsiya](Medication-example-prescription-combination-medication.html) misollaridagi kabi.
 
 #### Buzuvchi o'zgarishlar

@@ -6,6 +6,8 @@
 
 #### Изменено
 
+В справочник [«Причины отвода доноров»](CodeSystem-donor-deferral-reason-cs.html) добавлены положительные и сомнительные результаты исследований на бруцеллёз (`donrsn-0001-00043`, `donrsn-0001-00044`) и малярию (`donrsn-0001-00045`, `donrsn-0001-00046`).
+
 В [Prescription Medication](StructureDefinition-prescription-medication.html) `code` стал необязательным: у лекарства, выписанного по МНН без кода МНН UZ Core или по комбинированному МНН, кода нет, а название передаётся текстом, как в примерах [МНН без кода](Medication-example-prescription-inn-medication-without-code.html) и [комбинации](Medication-example-prescription-combination-medication.html).
 
 #### Несовместимые изменения

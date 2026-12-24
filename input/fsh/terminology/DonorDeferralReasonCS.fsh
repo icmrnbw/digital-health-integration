@@ -226,3 +226,27 @@ Description: "Local blood service categories used to record reasons for donor de
   * ^designation[=].value = "Отказ в приёмке пробирки"
   * ^designation[+].language = #en
   * ^designation[=].value = "Sample tube rejected at reception"
+
+* #donrsn-0001-00043 "Brutsellyozga tekshiruvning ijobiy natijasi"
+  * ^designation[0].language = #ru
+  * ^designation[=].value = "Положительный результат исследования на бруцеллёз"
+  * ^designation[+].language = #en
+  * ^designation[=].value = "Positive brucellosis test result"
+
+* #donrsn-0001-00044 "Brutsellyozga tekshiruvning shubhali natijasi"
+  * ^designation[0].language = #ru
+  * ^designation[=].value = "Сомнительный результат исследования на бруцеллёз"
+  * ^designation[+].language = #en
+  * ^designation[=].value = "Inconclusive brucellosis test result"
+
+* #donrsn-0001-00045 "Bezgakka tekshiruvning ijobiy natijasi"
+  * ^designation[0].language = #ru
+  * ^designation[=].value = "Положительный результат исследования на малярию"
+  * ^designation[+].language = #en
+  * ^designation[=].value = "Positive malaria test result"
+
+* #donrsn-0001-00046 "Bezgakka tekshiruvning shubhali natijasi"
+  * ^designation[0].language = #ru
+  * ^designation[=].value = "Сомнительный результат исследования на малярию"
+  * ^designation[+].language = #en
+  * ^designation[=].value = "Inconclusive malaria test result"
