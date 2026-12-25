@@ -11,7 +11,7 @@
   "hierarchyMeaning": "is-a",
   "language": "uz",
   "content": "complete",
-  "count": 2749,
+  "count": 2772,
   "concept": [
     {
       "code": "rec013FlnG1drdg0v",
@@ -332,6 +332,20 @@
         {
           "language": "en",
           "value": "Aksarhythmin"
+        }
+      ]
+    },
+    {
+      "code": "rec0jAomcxoWZ1e0L",
+      "display": "Meningokokk Y guruhi polisaxaridi",
+      "designation": [
+        {
+          "language": "ru",
+          "value": "Менингококковый Полисахарид Группы Y"
+        },
+        {
+          "language": "en",
+          "value": "Meningococcal polysaccharide group Y"
         }
       ]
     },
@@ -1438,6 +1452,20 @@
         {
           "language": "en",
           "value": "Entecavir monohydrate, expressed as entecavir"
+        }
+      ]
+    },
+    {
+      "code": "rec2NOmMtoR7TE03r",
+      "display": "Inson va qoramol rotaviruslarining G1, G2, G3, G4 va G9 tirik, attenuatsiyalangan reassortantlari",
+      "designation": [
+        {
+          "language": "ru",
+          "value": "Живые, Аттенуированные Реассортанты Человеческого И Бычьего Ротавирусов G1, G2, G3, G4 И G9"
+        },
+        {
+          "language": "en",
+          "value": "Live, Attenuated Reassortants of Human and Bovine Rotaviruses G1, G2, G3, G4, and G9"
         }
       ]
     },
@@ -4144,6 +4172,20 @@
       ]
     },
     {
+      "code": "rec6heVfYa80zkjnP",
+      "display": "II komponent SARS-CoV-2 virusining S oqsili genini o‘z ichiga olgan 5-serotipdagi rekombinant adenovirus zarralari",
+      "designation": [
+        {
+          "language": "ru",
+          "value": "Компонент Ii Рекомбинантные Аденовирусные Частицы 5 Серотипа, Содержащие Ген Белка S Вируса Sars-cov-2"
+        },
+        {
+          "language": "en",
+          "value": "Component II Recombinant adenoviral particles of serotype 5 containing the S protein gene of the SARS-CoV-2 virus"
+        }
+      ]
+    },
+    {
       "code": "rec6hqUtrQPjMrDga",
       "display": "Allergen tuberkuloprotein",
       "designation": [
@@ -6622,6 +6664,20 @@
       ]
     },
     {
+      "code": "recAe8jDvBPKus4BH",
+      "display": "Grippga qarshi vaksina",
+      "designation": [
+        {
+          "language": "ru",
+          "value": "Противогриппозная Вакцина"
+        },
+        {
+          "language": "en",
+          "value": "Influenza vaccine"
+        }
+      ]
+    },
+    {
       "code": "recAfJ7h8jEDigB7d",
       "display": "Zanjabil liposomal ekstrakti",
       "designation": [
@@ -7966,6 +8022,20 @@
       ]
     },
     {
+      "code": "recCLZ05OLVlfFrn5",
+      "display": "Natriy fruktoza-1,6-difosfati",
+      "designation": [
+        {
+          "language": "ru",
+          "value": "Фруктозо-1 ,б-дифосфат Натрия"
+        },
+        {
+          "language": "en",
+          "value": "Sodium Fructose-1,6-diphosphate"
+        }
+      ]
+    },
+    {
       "code": "recCLaeLWCMvpZIjH",
       "display": "Amtolmetin guasil",
       "designation": [
@@ -9044,6 +9114,20 @@
       ]
     },
     {
+      "code": "recEGTONxU3ODyo6R",
+      "display": "Tirik kuchsizlantirilgan odam rotavirus shtammi",
+      "designation": [
+        {
+          "language": "ru",
+          "value": "Живой Аттенуированный Человеческий Ротавирус Штамм"
+        },
+        {
+          "language": "en",
+          "value": "Live attenuated human rotavirus strain"
+        }
+      ]
+    },
+    {
       "code": "recEGVJ7UV7VZtFjP",
       "display": "Fenindion",
       "designation": [
@@ -10118,6 +10202,20 @@
         {
           "language": "en",
           "value": "Tulsi"
+        }
+      ]
+    },
+    {
+      "code": "recG5KWBqVAaE7vCV",
+      "display": "B tipidagi gripp virusi gemagglyutinin saqlovchi antigeni",
+      "designation": [
+        {
+          "language": "ru",
+          "value": "Антиген Вируса Гриппа Типа В С Содержанием Гемагглютинина"
+        },
+        {
+          "language": "en",
+          "value": "Influenza Virus Type B Antigen Containing Hemagglutinin"
         }
       ]
     },
@@ -11984,6 +12082,20 @@
       ]
     },
     {
+      "code": "recJ4r8GOHIE1Pz0l",
+      "display": "Gialuron kislotasi",
+      "designation": [
+        {
+          "language": "ru",
+          "value": "Гиалуроновая кислота"
+        },
+        {
+          "language": "en",
+          "value": "Hyaluronic Acid"
+        }
+      ]
+    },
+    {
       "code": "recJ4sYy4YX3H3PIl",
       "display": "L-ornitin L-aspartat",
       "designation": [
@@ -12820,6 +12932,20 @@
         {
           "language": "en",
           "value": "Coenzyme Q10"
+        }
+      ]
+    },
+    {
+      "code": "recKkmtTCPzOT9QMf",
+      "display": "W135 guruhiga mansub meningokokk polisaxaridi",
+      "designation": [
+        {
+          "language": "ru",
+          "value": "Менингококковый Полисахарид Группы W135"
+        },
+        {
+          "language": "en",
+          "value": "Meningococcal polysaccharide of group W135"
         }
       ]
     },
@@ -14266,6 +14392,20 @@
       ]
     },
     {
+      "code": "recNAOovn5P0sTE5C",
+      "display": "Vemurafenib",
+      "designation": [
+        {
+          "language": "ru",
+          "value": "Вемурафениб"
+        },
+        {
+          "language": "en",
+          "value": "Vemurafenyb"
+        }
+      ]
+    },
+    {
       "code": "recNCt6AvSRU5Bo1B",
       "display": "Kalsifediol",
       "designation": [
@@ -15102,6 +15242,20 @@
         {
           "language": "en",
           "value": "BCG vaccine (live, attenuated) (Bacillus Calmette Guerin strain)"
+        }
+      ]
+    },
+    {
+      "code": "recOyKF7VoKIvfJOf",
+      "display": "Rotavirusning tirik kuchsizlantirilgan buqa-odam reassortant shtammlari [Gl, G2, G3, G4 va G9]*",
+      "designation": [
+        {
+          "language": "ru",
+          "value": "Живые Аттенуированные Бычьи-человеческие Реассортантные Штаммы Ротавируса [gl, G2, G3, G4 И G9]"
+        },
+        {
+          "language": "en",
+          "value": "Live attenuated bovine-human reassortant rotavirus strains [Gl, G2, G3, G4 and G9]*"
         }
       ]
     },
@@ -20818,6 +20972,20 @@
       ]
     },
     {
+      "code": "recYHQ4QMzfTvVmdF",
+      "display": "Tozalangan gepatit B virusi yuzaki antigeni (HBsAg)",
+      "designation": [
+        {
+          "language": "ru",
+          "value": "Очищенный Поверхностный Антиген Вируса Гепатита В (hbsag)"
+        },
+        {
+          "language": "en",
+          "value": "Purified Hepatitis B Virus Surface Antigen (HBsAg)"
+        }
+      ]
+    },
+    {
       "code": "recYHyXYvTxsFWtJH",
       "display": "Somatropin",
       "designation": [
@@ -23562,6 +23730,20 @@
       ]
     },
     {
+      "code": "reccVnKoUiyngEulj",
+      "display": "Meningokokk C guruhi polisaxaridi",
+      "designation": [
+        {
+          "language": "ru",
+          "value": "Менингококковый Полисахарид Группы С"
+        },
+        {
+          "language": "en",
+          "value": "Meningococcal polysaccharide group C"
+        }
+      ]
+    },
+    {
       "code": "reccWFp3t8Xuqaxeg",
       "display": "Sefazolinning steril natriyli tuzi",
       "designation": [
@@ -25284,6 +25466,16 @@
       ]
     },
     {
+      "code": "recf7oq8wOdt1MYW7",
+      "display": "Тирзепатид",
+      "designation": [
+        {
+          "language": "ru",
+          "value": "Тирзепатид"
+        }
+      ]
+    },
+    {
       "code": "recf8kTV31wbCgfM2",
       "display": "Vardenafil",
       "designation": [
@@ -26988,6 +27180,16 @@
         {
           "language": "en",
           "value": "Diethylamine Salicylate"
+        }
+      ]
+    },
+    {
+      "code": "rechpLL3zeMXFlMqI",
+      "display": "Флюоресцеин натрия",
+      "designation": [
+        {
+          "language": "ru",
+          "value": "Флюоресцеин натрия"
         }
       ]
     },
@@ -30450,6 +30652,20 @@
       ]
     },
     {
+      "code": "recnQKXZEknpj67SA",
+      "display": "Suvchechakka qarshi tirik kuchsizlantirilgan vaksina, OKA shtammi",
+      "designation": [
+        {
+          "language": "ru",
+          "value": "Живая Аттенуированная Вакцина Против Ветряной Оспы, Штамм Ока("
+        },
+        {
+          "language": "en",
+          "value": "Live attenuated chickenpox vaccine, OKA strain"
+        }
+      ]
+    },
+    {
       "code": "recnQUNi1N09Af5Ia",
       "display": "Mepivakain",
       "designation": [
@@ -30544,6 +30760,20 @@
         {
           "language": "en",
           "value": "Gallic tamarisk"
+        }
+      ]
+    },
+    {
+      "code": "recnf5fXhtJdHgCPb",
+      "display": "A tipidagi gripp virusi (H1N1)* gemagglyutinin saqlovchi antigeni",
+      "designation": [
+        {
+          "language": "ru",
+          "value": "Антиген Вируса Гриппа Типа А (h1n1)* С Содержанием Гемагглютинина"
+        },
+        {
+          "language": "en",
+          "value": "Influenza Virus Type A (H1N1)* Antigen Containing Hemagglutinin"
         }
       ]
     },
@@ -30782,6 +31012,20 @@
         {
           "language": "en",
           "value": "Star anise"
+        }
+      ]
+    },
+    {
+      "code": "recoAqFBTFVzUha4Q",
+      "display": "tioguanin",
+      "designation": [
+        {
+          "language": "ru",
+          "value": "Тиогуанин"
+        },
+        {
+          "language": "en",
+          "value": "tioguanine"
         }
       ]
     },
@@ -33712,6 +33956,20 @@
       ]
     },
     {
+      "code": "recsZgx7RGgDLXyoC",
+      "display": "I komponent SARS-CoV-2 virusining S oqsili genini o‘z ichiga olgan 26-serotipdagi rekombinant adenovirus zarralari",
+      "designation": [
+        {
+          "language": "ru",
+          "value": "Компонент I Рекомбинантные Аденовирусные Частицы 26 Серотипа, Содержащие Ген Белка S Вируса Sars-cov-2"
+        },
+        {
+          "language": "en",
+          "value": "Component I Recombinant adenoviral particles of serotype 26 containing the S protein gene of the SARS-CoV-2 virus"
+        }
+      ]
+    },
+    {
       "code": "recsaK2oKnBqDXTI6",
       "display": "Kalsiy karbonat",
       "designation": [
@@ -34706,6 +34964,16 @@
       ]
     },
     {
+      "code": "recuBjqrRgtwEpEgF",
+      "display": "Кобиметиниб",
+      "designation": [
+        {
+          "language": "ru",
+          "value": "Кобиметиниб"
+        }
+      ]
+    },
+    {
       "code": "recuCtFOkDvZXO7Bb",
       "display": "Anidulafungin",
       "designation": [
@@ -34912,6 +35180,20 @@
         {
           "language": "en",
           "value": "Benzohexonium"
+        }
+      ]
+    },
+    {
+      "code": "recuOrHEZmQOrKY3u",
+      "display": "Dinutuksimab Beta",
+      "designation": [
+        {
+          "language": "ru",
+          "value": "Динутуксимаб бета"
+        },
+        {
+          "language": "en",
+          "value": "Dinutuximab Beta"
         }
       ]
     },
@@ -35154,6 +35436,20 @@
       ]
     },
     {
+      "code": "recut3IwMlSk0Rvm1",
+      "display": "A tipidagi gripp virusi (H3N2)* gemagglyutinin saqlovchi antigeni",
+      "designation": [
+        {
+          "language": "ru",
+          "value": "Антиген Вируса Гриппа Типа А (h3n2)* С Содержанием Гемагглютинина"
+        },
+        {
+          "language": "en",
+          "value": "Influenza Virus Type A (H3N2)* Antigen Containing Hemagglutinin"
+        }
+      ]
+    },
+    {
       "code": "recuuvLC5FjGpozSV",
       "display": "Suvsiz kolloid kremniy dioksidi",
       "designation": [
@@ -35276,6 +35572,20 @@
         {
           "language": "en",
           "value": "Prostate Extract (Water Soluble Peptides)"
+        }
+      ]
+    },
+    {
+      "code": "recv3H2IGJfvhzQR6",
+      "display": "Meningokokk A guruhi polisaxaridi",
+      "designation": [
+        {
+          "language": "ru",
+          "value": "Менингококковый Полисахарид Группы А"
+        },
+        {
+          "language": "en",
+          "value": "Meningococcal polysaccharide group A"
         }
       ]
     },

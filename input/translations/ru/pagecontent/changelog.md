@@ -2,7 +2,7 @@
 
 #### Добавлено
 
-[МНН DMED по airtable_id](CodeSystem-dmed-prescription-inn-airtable-cs.html) с [набором значений](ValueSet-dmed-prescription-inn-airtable-vs.html) кодирует 2 749 однокомпонентных МНН DMED по `airtable_id`, одинаковому во всех средах DMED.
+[МНН DMED по airtable_id](CodeSystem-dmed-prescription-inn-airtable-cs.html) с [набором значений](ValueSet-dmed-prescription-inn-airtable-vs.html) кодирует 2 772 однокомпонентных МНН DMED по `airtable_id`, одинаковому во всех средах DMED.
 
 #### Изменено
 

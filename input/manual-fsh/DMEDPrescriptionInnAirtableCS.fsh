@@ -119,6 +119,11 @@ Description: "Single-substance DMED international non-proprietary names (INN), c
   * ^designation[=].value = "Аксаритмин"
   * ^designation[+].language = #en
   * ^designation[=].value = "Aksarhythmin"
+* #rec0jAomcxoWZ1e0L "Meningokokk Y guruhi polisaxaridi"
+  * ^designation[0].language = #ru
+  * ^designation[=].value = "Менингококковый Полисахарид Группы Y"
+  * ^designation[+].language = #en
+  * ^designation[=].value = "Meningococcal polysaccharide group Y"
 * #rec0jEVsQVvONCQAr "L-sistin"
   * ^designation[0].language = #ru
   * ^designation[=].value = "L-Цистин"
@@ -514,6 +519,11 @@ Description: "Single-substance DMED international non-proprietary names (INN), c
   * ^designation[=].value = "Энтекавира моногидрата, в пересчёте на энтекавир"
   * ^designation[+].language = #en
   * ^designation[=].value = "Entecavir monohydrate, expressed as entecavir"
+* #rec2NOmMtoR7TE03r "Inson va qoramol rotaviruslarining G1, G2, G3, G4 va G9 tirik, attenuatsiyalangan reassortantlari"
+  * ^designation[0].language = #ru
+  * ^designation[=].value = "Живые, Аттенуированные Реассортанты Человеческого И Бычьего Ротавирусов G1, G2, G3, G4 И G9"
+  * ^designation[+].language = #en
+  * ^designation[=].value = "Live, Attenuated Reassortants of Human and Bovine Rotaviruses G1, G2, G3, G4, and G9"
 * #rec2PgL8MDMe0284w "Lansoprazol"
   * ^designation[0].language = #ru
   * ^designation[=].value = "лансопразол"
@@ -1479,6 +1489,11 @@ Description: "Single-substance DMED international non-proprietary names (INN), c
   * ^designation[=].value = "Натрий сахарин"
   * ^designation[+].language = #en
   * ^designation[=].value = "Sodium saccharin"
+* #rec6heVfYa80zkjnP "II komponent SARS-CoV-2 virusining S oqsili genini o‘z ichiga olgan 5-serotipdagi rekombinant adenovirus zarralari"
+  * ^designation[0].language = #ru
+  * ^designation[=].value = "Компонент Ii Рекомбинантные Аденовирусные Частицы 5 Серотипа, Содержащие Ген Белка S Вируса Sars-cov-2"
+  * ^designation[+].language = #en
+  * ^designation[=].value = "Component II Recombinant adenoviral particles of serotype 5 containing the S protein gene of the SARS-CoV-2 virus"
 * #rec6hqUtrQPjMrDga "Allergen tuberkuloprotein"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Аллерген туберкулопротеин"
@@ -2364,6 +2379,11 @@ Description: "Single-substance DMED international non-proprietary names (INN), c
   * ^designation[=].value = "Морфин глюкуронид"
   * ^designation[+].language = #en
   * ^designation[=].value = "Morphine glucuronide"
+* #recAe8jDvBPKus4BH "Grippga qarshi vaksina"
+  * ^designation[0].language = #ru
+  * ^designation[=].value = "Противогриппозная Вакцина"
+  * ^designation[+].language = #en
+  * ^designation[=].value = "Influenza vaccine"
 * #recAfJ7h8jEDigB7d "Zanjabil liposomal ekstrakti"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Липосомальный экстракт имбиря"
@@ -2844,6 +2864,11 @@ Description: "Single-substance DMED international non-proprietary names (INN), c
   * ^designation[=].value = "Хлормадинон"
   * ^designation[+].language = #en
   * ^designation[=].value = "Chlormadinone"
+* #recCLZ05OLVlfFrn5 "Natriy fruktoza-1,6-difosfati"
+  * ^designation[0].language = #ru
+  * ^designation[=].value = "Фруктозо-1 ,б-дифосфат Натрия"
+  * ^designation[+].language = #en
+  * ^designation[=].value = "Sodium Fructose-1,6-diphosphate"
 * #recCLaeLWCMvpZIjH "Amtolmetin guasil"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Амтолметин гуацил"
@@ -3229,6 +3254,11 @@ Description: "Single-substance DMED international non-proprietary names (INN), c
   * ^designation[=].value = "Липосомальные Витамин С"
   * ^designation[+].language = #en
   * ^designation[=].value = "Liposomal Vitamin C"
+* #recEGTONxU3ODyo6R "Tirik kuchsizlantirilgan odam rotavirus shtammi"
+  * ^designation[0].language = #ru
+  * ^designation[=].value = "Живой Аттенуированный Человеческий Ротавирус Штамм"
+  * ^designation[+].language = #en
+  * ^designation[=].value = "Live attenuated human rotavirus strain"
 * #recEGVJ7UV7VZtFjP "Fenindion"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Фениндион"
@@ -3614,6 +3644,11 @@ Description: "Single-substance DMED international non-proprietary names (INN), c
   * ^designation[=].value = "Тулси"
   * ^designation[+].language = #en
   * ^designation[=].value = "Tulsi"
+* #recG5KWBqVAaE7vCV "B tipidagi gripp virusi gemagglyutinin saqlovchi antigeni"
+  * ^designation[0].language = #ru
+  * ^designation[=].value = "Антиген Вируса Гриппа Типа В С Содержанием Гемагглютинина"
+  * ^designation[+].language = #en
+  * ^designation[=].value = "Influenza Virus Type B Antigen Containing Hemagglutinin"
 * #recG9HfKzhmPGgt0T "In'yerferon alfa-2b rekombinant inson"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Интерферон альфа-2b рекомбинантный человека"
@@ -4279,6 +4314,11 @@ Description: "Single-substance DMED international non-proprietary names (INN), c
   * ^designation[=].value = "Оксолин (Диоксотетрагидрокситетрагидронафталин)"
   * ^designation[+].language = #en
   * ^designation[=].value = "Oxolinic Acid"
+* #recJ4r8GOHIE1Pz0l "Gialuron kislotasi"
+  * ^designation[0].language = #ru
+  * ^designation[=].value = "Гиалуроновая кислота"
+  * ^designation[+].language = #en
+  * ^designation[=].value = "Hyaluronic Acid"
 * #recJ4sYy4YX3H3PIl "L-ornitin L-aspartat"
   * ^designation[0].language = #ru
   * ^designation[=].value = "L-орнитин L-аспартат"
@@ -4579,6 +4619,11 @@ Description: "Single-substance DMED international non-proprietary names (INN), c
   * ^designation[=].value = "Коэнзим Q10"
   * ^designation[+].language = #en
   * ^designation[=].value = "Coenzyme Q10"
+* #recKkmtTCPzOT9QMf "W135 guruhiga mansub meningokokk polisaxaridi"
+  * ^designation[0].language = #ru
+  * ^designation[=].value = "Менингококковый Полисахарид Группы W135"
+  * ^designation[+].language = #en
+  * ^designation[=].value = "Meningococcal polysaccharide of group W135"
 * #recKnoDoPOV4BCNxD "Eletptriptan"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Элетриптан"
@@ -5094,6 +5139,11 @@ Description: "Single-substance DMED international non-proprietary names (INN), c
   * ^designation[=].value = "L-лизина ацетат"
   * ^designation[+].language = #en
   * ^designation[=].value = "L-lysine acetate"
+* #recNAOovn5P0sTE5C "Vemurafenib"
+  * ^designation[0].language = #ru
+  * ^designation[=].value = "Вемурафениб"
+  * ^designation[+].language = #en
+  * ^designation[=].value = "Vemurafenyb"
 * #recNCt6AvSRU5Bo1B "Kalsifediol"
   * ^designation[0].language = #ru
   * ^designation[=].value = "кальцифедиол"
@@ -5394,6 +5444,11 @@ Description: "Single-substance DMED international non-proprietary names (INN), c
   * ^designation[=].value = "Вакцина БЦЖ (живая, аттенуированная) (штамм Bacillus Calmette Guerin)"
   * ^designation[+].language = #en
   * ^designation[=].value = "BCG vaccine (live, attenuated) (Bacillus Calmette Guerin strain)"
+* #recOyKF7VoKIvfJOf "Rotavirusning tirik kuchsizlantirilgan buqa-odam reassortant shtammlari [Gl, G2, G3, G4 va G9]*"
+  * ^designation[0].language = #ru
+  * ^designation[=].value = "Живые Аттенуированные Бычьи-человеческие Реассортантные Штаммы Ротавируса [gl, G2, G3, G4 И G9]"
+  * ^designation[+].language = #en
+  * ^designation[=].value = "Live attenuated bovine-human reassortant rotavirus strains [Gl, G2, G3, G4 and G9]*"
 * #recOyfANW6DMahDtq "19 F-serotip polisaxarid"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Полисахарид серотипа 19F"
@@ -7434,6 +7489,11 @@ Description: "Single-substance DMED international non-proprietary names (INN), c
   * ^designation[=].value = "Дакарбазин"
   * ^designation[+].language = #en
   * ^designation[=].value = "Dacarbazine"
+* #recYHQ4QMzfTvVmdF "Tozalangan gepatit B virusi yuzaki antigeni (HBsAg)"
+  * ^designation[0].language = #ru
+  * ^designation[=].value = "Очищенный Поверхностный Антиген Вируса Гепатита В (hbsag)"
+  * ^designation[+].language = #en
+  * ^designation[=].value = "Purified Hepatitis B Virus Surface Antigen (HBsAg)"
 * #recYHyXYvTxsFWtJH "Somatropin"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Соматропин"
@@ -8414,6 +8474,11 @@ Description: "Single-substance DMED international non-proprietary names (INN), c
   * ^designation[=].value = "Экстакт густой сложный"
   * ^designation[+].language = #en
   * ^designation[=].value = "Thick complex extract"
+* #reccVnKoUiyngEulj "Meningokokk C guruhi polisaxaridi"
+  * ^designation[0].language = #ru
+  * ^designation[=].value = "Менингококковый Полисахарид Группы С"
+  * ^designation[+].language = #en
+  * ^designation[=].value = "Meningococcal polysaccharide group C"
 * #reccWFp3t8Xuqaxeg "Sefazolinning steril natriyli tuzi"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Цефазолин натриевой соли стерильной"
@@ -9029,6 +9094,9 @@ Description: "Single-substance DMED international non-proprietary names (INN), c
   * ^designation[=].value = "Бендамустин"
   * ^designation[+].language = #en
   * ^designation[=].value = "Bendamustine"
+* #recf7oq8wOdt1MYW7 "Тирзепатид"
+  * ^designation[0].language = #ru
+  * ^designation[=].value = "Тирзепатид"
 * #recf8kTV31wbCgfM2 "Vardenafil"
   * ^designation[0].language = #ru
   * ^designation[=].value = "варденафил"
@@ -9639,6 +9707,9 @@ Description: "Single-substance DMED international non-proprietary names (INN), c
   * ^designation[=].value = "Диэтиламинсалицилат"
   * ^designation[+].language = #en
   * ^designation[=].value = "Diethylamine Salicylate"
+* #rechpLL3zeMXFlMqI "Флюоресцеин натрия"
+  * ^designation[0].language = #ru
+  * ^designation[=].value = "Флюоресцеин натрия"
 * #rechqdXrBQHTJUzlc "Bigizsimon amomum"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Амомум шиловидный"
@@ -10874,6 +10945,11 @@ Description: "Single-substance DMED international non-proprietary names (INN), c
   * ^designation[=].value = "Буспирон"
   * ^designation[+].language = #en
   * ^designation[=].value = "Buspirone"
+* #recnQKXZEknpj67SA "Suvchechakka qarshi tirik kuchsizlantirilgan vaksina, OKA shtammi"
+  * ^designation[0].language = #ru
+  * ^designation[=].value = "Живая Аттенуированная Вакцина Против Ветряной Оспы, Штамм Ока("
+  * ^designation[+].language = #en
+  * ^designation[=].value = "Live attenuated chickenpox vaccine, OKA strain"
 * #recnQUNi1N09Af5Ia "Mepivakain"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Мепивакаин"
@@ -10909,6 +10985,11 @@ Description: "Single-substance DMED international non-proprietary names (INN), c
   * ^designation[=].value = "Тамарикса гальская"
   * ^designation[+].language = #en
   * ^designation[=].value = "Gallic tamarisk"
+* #recnf5fXhtJdHgCPb "A tipidagi gripp virusi (H1N1)* gemagglyutinin saqlovchi antigeni"
+  * ^designation[0].language = #ru
+  * ^designation[=].value = "Антиген Вируса Гриппа Типа А (h1n1)* С Содержанием Гемагглютинина"
+  * ^designation[+].language = #en
+  * ^designation[=].value = "Influenza Virus Type A (H1N1)* Antigen Containing Hemagglutinin"
 * #recnfAntUkcQXcCbQ "Klomifen sitrat"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Кломифена цитрат"
@@ -10994,6 +11075,11 @@ Description: "Single-substance DMED international non-proprietary names (INN), c
   * ^designation[=].value = "Бадъян"
   * ^designation[+].language = #en
   * ^designation[=].value = "Star anise"
+* #recoAqFBTFVzUha4Q "tioguanin"
+  * ^designation[0].language = #ru
+  * ^designation[=].value = "Тиогуанин"
+  * ^designation[+].language = #en
+  * ^designation[=].value = "tioguanine"
 * #recoCG1gzuK6RqgoN "qirmizi angishvonagul"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Пурпурная наперстянка"
@@ -12039,6 +12125,11 @@ Description: "Single-substance DMED international non-proprietary names (INN), c
   * ^designation[=].value = "Фактор свертывания II"
   * ^designation[+].language = #en
   * ^designation[=].value = "Coagulation factor II"
+* #recsZgx7RGgDLXyoC "I komponent SARS-CoV-2 virusining S oqsili genini o‘z ichiga olgan 26-serotipdagi rekombinant adenovirus zarralari"
+  * ^designation[0].language = #ru
+  * ^designation[=].value = "Компонент I Рекомбинантные Аденовирусные Частицы 26 Серотипа, Содержащие Ген Белка S Вируса Sars-cov-2"
+  * ^designation[+].language = #en
+  * ^designation[=].value = "Component I Recombinant adenoviral particles of serotype 26 containing the S protein gene of the SARS-CoV-2 virus"
 * #recsaK2oKnBqDXTI6 "Kalsiy karbonat"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Кальция карбонат"
@@ -12394,6 +12485,9 @@ Description: "Single-substance DMED international non-proprietary names (INN), c
   * ^designation[=].value = "Микафунгин"
   * ^designation[+].language = #en
   * ^designation[=].value = "Micafungin"
+* #recuBjqrRgtwEpEgF "Кобиметиниб"
+  * ^designation[0].language = #ru
+  * ^designation[=].value = "Кобиметиниб"
 * #recuCtFOkDvZXO7Bb "Anidulafungin"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Анидулафунгин"
@@ -12469,6 +12563,11 @@ Description: "Single-substance DMED international non-proprietary names (INN), c
   * ^designation[=].value = "бензогексоний"
   * ^designation[+].language = #en
   * ^designation[=].value = "Benzohexonium"
+* #recuOrHEZmQOrKY3u "Dinutuksimab Beta"
+  * ^designation[0].language = #ru
+  * ^designation[=].value = "Динутуксимаб бета"
+  * ^designation[+].language = #en
+  * ^designation[=].value = "Dinutuximab Beta"
 * #recuRu7qjhGg6FGq4 "Repaglinid"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Репаглинид"
@@ -12554,6 +12653,11 @@ Description: "Single-substance DMED international non-proprietary names (INN), c
   * ^designation[=].value = "L-гистидин гидрохлорид моногидрат"
   * ^designation[+].language = #en
   * ^designation[=].value = "L-histidine hydrochloride monohydrate"
+* #recut3IwMlSk0Rvm1 "A tipidagi gripp virusi (H3N2)* gemagglyutinin saqlovchi antigeni"
+  * ^designation[0].language = #ru
+  * ^designation[=].value = "Антиген Вируса Гриппа Типа А (h3n2)* С Содержанием Гемагглютинина"
+  * ^designation[+].language = #en
+  * ^designation[=].value = "Influenza Virus Type A (H3N2)* Antigen Containing Hemagglutinin"
 * #recuuvLC5FjGpozSV "Suvsiz kolloid kremniy dioksidi"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Кремний коллоидный диоксид безводный"
@@ -12599,6 +12703,11 @@ Description: "Single-substance DMED international non-proprietary names (INN), c
   * ^designation[=].value = "Экстракт предстательной железы (водорастворимые пептиды)"
   * ^designation[+].language = #en
   * ^designation[=].value = "Prostate Extract (Water Soluble Peptides)"
+* #recv3H2IGJfvhzQR6 "Meningokokk A guruhi polisaxaridi"
+  * ^designation[0].language = #ru
+  * ^designation[=].value = "Менингококковый Полисахарид Группы А"
+  * ^designation[+].language = #en
+  * ^designation[=].value = "Meningococcal polysaccharide group A"
 * #recv5HiKDLLepOXRs "Sabal mayda tishli palmasi"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Пальма Сабаль мелкозубчатая"

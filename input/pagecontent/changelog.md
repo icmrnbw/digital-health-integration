@@ -2,7 +2,7 @@
 
 #### Added
 
-[DMED prescription INN by airtable_id](CodeSystem-dmed-prescription-inn-airtable-cs.html), with its [value set](ValueSet-dmed-prescription-inn-airtable-vs.html), codes the 2 749 single-substance DMED INN by their `airtable_id`, which is the same on every DMED environment.
+[DMED prescription INN by airtable_id](CodeSystem-dmed-prescription-inn-airtable-cs.html), with its [value set](ValueSet-dmed-prescription-inn-airtable-vs.html), codes the 2 772 single-substance DMED INN by their `airtable_id`, which is the same on every DMED environment.
 
 #### Changed
 

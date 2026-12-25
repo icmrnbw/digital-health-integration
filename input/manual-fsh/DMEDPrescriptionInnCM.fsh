@@ -2045,6 +2045,11 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].target[+].code = #002412
 * group[=].element[=].target[=].display = "donepezil"
 * group[=].element[=].target[=].relationship = #source-is-narrower-than-target
+* group[=].element[+].code = #recNAOovn5P0sTE5C
+* group[=].element[=].display = "Vemurafenib"
+* group[=].element[=].target[+].code = #001389
+* group[=].element[=].target[=].display = "vemurafenib"
+* group[=].element[=].target[=].relationship = #equivalent
 * group[=].element[+].code = #recNCt6AvSRU5Bo1B
 * group[=].element[=].display = "Kalsifediol"
 * group[=].element[=].target[+].code = #003038
@@ -4629,6 +4634,11 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].target[+].code = #002993
 * group[=].element[=].target[=].display = "itrakonazol"
 * group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[+].code = #recoAqFBTFVzUha4Q
+* group[=].element[=].display = "tioguanin"
+* group[=].element[=].target[+].code = #007341
+* group[=].element[=].target[=].display = "tioguanin"
+* group[=].element[=].target[=].relationship = #equivalent
 * group[=].element[+].code = #recoEJcr9p2shEpSX
 * group[=].element[=].display = "Ribavirin"
 * group[=].element[=].target[+].code = #006159
@@ -5210,6 +5220,11 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].target[+].code = #004337
 * group[=].element[=].target[=].display = "mikafungin"
 * group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[+].code = #recuBjqrRgtwEpEgF
+* group[=].element[=].display = "Кобиметиниб"
+* group[=].element[=].target[+].code = #003389
+* group[=].element[=].target[=].display = "kobimetinib"
+* group[=].element[=].target[=].relationship = #equivalent
 * group[=].element[+].code = #recuCtFOkDvZXO7Bb
 * group[=].element[=].display = "Anidulafungin"
 * group[=].element[=].target[+].code = #000502
@@ -5229,6 +5244,11 @@ Description: "Maps single-substance DMED INN, by their `airtable_id`, to the UZ 
 * group[=].element[=].display = "Seknidazol"
 * group[=].element[=].target[+].code = #006462
 * group[=].element[=].target[=].display = "seknidazol"
+* group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[+].code = #recuOrHEZmQOrKY3u
+* group[=].element[=].display = "Dinutuksimab Beta"
+* group[=].element[=].target[+].code = #002272
+* group[=].element[=].target[=].display = "dinutuksimab beta"
 * group[=].element[=].target[=].relationship = #equivalent
 * group[=].element[+].code = #recuRu7qjhGg6FGq4
 * group[=].element[=].display = "Repaglinid"

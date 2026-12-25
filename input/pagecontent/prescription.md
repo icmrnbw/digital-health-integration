@@ -212,7 +212,7 @@ These ConceptMaps translate the DMED codes. Only mappings without doubt are publ
 | :--- | :--- | :--- | :--- |
 | Prescription type | [DMED prescription type](ConceptMap-dmed-prescription-type-to-medication-request-category.html) | `outpatient` and UZ Core reimbursable order | 2 of 2 |
 | Prescription status | [DMED prescription status](ConceptMap-dmed-prescription-status-to-medication-request-status.html) | MedicationRequest status | 8 of 9; not signed is never sent |
-| INN | [DMED INN](ConceptMap-dmed-prescription-inn-to-medication-classification-cm.html) | UZ Core INN | 1 151 single-substance INN, by `airtable_id`; an INN without a code is sent by its name, and a combination as its components |
+| INN | [DMED INN](ConceptMap-dmed-prescription-inn-to-medication-classification-cm.html) | UZ Core INN | 1 155 single-substance INN, by `airtable_id`; an INN without a code is sent by its name, and a combination as its components |
 | Dose form | [DMED dose form](ConceptMap-dmed-prescription-dose-form-to-medication-doseform-cm.html) | UZ Core dose form | 369 of 372 |
 | Route | [DMED route](ConceptMap-dmed-prescription-route-to-fhir-route.html) | SNOMED CT or UZ Core route, otherwise `dosageInstruction.method` | 51 of 56; the other 5 name a method and go to `method` |
 | Intake timing | [DMED intake timing](ConceptMap-dmed-prescription-receive-mode-to-event-timing.html) | `timing.repeat.when` | 6 of 7; at any time sends no `when` |

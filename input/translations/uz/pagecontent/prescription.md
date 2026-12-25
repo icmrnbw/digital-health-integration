@@ -214,7 +214,7 @@ Ushbu ConceptMap lar DMED kodlarini o'tkazadi. Faqat shubhasiz mosliklar e'lon q
 | :--- | :--- | :--- | :--- |
 | Retsept turi | [DMED retsept turi](ConceptMap-dmed-prescription-type-to-medication-request-category.html) | `outpatient` va UZ Core remburslanadigan buyurtma | 2 dan 2 |
 | Retsept holati | [DMED retsept holati](ConceptMap-dmed-prescription-status-to-medication-request-status.html) | MedicationRequest holati | 9 dan 8; imzolanmagani hech qachon yuborilmaydi |
-| XPN | [DMED XPN](ConceptMap-dmed-prescription-inn-to-medication-classification-cm.html) | UZ Core XPN | 1 151 bir komponentli XPN, `airtable_id` bo'yicha; kodsiz XPN nomi bilan, kombinatsiya esa komponentlari bo'yicha yuboriladi |
+| XPN | [DMED XPN](ConceptMap-dmed-prescription-inn-to-medication-classification-cm.html) | UZ Core XPN | 1 155 bir komponentli XPN, `airtable_id` bo'yicha; kodsiz XPN nomi bilan, kombinatsiya esa komponentlari bo'yicha yuboriladi |
 | Dori shakli | [DMED dori shakli](ConceptMap-dmed-prescription-dose-form-to-medication-doseform-cm.html) | UZ Core dori shakli | 372 dan 369 |
 | Yuborish yo'li | [DMED yuborish yo'li](ConceptMap-dmed-prescription-route-to-fhir-route.html) | SNOMED CT yoki UZ Core yo'li, aks holda `dosageInstruction.method` | 56 dan 51; qolgan 5 tasi usulni nomlaydi va `method` ga yoziladi |
 | Qabul qilish vaqti | [DMED qabul qilish vaqti](ConceptMap-dmed-prescription-receive-mode-to-event-timing.html) | `timing.repeat.when` | 7 dan 6; "istalgan vaqtda" `when` yubormaydi |

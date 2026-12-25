@@ -214,7 +214,7 @@ MedicationAdministration фиксирует дозу, введённую мед�
 | :--- | :--- | :--- | :--- |
 | Тип рецепта | [Тип рецепта DMED](ConceptMap-dmed-prescription-type-to-medication-request-category.html) | `outpatient` и реимбурсируемый заказ UZ Core | 2 из 2 |
 | Статус рецепта | [Статус рецепта DMED](ConceptMap-dmed-prescription-status-to-medication-request-status.html) | Статус MedicationRequest | 8 из 9; неподписанный никогда не отправляется |
-| МНН | [МНН DMED](ConceptMap-dmed-prescription-inn-to-medication-classification-cm.html) | МНН UZ Core | 1 151 однокомпонентное МНН, по `airtable_id`; МНН без кода передаётся по названию, комбинация - по компонентам |
+| МНН | [МНН DMED](ConceptMap-dmed-prescription-inn-to-medication-classification-cm.html) | МНН UZ Core | 1 155 однокомпонентных МНН, по `airtable_id`; МНН без кода передаётся по названию, комбинация - по компонентам |
 | Лекарственная форма | [Лекарственная форма DMED](ConceptMap-dmed-prescription-dose-form-to-medication-doseform-cm.html) | Лекарственная форма UZ Core | 369 из 372 |
 | Путь введения | [Путь введения DMED](ConceptMap-dmed-prescription-route-to-fhir-route.html) | SNOMED CT или путь UZ Core, иначе `dosageInstruction.method` | 51 из 56; остальные 5 называют способ и передаются в `method` |
 | Время приёма | [Время приёма DMED](ConceptMap-dmed-prescription-receive-mode-to-event-timing.html) | `timing.repeat.when` | 6 из 7; "в любое время" не передаёт `when` |

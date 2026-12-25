@@ -2,7 +2,7 @@
 
 #### Qo'shildi
 
-[airtable_id bo'yicha DMED XPN](CodeSystem-dmed-prescription-inn-airtable-cs.html) va uning [qiymatlar to'plami](ValueSet-dmed-prescription-inn-airtable-vs.html) 2 749 ta bir komponentli DMED XPN ini barcha DMED muhitlarida bir xil bo'lgan `airtable_id` si bo'yicha kodlaydi.
+[airtable_id bo'yicha DMED XPN](CodeSystem-dmed-prescription-inn-airtable-cs.html) va uning [qiymatlar to'plami](ValueSet-dmed-prescription-inn-airtable-vs.html) 2 772 ta bir komponentli DMED XPN ini barcha DMED muhitlarida bir xil bo'lgan `airtable_id` si bo'yicha kodlaydi.
 
 #### O'zgartirildi
 

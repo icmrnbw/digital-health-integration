@@ -4480,6 +4480,17 @@
           ]
         },
         {
+          "code": "recNAOovn5P0sTE5C",
+          "display": "Vemurafenib",
+          "target": [
+            {
+              "code": "001389",
+              "display": "vemurafenib",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
           "code": "recNCt6AvSRU5Bo1B",
           "display": "Kalsifediol",
           "target": [
@@ -10154,6 +10165,17 @@
           ]
         },
         {
+          "code": "recoAqFBTFVzUha4Q",
+          "display": "tioguanin",
+          "target": [
+            {
+              "code": "007341",
+              "display": "tioguanin",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
           "code": "recoEJcr9p2shEpSX",
           "display": "Ribavirin",
           "target": [
@@ -11431,6 +11453,17 @@
           ]
         },
         {
+          "code": "recuBjqrRgtwEpEgF",
+          "display": "Кобиметиниб",
+          "target": [
+            {
+              "code": "003389",
+              "display": "kobimetinib",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
           "code": "recuCtFOkDvZXO7Bb",
           "display": "Anidulafungin",
           "target": [
@@ -11470,6 +11503,17 @@
             {
               "code": "006462",
               "display": "seknidazol",
+              "relationship": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "recuOrHEZmQOrKY3u",
+          "display": "Dinutuksimab Beta",
+          "target": [
+            {
+              "code": "002272",
+              "display": "dinutuksimab beta",
               "relationship": "equivalent"
             }
           ]
