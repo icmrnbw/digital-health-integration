@@ -20,7 +20,7 @@ Description: "Example of Form 027 extract from patient's medical record"
 * entry[+].fullUrl = "urn:uuid:02700005-1111-2222-3333-444444444444"
 * entry[=].resource = organization-hospital-027
 * entry[+].fullUrl = "urn:uuid:02700027-1111-2222-3333-444444444444"
-* entry[=].resource = organization-department-027
+* entry[=].resource = location-department-027
 * entry[+].fullUrl = "urn:uuid:02700006-1111-2222-3333-444444444444"
 * entry[=].resource = practitioner-doctor-027
 * entry[+].fullUrl = "urn:uuid:02700007-1111-2222-3333-444444444444"
@@ -212,14 +212,16 @@ Usage: #inline
 
 
 // Department the patient is referred to (DMED `planned_department`).
-Instance: organization-department-027
-InstanceOf: Organization
+Instance: location-department-027
+InstanceOf: UZCoreLocation
 Usage: #inline
 * language = #en
-* identifier.system = "https://dhp.uz/fhir/core/sid/uz/department-code"
-* identifier.value = "118"
+* status = #active
+* mode = #instance
+* identifier[unit].type = $location-kinds-cs#Branch
+* identifier[unit].value = "118"
 * name = "Pulmonologiya bo'limi"
-* partOf = Reference(urn:uuid:02700005-1111-2222-3333-444444444444)
+* managingOrganization = Reference(urn:uuid:02700005-1111-2222-3333-444444444444)
 
 
 Instance: practitioner-doctor-027
@@ -394,8 +396,12 @@ Instance: episodeofcare-027
 InstanceOf: UZCoreEpisodeOfCare
 Usage: #inline
 * language = #en
+* identifier.system = "https://dhp.uz/fhir/core/sid/doc/uz/dispensary-registration/dmed"
+* identifier.value = "72431-dispensary"
 * status = #active
 * type[serviceType] = $episode-of-care-type#chr-0130-0001 "Dispensary observation"
+* diagnosis.condition.reference = Reference(urn:uuid:02700010-1111-2222-3333-444444444444)
+* diagnosis.use = $encounter-diagnosis-use-cs#final "Final"
 * patient = Reference(urn:uuid:02700002-1111-2222-3333-444444444444)
 * managingOrganization = Reference(urn:uuid:02700004-1111-2222-3333-444444444444)
 
@@ -413,8 +419,8 @@ Usage: #inline
 * encounter = Reference(urn:uuid:02700003-1111-2222-3333-444444444444)
 * authoredOn = "2026-02-10"
 * requester = Reference(urn:uuid:02700022-1111-2222-3333-444444444444)
-* performer[0] = Reference(urn:uuid:02700005-1111-2222-3333-444444444444)
-* performer[+] = Reference(urn:uuid:02700027-1111-2222-3333-444444444444)
+* performer = Reference(urn:uuid:02700005-1111-2222-3333-444444444444)
+* location.reference = Reference(urn:uuid:02700027-1111-2222-3333-444444444444)
 * code = $sct#32485007 "Hospital admission"
 // DMED hospitalization_type = hospitalTreatment (Bemor turi: statsionar)
 * orderDetail.parameter.code = hospitalization-referral-order-parameter-cs#treatment-setting "Treatment setting"

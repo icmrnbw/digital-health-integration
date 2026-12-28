@@ -89,7 +89,7 @@ For a complete reference instance, see the [Form 066 hospital discharge example]
 | Yotqizilgan sanasi va vaqti | Дата и время госпитализации | Encounter.actualPeriod.start | - | 2026-01-05T10:00:00+05:00 |
 | O'rin joy turi | Тип койки | Encounter.location.form | [Organizational Specialization](https://terminology.dhp.uz/fhir/core/ValueSet/organizational-specialization-vs) per [bed type ConceptMap](ConceptMap-dmed-form-066-bed-type-cm.html) | Therapy |
 | Chiqarilgan sanasi va vaqti | Дата и время выписки | Encounter.actualPeriod.end | - | 2026-01-15T14:00:00+05:00 |
-| Jami o'rin kunlar | Койко-дни | Observation.valueQuantity / Encounter.length | LOINC `78033-8` "Hospital stay duration" | 10 days |
+| Jami o'rin kunlar | Койко-дни | Observation.valueQuantity / Encounter.length | LOINC `78033-8` "Hospital stay duration"; days, rounded up; UCUM `d` | 11 d |
 | Shundan, reanimatsiyada | Из них, в реанимации | Observation.valueQuantity | LOINC `LP76050-1` "Intensive care unit" | 0 days |
 | Chiqarilgan bo'lim | Отделение выписки | Organization.name | Local code | Therapeutic department |
 | Shifoxonadan chiqarish holati | Исход госпитализации | Encounter.admission.dischargeDisposition | [Encounter Discharge Disposition](https://terminology.dhp.uz/fhir/core/ValueSet/encounter-discharge-disposition-vs) per [Form 003 treatment result ConceptMap](ConceptMap-dmed-form-003-result-treatment-discharge-disposition-cm.html) | Discharged |

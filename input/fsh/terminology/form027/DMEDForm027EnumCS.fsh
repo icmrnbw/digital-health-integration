@@ -19,6 +19,7 @@ Description: "Source tokens for purpose[] (purpose of hospitalization, multi-sel
 * #"inspection" "Осмотр"
 * #"dispensary_control" "Д-контроль"
 * #"childbirth" "Родоразрешение"
+* #"newborn" "Новорожденный"
 
 CodeSystem: DMEDForm027HospitalizationTypeCS
 Id: dmed-form-027-hospitalization-type-cs

@@ -61,7 +61,7 @@ To'liq namunaviy nusxa uchun [003-shakl statsionar bemorning tibbiy kartasi miso
 | Statsionar bemorning tibbiy karta raqami | Медицинская карта стационарного больного | Encounter.identifier; Composition.section[administrativeInformation].text | `system` `https://dhp.uz/fhir/core/sid/doc/uz/medical-record-number/{mis}` (`{mis}` - axborot tizimi kodi, DMED uchun `dmed`): axborot tizimi bergan gospitalizatsiya identifikatori. Blankadagi karta raqami bo'lim matniga yoziladi | 20761; karta 38-2026 |
 | Kasalxonaga yotqizilgan kun va vaqti | Дата и время поступления в стационар | Encounter.actualPeriod.start | - | 2026-02-08T10:00:00+05:00 |
 | Kasalxonadan chiqarilgan kun va vaqti | Дата и время выписки из стационара | Encounter.actualPeriod.end | - | 2026-02-18T09:00:00+05:00 |
-| Statsionar bo'limi | Отделение стационара | Encounter.location.location → [Location](https://dhp.uz/fhir/core/en/StructureDefinition-uz-core-location.html) | - | Therapeutic department |
+| Statsionar bo'limi | Отделение стационара | Encounter.location.location → [Location](https://dhp.uz/fhir/core/en/StructureDefinition-uz-core-location.html).identifier[unit]; name | `type` [Location Kinds](https://dhp.uz/fhir/core/en/CodeSystem-location-kinds-cs.html) `Branch` | 42, Therapeutic department |
 | Statsionar xona raqami | Номер палаты | Location.identifier[unit].value | `type` [Location Kinds](https://dhp.uz/fhir/core/en/CodeSystem-location-kinds-cs.html) `Ward` "Palata" | 214 |
 | Ko'chirilgan bo'lim | Переведён в отделение | Encounter.location (repeat) + Encounter.location.period | - | - |
 | Yotib davolangan kunlar soni | Количество проведённых койко-дней | Encounter.length | Kunlar, yuqoriga yaxlitlangan; UCUM `d` | 10 d |

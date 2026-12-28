@@ -99,7 +99,7 @@ For a complete reference instance, see the [Form 066-1 psychiatric/narcological 
 | O'rin joy turi | Тип койки | Encounter.location.form | Local code | Narcological |
 | Chiqarilgan sanasi va vaqti | Дата и время выписки | Encounter.actualPeriod.end | - | 2026-01-15T14:00:00+05:00 |
 | Reanimatsiyada yotgan kunlar | Дни в реанимации | Observation.valueQuantity | LOINC `LP76050-1` "Intensive care unit" | 0 days |
-| O'rin kunlari | Койко-дни | Encounter.length | UCUM | 10 days |
+| O'rin kunlari | Койко-дни | Encounter.length | Days, rounded up; UCUM `d` | 11 d |
 | Chiqarilgan bo'lim | Отделение выписки | Organization.name | Local code | Narcology department |
 | Shifoxonadan chiqarish holati | Исход госпитализации | Encounter.admission.dischargeDisposition | Local code | Discharged |
 | Bemor holati | Состояние пациента | Encounter.subjectStatus | Local code | Recovered |

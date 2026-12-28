@@ -167,6 +167,7 @@ Usage: #inline
 * section[=].entry[+] = Reference(urn:uuid:00300018-0000-0000-0000-000000000000)
 * section[=].entry[+] = Reference(urn:uuid:00300019-0000-0000-0000-000000000000)
 * section[=].entry[+] = Reference(urn:uuid:00300020-0000-0000-0000-000000000000)
+* section[=].entry[+] = Reference(urn:uuid:00300021-0000-0000-0000-000000000000)
 
 * section[socioeconomicInformation].title = "Socioeconomic Information"
 * section[=].code = $loinc#29762-2 "Social history note"
@@ -337,6 +338,8 @@ Instance: location-003-ward
 InstanceOf: UZCoreLocation
 Usage: #inline
 * status = #active
+* identifier[unit].type = $location-kinds-cs#Branch
+* identifier[unit].value = "42"
 * name = "Therapeutic department"
 * mode = #instance
 * managingOrganization = Reference(urn:uuid:00300004-0000-0000-0000-000000000000)

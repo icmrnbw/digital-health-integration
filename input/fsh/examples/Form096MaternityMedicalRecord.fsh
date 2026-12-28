@@ -625,7 +625,7 @@ Usage: #inline
 * serviceProvider = Reference(urn:uuid:09600004-1111-2222-3333-444444444444)
 * admission.origin = Reference(urn:uuid:09600011-1111-2222-3333-444444444444)
 * admission.dischargeDisposition = $discharge-disposition-home-cs#mserv-0004-00004
-* length = 2.28 'd' "days"
+* length = 3 'd' "days"
 * location.location = Reference(urn:uuid:09600012-1111-2222-3333-444444444444)
 * location.location.display = "Maternity ward, room 12"
 * participant[0].actor = Reference(urn:uuid:09600007-1111-2222-3333-444444444444)

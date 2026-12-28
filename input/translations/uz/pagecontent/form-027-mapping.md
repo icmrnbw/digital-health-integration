@@ -100,7 +100,7 @@ Bo'lim kodi: LOINC `56799-0` "Address".
 
 Bo'lim kodi: LOINC `42349-1` "Reason for referral (narrative)".
 
-Har bir tashxis [Diagnosis Role](CodeSystem-diagnosis-role-integration.html) kod tizimidan `Condition.category` bilan belgilanadi va Composition'ning mos quyi bo'limiga joylashtiriladi: Asosiy tashxis - `main`, Asorati - `complication`, Yo'ldosh kasallik - `concomitant`. Qog'oz shaklda shu uchta rol bosiladi; fon va raqobat kasalliklari qayd etilgan bo'lsa, `background` va `competing` quyi bo'limlariga yoziladi. DMED tashxis turi rolga [ushbu ConceptMap](ConceptMap-dmed-form-027-diagnosis-type-cm.html) bo'yicha moslashtiriladi. 16-17-bandlardagi muassasa (Yo'llagan muassasa) - bemor yo'llangan shifoxona; u keyingi tadbirlar bo'limidagi ServiceRequest.performer ga yoziladi.
+Har bir tashxis [Diagnosis Role](CodeSystem-diagnosis-role-integration.html) kod tizimidan `Condition.category` bilan belgilanadi va Composition'ning mos quyi bo'limiga joylashtiriladi: Asosiy tashxis - `main`, Asorati - `complication`, Yo'ldosh kasallik - `concomitant`. Qog'oz shaklda shu uchta rol bosiladi; fon va raqobat kasalliklari qayd etilgan bo'lsa, `background` va `competing` quyi bo'limlariga yoziladi. Barcha quyi bo'limlar ixtiyoriy: asosiy tashxis ko'rsatilmagan bo'lsa, qolganlari yuboriladi. DMED tashxis turi rolga [ushbu ConceptMap](ConceptMap-dmed-form-027-diagnosis-type-cm.html) bo'yicha moslashtiriladi. 16-17-bandlardagi muassasa (Yo'llagan muassasa) - bemor yo'llangan shifoxona; u keyingi tadbirlar bo'limidagi ServiceRequest.performer ga yoziladi.
 
 | UZ | RU | FHIR yo'li | Kod | Misol qiymati |
 |----|----|------------|------|---------------|
@@ -147,11 +147,11 @@ Bo'lim kodi: LOINC `74213-0` "Discharge instructions".
 | UZ | RU | FHIR yo'li | Kod | Misol qiymati |
 |----|----|------------|------|---------------|
 | Kuzatuv | Наблюдение | CarePlan.description | - | Shifoxonadan chiqqandan keyin 1 oy davomida oilaviy poliklinikada kuzatuv |
-| Dispanserizatsiya | Диспансеризация | [EpisodeOfCare](https://dhp.uz/fhir/core/en/StructureDefinition-uz-core-episodeofcare.html).type[serviceType] | [Episode of Care Type](https://terminology.dhp.uz/fhir/core/ValueSet/episode-of-care-type-vs) | `chr-0130-0001` "Dispensary observation" |
+| Dispanserizatsiya | Диспансеризация | [EpisodeOfCare](https://dhp.uz/fhir/core/en/StructureDefinition-uz-core-episodeofcare.html).type[serviceType]; identifier; diagnosis.condition | `type` [Episode of Care Type](https://terminology.dhp.uz/fhir/core/ValueSet/episode-of-care-type-vs)<br>`identifier.system` `https://dhp.uz/fhir/core/sid/doc/uz/dispensary-registration/{mis}` | `chr-0130-0001` "Dispensary observation"; 72431-dispensary |
 | Shifoxonaga yotqazish | Госпитализация | [ServiceRequest](https://dhp.uz/fhir/core/en/StructureDefinition-uz-core-servicerequest.html).code | [Service Request Codes](https://terminology.dhp.uz/fhir/core/ValueSet/service-request-code-vs) | SNOMED CT `32485007` "Hospital admission" |
 | Statsionar tibbiy karta raqami | Номер стационарной медицинской карты | *(o'sha ServiceRequest)* identifier: axborot tizimi bergan gospitalizatsiya identifikatori, ushbu yo'llanma bo'yicha statsionar Encounter bilan bir xil qiymat | `system` `https://dhp.uz/fhir/core/sid/doc/uz/medical-record-number/{mis}` (`{mis}` - axborot tizimi kodi, DMED uchun `dmed`) | 20844 |
 | Yo'llangan muassasa | Учреждение, куда направлен пациент | *(o'sha ServiceRequest)* performer → Organization | `taxId` `https://dhp.uz/fhir/core/sid/org/uz/soliq` | Toshkent shahar 1-son klinik shifoxonasi |
-| Bo'lim | Отделение | *(o'sha ServiceRequest)* performer → Organization (bo'lim, shifoxonaning `partOf`) | `system` `https://dhp.uz/fhir/core/sid/uz/department-code` | 118, Pulmonologiya bo'limi |
+| Bo'lim | Отделение | *(o'sha ServiceRequest)* location.reference → [Location](https://dhp.uz/fhir/core/en/StructureDefinition-uz-core-location.html).identifier[unit]; name | `system` `https://dhp.uz/fhir/core/NamingSystem/location-unit`<br>`type` [Location Kinds](https://dhp.uz/fhir/core/en/CodeSystem-location-kinds-cs.html) `Branch` | 118, Pulmonologiya bo'limi |
 | Davolash turi | Вид лечения | *(o'sha ServiceRequest)* orderDetail.parameter: [Hospitalization referral order parameter](CodeSystem-hospitalization-referral-order-parameter-cs.html) dan `treatment-setting` kodi, valueCodeableConcept v3-ActCode `AMB` yoki `IMP`, [davolash turi ConceptMap](ConceptMap-dmed-form-027-hospitalization-type-cm.html) bo'yicha | v3-ActCode | `IMP` "inpatient encounter" |
 | Yo'llanma holati | Статус направления | *(o'sha ServiceRequest)* status | [Yo'llanma holati ConceptMap](ConceptMap-dmed-form-027-hospitalization-status-cm.html) bo'yicha; rad etish sababi note.text ga | `active` |
 | Gospitalizatsiya maqsadi | Цель госпитализации | *(o'sha ServiceRequest)* reason.concept, har bir maqsad uchun bittadan; `other` uchun matn reason.concept.text ga | [Hospitalization purpose](ValueSet-hospitalization-purpose-vs.html), [gospitalizatsiya maqsadi ConceptMap](ConceptMap-dmed-form-027-hospitalization-purpose-cm.html) bo'yicha | `mserv-0001-00004` "Davolash" |
@@ -201,7 +201,8 @@ Bundle (hujjat)
 ├── Composition (Form027MedicalRecordExtractComposition)
 ├── Patient (bemorning demografik ma'lumotlari)
 ├── Encounter (murojaat yoki statsionarda davolanish)
-├── Organization[] (ro'yxatga olgan va yo'llagan muassasa)
+├── Organization[] (ro'yxatga olgan muassasa va bemor yo'llangan shifoxona)
+├── Location (bemor yo'llangan bo'lim)
 ├── Practitioner[] (davolovchi shifokor, mas'ul shaxs)
 ├── PractitionerRole[] (davolovchi shifokor va mas'ul shaxs lavozimlari)
 ├── Condition[] (asosiy tashxis, asorat, yo'ldosh, fon va raqobat kasalliklari)

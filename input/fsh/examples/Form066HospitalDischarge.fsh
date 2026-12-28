@@ -314,7 +314,7 @@ Usage: #inline
 * admission.reAdmission = $re-admission-local-cs#first-time "First time"
 * admission.admitSource = $admit-source-local-cs#mserv-0006-00001 "Without referral / Self-referred"
 * admission.dischargeDisposition = $discharge-disposition-home-cs#mserv-0004-00004 "Discharged"
-* length = 10 'd' "days"
+* length = 11 'd' "days"
 * location[0].form = $location-form#101.0 "Therapy"
 * location[0].period.start = "2026-01-05T10:00:00+05:00"
 * location[0].period.end = "2026-01-15T14:00:00+05:00"
@@ -506,7 +506,7 @@ Usage: #inline
 * encounter = Reference(urn:uuid:06600003-1111-2222-3333-444444444444)
 * effectiveDateTime = "2026-01-15T14:00:00+05:00"
 * performer = Reference(urn:uuid:06600008-1111-2222-3333-444444444444)
-* valueQuantity = 10 'd' "days"
+* valueQuantity = 11 'd' "days"
 
 
 

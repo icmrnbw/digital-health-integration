@@ -22,6 +22,12 @@ Description: "Purpose of a hospitalization referral (Gospitalizatsiya maqsadi): 
   * ^designation[+].language = #en
   * ^designation[=].value = "Delivery"
 
+* #newborn "Chaqaloq"
+  * ^designation[0].language = #ru
+  * ^designation[=].value = "Новорождённый"
+  * ^designation[+].language = #en
+  * ^designation[=].value = "Newborn"
+
 * #other "Boshqa"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Другое"

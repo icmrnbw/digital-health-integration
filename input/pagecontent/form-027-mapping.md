@@ -98,7 +98,7 @@ Section code: LOINC `56799-0` "Address".
 
 Section code: LOINC `42349-1` "Reason for referral (narrative)".
 
-Each diagnosis is tagged with `Condition.category` from the [Diagnosis Role](CodeSystem-diagnosis-role-integration.html) code system and placed in a matching per-role sub-section of the Composition: Asosiy tashxis - `main`, Asorati - `complication`, Yo'ldosh kasallik - `concomitant`. The paper form prints these three; background and competing diseases, when recorded, go in the `background` and `competing` sub-sections. The DMED diagnosis type maps to the role per [this ConceptMap](ConceptMap-dmed-form-027-diagnosis-type-cm.html). The institution printed as items 16-17 (Yo'llagan muassasa) is the hospital the patient is referred to and goes in ServiceRequest.performer of the next steps section.
+Each diagnosis is tagged with `Condition.category` from the [Diagnosis Role](CodeSystem-diagnosis-role-integration.html) code system and placed in a matching per-role sub-section of the Composition: Asosiy tashxis - `main`, Asorati - `complication`, Yo'ldosh kasallik - `concomitant`. The paper form prints these three; background and competing diseases, when recorded, go in the `background` and `competing` sub-sections. Every sub-section is optional: when no main diagnosis was recorded, send the diagnoses that were. The DMED diagnosis type maps to the role per [this ConceptMap](ConceptMap-dmed-form-027-diagnosis-type-cm.html). The institution printed as items 16-17 (Yo'llagan muassasa) is the hospital the patient is referred to and goes in ServiceRequest.performer of the next steps section.
 
 | UZ | RU | FHIR Path | Code | Example Value |
 |----|----|------------|------|---------------|
@@ -145,11 +145,11 @@ Section code: LOINC `74213-0` "Discharge instructions".
 | UZ | RU | FHIR Path | Code | Example Value |
 |----|----|------------|------|---------------|
 | Kuzatuv | Наблюдение | CarePlan.description | - | Shifoxonadan chiqqandan keyin 1 oy davomida oilaviy poliklinikada kuzatuv |
-| Dispanserizatsiya | Диспансеризация | [EpisodeOfCare](https://dhp.uz/fhir/core/en/StructureDefinition-uz-core-episodeofcare.html).type[serviceType] | [Episode of Care Type](https://terminology.dhp.uz/fhir/core/ValueSet/episode-of-care-type-vs) | `chr-0130-0001` "Dispensary observation" |
+| Dispanserizatsiya | Диспансеризация | [EpisodeOfCare](https://dhp.uz/fhir/core/en/StructureDefinition-uz-core-episodeofcare.html).type[serviceType]; identifier; diagnosis.condition | `type` [Episode of Care Type](https://terminology.dhp.uz/fhir/core/ValueSet/episode-of-care-type-vs)<br>`identifier.system` `https://dhp.uz/fhir/core/sid/doc/uz/dispensary-registration/{mis}` | `chr-0130-0001` "Dispensary observation"; 72431-dispensary |
 | Shifoxonaga yotqazish | Госпитализация | [ServiceRequest](https://dhp.uz/fhir/core/en/StructureDefinition-uz-core-servicerequest.html).code | [Service Request Codes](https://terminology.dhp.uz/fhir/core/ValueSet/service-request-code-vs) | SNOMED CT `32485007` "Hospital admission" |
 | Statsionar tibbiy karta raqami | Номер стационарной медицинской карты | *(same ServiceRequest)* identifier: the hospitalization identifier assigned by the information system, the same value the inpatient Encounter for this referral carries | `system` `https://dhp.uz/fhir/core/sid/doc/uz/medical-record-number/{mis}` (`{mis}` is the code of the information system, `dmed` for DMED) | 20844 |
 | Yo'llangan muassasa | Учреждение, куда направлен пациент | *(same ServiceRequest)* performer → Organization | `taxId` `https://dhp.uz/fhir/core/sid/org/uz/soliq` | Toshkent shahar 1-son klinik shifoxonasi |
-| Bo'lim | Отделение | *(same ServiceRequest)* performer → Organization (department, `partOf` the hospital) | `system` `https://dhp.uz/fhir/core/sid/uz/department-code` | 118, Pulmonologiya bo'limi |
+| Bo'lim | Отделение | *(same ServiceRequest)* location.reference → [Location](https://dhp.uz/fhir/core/en/StructureDefinition-uz-core-location.html).identifier[unit]; name | `system` `https://dhp.uz/fhir/core/NamingSystem/location-unit`<br>`type` [Location Kinds](https://dhp.uz/fhir/core/en/CodeSystem-location-kinds-cs.html) `Branch` | 118, Pulmonologiya bo'limi |
 | Davolash turi | Вид лечения | *(same ServiceRequest)* orderDetail.parameter: code `treatment-setting` from [Hospitalization referral order parameter](CodeSystem-hospitalization-referral-order-parameter-cs.html), valueCodeableConcept v3-ActCode `AMB` or `IMP`, per [treatment setting ConceptMap](ConceptMap-dmed-form-027-hospitalization-type-cm.html) | v3-ActCode | `IMP` "inpatient encounter" |
 | Yo'llanma holati | Статус направления | *(same ServiceRequest)* status | Per [referral status ConceptMap](ConceptMap-dmed-form-027-hospitalization-status-cm.html); the reason a referral was rejected goes in note.text | `active` |
 | Gospitalizatsiya maqsadi | Цель госпитализации | *(same ServiceRequest)* reason.concept, one per purpose; for `other` the text in reason.concept.text | [Hospitalization purpose](ValueSet-hospitalization-purpose-vs.html), per [hospitalization purpose ConceptMap](ConceptMap-dmed-form-027-hospitalization-purpose-cm.html) | `mserv-0001-00004` "Treatment services" |
@@ -199,7 +199,8 @@ Bundle (document)
 ├── Composition (Form027MedicalRecordExtractComposition)
 ├── Patient (patient demographics)
 ├── Encounter (visit or inpatient stay)
-├── Organization[] (registering and referring facility)
+├── Organization[] (registering facility and the hospital the patient is referred to)
+├── Location (department the patient is referred to)
 ├── Practitioner[] (attending doctor, responsible person)
 ├── PractitionerRole[] (attending doctor and responsible person roles)
 ├── Condition[] (main diagnosis, complication, concomitant, background and competing diseases)

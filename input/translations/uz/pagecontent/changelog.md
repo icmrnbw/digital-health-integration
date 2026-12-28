@@ -2,7 +2,17 @@
 
 #### O'zgartirildi
 
+[003](form-003-mapping.html), [066](form-066-mapping.html), [066-1](form-066-1-mapping.html) va [096-shakllar](form-096-mapping.html) endi o'rin-kunlarni bir xil, yuqoriga yaxlitlangan butun kunlarda uzatadi: 10 kun 4 soat - bu 11 kun. [003-shakl misolida](Bundle-example-form-003-inpatient-medical-record.html) bo'lim identifikatori ko'rsatilgan va yaqin qarindosh bo'limga kiritilgan; [qisman misol](Bundle-example-form-003-partial-inpatient-medical-record.html) bemor chiqarilgandan keyin yuborilgan yozuvni ko'rsatadi.
+
+[027-shakl](form-027-mapping.html) endi yo'llanma va tashxis bo'limida asosiy tashxisni talab qilmaydi: u ko'rsatilmagan bo'lsa, qolgan tashxislarni yuborish mumkin.
+
 [Donorni chetlatish sabablari](CodeSystem-donor-deferral-reason-cs.html) ro‘yxatiga brutsellyozga (`donrsn-0001-00043`, `donrsn-0001-00044`) va bezgakka (`donrsn-0001-00045`, `donrsn-0001-00046`) tekshiruvlarning ijobiy va shubhali natijalari qo‘shildi.
+
+[Gospitalizatsiya maqsadlari](CodeSystem-hospitalization-purpose-cs.html) ro'yxatiga `newborn` (chaqaloq) kodi qo'shildi.
+
+#### Buzuvchi o'zgarishlar
+
+[027-shakl](form-027-mapping.html) endi bemor yo'llangan bo'limni `ServiceRequest.performer`dagi Organization o'rniga `ServiceRequest.location`dagi Location sifatida uzatadi, 003 va 096-shakllardagi kabi. Bo'lim raqami `https://dhp.uz/fhir/core/sid/uz/department-code` o'rniga `https://dhp.uz/fhir/core/NamingSystem/location-unit` tizimida yuboriladi. Qiymat o'zgarmaydi, shifoxona `ServiceRequest.performer`da qoladi.
 
 ### Versiya 0.16.1
 

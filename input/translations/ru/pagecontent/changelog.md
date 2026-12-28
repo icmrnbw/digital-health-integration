@@ -4,6 +4,16 @@
 
 В справочник [«Причины отвода доноров»](CodeSystem-donor-deferral-reason-cs.html) добавлены положительные и сомнительные результаты исследований на бруцеллёз (`donrsn-0001-00043`, `donrsn-0001-00044`) и малярию (`donrsn-0001-00045`, `donrsn-0001-00046`).
 
+В справочник [«Цели госпитализации»](CodeSystem-hospitalization-purpose-cs.html) добавлен код `newborn` (новорождённый).
+
+[Форма 027](form-027-mapping.html) больше не требует основного диагноза в разделе направления и диагноза: если он не указан, можно передать остальные диагнозы.
+
+[Формы 003](form-003-mapping.html), [066](form-066-mapping.html), [066-1](form-066-1-mapping.html) и [096](form-096-mapping.html) теперь одинаково передают койко-дни целым числом дней с округлением вверх: 10 дней и 4 часа - это 11 дней. В [примере формы 003](Bundle-example-form-003-inpatient-medical-record.html) у отделения указан идентификатор, а близкий родственник включён в раздел; [частичный пример](Bundle-example-form-003-partial-inpatient-medical-record.html) показывает запись, отправленную после выписки.
+
+#### Несовместимые изменения
+
+[Форма 027](form-027-mapping.html) теперь передаёт отделение, куда направлен пациент, как Location в `ServiceRequest.location`, а не как Organization в `ServiceRequest.performer`, как в формах 003 и 096. Номер отделения передаётся в системе `https://dhp.uz/fhir/core/NamingSystem/location-unit` вместо `https://dhp.uz/fhir/core/sid/uz/department-code`. Значение не меняется, больница остаётся в `ServiceRequest.performer`.
+
 ### Версия 0.16.1
 
 #### Изменено

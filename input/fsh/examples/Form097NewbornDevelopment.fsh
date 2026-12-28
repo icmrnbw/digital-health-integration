@@ -636,7 +636,7 @@ Usage: #inline
 * admission.reAdmission = $re-admission-local-cs#first-time "First time"
 * admission.admitSource = $admit-source-local-cs#mserv-0006-00001 "Without referral / Self-referred"
 * admission.dischargeDisposition = $discharge-disposition-home-cs#mserv-0004-00004 "Discharged"
-* length = 6 'd' "days"
+* length = 7 'd' "days"
 * location[0].form = $location-form#170.0 "Pediatrics (somatic)"
 * location[0].period.start = "2026-06-01T09:00:00+05:00"
 * location[0].period.end = "2026-06-07T12:00:00+05:00"

@@ -44,6 +44,11 @@ Description: "Maps DMED hospitalization referral `purpose[]` to core `encounter-
 * group[=].element[=].target[+].code = #"delivery"
 * group[=].element[=].target[=].display = "Tug'ruq"
 * group[=].element[=].target[=].relationship = #equivalent
+* group[=].element[+].code = #"newborn"
+* group[=].element[=].display = "Новорожденный"
+* group[=].element[=].target[+].code = #"newborn"
+* group[=].element[=].target[=].display = "Chaqaloq"
+* group[=].element[=].target[=].relationship = #equivalent
 
 Instance: dmed-form-027-hospitalization-type-cm
 InstanceOf: ConceptMap

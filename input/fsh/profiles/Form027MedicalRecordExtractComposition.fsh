@@ -96,7 +96,7 @@ Description: "Composition profile for Form 027 (Tibbiy muassasadagi bemorning ti
 * section[referralAndDiagnosis].section ^slicing.discriminator.path = "code"
 * section[referralAndDiagnosis].section ^slicing.rules = #open
 * section[referralAndDiagnosis].section contains
-    main 1..1 and
+    main 0..1 and
     complication 0..1 and
     concomitant 0..1 and
     background 0..1 and
@@ -117,12 +117,12 @@ Description: "Composition profile for Form 027 (Tibbiy muassasadagi bemorning ti
 * section[referralAndDiagnosis].section[concomitant].entry 1..*
 * section[referralAndDiagnosis].section[concomitant].entry only Reference(UZCoreCondition)
 
-* section[referralAndDiagnosis].section[background].title ^short = "Background disease (not printed on the form, captured by DMED)"
+* section[referralAndDiagnosis].section[background].title ^short = "Background disease (no separate item on the paper form)"
 * section[referralAndDiagnosis].section[background].code = $diagnosis-role#background
 * section[referralAndDiagnosis].section[background].entry 1..*
 * section[referralAndDiagnosis].section[background].entry only Reference(UZCoreCondition)
 
-* section[referralAndDiagnosis].section[competing].title ^short = "Competing disease (not printed on the form, captured by DMED)"
+* section[referralAndDiagnosis].section[competing].title ^short = "Competing disease (no separate item on the paper form)"
 * section[referralAndDiagnosis].section[competing].code = $diagnosis-role#competing
 * section[referralAndDiagnosis].section[competing].entry 1..*
 * section[referralAndDiagnosis].section[competing].entry only Reference(UZCoreCondition)
@@ -152,7 +152,7 @@ Description: "Composition profile for Form 027 (Tibbiy muassasadagi bemorning ti
 * section[nextSteps].code ^short = "Follow-up, dispensary observation, hospitalization"
 * section[nextSteps].entry 0..*
 * section[nextSteps].entry only Reference(UZCoreCarePlan or UZCoreEpisodeOfCare or UZCoreServiceRequest)
-* section[nextSteps].entry ^short = "Follow-up plan, dispensary episode and hospitalization request (medical-record-number carries the hospitalization identifier; performer = the hospital and department the patient is referred to)"
+* section[nextSteps].entry ^short = "Follow-up plan, dispensary episode and hospitalization request (medical-record-number carries the hospitalization identifier; performer = the hospital and location = the department the patient is referred to)"
 
 * section[responsiblePersons].title 1..1
 * section[responsiblePersons].title ^short = "8. Responsible persons"
