@@ -4,9 +4,9 @@
 
 [Donor deferral reasons](CodeSystem-donor-deferral-reason-cs.html) now include positive and inconclusive test results for brucellosis (`donrsn-0001-00043`, `donrsn-0001-00044`) and malaria (`donrsn-0001-00045`, `donrsn-0001-00046`).
 
-[Form 003](form-003-mapping.html), [066](form-066-mapping.html), [066-1](form-066-1-mapping.html) and [096](form-096-mapping.html) now all send bed days as whole days, rounded up: a stay of 10 days and 4 hours is 11 days. The [Form 003 example](Bundle-example-form-003-inpatient-medical-record.html) now identifies the department and lists the next of kin, and the [partial example](Bundle-example-form-003-partial-inpatient-medical-record.html) shows a record sent after discharge.
+[Form 003](form-003-mapping.html), [066](form-066-mapping.html), [066-1](form-066-1-mapping.html) and [096](form-096-mapping.html) now all send bed days as whole days, rounded up: a stay of 10 days and 4 hours is 11 days. The [Form 003 example](Bundle-example-form-003-inpatient-medical-record.html) now identifies the department and lists the next of kin, and the [partial example](Bundle-example-form-003-partial-inpatient-medical-record.html) shows a record sent after discharge. `Composition.type` in the 003 example now carries only the DHP code, without a second LOINC code.
 
-[Form 027](form-027-mapping.html) no longer requires a main diagnosis in the referral and diagnosis section, so the other diagnoses can be sent when no main one was recorded.
+[Form 027](form-027-mapping.html) no longer requires a main diagnosis in the referral and diagnosis section, so the other diagnoses can be sent when no main one was recorded. `Composition.type` in the examples now carries only the DHP code, without a second LOINC code.
 
 [Hospitalization purpose](CodeSystem-hospitalization-purpose-cs.html) now includes `newborn`.
 

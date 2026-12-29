@@ -11,7 +11,7 @@ Description: "Composition profile for Form 003 (Statsionar bemorning tibbiy kart
 * status ^short = "Document status: preliminary while the patient is in hospital, final once the record is closed at discharge"
 
 * type = $composition-type-cs#emdoc-0010-0003 "Patient Medical Record №"
-* type ^short = "Form 003 document type (inpatient medical record); LOINC 34112-3 \"Hospital Note\" may be sent as an additional coding"
+* type ^short = "Form 003 document type (inpatient medical record)"
 
 * category 1..*
 * category ^short = "Document category: medical record, and the Form 003 category"

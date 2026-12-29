@@ -138,7 +138,6 @@ Usage: #inline
 * identifier[=].value = "003"
 * status = #final
 * type.coding[0] = $composition-type-cs#emdoc-0010-0003 "Patient Medical Record №"
-* type.coding[+] = $loinc#34112-3 "Hospital Note"
 * category[dhpCategory] = $composition-category-cs#Comp-001-0001 "Medical record"
 * category[formCategory] = $document-category-cs#form-003 "Patient medical record"
 * subject = Reference(urn:uuid:00300002-0000-0000-0000-000000000000)
